@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="az" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neyroelm Lüğəti · Rəy — AXON</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <meta name="theme-color" content="#020810" />
+    <style>
+      :root { --bg:#020810; --card:#0b1622; --card2:#0f1d2c; --border:#1d3246; --text:#e8f1f8; --muted:#8fa6ba; --accent:#00ff8c; --ink:#022014; --warn:#ffb84d; --bad:#ff6b6b; }
+      * { box-sizing: border-box; min-width: 0; }
+      html, body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 Inter, system-ui, sans-serif; }
+      button, input, textarea { font: inherit; color: inherit; }
+      .wrap { max-width: 720px; margin: 0 auto; padding: 16px 16px 40px; }
+      header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+      .brand { font-weight: 700; letter-spacing: .08em; color: var(--accent); text-decoration: none; }
+      .brand small { color: var(--muted); font-weight: 500; letter-spacing: 0; margin-left: 6px; }
+      h1 { font-size: 1.45rem; line-height: 1.25; margin: 0 0 6px; }
+      .lead { color: var(--muted); margin: 0 0 16px; }
+      .top { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 10px 0 12px; border-bottom: 1px solid var(--border); margin-bottom: 8px; }
+      .meta { display: flex; justify-content: space-between; font-size: .85rem; color: var(--muted); margin-bottom: 6px; }
+      .bar { height: 8px; border-radius: 99px; background: var(--card2); overflow: hidden; margin-bottom: 10px; }
+      .bar i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .25s; }
+      .row { display: flex; gap: 8px; }
+      input[type=search], input[type=text], textarea { width: 100%; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 11px 12px; font-size: 16px; color: var(--text); }
+      textarea { min-height: 84px; resize: vertical; }
+      input:focus, textarea:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+      .btn { border: 1px solid var(--border); background: var(--card2); border-radius: 10px; padding: 11px 14px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+      .btn.primary { background: var(--accent); color: var(--ink); border-color: var(--accent); }
+      .btn.warn { color: var(--warn); }
+      .filters { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+      .chip { border: 1px solid var(--border); background: none; border-radius: 99px; padding: 6px 12px; font-size: .85rem; cursor: pointer; color: var(--muted); }
+      .chip.on { border-color: var(--accent); color: var(--text); }
+      ul.list { list-style: none; margin: 0; padding: 0; }
+      .item { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--border); padding: 13px 4px; cursor: pointer; }
+      .item:hover { background: var(--card); }
+      .item .w { flex: 1; }
+      .item b { display: block; font-size: 1.05rem; font-weight: 600; }
+      .item span { color: var(--muted); font-size: .85rem; }
+      .mark { width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--border); display: grid; place-items: center; font-size: .85rem; flex: none; }
+      .mark.ok { background: var(--accent); border-color: var(--accent); color: var(--ink); }
+      .mark.ed { background: var(--warn); border-color: var(--warn); color: #2a1a00; }
+      .empty { color: var(--muted); padding: 24px 4px; }
+      .send { margin-top: 20px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+      .send h2 { font-size: 1.05rem; margin: 0 0 8px; }
+      .msg { margin-top: 10px; font-size: .95rem; } .msg.ok { color: var(--accent); } .msg.err { color: var(--bad); }
+      /* pop-up */
+      .ov { position: fixed; inset: 0; background: rgba(0,0,0,.6); display: none; align-items: flex-end; justify-content: center; z-index: 20; }
+      .ov.open { display: flex; }
+      .pop { width: 100%; max-width: 640px; max-height: 92vh; overflow: auto; background: var(--card); border: 1px solid var(--border); border-radius: 18px 18px 0 0; padding: 20px 18px 18px; }
+      @media (min-width: 700px) { .ov { align-items: center; } .pop { border-radius: 18px; } }
+      .pop .x { float: right; background: none; border: 0; color: var(--muted); font-size: 1.6rem; line-height: 1; cursor: pointer; padding: 0 4px; }
+      .pop .t { font-size: 1.7rem; font-weight: 700; line-height: 1.2; margin: 0 0 2px; }
+      .pop .lat { font-style: italic; color: var(--muted); margin: 0 0 12px; }
+      dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0 0 12px; font-size: .95rem; }
+      dt { color: var(--muted); } dd { margin: 0; }
+      .def { background: var(--card2); border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; }
+      .note { border-left: 3px solid var(--warn); background: rgba(255,184,77,.08); padding: 8px 12px; border-radius: 0 10px 10px 0; margin-bottom: 12px; font-size: .92rem; }
+      .acts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+      .edit { display: none; gap: 10px; margin-top: 12px; }
+      .edit.open { display: grid; }
+      label.f { display: grid; gap: 4px; font-size: .85rem; color: var(--muted); }
+      .nextbar { display: flex; justify-content: space-between; margin-top: 14px; }
+      .linkbtn { background: none; border: 0; color: var(--muted); text-decoration: underline; cursor: pointer; padding: 6px 2px; font-size: .9rem; }
+      @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="/index.html">AXON<small>Neyroelm Lüğəti</small></a>
+      </header>
+      <h1>Azərbaycan dilində Neyroelm Lüğəti</h1>
+      <p class="lead">İlk 100 termin. Sözə toxunun, tərifi açılacaq. Düzgündürsə "Düzgündür", deyilsə "Düzəliş" düyməsini basın. İstənilən vaxt dayana bilərsiniz: irəliləyiş bu cihazda yadda saxlanılır.</p>
+
+      <div class="top">
+        <div class="meta"><span id="cnt"></span><span id="pct"></span></div>
+        <div class="bar"><i id="bar"></i></div>
+        <div class="row"><input type="search" id="q" placeholder="Axtar: azərbaycan, latın və ya ingilis adı" aria-label="Axtar" /></div>
+        <div class="filters" role="group" aria-label="Filtr">
+          <button class="chip on" data-f="all" type="button">Hamısı</button>
+          <button class="chip" data-f="todo" type="button">Yoxlanılmayıb</button>
+          <button class="chip" data-f="ok" type="button">Düzgün</button>
+          <button class="chip" data-f="ed" type="button">Düzəliş</button>
+        </div>
+      </div>
+
+      <ul class="list" id="list"></ul>
+
+      <section class="send">
+        <h2>Rəyi göndərin</h2>
+        <label class="f">Adınız və soyadınız<input type="text" id="name" autocomplete="name" /></label>
+        <label class="f" style="margin-top:10px">Ümumi şərh (istəyə görə)<textarea id="general"></textarea></label>
+        <div class="row" style="margin-top:12px"><button class="btn primary" id="send" type="button" style="flex:1">Göndər</button></div>
+        <p class="msg" id="msg"></p>
+        <p class="lead" style="margin:8px 0 0;font-size:.85rem">Bitirmədən də göndərə bilərsiniz; sonra davam edib yenidən göndərmək olar.</p>
+      </section>
+    </div>
+
+    <div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="pt">
+      <div class="pop" id="pop"></div>
+    </div>
+
+    <script src="/publish-config.js"></script>
+    <script src="/lugat-review-data.js?v=2"></script>
+    <script>
+    {
+      const D = window.LUGAT_REVIEW;
+      const lc = s => s ? s.charAt(0).toLocaleLowerCase("az") + s.slice(1) : s;
+      D.terms.forEach(t => { t.az = lc(t.az); t.site = lc(t.site); });
+      const T = D.terms.slice().sort((a, b) => a.az.localeCompare(b.az, "az"));
+      const KEY = "axon-lugat-v2-" + D.version;
+      let S = { name: "", general: "", a: {} };
+      try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.a) S = s; } catch (e) {}
+      const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+      const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      const $ = id => document.getElementById(id);
+      let filter = "all", cur = null;
+
+      $("name").value = S.name || ""; $("general").value = S.general || "";
+      $("name").oninput = e => { S.name = e.target.value; save(); };
+      $("general").oninput = e => { S.general = e.target.value; save(); };
+
+      function stateOf(t) { const a = S.a[t.id]; return !a ? "todo" : a.s; }
+      function stats() {
+        const done = T.filter(t => S.a[t.id]).length;
+        $("cnt").textContent = "Yoxlanılıb: " + done + " / " + T.length;
+        $("pct").textContent = Math.round(done / T.length * 100) + "%";
+        $("bar").style.width = (done / T.length * 100) + "%";
+      }
+      function list() {
+        const q = $("q").value.trim().toLocaleLowerCase("az");
+        const rows = T.filter(t => (filter === "all" || stateOf(t) === filter) &&
+          (!q || (t.az + " " + t.lat + " " + t.en).toLocaleLowerCase("az").includes(q)));
+        $("list").innerHTML = rows.length ? rows.map(t => {
+          const s = stateOf(t);
+          return '<li><button class="item" type="button" data-id="' + t.id + '"><span class="mark ' + (s === "ok" ? "ok" : s === "ed" ? "ed" : "") + '">' + (s === "ok" ? "✓" : s === "ed" ? "✎" : "") + '</span><span class="w"><b>' + esc(t.az) + "</b><span>" + esc(t.lat) + " · " + esc(t.en) + "</span></span></button></li>";
+        }).join("") : '<li class="empty">Heç nə tapılmadı.</li>';
+        stats();
+      }
+      $("list").onclick = e => { const b = e.target.closest("[data-id]"); if (b) open(+b.dataset.id); };
+      $("q").oninput = list;
+      document.querySelectorAll(".chip").forEach(c => c.onclick = () => {
+        document.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x === c)); filter = c.dataset.f; list();
+      });
+
+      function open(id) {
+        const t = T.find(x => x.id === id); cur = t; const a = S.a[id] || {};
+        $("pop").innerHTML =
+          '<button class="x" id="cl" type="button" aria-label="Bağla">×</button>' +
+          '<p class="t" id="pt">' + esc(t.az) + "</p>" +
+          '<p class="lat">' + esc(t.lat) + "</p>" +
+          "<dl><dt>EN</dt><dd>" + esc(t.en) + "</dd><dt>RU</dt><dd>" + esc(t.ru) + "</dd>" +
+          (t.site && t.site !== t.az ? "<dt>Saytda indi</dt><dd>" + esc(t.site) + "</dd>" : "") + "</dl>" +
+          '<div class="def">' + esc(t.def) + "</div>" +
+          (t.note ? '<div class="note">' + esc(t.note) + "</div>" : "") +
+          '<div class="acts"><button class="btn primary" id="ok" type="button">✓ Düzgündür</button><button class="btn warn" id="ed" type="button">✎ Düzəliş</button></div>' +
+          '<div class="edit' + (a.s === "ed" ? " open" : "") + '" id="box">' +
+          '<label class="f">Azərbaycan adı<input type="text" id="e_az" value="' + esc(a.az != null ? a.az : t.az) + '" /></label>' +
+          '<label class="f">Tərif<textarea id="e_def">' + esc(a.def != null ? a.def : t.def) + "</textarea></label>" +
+          '<label class="f">Şərh (istəyə görə)<textarea id="e_c">' + esc(a.c || "") + "</textarea></label>" +
+          '<button class="btn primary" id="sv" type="button">Yadda saxla</button></div>' +
+          '<div class="nextbar"><button class="linkbtn" id="pv" type="button">← Əvvəlki</button><button class="linkbtn" id="nx" type="button">Növbəti yoxlanılmamış →</button></div>';
+        $("ov").classList.add("open");
+        $("cl").onclick = close;
+        $("ok").onclick = () => { S.a[id] = { s: "ok" }; save(); next(); };
+        $("ed").onclick = () => { $("box").classList.add("open"); $("e_az").focus(); };
+        $("sv").onclick = () => { S.a[id] = { s: "ed", az: $("e_az").value.trim(), def: $("e_def").value.trim(), c: $("e_c").value.trim() }; save(); next(); };
+        $("nx").onclick = next;
+        $("pv").onclick = () => { const i = T.indexOf(t); open(T[(i - 1 + T.length) % T.length].id); };
+        list();
+      }
+      function next() {
+        const i = T.indexOf(cur);
+        for (let k = 1; k <= T.length; k++) { const n = T[(i + k) % T.length]; if (!S.a[n.id]) return open(n.id); }
+        close();
+      }
+      function close() { $("ov").classList.remove("open"); cur = null; list(); }
+      $("ov").onclick = e => { if (e.target.id === "ov") close(); };
+      document.addEventListener("keydown", e => { if (e.key === "Escape" && cur) close(); });
+
+      function summary() {
+        const L = ["Rəyçi: " + (S.name || "(ad yazılmayıb)"), "Lüğət versiyası: " + D.version, "Yoxlanılıb: " + T.filter(t => S.a[t.id]).length + " / " + T.length, ""];
+        const eds = T.filter(t => stateOf(t) === "ed"), oks = T.filter(t => stateOf(t) === "ok");
+        L.push("DÜZƏLİŞLƏR (" + eds.length + ")");
+        eds.forEach(t => { const a = S.a[t.id];
+          L.push("#" + t.id + " " + t.en + " — " + t.az);
+          if (a.az && a.az !== t.az) L.push("   ad: " + a.az);
+          if (a.def && a.def !== t.def) L.push("   tərif: " + a.def);
+          if (a.c) L.push("   şərh: " + a.c);
+        });
+        L.push("", "DÜZGÜN (" + oks.length + "): " + oks.map(t => "#" + t.id).join(", "));
+        if (S.general) L.push("", "ÜMUMİ ŞƏRH", S.general);
+        return L.join("\n");
+      }
+      $("send").onclick = () => {
+        const m = $("msg"), b = $("send"), cfg = window.NEYRON_PUBLISH || {};
+        if (window.LUGAT_PREVIEW) { m.className = "msg"; m.textContent = "Bu, sınaq versiyasıdır: göndərmə yalnız axon.az-dakı səhifədə işləyir."; return; }
+        if (!Object.keys(S.a).length) { m.className = "msg err"; m.textContent = "Hələ heç bir termin yoxlanılmayıb."; return; }
+        b.disabled = true; m.className = "msg"; m.textContent = "Göndərilir…";
+        fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ access_key: cfg.WEB3FORMS_ACCESS_KEY, subject: "AXON lüğət rəyi: " + (S.name || "rəyçi"), from_name: S.name || "Lüğət rəyçisi", message: summary() + "\n\n--- JSON ---\n" + JSON.stringify({ v: D.version, name: S.name, a: S.a }) }) })
+          .then(r => r.json()).then(j => { if (!j || !j.success) throw 0; m.className = "msg ok"; m.textContent = "Göndərildi. Təşəkkür edirik!"; })
+          .catch(() => { m.className = "msg err"; m.textContent = "Göndərmək alınmadı. Zəhmət olmasa bir az sonra yenidən cəhd edin və ya " + (cfg.REVIEW_EMAIL || "") + " ünvanına yazın."; })
+          .then(() => { b.disabled = false; });
+      };
+      list();
+    }
+    </script>
+  </body>
+</html>
