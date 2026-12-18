@@ -43,7 +43,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
-    <link rel="stylesheet" href="site.css?v=inter1" />
+    <link rel="stylesheet" href="site.css?v=inter2" />
     <style>
       .netty-badge { display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 0.6rem; padding: 0.4rem 0.8rem; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); text-decoration: none; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
       .netty-badge:hover, .netty-badge:focus-visible { background: var(--accent); color: var(--bg, #0a0a0a); }
@@ -99,6 +99,20 @@
       .footer-social { display: flex; gap: 0.5rem; justify-content: center; margin: 0 0 0.6rem; }
       .footer-social a { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.35rem 0.75rem; border: 1px solid var(--border, rgba(255,255,255,.15)); border-radius: 999px; color: var(--text-muted); text-decoration: none; font-size: 0.78rem; font-weight: 600; }
       .footer-social a:hover, .footer-social a:focus-visible { color: var(--accent); border-color: var(--accent); }
+      .win-bar { position: relative; display: inline-flex; align-items: center; max-width: 100%; margin: 0 0 12px; border: 1px solid var(--accent); border-radius: 999px; background: color-mix(in srgb, var(--accent) 12%, var(--bg)); overflow: hidden; pointer-events: auto; }
+      .win-bar[hidden] { display: none; }
+      .win-bar__link { display: inline-flex; align-items: center; gap: 0.55rem; padding: 7px 6px 7px 14px; color: var(--text); font-family: "Inter", system-ui, sans-serif; font-size: 0.84rem; font-weight: 600; text-decoration: none; }
+      .win-bar__link strong { color: var(--accent); }
+      .win-bar__link:hover, .win-bar__link:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+      .win-bar__emoji { display: inline-block; font-size: 1.05rem; line-height: 1; animation: win-pop 0.9s ease-out 0.3s 2 both; }
+      .win-bar__emoji--r { animation-delay: 0.45s; }
+      .win-bar__x { flex: none; width: 32px; height: 32px; margin-right: 4px; border: 0; border-radius: 50%; background: transparent; color: var(--text-muted); font: inherit; font-size: 0.9rem; cursor: pointer; }
+      .win-bar__x:hover, .win-bar__x:focus-visible { color: var(--text); background: color-mix(in srgb, var(--text) 10%, transparent); }
+      .win-bar::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255,255,255,0.28) 50%, transparent 70%); transform: translateX(-120%); animation: win-shine 1.4s ease-in-out 0.5s 1 both; pointer-events: none; }
+      @keyframes win-shine { from { transform: translateX(-120%); } to { transform: translateX(120%); } }
+      @keyframes win-pop { 0% { transform: scale(1) rotate(0); } 30% { transform: scale(1.35) rotate(-14deg); } 60% { transform: scale(0.95) rotate(8deg); } 100% { transform: scale(1) rotate(0); } }
+      @media (prefers-reduced-motion: reduce) { .win-bar::after, .win-bar__emoji { animation: none; } }
+      @media (max-width: 520px) { .win-bar__link { font-size: 0.78rem; padding-left: 12px; } .win-bar__cat { display: none; } }
     </style>
   </head>
   <body data-page="home">
@@ -142,9 +156,27 @@
         <canvas id="scene"></canvas>
         <div class="hero-overlay">
           <div class="hero-copy">
-            <a class="hero-news" href="beynle.html">
+            <div class="win-bar" id="win-bar">
+              <a class="win-bar__link" href="https://report.az/ikt/netty-2026-milli-internet-mukafatinin-qalibleri-mueyyenlesib" target="_blank" rel="noopener">
+                <span class="win-bar__emoji" aria-hidden="true">🎉</span>
+                <span><strong data-en="AXON won NETTY 2026" data-az="AXON NETTY 2026 qalibidir">AXON won NETTY 2026</strong><span class="win-bar__cat" data-en=" · Science, education and digital literacy" data-az=" · Elm, təhsil və rəqəmsal savadlılıq"> · Science, education and digital literacy</span></span>
+                <span class="win-bar__emoji win-bar__emoji--r" aria-hidden="true">🎊</span>
+              </a>
+              <button type="button" class="win-bar__x" id="win-bar-x" aria-label="Close">✕</button>
+            </div>
+            <script>
+              (function () {
+                var bar = document.getElementById("win-bar");
+                try { if (localStorage.getItem("axon_win_bar_closed") === "netty2026") { bar.hidden = true; return; } } catch (e) {}
+                document.getElementById("win-bar-x").addEventListener("click", function () {
+                  bar.hidden = true;
+                  try { localStorage.setItem("axon_win_bar_closed", "netty2026"); } catch (e) {}
+                });
+              })();
+            </script>
+            <a class="hero-news" href="yollar.html">
               <span class="hero-news__tag" data-en="New" data-az="Yeni">New</span>
-              <span data-en="Beynle: Wordle for the brain, a new word every day" data-az="Beynle: beyin üçün Wordle, hər gün yeni söz">Beynle: Wordle for the brain, a new word every day</span>
+              <span data-en="Pathway tracer: place a lesion, see what the patient loses" data-az="Sinir yolları: lezyon qoy, xəstənin nəyi itirdiyini gör">Pathway tracer: place a lesion, see what the patient loses</span>
               <span class="hero-news__arrow" aria-hidden="true">→</span>
             </a>
             <h1>
@@ -164,7 +196,7 @@
             <ul class="hero-proof" aria-label="AXON in numbers">
               <li><a href="atlas.html"><span class="home-stats__n hero-proof__n" data-count="14">14</span><span class="hero-proof__l" data-en="3D atlases" data-az="3D atlas">3D atlases</span></a></li>
               <li><a href="brain-bee-anatomy.html"><span class="home-stats__n hero-proof__n" data-count="149">149</span><span class="hero-proof__l" data-en="brain structures" data-az="beyin strukturu">brain structures</span></a></li>
-              <li><a href="practice.html"><span class="home-stats__n hero-proof__n" data-count="429">429</span><span class="hero-proof__l" data-en="practice questions" data-az="məşq sualı">practice questions</span></a></li>
+              <li><a href="practice.html"><span class="home-stats__n hero-proof__n" data-count="441">441</span><span class="hero-proof__l" data-en="practice questions" data-az="məşq sualı">practice questions</span></a></li>
               <li><a href="brain-bee-diagnosis.html"><span class="home-stats__n hero-proof__n" data-count="27">27</span><span class="hero-proof__l" data-en="patient cases" data-az="pasiyent halı">patient cases</span></a></li>
             </ul>
           </div>
@@ -245,6 +277,12 @@
           <span class="lz-promo__text" data-en="Read the patient’s symptoms and tap where the damage is on a 3D brain. Ten patients, 30 seconds each." data-az="Xəstənin əlamətlərini oxu və zədənin yerinə 3D beyində toxun. On pasiyent, hər birinə 30 saniyə.">Read the patient’s symptoms and tap where the damage is on a 3D brain. Ten patients, 30 seconds each.</span>
           <span class="lz-promo__cta" data-en="Play now →" data-az="İndi oyna →">Play now →</span>
         </a>
+        <a class="lz-promo" href="yollar.html">
+          <span class="lz-promo__tag" data-en="New · Interactive" data-az="Yeni · İnteraktiv">New · Interactive</span>
+          <span class="lz-promo__title" data-en="Pathway tracer" data-az="Sinir yolları">Pathway tracer</span>
+          <span class="lz-promo__text" data-en="Follow movement, touch and pain from cortex to cord. Place a lesion and see which side loses what." data-az="Hərəkət, toxunma və ağrı yollarını qabıqdan onurğa beyninə izlə. Lezyon qoy və hansı tərəfin nəyi itirdiyini gör.">Follow movement, touch and pain from cortex to cord. Place a lesion and see which side loses what.</span>
+          <span class="lz-promo__cta" data-en="Start tracing →" data-az="İzləməyə başla →">Start tracing →</span>
+        </a>
         </div>
       </section>
 
@@ -312,7 +350,7 @@
           </nav>
         </div>
         <div class="footer-center">
-          <a class="netty-badge" href="https://www.netty.az/az/nominant2026" target="_blank" rel="noopener"><span class="netty-badge__dot" aria-hidden="true"></span><span data-en="NETTY 2026 · Nominee" data-az="NETTY 2026 · Nominant">NETTY 2026 · Nominee</span></a>
+          <a class="netty-badge" href="https://report.az/ikt/netty-2026-milli-internet-mukafatinin-qalibleri-mueyyenlesib" target="_blank" rel="noopener"><span class="netty-badge__dot" aria-hidden="true"></span><span data-en="NETTY 2026 · Winner" data-az="NETTY 2026 · Qalib">NETTY 2026 · Winner</span></a>
           <div class="millinet-badge"><!--MilliNet --> <script type="text/javascript" src="https://millinet.az/banner.js?id=839"></script></div>
           <div class="footer-social"><a href="https://www.instagram.com/axon.azerbaijan/" target="_blank" rel="noopener" aria-label="AXON Instagram"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a href="https://www.facebook.com/axon.az" target="_blank" rel="noopener" aria-label="AXON Facebook"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.1v3h2.5V21z"/></svg><span>Facebook</span></a></div>
           <p class="footer-privacy"><a href="privacy.html" data-en="Privacy" data-az="Məxfilik">Privacy</a></p>
@@ -518,6 +556,19 @@
           initParticles();
         });
         tickParticles();
+
+        /* Language and theme first: if the 3D library below fails to load
+           (blocked CDN, school filter, bad connection), the page must still
+           come up in the visitor's language and theme. */
+        initLang();
+        initTheme();
+        if (typeof THREE === "undefined" || !THREE.GLTFLoader || !THREE.OrbitControls) {
+          if (window.location.hash === "#history" || window.location.hash === "#anatomy") {
+            var histEarly = document.getElementById("history");
+            if (histEarly) histEarly.scrollIntoView({ block: "start" });
+          }
+          return;
+        }
 
         /* --- Three.js neuron (from app.js, simplified: no raycaster / hover) --- */
         var canvas = document.getElementById("scene");

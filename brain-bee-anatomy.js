@@ -21,6 +21,12 @@ var UI = {
   },
   start: { en: "Start drill", az: "Məşqə başla" },
   all: { en: "All structures", az: "Bütün strukturlar" },
+  due: { en: "Due today", az: "Bu günün təkrarı" },
+  emptyDue: {
+    en: "Nothing is due in this atlas today. Structures you name come back on a schedule: a miss stays here until you get it right, and a right answer comes back after a few days, with the gap growing each time.",
+    az: "Bu gün bu atlasda təkrar yoxdur. Adlandırdığınız strukturlar cədvəl üzrə qayıdır: səhv cavab düzgün adlandırana qədər burada qalır, düzgün cavab isə bir neçə gündən sonra qayıdır və ara hər dəfə uzanır.",
+  },
+  dueElsewhere: { en: "Due in other atlases:", az: "Digər atlaslarda təkrar:" },
   missed: { en: "Review missed", az: "Səhvləri təkrarla" },
   orbit: {
     en: "Drag to turn the model, scroll to zoom. The lit structure is the one to name.",
@@ -122,6 +128,7 @@ function acceptedFor(s) {
 
 function pool() {
   if (mode === "missed") return BB.missedStructures(viewerId);
+  if (mode === "due") return BB.dueStructures(viewerId);
   return BB.structuresFor(viewerId);
 }
 
@@ -394,12 +401,12 @@ function viewerChipsHtml() {
 
 function chipsHtml() {
   var html = '<div class="articles-topics bb-quiz-filters" role="group">';
-  ["all", "missed"].forEach(function (value) {
+  ["all", "due", "missed"].forEach(function (value) {
     var label = BB.esc(t(value));
-    if (value === "missed") {
-      var n = BB.missedStructures(viewerId).length;
-      if (n) label += " (" + n + ")";
-    }
+    var n = 0;
+    if (value === "missed") n = BB.missedStructures(viewerId).length;
+    if (value === "due") n = BB.dueStructures(viewerId).length;
+    if (n) label += " (" + n + ")";
     html +=
       '<button type="button" class="articles-topic' +
       (mode === value ? " is-active" : "") +
@@ -467,11 +474,32 @@ function renderIntro() {
   );
 }
 
+function dueElsewhereHtml() {
+  var rows = DRILL_VIEWERS.filter(function (spec) {
+    return spec.id !== viewerId && BB.dueStructures(spec.id).length;
+  });
+  if (!rows.length) return "";
+  var html = '<p class="bb-panel__text bb-panel__text--dim">' + BB.esc(t("dueElsewhere")) + '</p><div class="articles-topics bb-quiz-filters" role="group">';
+  rows.forEach(function (spec) {
+    html +=
+      '<button type="button" class="articles-topic" data-due-viewer="' +
+      spec.id +
+      '">' +
+      BB.esc(BB.loc(spec.label)) +
+      " (" +
+      BB.dueStructures(spec.id).length +
+      ")</button>";
+  });
+  return html + "</div>";
+}
+
 function renderEmpty() {
   return (
     '<article class="bb-panel"><p class="bb-panel__text">' +
-    BB.esc(t("emptyMissed")) +
-    "</p></article>" +
+    BB.esc(t(mode === "due" ? "emptyDue" : "emptyMissed")) +
+    "</p>" +
+    (mode === "due" ? dueElsewhereHtml() : "") +
+    "</article>" +
     resetHtml()
   );
 }
@@ -571,7 +599,14 @@ function renderDone() {
     '<div class="bb-actions"><button type="button" class="about-action" id="bb-anatomy-again">' +
     BB.esc(t("again")) +
     "</button>";
-  if (BB.missedStructures(viewerId).length) {
+  if (mode === "due" && BB.dueStructures(viewerId).length) {
+    html +=
+      '<button type="button" class="about-action about-action--ghost" id="bb-anatomy-due">' +
+      BB.esc(t("due")) +
+      " (" +
+      BB.dueStructures(viewerId).length +
+      ")</button>";
+  } else if (BB.missedStructures(viewerId).length) {
     html +=
       '<button type="button" class="about-action about-action--ghost" id="bb-anatomy-review">' +
       BB.esc(t("reviewMissed")) +
@@ -588,6 +623,14 @@ function bind() {
   host.querySelectorAll("[data-viewer]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       setViewer(btn.getAttribute("data-viewer"));
+    });
+  });
+
+  host.querySelectorAll("[data-due-viewer]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      setViewer(btn.getAttribute("data-due-viewer"));
+      mode = "due";
+      start();
     });
   });
 
@@ -652,6 +695,9 @@ function bind() {
   var again = document.getElementById("bb-anatomy-again");
   if (again) again.addEventListener("click", start);
 
+  var dueBtn = document.getElementById("bb-anatomy-due");
+  if (dueBtn) dueBtn.addEventListener("click", start);
+
   var review = document.getElementById("bb-anatomy-review");
   if (review) {
     review.addEventListener("click", function () {
@@ -713,5 +759,25 @@ window.__neyronAfterSetLang = function () {
 };
 
 window.addEventListener("resize", fitRenderer);
+
+(function applyUrl() {
+  var params = new URLSearchParams(location.search);
+  var wantViewer = params.get("viewer");
+  if (wantViewer && DRILL_VIEWER_BY_ID[wantViewer] && BB.structuresFor(wantViewer).length) viewerId = wantViewer;
+  if (params.get("mode") !== "due") return;
+  mode = "due";
+  if (!wantViewer) {
+    var best = null;
+    var bestN = 0;
+    DRILL_VIEWERS.forEach(function (spec) {
+      var n = BB.dueStructures(spec.id).length;
+      if (n > bestN) {
+        best = spec.id;
+        bestN = n;
+      }
+    });
+    if (best) viewerId = best;
+  }
+})();
 
 render();

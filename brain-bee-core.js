@@ -41,10 +41,50 @@ var BB = (function () {
     };
   }
 
+  // Spaced review for named structures (SM-2, same rule as practice-engine.js).
+  // A miss is due again at once and stays in "Due today" until it is named
+  // right; a right answer waits 1 day, then 6, then grows by the ease factor.
+  // Something named right the first time it is ever seen starts at 3 days.
+  // Due dates sit on local midnight so "due tomorrow" means all of tomorrow.
+  var DAY_MS = 86400000;
+
+  function startOfDay(ms) {
+    var d = new Date(ms);
+    d.setHours(0, 0, 0, 0);
+    return d.getTime();
+  }
+
+  function schedule(rec, wasCorrect, firstSeen, now) {
+    var ease = typeof rec.ease === "number" ? rec.ease : 2.5;
+    if (!wasCorrect) {
+      rec.ease = Math.max(1.3, Math.round((ease - 0.2) * 100) / 100);
+      rec.ivl = 0;
+      rec.due = now;
+      return;
+    }
+    var ivl = rec.ivl || 0;
+    if (firstSeen) ivl = 3;
+    else if (ivl < 1) ivl = 1;
+    else if (ivl === 1) ivl = 6;
+    else ivl = Math.max(1, Math.round(ivl * ease));
+    rec.ivl = ivl;
+    rec.ease = Math.min(3, Math.round((ease + 0.1) * 100) / 100);
+    rec.due = startOfDay(now) + ivl * DAY_MS;
+  }
+
+  // Records written before scheduling existed have no `due`: an open miss
+  // counts as due now, anything else waits until it is next answered.
+  function isDueRec(rec, now) {
+    if (!rec || !rec.seen) return false;
+    if (typeof rec.due === "number") return rec.due <= now;
+    return rec.wrong > 0 && (rec.streak || 0) < CLEAR_STREAK;
+  }
+
   function recordIn(bucket, id, wasCorrect) {
     var store = readStore();
     var map = store[bucket];
     var rec = map[id] || { seen: 0, right: 0, wrong: 0, streak: 0 };
+    if (bucket === "s") schedule(rec, wasCorrect, rec.seen === 0, Date.now());
     rec.seen += 1;
     if (wasCorrect) {
       rec.right += 1;
@@ -120,6 +160,18 @@ var BB = (function () {
   function missedStructures(viewer) {
     return structuresFor(viewer).filter(function (s) {
       return isStructureMissed(s.id);
+    });
+  }
+
+  function isStructureDue(id, now) {
+    return isDueRec(readStore().s[id], now || Date.now());
+  }
+
+  function dueStructures(viewer, now) {
+    var map = readStore().s;
+    var at = now || Date.now();
+    return structuresFor(viewer).filter(function (s) {
+      return isDueRec(map[s.id], at);
     });
   }
 
@@ -303,6 +355,8 @@ var BB = (function () {
     isStructureMissed: isStructureMissed,
     structuresFor: structuresFor,
     missedStructures: missedStructures,
+    isStructureDue: isStructureDue,
+    dueStructures: dueStructures,
     fold: fold,
     answerMatches: answerMatches,
   };

@@ -8,6 +8,7 @@ import {
   compareModuleIds,
   createLocalStorageAdapter,
   gradeAnswer,
+  isDue,
   lessonsForModule,
   moduleLabel,
   readDrill,
@@ -36,6 +37,11 @@ const UI = {
     en: "No questions loaded yet. Add items to the bank, or open this page with ?demo=1 to check the flow.",
     az: "Hələ sual yüklənməyib. Banka əlavə edin, və ya axını yoxlamaq üçün səhifəni ?demo=1 ilə açın.",
   },
+  emptyReview: {
+    en: "Nothing is due for review right now. Questions you answer come back here on a schedule: a miss returns tomorrow, a right answer waits longer each time. Do a Learn session and check back tomorrow.",
+    az: "Hazırda təkrar üçün sual yoxdur. Cavab verdiyiniz suallar cədvəl üzrə bura qayıdır: səhv cavab sabah, düzgün cavab isə hər dəfə daha gec. Öyrən sessiyası edin və sabah yenidən baxın.",
+  },
+  toLearn: { en: "Start a Learn session", az: "Öyrən sessiyasına başla" },
   q: { en: "Question", az: "Sual" },
   of: { en: "of", az: "/" },
   check: { en: "Check", az: "Yoxla" },
@@ -369,6 +375,12 @@ function lessonHintHtml() {
   return '<p class="bb-hint">' + esc(t("readFirst")) + " " + links + "</p>"
 }
 
+// Due reviews for questions still in the bank (a retired question's schedule is ignored).
+function dueCount() {
+  const ids = new Set(questions.map((q) => q.id))
+  return adapter.getReviews().filter((r) => ids.has(r.questionId) && isDue(r)).length
+}
+
 function renderSetup() {
   const mods = [...new Set(questions.map((q) => q.moduleId))].sort(compareModuleIds)
   let html = '<div class="articles-topics bb-quiz-filters" role="group">'
@@ -380,6 +392,7 @@ function renderSetup() {
       m +
       '">' +
       esc(t(m)) +
+      (m === "review" && dueCount() ? " (" + dueCount() + ")" : "") +
       "</button>"
   })
   html += "</div>"
@@ -660,7 +673,16 @@ function render() {
     scoreEl.textContent = "0 / 0"
     renderSetup()
   } else if (screen === "empty") {
-    app.innerHTML = '<article class="bb-panel"><p class="bb-panel__text">' + esc(t("empty")) + "</p></article>"
+    if (mode === "review" && questions.length) {
+      app.innerHTML =
+        '<article class="bb-panel"><p class="bb-panel__text">' +
+        esc(t("emptyReview")) +
+        '</p><div class="bb-actions"><button type="button" class="about-action" id="bb-to-learn">' +
+        esc(t("toLearn")) +
+        "</button></div></article>"
+    } else {
+      app.innerHTML = '<article class="bb-panel"><p class="bb-panel__text">' + esc(t("empty")) + "</p></article>"
+    }
   } else if (screen === "done") renderDone()
   else renderRun()
   if (window.BBProgress) window.BBProgress.refreshPracticeChrome()
@@ -687,6 +709,12 @@ app.addEventListener("click", (e) => {
   }
   if (btn.id === "bb-start") {
     startSession({ questionIds: drill?.questionIds, count: drill?.questionIds ? 0 : 10 })
+    return
+  }
+  if (btn.id === "bb-to-learn") {
+    mode = "learn"
+    screen = "setup"
+    render()
     return
   }
   if (btn.id === "bb-again") {

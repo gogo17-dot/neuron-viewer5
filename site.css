@@ -3068,6 +3068,37 @@ body.hh-page #page {
   height: 100%;
   background: var(--accent);
 }
+.bb-habit__due {
+  grid-column: 1 / -1;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+.bb-habit__due-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+}
+.bb-habit__due-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+.bb-habit__due-link:hover {
+  color: var(--accent);
+  background: var(--card-bg-hover);
+}
+.bb-habit__due-link .bb-habit__icon {
+  margin: 0;
+  width: 16px;
+  height: 16px;
+}
 .bb-habit-nudge {
   margin: 0 0 0.75rem;
   padding: 0.55rem 0.8rem;
@@ -4226,4 +4257,95 @@ body.hh-page #page {
   .articles-main .articles-topics::-webkit-scrollbar { display: none; }
   .articles-main .articles-topic { flex: 0 0 auto; white-space: nowrap; }
   .articles-main .articles-count { margin-bottom: 0.6rem; }
+}
+
+/* NETTY 2026 winner line on the About page */
+.about-award {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0.25rem 0 1.5rem;
+  padding: 0.5rem 0.95rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.about-award:hover,
+.about-award:focus-visible {
+  background: var(--accent);
+  color: var(--bg, #0a0a0a);
+}
+.about-award__dot {
+  flex: none;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* Mock exam: history, new best, share */
+.bb-exam-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin: 0.6rem 0 0.9rem;
+}
+.bb-exam-stats p {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.bb-exam-stats__k {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.bb-exam-stats__v {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+.bb-exam-trend {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 56px;
+  padding-top: 4px;
+  border-bottom: 1px solid var(--border);
+}
+.bb-exam-trend__bar {
+  flex: 1;
+  max-width: 28px;
+  border-radius: 3px 3px 0 0;
+  background: color-mix(in srgb, var(--accent) 40%, transparent);
+}
+.bb-exam-trend__bar.is-last {
+  background: var(--accent);
+}
+.bb-exam-best {
+  display: inline-block;
+  margin: 0 0 0.8rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.bb-exam-share {
+  align-items: center;
+}
+.bb-exam-share .bb-hint {
+  margin: 0;
+}
+.bb-exam-resume {
+  border-color: var(--accent);
 }

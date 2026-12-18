@@ -39,7 +39,25 @@ function t(key) {
   return BB.loc(UI[key]);
 }
 
+// A link like brain-bee.html?sub=limbic#bb-quiz (from the mock exam's topic
+// breakdown) opens the quiz on that one subject.
+var subFilter = (function () {
+  var s = new URLSearchParams(location.search).get("sub");
+  if (!s || typeof BB_QUESTIONS === "undefined") return null;
+  return BB_QUESTIONS.some(function (q) {
+    return q.sub === s;
+  })
+    ? s
+    : null;
+})();
+if (subFilter) filter = "sub";
+
 function pool() {
+  if (filter === "sub" && subFilter) {
+    return BB_QUESTIONS.filter(function (q) {
+      return q.sub === subFilter;
+    });
+  }
   if (filter === "missed") return BB.missedQuestions();
   return BB.byTopic(filter);
 }
@@ -88,6 +106,14 @@ function filtersHtml() {
     if (f === "missed") {
       var n = BB.missedIds().length;
       if (n) label += " (" + n + ")";
+    }
+    if (f === "all" && subFilter) {
+      html +=
+        '<button type="button" class="articles-topic' +
+        (filter === "sub" ? " is-active" : "") +
+        '" data-filter="sub">' +
+        BB.esc(BB.loc(BB.subLabel(subFilter))) +
+        "</button>";
     }
     html +=
       '<button type="button" class="articles-topic' +

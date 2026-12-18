@@ -71,7 +71,7 @@
   function renderIndex() {
     var moduleFilter = currentModuleId();
     var html =
-      '<div class="tag" data-en="Curriculum" data-az="Kurikulum">Curriculum</div>' +
+      '<div class="tag" data-en="Curriculum" data-az="Kurikulum">' + (document.documentElement.lang === "az" ? "Kurikulum" : "Curriculum") + "</div>" +
       '<h1 class="section-title about-title">' + esc(t("title")) + "</h1>" +
       '<p class="section-desc about-lead">' + esc(t("lead")) + "</p>" +
       '<div data-bb-habit="compact"></div>';

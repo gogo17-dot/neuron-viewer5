@@ -6,6 +6,8 @@
 (function (root) {
   var STORE_KEY = "bb_habit";
   var ATTEMPTS_KEY = "bb_practice_attempts";
+  var REVIEWS_KEY = "bb_practice_reviews";
+  var STRUCT_KEY = "neyron_bb_progress";
   var TOTAL = 34;
 
   var LESSONS = [
@@ -97,6 +99,17 @@
     missReviewOne: { en: "mistake to review", az: "səhvə baxın" },
     beatBest: { en: "more correct beats your best day", az: "daha düzgün cavab ən yaxşı günü keçir" },
     streakTile: { en: "Streak", az: "Silsilə" },
+    todayReview: { en: "Today's review", az: "Bu günün təkrarı" },
+    questionsDue: { en: "questions", az: "sual" },
+    questionDue: { en: "question", az: "sual" },
+    structuresDue: { en: "3D structures", az: "3D struktur" },
+    structureDue: { en: "3D structure", az: "3D struktur" },
+    caughtUp: { en: "All caught up for today", az: "Bu günlük hamısı təkrarlanıb" },
+    tomorrow: { en: "due tomorrow", az: "sabah təkrar" },
+    reviewHow: {
+      en: "Misses come back tomorrow, right answers later each time.",
+      az: "Səhvlər sabah, düzgün cavablar hər dəfə daha gec qayıdır.",
+    },
   };
 
   function lang() {
@@ -258,6 +271,84 @@
     }
   }
 
+  function readJson(key, fallback) {
+    try {
+      var raw = localStorage.getItem(key);
+      return raw ? JSON.parse(raw) || fallback : fallback;
+    } catch (e) {
+      return fallback;
+    }
+  }
+
+  // Counts due now and due by the end of tomorrow. Question schedules come from
+  // practice-engine.js (dueDate ISO); structure schedules from brain-bee-core.js
+  // (due ms; old records without one count as due while they are open misses).
+  function dueSummary(now) {
+    var at = now || Date.now();
+    var end = new Date(at);
+    end.setHours(0, 0, 0, 0);
+    var tomorrowEnd = end.getTime() + 2 * 86400000;
+    var out = { questions: 0, structures: 0, tomorrow: 0 };
+    var reviews = readJson(REVIEWS_KEY, {});
+    Object.keys(reviews).forEach(function (id) {
+      var due = new Date(reviews[id] && reviews[id].dueDate).getTime();
+      if (isNaN(due)) return;
+      if (due <= at) out.questions += 1;
+      else if (due < tomorrowEnd) out.tomorrow += 1;
+    });
+    var store = readJson(STRUCT_KEY, {});
+    var smap = store && store.s ? store.s : {};
+    Object.keys(smap).forEach(function (id) {
+      var rec = smap[id];
+      if (!rec || !rec.seen) return;
+      if (typeof rec.due === "number") {
+        if (rec.due <= at) out.structures += 1;
+        else if (rec.due < tomorrowEnd) out.tomorrow += 1;
+      } else if (rec.wrong > 0 && (rec.streak || 0) < 2) {
+        out.structures += 1;
+      }
+    });
+    return out;
+  }
+
+  function dueRowHtml() {
+    var d = dueSummary();
+    var html = '<div class="bb-habit__cell bb-habit__due">';
+    html += '<p class="bb-habit__kicker">' + esc(t("todayReview")) + "</p>";
+    if (!d.questions && !d.structures) {
+      html +=
+        '<p class="bb-habit__value bb-habit__value--muted">' +
+        esc(t("caughtUp")) +
+        "</p>";
+      if (d.tomorrow) html += '<p class="bb-habit__meta">' + d.tomorrow + " " + esc(t("tomorrow")) + "</p>";
+      else html += '<p class="bb-habit__meta">' + esc(t("reviewHow")) + "</p>";
+      return html + "</div>";
+    }
+    html += '<div class="bb-habit__due-links">';
+    if (d.questions) {
+      html +=
+        '<a class="bb-habit__due-link" href="practice.html?mode=review">' +
+        arrowSvg() +
+        "<span><strong>" +
+        d.questions +
+        "</strong> " +
+        esc(d.questions === 1 ? t("questionDue") : t("questionsDue")) +
+        "</span></a>";
+    }
+    if (d.structures) {
+      html +=
+        '<a class="bb-habit__due-link" href="brain-bee-anatomy.html?mode=due">' +
+        arrowSvg() +
+        "<span><strong>" +
+        d.structures +
+        "</strong> " +
+        esc(d.structures === 1 ? t("structureDue") : t("structuresDue")) +
+        "</span></a>";
+    }
+    html += "</div></div>";
+    return html;
+  }
+
   function missCountsByModule() {
     var counts = {};
     readAttempts().forEach(function (a) {
@@ -380,6 +471,7 @@
     var pct = Math.round((snap.doneCount / TOTAL) * 100);
 
     var html = '<div class="bb-habit' + (compact ? " bb-habit--compact" : "") + '">';
+    html += dueRowHtml();
     html +=
       '<div class="bb-habit__cell">' +
       flameSvg() +
@@ -528,6 +620,7 @@
     beatBannerHtml: beatBannerHtml,
     mount: mount,
     refreshPracticeChrome: refreshPracticeChrome,
+    dueSummary: dueSummary,
   };
 
   if (document.readyState === "loading") {

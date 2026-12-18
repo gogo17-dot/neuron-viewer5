@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Sinir yolları — AXON · Pathway tracer</title>
+    <meta
+      name="description"
+      content="Sinir yolları: kortikospinal, arxa sütun və spinotalamik yolları səviyyə-səviyyə izlə, lezyon qoy və xəstədə nə olacağını gör. Pathway tracer: follow the three main spinal pathways, place a lesion and see the deficit. Pulsuz, iki dildə."
+    />
+    <meta property="og:site_name" content="AXON" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AXON — Sinir yolları · Pathway tracer" />
+    <meta
+      property="og:description"
+      content="Yolu izlə, lezyon qoy, defisiti tap. Trace the pathway, place a lesion, predict the deficit."
+    />
+    <meta property="og:url" content="https://axon.az/yollar.html" />
+    <meta property="og:image" content="https://axon.az/media/og-axon.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
+    <link rel="canonical" href="https://axon.az/yollar.html" />
+    <script src="page-base.js?v=r5"></script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="theme-color" content="#020810" />
+    <link rel="stylesheet" href="site.css?v=inter2" />
+    <link rel="stylesheet" href="yollar.css?v=3" />
+  </head>
+  <body data-page="brain-bee" class="about-page">
+    <div id="page">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          AXON
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu" />
+        <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+        <label class="nav-burger" for="nav-toggle"><span></span></label>
+        <div class="nav-center" id="primary-navigation">
+          <a class="nav-link" href="index.html" data-nav="home" data-en="Home" data-az="Ana səhifə">Home</a>
+          <a class="nav-link" href="brain-bee.html" data-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+          <a class="nav-link" href="atlas.html" data-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+          <a class="nav-link" href="brain-scans/index.html" data-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+          <a class="nav-link" href="book.html" data-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+          <a class="nav-link" href="about.html" data-nav="about" data-en="About" data-az="Haqqında">About</a>
+        </div>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="lang-en" class="is-active">EN</button>
+            <button type="button" id="lang-az">AZ</button>
+          </div>
+          <button type="button" class="theme-pill" id="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-pill__knob" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5" /><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" /></svg>
+          </button>
+        </div>
+      </nav>
+
+      <section class="content-section io-fade page-narrow about-main yl-main" style="padding-top: 96px">
+        <div class="tag" data-en="Interactive" data-az="İnteraktiv">Interactive</div>
+        <h1 class="section-title about-title" data-en="Pathway tracer" data-az="Sinir yolları">Pathway tracer</h1>
+        <p
+          class="section-desc"
+          data-en="Follow the three pathways every Brain Bee and medical student must know, level by level from cortex to cord. Then place a lesion anywhere and see exactly which side loses what — the logic neurologists use to find a lesion."
+          data-az="Hər Brain Bee iştirakçısının və tibb tələbəsinin bilməli olduğu üç yolu qabıqdan onurğa beyninə qədər səviyyə-səviyyə izlə. Sonra istənilən yerə lezyon qoy və hansı tərəfin nəyi itirdiyini gör — nevroloqların zədəni tapmaq üçün istifadə etdiyi məntiq."
+        >
+          Follow the three pathways every Brain Bee and medical student must know, level by level from cortex to cord. Then place a lesion anywhere and see exactly which side loses what — the logic neurologists use to find a lesion.
+        </p>
+
+        <div class="yl-layout">
+          <figure class="yl-figure">
+            <svg id="yl-svg" class="yl-svg" role="img" aria-label="Cross-sections from cortex to lumbar cord" xmlns="http://www.w3.org/2000/svg"></svg>
+            <figcaption class="yl-status" id="yl-status" role="status"></figcaption>
+          </figure>
+          <div class="yl-panel" id="yl-panel"></div>
+        </div>
+
+        <p class="bb-back">
+          <a class="about-action about-action--ghost" href="brain-bee.html" data-en="← Brain Bee prep" data-az="← Brain Bee hazırlığı">← Brain Bee prep</a>
+          <a class="about-action about-action--ghost" href="sindromlar.html" data-en="13 classic syndromes explained →" data-az="13 klassik sindromun izahı →">13 classic syndromes explained →</a>
+          <a class="about-action about-action--ghost" href="lezyon.html" data-en="Lesion hunter →" data-az="Lezyon ovçusu →">Lesion hunter →</a>
+          <a class="about-action about-action--ghost" href="brainstem/" data-en="Brainstem tracts in 3D →" data-az="Beyin gövdəsi yolları 3D-də →">Brainstem tracts in 3D →</a>
+        </p>
+        <p class="lz-sources">
+          <span data-en="Based on standard neuroanatomy texts (Blumenfeld, Neuroanatomy through Clinical Cases; Kandel, Principles of Neural Science). For learning only, not medical advice." data-az="Standart neyroanatomiya mənbələrinə əsaslanır (Blumenfeld, Neuroanatomy through Clinical Cases; Kandel, Principles of Neural Science). Yalnız öyrənmək üçündür, tibbi məsləhət deyil.">Based on standard neuroanatomy texts (Blumenfeld, Neuroanatomy through Clinical Cases; Kandel, Principles of Neural Science). For learning only, not medical advice.</span>
+          <a href="about.html#sources" data-en="Sources &amp; reporting mistakes →" data-az="Mənbələr və səhvləri bildirmək →">Sources &amp; reporting mistakes →</a>
+        </p>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-stack">
+          <a class="footer-brand" href="index.html">AXON</a>
+          <nav class="footer-links" aria-label="Site">
+            <div class="footer-links__col">
+              <a href="atlas.html" data-footer-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+              <a href="brain-bee.html" data-footer-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+              <a href="brain-scans/index.html" data-footer-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+              <a href="hodgkin-huxley/" data-footer-nav="hodgkin-huxley" data-en="Neuron simulator" data-az="Neyron simulyatoru">Neuron simulator</a>
+              <a href="publish.html" data-footer-nav="publish" data-en="Publish" data-az="Nəşr et">Publish</a>
+            </div>
+            <div class="footer-links__col">
+              <a href="articles.html" data-footer-nav="articles" data-en="Articles" data-az="Məqalələr">Articles</a>
+              <a href="book.html" data-footer-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+              <a href="about.html" data-footer-nav="about" data-en="About" data-az="Haqqında">About</a>
+            </div>
+          </nav>
+        </div>
+        <div class="footer-center">© 2026 AXON</div>
+      </footer>
+    </div>
+
+    <script src="site-shell.js?v=r1"></script>
+    <script src="yollar-data.js?v=1"></script>
+    <script src="yollar.js?v=3"></script>
+  </body>
+</html>
