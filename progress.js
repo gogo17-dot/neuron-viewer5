@@ -1,0 +1,219 @@
+/* AXON: "My progress" page. Reads only what other pages already save in this browser. */
+import { MODULE_LABELS } from "./practice-engine.js"
+
+const app = document.getElementById("pg-app")
+
+const KEYS = {
+  attempts: "bb_practice_attempts",
+  reviews: "bb_practice_reviews",
+  habit: "bb_habit",
+  exam: "axon_exam_history_v1",
+  histoBest: "axon_histo_best",
+  lezyonBest: "axon_lezyon_best",
+  liveBest: "neyron_bb_live_best",
+}
+const LESSON_TOTAL = 34
+const MIN_TOPIC = 3
+
+const T = {
+  nextH: { en: "Your next step", az: "Növbəti addımın" },
+  start: { en: "Start with your first lesson, or answer a few practice questions.", az: "İlk dərsindən başla və ya bir neçə məşq sualına cavab ver." },
+  startBtn: { en: "Open lessons →", az: "Dərslərə keç →" },
+  due: { en: "{n} questions are due for review today. Reviewing on time is what makes answers stick.", az: "Bu gün {n} sual təkrar üçün hazırdır. Vaxtında təkrar cavabları yaddaşda saxlayır." },
+  dueBtn: { en: "Review now →", az: "İndi təkrarla →" },
+  weak: { en: "Your weakest topic is {t} ({p}% correct). Ten questions there will help most.", az: "Ən zəif mövzun: {t} (düzgün {p}%). Orada on sual ən çox kömək edər." },
+  weakBtn: { en: "Practise {t} →", az: "{t} məşq et →" },
+  exam: { en: "You have not taken a mock exam yet. It is 50 questions in 25 minutes, like the real written round.", az: "Hələ sınaq imtahanı verməmisən. Real yazılı tur kimi 25 dəqiqədə 50 sualdır." },
+  examBtn: { en: "Take a mock exam →", az: "Sınaq imtahanı ver →" },
+  misses: { en: "Questions you missed: {n}. Going over the explanations is the fastest way to fix them.", az: "{n} səhv cavablandırdığın sual var. İzahlara baxmaq onları düzəltməyin ən sürətli yoludur." },
+  missesBtn: { en: "Open mistake log →", az: "Səhv jurnalını aç →" },
+  more: { en: "Answer a few more questions. Your weak topics show up here after {m} answers in a topic.", az: "Bir neçə sual da cavabla. Zəif mövzuların bir mövzuda {m} cavabdan sonra burada görünəcək." },
+  allGood: { en: "Nothing is due and no topic is weak. Keep your streak with a short practice set.", az: "Təkrar gözləyən sual və zəif mövzu yoxdur. Qısa məşqlə seriyanı qoru." },
+  practiceBtn: { en: "Practise →", az: "Məşq et →" },
+  streak: { en: "day streak · best {b}", az: "günlük seriya · ən yaxşı {b}" },
+  lessons: { en: "lessons done of {t}", az: "dərs bitib, cəmi {t}" },
+  answered: { en: "questions answered · {p}% correct", az: "suala cavab · düzgün {p}%" },
+  dueTile: { en: "due for review today", az: "bu gün təkrar üçün" },
+  examH: { en: "Mock written exam", az: "Sınaq yazılı imtahan" },
+  examNone: { en: "No mock exams yet.", az: "Hələ sınaq imtahanı yoxdur." },
+  examLast: { en: "Last: {s} / {t} · Best: {b} / {t} · {n} taken", az: "Sonuncu: {s} / {t} · Ən yaxşı: {b} / {t} · {n} dəfə" },
+  examGo: { en: "Take another →", az: "Yenidən ver →" },
+  topicsH: { en: "Topics, weakest first", az: "Mövzular, ən zəifdən başlayaraq" },
+  topicsNone: { en: "Answer at least {m} questions in a topic to see it here.", az: "Burada görünməsi üçün bir mövzuda ən azı {m} suala cavab ver." },
+  topicGo: { en: "Practise →", az: "Məşq et →" },
+  roundsH: { en: "Other rounds and games", az: "Digər turlar və oyunlar" },
+  histo: { en: "Neurohistology drill", az: "Neyrohistologiya məşqi" },
+  live: { en: "Live judging · best run", az: "Canlı münsiflər · ən yaxşı" },
+  lezyon: { en: "Lesion hunter · best", az: "Lezyon ovçusu · ən yaxşı" },
+  notYet: { en: "Not played yet", az: "Hələ oynanmayıb" },
+  pts: { en: "{n} points", az: "{n} xal" },
+  correctN: { en: "{n} correct", az: "{n} düzgün" },
+  play: { en: "Play →", az: "Oyna →" },
+  emptyH: { en: "Nothing here yet", az: "Hələ heç nə yoxdur" },
+  empty: { en: "Your progress appears as soon as you open a lesson or answer a question on this device.", az: "Bu cihazda dərs açan və ya suala cavab verən kimi irəliləyişin burada görünəcək." },
+}
+
+const lang = () => (document.documentElement.lang === "az" ? "az" : "en")
+const t = (k, vars) => {
+  let s = T[k][lang()]
+  if (vars) Object.keys(vars).forEach((v) => (s = s.split("{" + v + "}").join(vars[v])))
+  return s
+}
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c])
+const read = (k, d) => {
+  try {
+    const raw = localStorage.getItem(k)
+    if (raw == null) return d
+    const v = JSON.parse(raw)
+    return v == null ? d : v
+  } catch (e) {
+    return d
+  }
+}
+const readInt = (k) => {
+  try {
+    return parseInt(localStorage.getItem(k) || "0", 10) || 0
+  } catch (e) {
+    return 0
+  }
+}
+const label = (id) => (MODULE_LABELS[id] || { en: id, az: id })[lang()]
+
+function todayKey(d) {
+  const x = d || new Date()
+  return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0")
+}
+
+function gather() {
+  const attempts = read(KEYS.attempts, [])
+  const list = Array.isArray(attempts) ? attempts : []
+  const reviews = read(KEYS.reviews, {})
+  const habit = read(KEYS.habit, {})
+  const exams = read(KEYS.exam, [])
+  const now = Date.now()
+
+  let due = 0
+  Object.keys(reviews || {}).forEach((id) => {
+    const d = new Date(reviews[id] && reviews[id].dueDate).getTime()
+    if (!isNaN(d) && d <= now) due += 1
+  })
+
+  const topics = {}
+  list.forEach((a) => {
+    if (!a || !a.moduleId) return
+    const r = topics[a.moduleId] || (topics[a.moduleId] = { id: a.moduleId, n: 0, right: 0 })
+    r.n += 1
+    if (a.correct) r.right += 1
+  })
+  const topicRows = Object.values(topics)
+    .filter((r) => r.n >= MIN_TOPIC)
+    .map((r) => ({ ...r, pct: Math.round((100 * r.right) / r.n) }))
+    .sort((a, b) => a.pct - b.pct || b.n - a.n)
+
+  const right = list.filter((a) => a && a.correct).length
+  // Questions whose latest answer was wrong.
+  const lastById = {}
+  list.forEach((a) => {
+    if (a && a.questionId) lastById[a.questionId] = !!a.correct
+  })
+  const openMisses = Object.keys(lastById).filter((id) => !lastById[id]).length
+  // A streak only counts if the last active day was today or yesterday.
+  let streak = habit.streak || 0
+  if (habit.lastDay) {
+    const y = new Date()
+    y.setDate(y.getDate() - 1)
+    if (habit.lastDay !== todayKey() && habit.lastDay !== todayKey(y)) streak = 0
+  }
+  const doneLessons = Object.keys(habit.done || {}).filter((k) => habit.done[k]).length
+
+  return {
+    answered: list.length,
+    openMisses,
+    pct: list.length ? Math.round((100 * right) / list.length) : 0,
+    due,
+    topicRows,
+    streak,
+    bestStreak: Math.max(habit.best || 0, streak),
+    doneLessons,
+    opened: Object.keys(habit.opened || {}).length,
+    exams: Array.isArray(exams) ? exams.filter((e) => e && e.total) : [],
+    histoBest: readInt(KEYS.histoBest),
+    lezyonBest: readInt(KEYS.lezyonBest),
+    liveBest: readInt(KEYS.liveBest),
+  }
+}
+
+function nextStep(d) {
+  if (!d.answered && !d.opened && !d.exams.length) return { text: t("start"), href: "brain-bee-lessons.html", btn: t("startBtn") }
+  if (d.due > 0) return { text: t("due", { n: d.due }), href: "practice.html?mode=review", btn: t("dueBtn") }
+  const weak = d.topicRows[0]
+  if (weak && weak.pct < 70) {
+    const name = label(weak.id)
+    return { text: t("weak", { t: name, p: weak.pct }), href: "practice.html?module=" + encodeURIComponent(weak.id), btn: t("weakBtn", { t: name }) }
+  }
+  if (d.openMisses >= 1) return { text: t("misses", { n: d.openMisses }), href: "practice-mistakes.html", btn: t("missesBtn") }
+  if (!d.exams.length && d.answered >= 30) return { text: t("exam"), href: "brain-bee-exam.html", btn: t("examBtn") }
+  if (!d.topicRows.length) return { text: t("more", { m: MIN_TOPIC }), href: "practice.html", btn: t("practiceBtn") }
+  return { text: t("allGood"), href: "practice.html", btn: t("practiceBtn") }
+}
+
+function examHtml(d) {
+  if (!d.exams.length) {
+    return `<div class="pg-card"><p class="pg-muted">${esc(t("examNone"))}</p><p class="pg-muted"><a class="pg-btn" style="margin-top:.6rem" href="brain-bee-exam.html">${esc(t("examBtn"))}</a></p></div>`
+  }
+  const last10 = d.exams.slice(-10)
+  const best = Math.max(...d.exams.map((e) => e.score / e.total))
+  const last = d.exams[d.exams.length - 1]
+  const bestRun = d.exams.reduce((m, e) => (e.score / e.total > m.score / m.total ? e : m), d.exams[0])
+  let bars = ""
+  last10.forEach((e) => {
+    const p = e.score / e.total
+    bars += `<div class="pg-bar${p === best ? " is-best" : ""}" style="height:${Math.max(3, Math.round(p * 100))}%" title="${e.score} / ${e.total}"><em>${e.score}</em></div>`
+  })
+  return `<div class="pg-card"><div class="pg-bars" role="img" aria-label="${esc(t("examLast", { s: last.score, t: last.total, b: bestRun.score, n: d.exams.length }))}">${bars}</div>
+    <p class="pg-muted">${esc(t("examLast", { s: last.score, t: last.total, b: bestRun.score, n: d.exams.length }))} · <a href="brain-bee-exam.html" style="color:var(--accent)">${esc(t("examGo"))}</a></p></div>`
+}
+
+function topicsHtml(d) {
+  if (!d.topicRows.length) return `<div class="pg-card"><p class="pg-muted">${esc(t("topicsNone", { m: MIN_TOPIC }))}</p></div>`
+  let h = '<div class="pg-card"><ul class="pg-topics">'
+  d.topicRows.forEach((r) => {
+    h += `<li class="pg-topic"><span>${esc(label(r.id))} <small style="color:var(--text-muted)">· ${r.n}</small></span>
+      <span class="pg-meter"><i class="${r.pct < 70 ? "is-low" : ""}" style="width:${r.pct}%"></i></span><b>${r.pct}%</b>
+      <a href="practice.html?module=${encodeURIComponent(r.id)}">${esc(t("topicGo"))}</a></li>`
+  })
+  return h + "</ul></div>"
+}
+
+function gameCard(title, value, href) {
+  return `<div class="pg-card"><span class="pg-muted" style="margin:0">${esc(title)}</span><br><b>${esc(value)}</b><br><a href="${href}">${esc(t("play"))}</a></div>`
+}
+
+function render() {
+  const d = gather()
+  if (!d.answered && !d.opened && !d.exams.length && !d.histoBest && !d.lezyonBest && !d.liveBest) {
+    app.innerHTML = `<div class="pg-empty"><strong>${esc(t("emptyH"))}</strong><p class="pg-muted">${esc(t("empty"))}</p><p><a class="pg-btn" href="brain-bee-lessons.html">${esc(t("startBtn"))}</a></p></div>`
+    return
+  }
+  const n = nextStep(d)
+  let h = `<div class="pg-next"><p><small>${esc(t("nextH"))}</small>${esc(n.text)}</p><a class="pg-btn" href="${n.href}">${esc(n.btn)}</a></div>`
+  h += `<div class="pg-tiles">
+    <div class="pg-tile"><b>${d.streak}</b><span>${esc(t("streak", { b: d.bestStreak }))}</span></div>
+    <div class="pg-tile"><b>${d.doneLessons}</b><span>${esc(t("lessons", { t: LESSON_TOTAL }))}</span></div>
+    <div class="pg-tile"><b>${d.answered}</b><span>${esc(t("answered", { p: d.pct }))}</span></div>
+    <div class="pg-tile"><b>${d.due}</b><span>${esc(t("dueTile"))}</span></div></div>`
+  h += `<h2 class="pg-h">${esc(t("examH"))}</h2>${examHtml(d)}`
+  h += `<h2 class="pg-h">${esc(t("topicsH"))}</h2>${topicsHtml(d)}`
+  h += `<h2 class="pg-h">${esc(t("roundsH"))}</h2><div class="pg-grid2">
+    ${gameCard(t("histo"), d.histoBest ? d.histoBest + " / 12" : t("notYet"), "brain-bee-histology.html#drill")}
+    ${gameCard(t("live"), d.liveBest ? t("correctN", { n: d.liveBest }) : t("notYet"), "brain-bee-live.html")}
+    ${gameCard(t("lezyon"), d.lezyonBest ? t("pts", { n: d.lezyonBest }) : t("notYet"), "lezyon.html")}</div>`
+  app.innerHTML = h
+}
+
+const prev = window.__neyronAfterSetLang
+window.__neyronAfterSetLang = function (l) {
+  if (typeof prev === "function") prev(l)
+  render()
+}
+render()

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>My Brain Bee progress · İrəliləyişim — AXON</title>
+    <meta
+      name="description"
+      content="Your Brain Bee preparation in one place: streak, lessons, mock exam scores, weakest topics and what to do next. Brain Bee hazırlığın bir yerdə."
+    />
+    <meta name="author" content="Omar Garagozov" />
+    <meta property="og:site_name" content="AXON" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="My Brain Bee progress — AXON" />
+    <meta
+      property="og:description"
+      content="Streak, mock exam scores, weakest topics and your next step."
+    />
+    <meta property="og:url" content="https://axon.az/progress.html" />
+    <meta property="og:image" content="https://axon.az/media/og-axon.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
+    <link rel="canonical" href="https://axon.az/progress.html" />
+    <script src="page-base.js?v=r5"></script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="theme-color" content="#020810" />
+    <link rel="stylesheet" href="site.css?v=inter3" />
+          <style>
+      .pg { max-width: 920px; }
+      .pg-next { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem; margin: 1.2rem 0 1.6rem; padding: 1rem 1.2rem; border: 1px solid var(--accent); border-radius: 14px; background: color-mix(in srgb, var(--accent) 7%, var(--card-bg)); }
+      .pg-next p { margin: 0; line-height: 1.5; }
+      .pg-next small { display: block; color: var(--text-muted); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .2rem; }
+      .pg-btn { display: inline-block; padding: .55rem 1.1rem; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-weight: 700; text-decoration: none; white-space: nowrap; }
+      .pg-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; margin-bottom: 2rem; }
+      .pg-tile { padding: .9rem 1rem; border: 1px solid var(--border); border-radius: 14px; background: var(--card-bg); }
+      .pg-tile b { display: block; font-size: 1.7rem; line-height: 1.1; color: var(--accent); }
+      .pg-tile span { color: var(--text-muted); font-size: .8rem; line-height: 1.35; display: block; margin-top: .25rem; }
+      .pg-h { margin: 2rem 0 .7rem; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--text-muted); }
+      .pg-card { padding: 1rem 1.1rem; border: 1px solid var(--border); border-radius: 14px; background: var(--card-bg); }
+      .pg-bars { display: flex; align-items: flex-end; gap: 6px; height: 110px; margin: .6rem 0 .3rem; }
+      .pg-bar { flex: 1; max-width: 34px; border-radius: 6px 6px 2px 2px; background: color-mix(in srgb, var(--accent) 55%, transparent); position: relative; min-height: 3px; }
+      .pg-bar.is-best { background: var(--accent); }
+      .pg-bar em { position: absolute; top: -1.2rem; left: 50%; transform: translateX(-50%); font-style: normal; font-size: .68rem; color: var(--text-muted); }
+      .pg-muted { color: var(--text-muted); font-size: .85rem; line-height: 1.5; margin: .3rem 0 0; }
+      .pg-topics { list-style: none; margin: 0; padding: 0; }
+      .pg-topic { display: grid; grid-template-columns: minmax(0, 1fr) 120px 3.2rem auto; align-items: center; gap: .8rem; padding: .55rem 0; border-bottom: 1px solid var(--border); font-size: .9rem; }
+      .pg-topic:last-child { border-bottom: 0; }
+      .pg-meter { height: 8px; border-radius: 99px; background: var(--border); overflow: hidden; }
+      .pg-meter i { display: block; height: 100%; background: var(--accent); }
+      .pg-meter i.is-low { background: #e0a100; }
+      .pg-topic a { color: var(--accent); font-size: .82rem; text-decoration: none; white-space: nowrap; }
+      .pg-grid2 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+      .pg-grid2 .pg-card b { font-size: 1.3rem; color: var(--text); }
+      .pg-grid2 .pg-card a { color: var(--accent); font-size: .82rem; text-decoration: none; }
+      .pg-empty { padding: 1.4rem; border: 1px dashed var(--border); border-radius: 14px; text-align: center; line-height: 1.6; }
+      .pg-note { margin-top: 2rem; font-size: .8rem; color: var(--text-muted); line-height: 1.6; }
+      @media (max-width: 760px) {
+        .pg-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .pg-grid2 { grid-template-columns: 1fr; }
+        .pg-topic { grid-template-columns: minmax(0, 1fr) 70px 2.8rem; }
+        .pg-topic a { grid-column: 1 / -1; justify-self: start; margin-top: -.3rem; }
+      }
+    </style>
+  </head>
+<body data-page="brain-bee" class="about-page">
+    <canvas id="bg-particles" aria-hidden="true"></canvas>
+    <div id="page">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          AXON
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu" />
+        <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+        <label class="nav-burger" for="nav-toggle"><span></span></label>
+        <div class="nav-center" id="primary-navigation">
+          <a class="nav-link" href="index.html" data-nav="home" data-en="Home" data-az="Ana səhifə">Home</a>
+          <a class="nav-link" href="brain-bee.html" data-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+          <a class="nav-link" href="atlas.html" data-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+          <a class="nav-link" href="brain-scans/index.html" data-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+          <a class="nav-link" href="book.html" data-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+          <a class="nav-link" href="about.html" data-nav="about" data-en="About" data-az="Haqqında">About</a>
+        </div>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="lang-en" class="is-active">EN</button>
+            <button type="button" id="lang-az">AZ</button>
+          </div>
+          <button type="button" class="theme-pill" id="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-pill__knob" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+                  <section class="content-section io-fade page-narrow about-main pg" style="padding-top: 96px">
+        <div class="tag" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</div>
+        <h1 class="section-title about-title" data-en="My progress" data-az="İrəliləyişim">My progress</h1>
+        <p class="section-desc about-lead" data-en="Everything you have done on AXON, in one place, and what to do next." data-az="AXON-da etdiyin hər şey bir yerdə və növbəti addımın.">Everything you have done on AXON, in one place, and what to do next.</p>
+        <div id="pg-app" aria-live="polite"></div>
+        <p class="pg-note" data-en="Your progress is saved only in this browser on this device. Nothing is sent to AXON. Clearing your browser data, or using another phone or computer, starts from zero." data-az="İrəliləyişin yalnız bu cihazdakı brauzerdə saxlanılır. AXON-a heç nə göndərilmir. Brauzer məlumatlarını silsən və ya başqa telefon ya kompüter istifadə etsən, hər şey sıfırdan başlayır.">Your progress is saved only in this browser on this device. Nothing is sent to AXON. Clearing your browser data, or using another phone or computer, starts from zero.</p>
+        <p class="pg-note"><a href="brain-bee.html" data-en="← Back to Brain Bee" data-az="← Brain Bee-yə qayıt">← Back to Brain Bee</a></p>
+      </section>
+
+<footer class="site-footer">
+        <div class="footer-stack">
+          <a class="footer-brand" href="index.html">AXON</a>
+          <nav class="footer-links" aria-label="Site">
+            <div class="footer-links__col">
+              <a href="atlas.html" data-footer-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+              <a href="brain-bee.html" data-footer-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+              <a href="brain-scans/index.html" data-footer-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+              <a href="hodgkin-huxley/" data-footer-nav="hodgkin-huxley" data-en="Neuron simulator" data-az="Neyron simulyatoru">Neuron simulator</a>
+              <a href="publish.html" data-footer-nav="publish" data-en="Publish" data-az="Nəşr et">Publish</a>
+            </div>
+            <div class="footer-links__col">
+              <a href="articles.html" data-footer-nav="articles" data-en="Articles" data-az="Məqalələr">Articles</a>
+              <a href="book.html" data-footer-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+              <a href="about.html" data-footer-nav="about" data-en="About" data-az="Haqqında">About</a>
+            </div>
+          </nav>
+        </div>
+        <div class="footer-center">© 2026 AXON</div>
+      </footer>
+    </div>
+
+    <script src="site-shell.js?v=r1"></script>
+    <script src="particles-bg.js?v=r1"></script>
+    <script type="module" src="progress.js?v=r1"></script>
+  </body>
+</html>
