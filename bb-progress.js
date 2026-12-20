@@ -74,6 +74,7 @@
     "potential-therapies": { en: "Potential therapies", az: "Potensial müalicələr" },
     diagnosis: { en: "Patient diagnosis", az: "Pasiyent diaqnozu" },
     neuroethics: { en: "Neuroethics", az: "Neyroetika" },
+    histology: { en: "Neurohistology", az: "Neyrohistologiya" },
   };
 
   var UI = {

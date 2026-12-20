@@ -41,6 +41,7 @@ export const MODULE_LABELS = {
   "potential-therapies": { en: "Potential therapies", az: "Potensial müalicələr" },
   diagnosis: { en: "Patient diagnosis", az: "Pasiyent diaqnozu" },
   neuroethics: { en: "Neuroethics", az: "Neyroetika" },
+  histology: { en: "Neurohistology", az: "Neyrohistologiya" },
 }
 
 export function moduleLabel(moduleId) {

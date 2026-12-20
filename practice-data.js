@@ -24564,6 +24564,616 @@ export const questions = [
     },
   },
   {
+    id: "histo-nissl-axon",
+    moduleId: "histology",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 1,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "histology",
+      "anatomy",
+    ],
+    prompt: {
+      en: "In a Nissl-stained motor neuron, which part looks pale because it has no Nissl bodies?",
+      az: "Nissl ilə boyanmış motor neyronda hansı hissədə Nissl cisimcikləri olmadığı üçün açıq görünür?",
+    },
+    explanation: {
+      en: "Nissl bodies are stacks of rough ER. They fill the cell body and extend into the proximal dendrites, but stop at the axon hillock, so the hillock and axon look pale. That is how you tell the axon from a dendrite on a Nissl slide.",
+      az: "Nissl cisimcikləri dənəvər ER yığınlarıdır. Onlar hüceyrə gövdəsini doldurur və proksimal dendritlərə keçir, lakin akson təpəciyində bitir, ona görə təpəcik və akson açıq görünür. Nissl preparatında aksonu dendritdən belə ayırırsan.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "The axon hillock and axon",
+          az: "Akson təpəciyi və akson",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "The proximal dendrites",
+          az: "Proksimal dendritlər",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "The cytoplasm around the nucleus",
+          az: "Nüvə ətrafındakı sitoplazma",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "The whole cell body",
+          az: "Bütün hüceyrə gövdəsi",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "brain-bee-histology.html",
+      en: "See the slides →",
+      az: "Preparatlara bax →",
+    },
+  },
+  {
+    id: "histo-golgi-stain",
+    moduleId: "histology",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "histology",
+      "anatomy",
+    ],
+    prompt: {
+      en: "Why is the Golgi stain so useful for seeing the full shape of a neuron?",
+      az: "Qolci boyası neyronun tam formasını görmək üçün niyə bu qədər faydalıdır?",
+    },
+    explanation: {
+      en: "The Golgi silver method impregnates only a few percent of neurons, but those it hits go completely black, including dendrites and spines. If it stained every neuron, the tangle would be unreadable. Cajal used it to argue that neurons are separate cells.",
+      az: "Qolci gümüş üsulu neyronların yalnız bir neçə faizini hopdurur, lakin hopdurduqlarını dendrit və tikanları ilə birlikdə tam qara edir. Əgər bütün neyronları boyasaydı, şəkil oxunmaz olardı. Kahal bundan istifadə edərək neyronların ayrı hüceyrələr olduğunu sübut etmişdi.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "It stains every neuron in the section a different colour",
+          az: "Kəsikdəki hər neyronu fərqli rəngə boyayır",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "It turns only a small random fraction of neurons fully black, so single cells stand out",
+          az: "Neyronların yalnız kiçik təsadüfi hissəsini tam qara edir, ona görə ayrı-ayrı hüceyrələr aydın görünür",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "It stains only myelin, outlining the axons",
+          az: "Yalnız mielini boyayır və aksonları göstərir",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "It stains only nuclei, so cells can be counted",
+          az: "Yalnız nüvələri boyayır, ona görə hüceyrələri saymaq olur",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "brain-bee-histology.html",
+      en: "See the slides →",
+      az: "Preparatlara bax →",
+    },
+  },
+  {
+    id: "histo-myelin-stain-color",
+    moduleId: "histology",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "histology",
+      "anatomy",
+    ],
+    prompt: {
+      en: "On a spinal cord section stained for myelin, what does the dark area show?",
+      az: "Mielin üçün boyanmış onurğa beyni kəsiyində tünd sahə nəyi göstərir?",
+    },
+    explanation: {
+      en: "Myelin stains such as Luxol fast blue or Weigert colour myelin dark, so white matter is dark and the butterfly of gray matter is pale. This is the reverse of fresh tissue, where white matter looks white.",
+      az: "Luxol sürətli mavi və ya Veyqert kimi mielin boyaları mielini tünd boyayır, ona görə ağ maddə tünd, boz maddənin kəpənəyi isə açıq olur. Bu, ağ maddənin ağ göründüyü təzə toxumanın tərsidir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Gray matter full of cell bodies",
+          az: "Hüceyrə gövdələri ilə dolu boz maddə",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "White matter, because myelin takes up the stain",
+          az: "Ağ maddə, çünki boyanı mielin götürür",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "The central canal",
+          az: "Mərkəzi kanal",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Blood vessels",
+          az: "Qan damarları",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "brain-bee-histology.html",
+      en: "See the slides →",
+      az: "Preparatlara bax →",
+    },
+  },
+  {
+    id: "histo-purkinje-output",
+    moduleId: "histology",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "histology",
+      "anatomy",
+    ],
+    prompt: {
+      en: "A slide shows a single row of large flask-shaped neurons with flat, fan-like dendritic trees. What do these cells do?",
+      az: "Preparatda yastı, yelpik kimi dendrit ağacı olan bir sıra iri kolba formalı neyron görünür. Bu hüceyrələr nə edir?",
+    },
+    explanation: {
+      en: "These are Purkinje cells of the cerebellar cortex. They are GABAergic and inhibitory, and their axons are the only way out of the cerebellar cortex, ending mainly on the deep cerebellar nuclei.",
+      az: "Bunlar beyincik qabığının Purkinye hüceyrələridir. Onlar QAYT-erqik və tormozlayıcıdır; aksonları beyincik qabığından yeganə çıxış yoludur və əsasən beyinciyin dərin nüvələrində bitir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Excite motor neurons in the spinal cord directly",
+          az: "Onurğa beynindəki motor neyronları birbaşa oyadır",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Form the only output of the cerebellar cortex, inhibiting the deep cerebellar nuclei",
+          az: "Beyincik qabığının yeganə çıxışını təşkil edir və beyinciyin dərin nüvələrini tormozlayır",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Make cerebrospinal fluid",
+          az: "Beyin-onurğa beyni mayesi hasil edir",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Relay smell to the cortex",
+          az: "Qoxunu qabığa ötürür",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "brain-bee-histology.html",
+      en: "See the slides →",
+      az: "Preparatlara bax →",
+    },
+  },
+  {
+    id: "histo-cerebellar-layers",
+    moduleId: "histology",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 1,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "histology",
+      "anatomy",
+    ],
+    prompt: {
+      en: "Which list gives the layers of the cerebellar cortex from the surface inward?",
+      az: "Hansı siyahı beyincik qabığının qatlarını səthdən içəriyə doğru göstərir?",
+    },
+    explanation: {
+      en: "The cerebellar cortex has three layers: the cell-poor molecular layer at the surface, a single row of Purkinje cells, and the densely packed granular layer next to the white matter. Six layers belongs to neocortex.",
+      az: "Beyincik qabığının üç qatı var: səthdə hüceyrəsi az olan molekulyar qat, bir sıra Purkinye hüceyrəsi və ağ maddəyə bitişik sıx dənəvər qat. Altı qat neokorteksə aiddir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Molecular, Purkinje cell, granular",
+          az: "Molekulyar, Purkinye hüceyrələri, dənəvər",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Granular, Purkinje cell, molecular",
+          az: "Dənəvər, Purkinye hüceyrələri, molekulyar",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Purkinje cell, molecular, granular",
+          az: "Purkinye hüceyrələri, molekulyar, dənəvər",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Six layers, I to VI",
+          az: "Altı qat, I-dən VI-ya",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "brain-bee-histology.html",
+      en: "See the slides →",
+      az: "Preparatlara bax →",
+    },
+  },
+  {
+    id: "histo-layer4-v1",
+    moduleId: "histology",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "histology",
+      "anatomy",
+    ],
+    prompt: {
+      en: "Comparing Nissl slides of primary visual cortex and primary motor cortex, which difference would you expect?",
+      az: "İlkin görmə qabığı ilə ilkin motor qabığın Nissl preparatlarını müqayisə etsək, hansı fərqi gözləyərik?",
+    },
+    explanation: {
+      en: "Layer IV receives thalamic input, so it is thick in primary sensory areas and very obvious in V1. Primary motor cortex is agranular: layer IV is thin, and layer V contains the giant Betz cells that send axons down the corticospinal tract.",
+      az: "IV qat talamusdan giriş alır, ona görə ilkin sensor sahələrdə qalındır və V1-də çox aydın görünür. İlkin motor qabıq aqranulyardır: IV qat nazikdir, V qatda isə aksonlarını kortikospinal yolla aşağı göndərən nəhəng Bets hüceyrələri var.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Visual cortex has a thick layer IV; motor cortex has a thin layer IV and giant Betz cells in layer V",
+          az: "Görmə qabığında IV qat qalındır; motor qabıqda IV qat nazikdir və V qatda nəhəng Bets hüceyrələri var",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Visual cortex has Betz cells in layer V; motor cortex has a thick layer IV",
+          az: "Görmə qabığının V qatında Bets hüceyrələri var; motor qabıqda IV qat qalındır",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Both have identical layers",
+          az: "Hər ikisində qatlar eynidir",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Motor cortex has only three layers",
+          az: "Motor qabıqda yalnız üç qat var",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "brain-bee-histology.html",
+      en: "See the slides →",
+      az: "Preparatlara bax →",
+    },
+  },
+  {
+    id: "histo-oligo-fried-egg",
+    moduleId: "histology",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "histology",
+      "anatomy",
+    ],
+    prompt: {
+      en: "On an H&E slide of white matter you see rows of small round dark nuclei, each with a clear halo. What are these cells?",
+      az: "Ağ maddənin H&E preparatında hər birinin ətrafında şəffaf haşiyə olan kiçik yumru tünd nüvələrdən sıralar görürsən. Bu hüceyrələr nədir?",
+    },
+    explanation: {
+      en: "This 'fried egg' look is typical of oligodendrocytes lined up between myelinated fibres. The halo is a fixation artefact. Microglia have small elongated nuclei instead.",
+      az: "Bu 'qayğanaq' görünüşü mielinli liflər arasında düzülmüş oliqodendrositlər üçün tipikdir. Haşiyə fiksasiya artefaktıdır. Mikroqliyanın isə kiçik uzunsov nüvələri olur.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Microglia",
+          az: "Mikroqliya",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Oligodendrocytes",
+          az: "Oliqodendrositlər",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Purkinje cells",
+          az: "Purkinye hüceyrələri",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Ependymal cells",
+          az: "Ependim hüceyrələri",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "brain-bee-histology.html",
+      en: "See the slides →",
+      az: "Preparatlara bax →",
+    },
+  },
+  {
+    id: "histo-microglia-origin",
+    moduleId: "histology",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "histology",
+      "anatomy",
+    ],
+    prompt: {
+      en: "Which CNS cell type does NOT come from neural ectoderm?",
+      az: "MSS-in hansı hüceyrə növü sinir ektodermasından əmələ GƏLMİR?",
+    },
+    explanation: {
+      en: "Microglia come from yolk-sac macrophage precursors (mesoderm) that move into the brain early in development. Neurons, astrocytes, oligodendrocytes and ependymal cells all come from the neural tube.",
+      az: "Mikroqliya inkişafın erkən mərhələsində beyinə köçən sarılıq kisəsi makrofaq sələflərindən (mezoderma) əmələ gəlir. Neyronlar, astrositlər, oliqodendrositlər və ependim hüceyrələri isə sinir borusundan yaranır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Astrocytes",
+          az: "Astrositlər",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Oligodendrocytes",
+          az: "Oliqodendrositlər",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Microglia",
+          az: "Mikroqliya",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Pyramidal neurons",
+          az: "Piramid neyronlar",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "brain-bee-histology.html",
+      en: "See the slides →",
+      az: "Preparatlara bax →",
+    },
+  },
+  {
+    id: "histo-choroid-plexus",
+    moduleId: "histology",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "histology",
+      "anatomy",
+    ],
+    prompt: {
+      en: "A slide shows rounded fronds, each with a blood vessel in its core and covered by a single layer of cuboidal epithelium. What does this tissue do?",
+      az: "Preparatda hər birinin mərkəzində qan damarı olan və bir qat kubşəkilli epiteli ilə örtülmüş yumru çıxıntılar görünür. Bu toxuma nə edir?",
+    },
+    explanation: {
+      en: "This is choroid plexus, found in the lateral, third and fourth ventricles. Its epithelium secretes CSF, and tight junctions between the epithelial cells form the blood-CSF barrier. CSF is absorbed mainly through the arachnoid granulations.",
+      az: "Bu, yan, üçüncü və dördüncü mədəciklərdə yerləşən damar kələfidir. Onun epitelisi BOS ifraz edir, epiteli hüceyrələri arasındakı sıx birləşmələr isə qan-BOS baryerini yaradır. BOS əsasən araxnoid qranulyasiyalar vasitəsilə sorulur.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Makes cerebrospinal fluid",
+          az: "Beyin-onurğa beyni mayesi hasil edir",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Absorbs cerebrospinal fluid into the venous sinuses",
+          az: "Beyin-onurğa beyni mayesini venoz sinuslara sorur",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Myelinates axons",
+          az: "Aksonları mielinləyir",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Forms the retina",
+          az: "Torlu qişanı yaradır",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "brain-bee-histology.html",
+      en: "See the slides →",
+      az: "Preparatlara bax →",
+    },
+  },
+  {
+    id: "histo-hippocampus-ca1",
+    moduleId: "histology",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "histology",
+      "anatomy",
+    ],
+    prompt: {
+      en: "After a cardiac arrest, which part of the hippocampus is the first to lose its pyramidal neurons?",
+      az: "Ürək dayanmasından sonra hipokampın hansı hissəsi piramid neyronlarını ilk itirir?",
+    },
+    explanation: {
+      en: "CA1 (Sommer's sector) is the hippocampal region most vulnerable to lack of oxygen, so its pyramidal cell layer thins out first on slides after global ischemia. Dentate granule cells are relatively resistant.",
+      az: "CA1 (Zommer sektoru) hipokampın oksigen çatışmazlığına ən həssas sahəsidir, ona görə qlobal işemiyadan sonra preparatlarda ilk onun piramid hüceyrə qatı seyrəlir. Dişli qırışın dənəvər hüceyrələri nisbətən davamlıdır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Dentate gyrus",
+          az: "Dişli qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "CA3",
+          az: "CA3",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "CA1",
+          az: "CA1",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Subiculum only",
+          az: "Yalnız subikulum",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "brain-bee-histology.html",
+      en: "See the slides →",
+      az: "Preparatlara bax →",
+    },
+  },
+  {
     id: "pd-01",
     moduleId: "diagnosis",
     tier: 1,
