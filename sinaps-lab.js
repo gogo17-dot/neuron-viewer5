@@ -52,7 +52,7 @@
     targetEnzyme: { en: "Acts on: enzyme", az: "Hədəf: ferment" },
     modeLab: { en: "Lab", az: "Laboratoriya" },
     modeGuess: { en: "Guess the drug", az: "Dərmanı tap" },
-    addSecond: { en: "Tap a second drug to combine them.", az: "Birləşdirmək üçün ikinci dərmana toxun." },
+    addSecond: { en: "Tap a drug. Tap a second one to combine them.", az: "Dərmana toxun. Birləşdirmək üçün ikincisinə də toxun." },
     combined: { en: "Together", az: "Birlikdə" },
     danger: { en: "Dangerous combination", az: "Təhlükəli birləşmə" },
     mystery: { en: "Mystery drug", az: "Naməlum dərman" },
@@ -608,7 +608,7 @@
       html += '<button type="button" class="articles-topic' + (on ? " is-active" : "") + '" aria-pressed="' + on + '" data-drug="' + id + '">' + esc(loc(D.drugs[id].name)) + "</button>";
     });
     html += "</div>";
-    if (state.drugs.length === 1 && s.drugs.length > 1) html += '<p class="sl-muted sl-tip">' + esc(t("addSecond")) + "</p>";
+    html += '<p class="sl-muted sl-tip">' + esc(t("addSecond")) + "</p>";
     html += controlsHtml();
     pick.innerHTML = html;
 

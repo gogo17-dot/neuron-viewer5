@@ -81,7 +81,7 @@
 .sl-modes { display: inline-flex; gap: 0.25rem; padding: 0.2rem; margin-bottom: 0.7rem; border: 1px solid var(--border); border-radius: 999px; }
 .sl-mode { min-height: 38px; padding: 0.35rem 1rem; border: 0; border-radius: 999px; background: transparent; color: var(--text-muted); font: 600 0.85rem Inter, system-ui, sans-serif; cursor: pointer; }
 .sl-mode.is-on { background: var(--accent); color: var(--bg, #020810); }
-.sl-tip { margin: -0.3rem 0 0.7rem; font-size: 0.8rem; }
+.sl-tip { margin: -0.3rem 0 0.7rem; font-size: 0.8rem; min-height: 1.2em; }
 .sl-combo { border-left-color: var(--accent); margin-bottom: 0.7rem; }
 .sl-combo.is-danger { border-left-color: #ff4d6d; background: color-mix(in srgb, #ff4d6d 8%, var(--card-bg)); }
 .sl-panel .sl-card + .sl-card { margin-top: 0.7rem; }

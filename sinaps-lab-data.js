@@ -20,7 +20,7 @@ var SLAB = {
       clearBy: "transporter",
       clearer: { en: "SERT", az: "SERT" },
       clear: 6,
-      kd: 2,
+      kd: 5,
       color: "#4fa8ff",
       normal: {
         en: "Each impulse releases serotonin into the cleft. The serotonin transporter (SERT) pulls it back into the terminal to be reused.",
