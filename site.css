@@ -1456,6 +1456,14 @@ body.synapse-atlas-page .atlas-embed-frame.synapse-embed-wrap {
   font-size: 0.92rem;
 }
 
+.book-card__note {
+  margin: 0 0 0.75rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
 .book-card__licence {
   margin: 0 0 0.35rem;
   color: var(--text-muted);

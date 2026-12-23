@@ -60,6 +60,10 @@
       az:
         'Çoxları həyatı əsl daxili sakitliyi heç vaxt yaşamadan və əldə etməli olduqları zirvə zehni gücə heç vaxt çatmadan keçirirlər. A Healthy Mind zehni gücün arxasındakı elm və fəlsəfəni araşdırır, neyroelm tarixini izləyərək beynin bizi necə formalaşdırdığını və onu necə yenidən formalaşdıra biləcəyimizi göstərir. Praktik məşqlərlə (mindfulness və neyroplastiklik üsulları daxil olmaqla) bu kitab sizi inam və həqiqi daxili sakitliyə yönəldir. Zehniniz sizin gücünüzdür — ondan istifadə etməyi öyrənin.',
     },
+    authorNote: {
+      en: "Author's note: I wrote this book in 2026, before my research training. Since then I have completed a scoping review and I am working on a meta-analysis, so today I would cite some of the studies more carefully. I am keeping the book as it was written, as a record of where I started.",
+      az: 'Müəllifdən qeyd: Bu kitabı 2026-cı ildə, elmi tədqiqat təcrübəm olmadan yazmışam. O vaxtdan bir əhatəli icmal (scoping review) tamamlamışam və hazırda meta-analiz üzərində işləyirəm, ona görə bu gün bəzi tədqiqatlara daha diqqətlə istinad edərdim. Kitabı yazıldığı kimi saxlayıram — başladığım yerin qeydi kimi.',
+    },
     licenceLabel: { en: 'All rights reserved · read on AXON', az: 'Bütün hüquqlar qorunur · AXON-da oxuyun' },
     attribution: 'A Healthy Mind © Omar Garagozov. All rights reserved. Read on AXON (no download).',
     localPath: 'public/books/a-healthy-mind.pdf',
@@ -317,6 +321,14 @@
     body.appendChild(meta);
     body.appendChild(title);
     body.appendChild(desc);
+    if (book.authorNote) {
+      var note = document.createElement('p');
+      note.className = 'book-card__note';
+      note.setAttribute('data-en', book.authorNote.en);
+      note.setAttribute('data-az', book.authorNote.az);
+      note.textContent = localized(book.authorNote);
+      body.appendChild(note);
+    }
     body.appendChild(licence);
     body.appendChild(attribution);
     body.appendChild(actions);

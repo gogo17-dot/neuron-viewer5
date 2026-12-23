@@ -70,6 +70,29 @@
         .pg-topic { grid-template-columns: minmax(0, 1fr) 70px 2.8rem; }
         .pg-topic a { grid-column: 1 / -1; justify-self: start; margin-top: -.3rem; }
       }
+      .pg-label { display: block; margin: .7rem 0 .3rem; font-size: .8rem; color: var(--text-muted); }
+      .pg-label:first-child { margin-top: 0; }
+      .pg-input { width: 100%; box-sizing: border-box; padding: .55rem .7rem; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--text); font: inherit; font-size: .9rem; }
+      .pg-input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+      .pg-code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .75rem; resize: vertical; margin-top: .5rem; word-break: break-all; }
+      .pg-tools .pg-btn { margin-top: .7rem; cursor: pointer; background: transparent; font: inherit; font-weight: 700; }
+      .pg-btn--solid { background: var(--accent) !important; color: var(--bg); }
+      .pg-print-head { display: none; }
+      @media print {
+        .site-nav, .site-footer, .pg-noprint, .tag, .section-desc, #particles-bg, canvas, .tour-overlay { display: none !important; }
+        body, .about-main { background: #fff !important; color: #111 !important; }
+        .about-main { padding-top: 0 !important; }
+        .pg-print-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-bottom: .5rem; margin-bottom: 1rem; border-bottom: 2px solid #111; }
+        .pg-print-head strong { font-size: 1.2rem; }
+        .pg-tile, .pg-card { border-color: #bbb !important; background: #fff !important; break-inside: avoid; }
+        .pg-tile b, .pg-topic b { color: #111 !important; }
+        .pg-tile span, .pg-muted, .pg-h { color: #444 !important; }
+        .pg-meter { background: #ddd !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        .pg-meter i, .pg-bar { background: #333 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        .pg-topic a, .pg-card a { display: none; }
+        .about-main > :not(#pg-app) { display: none !important; }
+        .pg-card b, .pg-bar em, .pg-topic small, .pg-card strong { color: #111 !important; }
+      }
     </style>
   </head>
 <body data-page="brain-bee" class="about-page">
@@ -143,6 +166,6 @@
 
     <script src="site-shell.js?v=r1"></script>
     <script src="particles-bg.js?v=r1"></script>
-    <script type="module" src="progress.js?v=r1"></script>
+    <script type="module" src="progress.js?v=r2"></script>
   </body>
 </html>
