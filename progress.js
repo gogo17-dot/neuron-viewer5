@@ -49,27 +49,11 @@ const T = {
   pts: { en: "{n} points", az: "{n} xal" },
   correctN: { en: "{n} correct", az: "{n} düzgün" },
   play: { en: "Play →", az: "Oyna →" },
-  toolsH: { en: "Show your teacher · move to another device", az: "Müəlliminə göstər · başqa cihaza köçür" },
+  toolsH: { en: "Show your teacher", az: "Müəlliminə göstər" },
   nameLabel: { en: "Your name on the report (optional, stays on this device)", az: "Hesabatda adın (istəyə bağlı, bu cihazda qalır)" },
   print: { en: "Print or save as PDF", az: "Çap et və ya PDF kimi saxla" },
   printHint: { en: "A one-page report of your progress to show a teacher or coach.", az: "Müəlliminə və ya məşqçinə göstərmək üçün bir səhifəlik irəliləyiş hesabatı." },
   reportTitle: { en: "AXON progress report", az: "AXON irəliləyiş hesabatı" },
-  moveH: { en: "Move your progress", az: "İrəliləyişini köçür" },
-  moveHint: {
-    en: "Your progress is saved only in this browser. To continue on another phone or computer, copy the code here and paste it there. No account needed.",
-    az: "İrəliləyişin yalnız bu brauzerdə saxlanılır. Başqa telefon və ya kompüterdə davam etmək üçün kodu burada kopyala və orada yapışdır. Hesab lazım deyil.",
-  },
-  copy: { en: "Copy my code", az: "Kodumu kopyala" },
-  copied: { en: "Copied. Paste it on the other device, in this same box.", az: "Kopyalandı. Digər cihazda eyni xanaya yapışdır." },
-  copyManual: { en: "Select the code above and copy it.", az: "Yuxarıdakı kodu seçib kopyala." },
-  pasteLabel: { en: "Paste a code from another device", az: "Digər cihazdan kodu yapışdır" },
-  load: { en: "Load this progress", az: "Bu irəliləyişi yüklə" },
-  confirmLoad: {
-    en: "This replaces the progress saved in this browser with the one from the code. Continue?",
-    az: "Bu, bu brauzerdəki irəliləyişi koddakı ilə əvəz edir. Davam edilsin?",
-  },
-  badCode: { en: "That code is not valid. Copy the whole code again and paste it here.", az: "Kod düzgün deyil. Kodu tam şəkildə yenidən kopyalayıb bura yapışdır." },
-  loaded: { en: "Progress loaded.", az: "İrəliləyiş yükləndi." },
   emptyH: { en: "Nothing here yet", az: "Hələ heç nə yoxdur" },
   empty: { en: "Your progress appears as soon as you open a lesson or answer a question on this device.", az: "Bu cihazda dərs açan və ya suala cavab verən kimi irəliləyişin burada görünəcək." },
 }
@@ -210,57 +194,7 @@ function gameCard(title, value, href) {
   return `<div class="pg-card"><span class="pg-muted" style="margin:0">${esc(title)}</span><br><b>${esc(value)}</b><br><a href="${href}">${esc(t("play"))}</a></div>`
 }
 
-/* ---------- Move progress between devices (no account) ----------
-   The code is every progress key this site saves, as JSON, deflate-compressed
-   where the browser supports it, then base64url, behind an "AXON1." or
-   "AXON0." prefix. Language, theme, tours and settings are not included. */
-const MOVE_KEY = /^(bb_|axon_exam_history|axon_histo_|axon_lezyon_best|neyron_bb_|beynle)/
 const NAME_KEY = "axon_report_name"
-
-function b64url(bytes) {
-  let bin = ""
-  for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i])
-  return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "")
-}
-function unb64url(str) {
-  const b = str.replace(/-/g, "+").replace(/_/g, "/")
-  const bin = atob(b + "===".slice((b.length + 3) % 4))
-  const out = new Uint8Array(bin.length)
-  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i)
-  return out
-}
-async function pipe(bytes, stream) {
-  const res = new Response(new Blob([bytes]).stream().pipeThrough(stream))
-  return new Uint8Array(await res.arrayBuffer())
-}
-
-async function makeCode() {
-  const data = {}
-  for (let i = 0; i < localStorage.length; i++) {
-    const k = localStorage.key(i)
-    if (k && MOVE_KEY.test(k)) data[k] = localStorage.getItem(k)
-  }
-  const raw = new TextEncoder().encode(JSON.stringify({ v: 1, at: Date.now(), data }))
-  if (typeof CompressionStream === "function") {
-    try {
-      return "AXON1." + b64url(await pipe(raw, new CompressionStream("deflate-raw")))
-    } catch (e) {}
-  }
-  return "AXON0." + b64url(raw)
-}
-
-async function readCode(code) {
-  const c = String(code || "").replace(/\s+/g, "")
-  const m = /^AXON([01])\.([A-Za-z0-9_-]+)$/.exec(c)
-  if (!m) throw new Error("format")
-  let bytes = unb64url(m[2])
-  if (m[1] === "1") bytes = await pipe(bytes, new DecompressionStream("deflate-raw"))
-  const obj = JSON.parse(new TextDecoder().decode(bytes))
-  if (!obj || obj.v !== 1 || typeof obj.data !== "object") throw new Error("shape")
-  const keys = Object.keys(obj.data)
-  if (!keys.every((k) => MOVE_KEY.test(k) && typeof obj.data[k] === "string")) throw new Error("keys")
-  return obj.data
-}
 
 function toolsHtml() {
   let name = ""
@@ -268,22 +202,12 @@ function toolsHtml() {
     name = localStorage.getItem(NAME_KEY) || ""
   } catch (e) {}
   return `<h2 class="pg-h pg-noprint">${esc(t("toolsH"))}</h2>
-  <div class="pg-grid2 pg-tools pg-noprint">
+  <div class="pg-tools pg-noprint">
     <div class="pg-card">
       <label class="pg-label" for="pg-name">${esc(t("nameLabel"))}</label>
       <input class="pg-input" id="pg-name" type="text" maxlength="60" autocomplete="name" value="${esc(name)}">
       <p class="pg-muted">${esc(t("printHint"))}</p>
       <button type="button" class="pg-btn pg-btn--solid" id="pg-print">${esc(t("print"))}</button>
-    </div>
-    <div class="pg-card">
-      <strong>${esc(t("moveH"))}</strong>
-      <p class="pg-muted">${esc(t("moveHint"))}</p>
-      <button type="button" class="pg-btn" id="pg-copy">${esc(t("copy"))}</button>
-      <textarea class="pg-input pg-code" id="pg-code-out" rows="2" readonly hidden aria-label="${esc(t("copy"))}"></textarea>
-      <label class="pg-label" for="pg-code-in">${esc(t("pasteLabel"))}</label>
-      <textarea class="pg-input pg-code" id="pg-code-in" rows="2" spellcheck="false" autocomplete="off"></textarea>
-      <button type="button" class="pg-btn" id="pg-load">${esc(t("load"))}</button>
-      <p class="pg-muted" id="pg-move-msg" role="status"></p>
     </div>
   </div>`
 }
@@ -309,46 +233,6 @@ function wireTools() {
     if (head) head.outerHTML = printHead()
   })
   document.getElementById("pg-print").addEventListener("click", () => window.print())
-  const msg = document.getElementById("pg-move-msg")
-  document.getElementById("pg-copy").addEventListener("click", async () => {
-    const out = document.getElementById("pg-code-out")
-    const code = await makeCode()
-    out.hidden = false
-    out.value = code
-    try {
-      await navigator.clipboard.writeText(code)
-      msg.textContent = t("copied")
-    } catch (e) {
-      out.focus()
-      out.select()
-      msg.textContent = t("copyManual")
-    }
-  })
-  document.getElementById("pg-load").addEventListener("click", async () => {
-    const val = document.getElementById("pg-code-in").value
-    let data
-    try {
-      data = await readCode(val)
-    } catch (e) {
-      msg.textContent = t("badCode")
-      return
-    }
-    if (!window.confirm(t("confirmLoad"))) return
-    try {
-      const old = []
-      for (let i = 0; i < localStorage.length; i++) {
-        const k = localStorage.key(i)
-        if (k && MOVE_KEY.test(k)) old.push(k)
-      }
-      old.forEach((k) => localStorage.removeItem(k))
-      Object.keys(data).forEach((k) => localStorage.setItem(k, data[k]))
-    } catch (e) {
-      msg.textContent = t("badCode")
-      return
-    }
-    msg.textContent = t("loaded")
-    render()
-  })
 }
 
 function render() {
