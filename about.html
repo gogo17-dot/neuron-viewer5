@@ -98,13 +98,26 @@
           3D structure, read short clinical notes beside the models, explore real MRI scans, and keep papers and open
           textbooks in one place — so more people can see how the nervous system works.
         </p>
-        <a class="about-award" href="https://report.az/ikt/netty-2026-milli-internet-mukafatinin-qalibleri-mueyyenlesib" target="_blank" rel="noopener">
-          <span class="about-award__dot" aria-hidden="true"></span>
+        <a class="about-netty" href="https://report.az/ikt/netty-2026-milli-internet-mukafatinin-qalibleri-mueyyenlesib" target="_blank" rel="noopener">
+          <picture>
+            <source srcset="media/netty-2026-winner.webp" type="image/webp" />
+            <img src="media/netty-2026-winner.png" width="600" height="326" alt="NETTY 2026 Qalib · Winner" />
+          </picture>
           <span
+            class="about-netty__cap"
             data-en="Winner of NETTY 2026, Azerbaijan’s national internet award · Science, education and digital literacy"
             data-az="NETTY 2026 Milli İnternet Mükafatının qalibi · Elm, təhsil və rəqəmsal savadlılıq"
           >Winner of NETTY 2026, Azerbaijan’s national internet award · Science, education and digital literacy</span>
         </a>
+        <style>
+          .about-netty { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin: 0.5rem 0 1.75rem; text-decoration: none; color: var(--text-muted); }
+          .about-netty img { display: block; width: 220px; height: auto; transition: transform 0.2s ease; }
+          html[data-theme="night"] .about-netty img { filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.45)); }
+          .about-netty:hover img, .about-netty:focus-visible img { transform: scale(1.03); }
+          .about-netty__cap { flex: 1 1 220px; font-size: 0.88rem; font-weight: 600; line-height: 1.45; }
+          .about-netty:hover .about-netty__cap { color: var(--accent); }
+          @media (max-width: 480px) { .about-netty img { width: 190px; } }
+        </style>
 
         <div class="about-block">
           <h2 class="about-block__title" data-en="Who it is for" data-az="Kimlər üçündür">Who it is for</h2>

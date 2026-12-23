@@ -1,0 +1,102 @@
+/* Sinaps və dərmanlar (Synapse & drug lab) */
+.sl-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  margin-bottom: 1.25rem;
+}
+.sl-figure {
+  position: relative;
+  margin: 0;
+  padding: 0.6rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.sl-canvas { display: block; width: 100%; height: auto; aspect-ratio: 600 / 380; }
+.sl-canvas--plot { aspect-ratio: 600 / 230; margin-top: 0.4rem; }
+.sl-readout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  align-items: baseline;
+  min-height: 1.2em;
+  padding: 0.5rem 0.2rem 0.3rem;
+  border-top: 1px solid var(--border);
+  margin-top: 0.3rem;
+}
+.sl-readout:empty { display: none; }
+.sl-num { display: flex; align-items: baseline; gap: 0.35rem; }
+.sl-num b { font-size: 1.25rem; color: #ff4d6d; font-variant-numeric: tabular-nums; }
+.sl-num span { font-size: 0.75rem; color: var(--text-muted); }
+.sl-verdict { flex-basis: 100%; margin: 0; font-size: 0.88rem; font-weight: 600; color: var(--text); }
+
+.sl-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.35rem; margin-bottom: 0.7rem; }
+.sl-tab {
+  display: flex; align-items: center; justify-content: center; gap: 0.4rem;
+  min-height: 44px; padding: 0.4rem 0.3rem;
+  font: 600 0.82rem/1.15 Inter, system-ui, sans-serif;
+  color: var(--text-muted); background: transparent;
+  border: 1px solid var(--border); border-radius: 10px; cursor: pointer;
+}
+.sl-tab.is-on { color: var(--text); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.sl-dot { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.sl-role { margin: 0 0 0.6rem; font-size: 0.85rem; color: var(--text-muted); }
+.sl-drugs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.8rem; }
+.sl-drugs .articles-topic { min-height: 40px; }
+.sl-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin-bottom: 0.4rem; }
+.sl-pick { padding: 0.3rem 0.2rem 0.5rem; border-bottom: 1px solid var(--border); margin-bottom: 0.3rem; }
+.sl-pick .about-action { margin: 0; }
+.sl-rate { display: flex; flex-direction: column; gap: 0.2rem; flex: 1 1 200px; font-size: 0.8rem; color: var(--text-muted); }
+.sl-rate input { width: 100%; accent-color: var(--accent); min-height: 28px; }
+.sl-rate b { color: var(--text); }
+.sl-card {
+  padding: 0.9rem 1rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-left: 3px solid #ff4d6d;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+.sl-card p { margin: 0 0 0.55rem; }
+.sl-card p:last-child { margin-bottom: 0; }
+.sl-card__name { font-size: 1.05rem; font-weight: 700; color: var(--text); }
+.sl-card__ex { font-weight: 500; color: var(--text-muted); font-size: 0.9rem; }
+.sl-card__tgt { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: #ff4d6d; }
+.sl-k { font-size: 0.75rem !important; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); margin-top: 0.7rem !important; margin-bottom: 0.2rem !important; }
+.sl-muted { color: var(--text-muted); font-size: 0.85rem; }
+.sl-simple { margin-top: 0.7rem; font-size: 0.78rem; }
+
+@media (max-width: 860px) {
+  .sl-layout { grid-template-columns: minmax(0, 1fr); }
+  .sl-figure { position: static; padding: 0.4rem; }
+  .sl-tab { font-size: 0.75rem; flex-direction: column; gap: 0.2rem; }
+}
+.lz-sources { margin: 1rem 0 0; font-size: 0.8rem; color: var(--text-muted); }
+.lz-sources a { display: inline-block; margin-top: 0.25rem; color: var(--accent); }
+
+/* Modes, combos, guess */
+.sl-modes { display: inline-flex; gap: 0.25rem; padding: 0.2rem; margin-bottom: 0.7rem; border: 1px solid var(--border); border-radius: 999px; }
+.sl-mode { min-height: 38px; padding: 0.35rem 1rem; border: 0; border-radius: 999px; background: transparent; color: var(--text-muted); font: 600 0.85rem Inter, system-ui, sans-serif; cursor: pointer; }
+.sl-mode.is-on { background: var(--accent); color: var(--bg, #020810); }
+.sl-tip { margin: -0.3rem 0 0.7rem; font-size: 0.8rem; }
+.sl-combo { border-left-color: var(--accent); margin-bottom: 0.7rem; }
+.sl-combo.is-danger { border-left-color: #ff4d6d; background: color-mix(in srgb, #ff4d6d 8%, var(--card-bg)); }
+.sl-panel .sl-card + .sl-card { margin-top: 0.7rem; }
+.sl-streak { margin: -0.3rem 0 0.6rem; font-size: 0.78rem; font-weight: 600; color: var(--accent); }
+.sl-ask { padding: 0.8rem 0.2rem 0.2rem; border-top: 1px solid var(--border); margin-top: 0.4rem; }
+.sl-ask .sl-next { margin: 0; }
+.sl-q { margin: 0 0 0.6rem; font-weight: 700; color: var(--text); }
+.sl-opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.45rem; margin-bottom: 0.7rem; }
+.sl-opt { min-height: 48px; padding: 0.5rem 0.6rem; text-align: left; font: 600 0.84rem/1.3 Inter, system-ui, sans-serif; color: var(--text); background: transparent; border: 1px solid var(--border); border-radius: 10px; cursor: pointer; }
+.sl-opt:not(:disabled):hover { border-color: var(--accent); }
+.sl-opt.is-right { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.sl-opt.is-wrong { border-color: #ff4d6d; background: color-mix(in srgb, #ff4d6d 14%, transparent); }
+.sl-opt:disabled { cursor: default; }
+.sl-next { margin: 0 0 0.7rem; }
+.sl-result { margin: 0 0 0.7rem; font-size: 1.05rem; font-weight: 700; }
+.sl-result.is-right { color: var(--accent); }
+.sl-result.is-wrong { color: #ff4d6d; }
+@media (max-width: 480px) { .sl-opts { grid-template-columns: minmax(0, 1fr); } }
