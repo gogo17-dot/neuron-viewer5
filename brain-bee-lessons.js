@@ -15,6 +15,7 @@
       az: "Qısa dərslər, hər dəfə bir fəsil. Əvvəl oxuyun, sonra həmin fəsli məşq edin — hər fəslin məşqi var.",
     },
     notWritten: { en: "Not written yet", az: "Hələ yazılmayıb" },
+    figHint: { en: "Swipe sideways to see the whole diagram, or tap to open it full size.", az: "Diaqramın hamısını görmək üçün yana sürüşdürün və ya tam ölçüdə açmaq üçün toxunun." },
     noPractice: {
       en: "No practice content exists for this chapter yet.",
       az: "Bu fəsil üçün hələ məşq materialı yoxdur.",
@@ -183,6 +184,13 @@
         chunks(String(pick(block.text) || "")).forEach(function (c) {
           html += "<p>" + esc(c) + "</p>";
         });
+      } else if (block.type === "fig") {
+        var src = "lesson-figs/" + block.name + (lang() === "az" ? "-az" : "") + ".svg";
+        var cap = String(pick(block.caption) || "");
+        html +=
+          '<figure class="bb-lesson-fig"><a href="' + esc(src) + '" target="_blank" rel="noopener">' +
+          '<img src="' + esc(src) + '" alt="' + esc(cap) + '" loading="lazy"></a>' +
+          "<figcaption>" + esc(cap) + '<span class="bb-lesson-fig__hint">' + esc(t("figHint")) + "</span></figcaption></figure>";
       }
     });
     html += "</div>";
@@ -247,12 +255,14 @@
       '<h1 class="section-title about-title">' + esc(lesson.chapter) + " " + esc(pick(lesson.title)) + "</h1>";
 
     if (lesson.body && lesson.body.length) {
-      html += bodyHtml(lesson) + seeHtml(lesson) + videoHtml(lesson) + practiceHtml(lesson);
+      html += bodyHtml(lesson) + seeHtml(lesson) + videoHtml(lesson) +
+        '<div id="bb-lesson-check" data-lesson="' + esc(lesson.id) + '"></div>' + practiceHtml(lesson);
     } else {
       html += '<p class="bb-hint">' + esc(t("notWritten")) + "</p>";
     }
     html += '<p><a class="about-action about-action--ghost" href="brain-bee-lessons.html">' + esc(t("back")) + "</a></p>";
     app.innerHTML = html;
+    if (window.AXON_lessonCheck) window.AXON_lessonCheck();
   }
 
   function render() {

@@ -3280,6 +3280,70 @@ body.hh-page #page {
   margin-top: 1.75em;
 }
 
+.bb-lesson-fig {
+  margin: 1.4rem auto 1.6rem;
+  max-width: 760px;
+}
+.bb-lesson-fig a {
+  display: block;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 14px;
+}
+.bb-lesson-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+.bb-lesson-fig figcaption {
+  margin-top: 0.55rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+.bb-lesson-fig__hint { display: none; }
+@media (max-width: 640px) {
+  .bb-lesson-fig img { width: 640px; max-width: none; }
+  .bb-lesson-fig__hint {
+    display: block;
+    margin-top: 0.35rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+}
+.bb-check {
+  margin: 2rem 0 1.2rem;
+  padding: 1.2rem 1.1rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--card-bg);
+}
+.bb-check__title {
+  margin: 0 0 0.2rem;
+  font-size: 1.15rem;
+  color: var(--accent);
+}
+.bb-check__item { margin: 1.1rem 0 0.4rem; }
+.bb-check__why {
+  margin: 0 0 0.6rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+.bb-check__why .is-ok { color: var(--accent); }
+.bb-check__why .is-no { color: #e24b4b; }
+[data-theme="day"] .bb-check__why .is-no { color: #b42318; }
+.bb-check__score {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  font-weight: 600;
+  margin: 0.4rem 0 0.8rem;
+}
+.bb-check .bb-choice:disabled { cursor: default; }
+.bb-check .bb-quiz-q { font-size: 1.02rem; line-height: 1.4; margin-bottom: 0.6rem; }
 .bb-lesson-video {
   margin: 0.5rem 0 1.25rem;
   padding: 0.9rem 1rem;

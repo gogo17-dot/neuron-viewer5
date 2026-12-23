@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Membrane potential lab · Membran potensialı laboratoriyası — AXON</title>
+    <meta
+      name="description"
+      content="Change ion concentrations and permeabilities and watch the resting membrane potential move. Nernst and Goldman equations, live, in English and Azerbaijani."
+    />
+    <meta name="author" content="Omar Garagozov" />
+    <meta property="og:site_name" content="AXON" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Membrane potential lab — AXON" />
+    <meta
+      property="og:description"
+      content="Nernst and Goldman equations you can play with."
+    />
+    <meta property="og:url" content="https://axon.az/membrane-potential/" />
+    <meta property="og:image" content="https://axon.az/media/og-axon.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
+    <link rel="canonical" href="https://axon.az/membrane-potential/" />
+    <script src="../page-base.js?v=r5"></script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <meta name="theme-color" content="#020810" />
+    <link rel="stylesheet" href="../site.css?v=l59" />
+      <style>
+      .mp-svg { display: block; width: 100%; height: auto; }
+      .mp-read { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; margin-bottom: .9rem; }
+      .mp-read div { padding: .55rem .7rem; border: 1px solid var(--border); border-radius: 10px; }
+      .mp-read small { display: block; font-size: .72rem; color: var(--text-muted); }
+      .mp-read b { font-family: Inter, system-ui, sans-serif; font-size: 1.15rem; font-weight: 600; }
+      .mp-read .is-vm { border-color: var(--accent); }
+      .mp-read .is-vm b { color: var(--accent); }
+      .mp-k { color: #a466d4; } .mp-na { color: #4a8fe0; } .mp-cl { color: #3fb36b; }
+      [data-theme="day"] .mp-k { color: #7b3fa6; } [data-theme="day"] .mp-na { color: #1f5fae; } [data-theme="day"] .mp-cl { color: #23824a; }
+      .mp-eq { font-family: "Inter", system-ui, sans-serif; font-size: .9rem; padding: .7rem .9rem; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 6%, transparent); margin: 0 0 1rem; overflow-x: auto; white-space: nowrap; color: var(--text); }
+      .hh-prose ol { margin: 0 0 1rem 1.2rem; padding: 0; color: var(--text-muted); font-size: .95rem; line-height: 1.6; max-width: 52rem; }
+      .hh-prose li { margin-bottom: .5rem; }
+      @media (max-width: 600px) { .mp-read { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    </style>
+  </head>
+  <body data-page="membrane-potential" class="hh-page">
+    <canvas id="bg-particles" aria-hidden="true"></canvas>
+    <div id="page">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          AXON
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu" />
+        <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+        <label class="nav-burger" for="nav-toggle"><span></span></label>
+        <div class="nav-center" id="primary-navigation">
+          <a class="nav-link" href="../index.html" data-nav="home" data-en="Home" data-az="Ana səhifə">Home</a>
+          <a class="nav-link" href="../brain-bee.html" data-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+          <a class="nav-link" href="../atlas.html" data-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+          <a class="nav-link" href="../brain-scans/index.html" data-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+          <a class="nav-link" href="../book.html" data-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+          <a class="nav-link" href="../about.html" data-nav="about" data-en="About" data-az="Haqqında">About</a>
+        </div>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="lang-en" class="is-active">EN</button>
+            <button type="button" id="lang-az">AZ</button>
+          </div>
+          <button type="button" class="theme-pill" id="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-pill__knob" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <section class="hh-app">
+        <header class="hh-app__head">
+          <div class="hh-app__titles">
+            <div class="tag" data-en="Nernst · Goldman" data-az="Nernst · Goldman">Nernst · Goldman</div>
+            <h1 class="hh-app__title" data-en="Membrane potential lab" data-az="Membran potensialı laboratoriyası">Membrane potential lab</h1>
+            <p class="hh-app__lead" data-en="Why does a neuron sit at about −65 mV? Change the ions on each side of the membrane and how easily each one crosses, and watch the voltage follow whichever ion the membrane lets through most." data-az="Neyron niyə təxminən −65 mV-da dayanır? Membranın hər tərəfindəki ionları və hər birinin nə qədər asan keçdiyini dəyişin, gərginliyin membranın ən çox buraxdığı iona doğru getdiyini izləyin.">Why does a neuron sit at about −65 mV? Change the ions on each side of the membrane and how easily each one crosses, and watch the voltage follow whichever ion the membrane lets through most.</p>
+            <p class="hh-related"><a href="../simulators.html" data-en="All simulators →" data-az="Bütün simulyatorlar →">All simulators →</a></p>
+          </div>
+        </header>
+
+        <div class="hh-layout">
+          <div class="hh-stage publish-panel">
+            <div class="mp-read">
+              <div class="is-vm"><small data-en="Membrane potential" data-az="Membran potensialı">Membrane potential</small><b id="mp-vm"></b></div>
+              <div><small class="mp-k" data-en="E for K⁺" data-az="K⁺ üçün E">E for K⁺</small><b id="mp-ek"></b></div>
+              <div><small class="mp-na" data-en="E for Na⁺" data-az="Na⁺ üçün E">E for Na⁺</small><b id="mp-ena"></b></div>
+              <div><small class="mp-cl" data-en="E for Cl⁻" data-az="Cl⁻ üçün E">E for Cl⁻</small><b id="mp-ecl"></b></div>
+            </div>
+            <svg class="mp-svg" id="mp-svg" viewBox="0 0 640 400" role="img" aria-label="Membrane diagram and voltage scale"></svg>
+            <p class="hh-caption" id="mp-caption" aria-live="polite"></p>
+          </div>
+
+          <aside class="hh-controls publish-panel" aria-label="Lab controls">
+            <h2 class="hh-controls__title" data-en="Try a situation" data-az="Vəziyyət seçin">Try a situation</h2>
+            <div class="hh-speed">
+              <button type="button" class="hh-btn hh-btn--ghost mp-preset" data-preset="rest" data-en="Resting neuron" data-az="Sakit neyron">Resting neuron</button>
+              <button type="button" class="hh-btn hh-btn--ghost mp-preset" data-preset="peak" data-en="Spike peak" data-az="Spike zirvəsi">Spike peak</button>
+              <button type="button" class="hh-btn hh-btn--ghost mp-preset" data-preset="hyperk" data-en="High blood K⁺" data-az="Qanda yüksək K⁺">High blood K⁺</button>
+              <button type="button" class="hh-btn hh-btn--ghost mp-preset" data-preset="hypok" data-en="Low blood K⁺" data-az="Qanda aşağı K⁺">Low blood K⁺</button>
+              <button type="button" class="hh-btn hh-btn--ghost mp-preset" data-preset="glia" data-en="Glial cell" data-az="Qlial hüceyrə">Glial cell</button>
+            </div>
+            <h2 class="hh-controls__title hh-controls__title--gap" data-en="Concentrations" data-az="Qatılıqlar">Concentrations</h2>
+            <label class="hh-slider">
+              <span class="hh-slider__label">
+                <span data-en="K⁺ outside" data-az="K⁺ xaricdə">K⁺ outside</span>
+                <strong id="mp-ko-val"></strong>
+                <span class="hh-unit">mM</span>
+              </span>
+              <input id="mp-ko" type="range" min="1" max="20" step="0.5" value="5" />
+            </label>
+            <label class="hh-slider">
+              <span class="hh-slider__label">
+                <span data-en="K⁺ inside" data-az="K⁺ içəridə">K⁺ inside</span>
+                <strong id="mp-ki-val"></strong>
+                <span class="hh-unit">mM</span>
+              </span>
+              <input id="mp-ki" type="range" min="80" max="160" step="1" value="140" />
+            </label>
+            <label class="hh-slider">
+              <span class="hh-slider__label">
+                <span data-en="Na⁺ outside" data-az="Na⁺ xaricdə">Na⁺ outside</span>
+                <strong id="mp-nao-val"></strong>
+                <span class="hh-unit">mM</span>
+              </span>
+              <input id="mp-nao" type="range" min="100" max="160" step="1" value="145" />
+            </label>
+            <label class="hh-slider">
+              <span class="hh-slider__label">
+                <span data-en="Na⁺ inside" data-az="Na⁺ içəridə">Na⁺ inside</span>
+                <strong id="mp-nai-val"></strong>
+                <span class="hh-unit">mM</span>
+              </span>
+              <input id="mp-nai" type="range" min="5" max="40" step="1" value="12" />
+            </label>
+            <label class="hh-slider">
+              <span class="hh-slider__label">
+                <span data-en="Cl⁻ outside" data-az="Cl⁻ xaricdə">Cl⁻ outside</span>
+                <strong id="mp-clo-val"></strong>
+                <span class="hh-unit">mM</span>
+              </span>
+              <input id="mp-clo" type="range" min="70" max="130" step="1" value="110" />
+            </label>
+            <label class="hh-slider">
+              <span class="hh-slider__label">
+                <span data-en="Cl⁻ inside" data-az="Cl⁻ içəridə">Cl⁻ inside</span>
+                <strong id="mp-cli-val"></strong>
+                <span class="hh-unit">mM</span>
+              </span>
+              <input id="mp-cli" type="range" min="4" max="40" step="1" value="10" />
+            </label>
+
+            <h2 class="hh-controls__title hh-controls__title--gap" data-en="How easily each ion crosses" data-az="Hər ion nə qədər asan keçir">How easily each ion crosses</h2>
+            <p class="hh-drug-hint" data-en="Permeability compared with K⁺ (K⁺ = 1)." data-az="K⁺ ilə müqayisədə keçiricilik (K⁺ = 1).">Permeability compared with K⁺ (K⁺ = 1).</p>
+            <label class="hh-slider">
+              <span class="hh-slider__label">
+                <span data-en="Na⁺" data-az="Na⁺">Na⁺</span>
+                <strong id="mp-pna-val"></strong>
+                <span class="hh-unit">× K⁺</span>
+              </span>
+              <input id="mp-pna" type="range" min="0" max="1000" step="1" value="0" />
+            </label>
+            <label class="hh-slider">
+              <span class="hh-slider__label">
+                <span data-en="Cl⁻" data-az="Cl⁻">Cl⁻</span>
+                <strong id="mp-pcl-val"></strong>
+                <span class="hh-unit">× K⁺</span>
+              </span>
+              <input id="mp-pcl" type="range" min="0" max="1" step="0.05" value="0.45" />
+            </label>
+
+            <h2 class="hh-controls__title hh-controls__title--gap" data-en="Temperature" data-az="Temperatur">Temperature</h2>
+            <label class="hh-slider">
+              <span class="hh-slider__label">
+                <span data-en="T" data-az="T">T</span>
+                <strong id="mp-t-val"></strong>
+                <span class="hh-unit">°C</span>
+              </span>
+              <input id="mp-t" type="range" min="20" max="40" step="0.5" value="37" />
+            </label>
+
+            <div class="hh-actions hh-actions--foot">
+              <button type="button" class="hh-btn hh-btn--ghost" id="mp-reset" data-en="Reset" data-az="Sıfırla">Reset</button>
+            </div>
+          </aside>
+        </div>
+
+        <article class="hh-prose publish-panel">
+          <h2 class="hh-prose__title" data-en="What is going on" data-az="Nə baş verir">What is going on</h2>
+          <p data-en="Each ion is pulled two ways: down its concentration gradient, and by the voltage across the membrane. The voltage at which the two pulls cancel is that ion's equilibrium potential (E), given by the Nernst equation. K⁺ is crowded inside, so it wants to leave and E for K⁺ is negative; Na⁺ is crowded outside, so E for Na⁺ is positive." data-az="Hər iona iki qüvvə təsir edir: qatılıq qradiyenti və membran üzərindəki gərginlik. Bu iki qüvvənin bir-birini tarazladığı gərginlik həmin ionun tarazlıq potensialıdır (E) və Nernst tənliyi ilə hesablanır. K⁺ içəridə sıxdır, ona görə çıxmaq istəyir və K⁺ üçün E mənfidir; Na⁺ xaricdə sıxdır, ona görə Na⁺ üçün E müsbətdir.">Each ion is pulled two ways: down its concentration gradient, and by the voltage across the membrane. The voltage at which the two pulls cancel is that ion's equilibrium potential (E), given by the Nernst equation. K⁺ is crowded inside, so it wants to leave and E for K⁺ is negative; Na⁺ is crowded outside, so E for Na⁺ is positive.</p>
+          <p class="mp-eq">E<sub>ion</sub> = (RT / zF) · ln([ion]<sub>out</sub> / [ion]<sub>in</sub>)</p>
+          <p data-en="The real membrane potential is a weighted average of all three, and the weights are the permeabilities. That is the Goldman (GHK) equation. At rest the membrane is far more permeable to K⁺ than to Na⁺, so the potential sits close to E for K⁺." data-az="Həqiqi membran potensialı hər üçünün çəkili ortalamasıdır, çəkilər isə keçiriciliklərdir. Bu, Goldman (GHK) tənliyidir. Sakit vəziyyətdə membran K⁺ üçün Na⁺-dan qat-qat keçiricidir, buna görə potensial K⁺ üçün E-yə yaxın dayanır.">The real membrane potential is a weighted average of all three, and the weights are the permeabilities. That is the Goldman (GHK) equation. At rest the membrane is far more permeable to K⁺ than to Na⁺, so the potential sits close to E for K⁺.</p>
+          <p class="mp-eq">V<sub>m</sub> = (RT / F) · ln( (P<sub>K</sub>[K⁺]<sub>out</sub> + P<sub>Na</sub>[Na⁺]<sub>out</sub> + P<sub>Cl</sub>[Cl⁻]<sub>in</sub>) / (P<sub>K</sub>[K⁺]<sub>in</sub> + P<sub>Na</sub>[Na⁺]<sub>in</sub> + P<sub>Cl</sub>[Cl⁻]<sub>out</sub>) )</p>
+          <h2 class="hh-prose__title" data-en="Try this" data-az="Bunu sınayın">Try this</h2>
+          <ol>
+            <li data-en="Press Spike peak. Na⁺ permeability jumps about 400-fold and the potential swings up towards E for Na⁺. That is the top of an action potential." data-az="Spike zirvəsi düyməsini basın. Na⁺ keçiriciliyi təxminən 400 dəfə artır və potensial Na⁺ üçün E-yə doğru qalxır. Bu, fəaliyyət potensialının zirvəsidir.">Press Spike peak. Na⁺ permeability jumps about 400-fold and the potential swings up towards E for Na⁺. That is the top of an action potential.</li>
+            <li data-en="Press High blood K⁺. With more K⁺ outside, E for K⁺ rises and the cell depolarises. Lasting depolarisation also inactivates Na⁺ channels, which is why high blood potassium can stop the heart." data-az="Qanda yüksək K⁺ düyməsini basın. Xaricdə K⁺ artdıqca K⁺ üçün E yüksəlir və hüceyrə depolyarizasiya olur. Uzunmüddətli depolyarizasiya Na⁺ kanallarını da inaktivləşdirir, buna görə qanda yüksək kalium ürəyi dayandıra bilər.">Press High blood K⁺. With more K⁺ outside, E for K⁺ rises and the cell depolarises. Lasting depolarisation also inactivates Na⁺ channels, which is why high blood potassium can stop the heart.</li>
+            <li data-en="Now move Na⁺ outside up and down at rest. The potential barely moves, because the resting membrane hardly lets Na⁺ through." data-az="İndi sakit vəziyyətdə xaricdəki Na⁺-u artırıb azaldın. Potensial demək olar dəyişmir, çünki sakit membran Na⁺-u çətinliklə buraxır.">Now move Na⁺ outside up and down at rest. The potential barely moves, because the resting membrane hardly lets Na⁺ through.</li>
+            <li data-en="Press Glial cell. Glia are almost only permeable to K⁺, so their potential sits right on E for K⁺." data-az="Qlial hüceyrə düyməsini basın. Qliya demək olar yalnız K⁺ üçün keçiricidir, ona görə potensialı düz K⁺ üçün E üzərində dayanır.">Press Glial cell. Glia are almost only permeable to K⁺, so their potential sits right on E for K⁺.</li>
+          </ol>
+          <p class="hh-prose__note" data-en="Model note: the Goldman equation assumes a steady state and ignores the small direct effect of the Na⁺/K⁺ pump (a few mV). The pump's real job here is long-term: it keeps the concentrations themselves from running down." data-az="Model qeydi: Goldman tənliyi sabit vəziyyəti fərz edir və Na⁺/K⁺ nasosunun kiçik birbaşa təsirini (bir neçə mV) nəzərə almır. Nasosun burada əsl işi uzunmüddətlidir: qatılıqların özlərinin azalmasının qarşısını alır.">Model note: the Goldman equation assumes a steady state and ignores the small direct effect of the Na⁺/K⁺ pump (a few mV). The pump's real job here is long-term: it keeps the concentrations themselves from running down.</p>
+          <p class="hh-credit">© Omar Garagozov 2026</p>
+        </article>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-stack">
+          <a class="footer-brand" href="../index.html">AXON</a>
+          <nav class="footer-links" aria-label="Site">
+            <div class="footer-links__col">
+              <a href="../atlas.html" data-footer-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+              <a href="../brain-bee.html" data-footer-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+              <a href="../brain-scans/index.html" data-footer-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+              <a href="../hodgkin-huxley/" data-footer-nav="hodgkin-huxley" data-en="Neuron simulator" data-az="Neyron simulyatoru">Neuron simulator</a>
+              <a href="../publish.html" data-footer-nav="publish" data-en="Publish" data-az="Nəşr et">Publish</a>
+            </div>
+            <div class="footer-links__col">
+              <a href="../articles.html" data-footer-nav="articles" data-en="Articles" data-az="Məqalələr">Articles</a>
+              <a href="../teachers.html" data-footer-nav="teachers" data-en="For teachers" data-az="Müəllimlər üçün">For teachers</a>
+              <a href="../book.html" data-footer-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+              <a href="../about.html" data-footer-nav="about" data-en="About" data-az="Haqqında">About</a>
+            </div>
+          </nav>
+        </div>
+        <div class="footer-center">© 2026 AXON</div>
+      </footer>
+    </div>
+
+    <script src="../site-shell.js?v=r1"></script>
+    <script src="../particles-bg.js?v=r1"></script>
+    <script src="app.js?v=1"></script>
+    <script src="../page-sources.js?v=r1" defer></script>
+  </body>
+</html>

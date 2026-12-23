@@ -14,6 +14,10 @@
 function p(en, az) {
   return { type: "p", text: { en: en, az: az } };
 }
+/* Diagram: lesson-figs/<name>.svg (English labels) and <name>-az.svg (Azerbaijani). */
+function fig(name, en, az) {
+  return { type: "fig", name: name, caption: { en: en, az: az } };
+}
 var PART_INTRO = { en: "Introduction to the Brain", az: "Beynə giriş" };
 var PART_SENSE = { en: "Sensing, Thinking, and Behaving", az: "Hiss etmə, düşünmə və davranış" };
 var PART_LIFESPAN = { en: "Across the Lifespan", az: "Həyat boyu" };
@@ -34,6 +38,11 @@ var BB_LESSONS = [
       p(
         "A neuron is the basic signaling cell of the nervous system, built to do one job well: receive information, decide whether it matters, and pass a signal on. Four parts do that job. Dendrites are the branching processes that receive input from other neurons. The soma (cell body) holds the nucleus and the machinery that keeps the cell alive, and it is where incoming signals are added together. The axon is a single long process that carries the neuron's output away from the soma — some are barely visible under a microscope, others (like the ones running from your spinal cord to your toes) are over a meter long. Where the axon leaves the soma, at the axon hillock, is where those added-up signals either cross a threshold and fire, or don't.",
         "Neyron sinir sisteminin əsas siqnal hüceyrəsidir və tək bir işi yaxşı yerinə yetirmək üçün qurulub: məlumatı qəbul etmək, onun əhəmiyyətli olub-olmadığına qərar vermək və siqnalı ötürmək. Bunu dörd hissə həyata keçirir. Dendritlər digər neyronlardan girişi qəbul edən budaqlanan çıxıntılardır. Soma (hüceyrə gövdəsi) nüvəni və hüceyrəni canlı saxlayan mexanizmi saxlayır, həm də gələn siqnalların toplandığı yerdir. Akson somadan çıxan tək, uzun çıxıntıdır və neyronun çıxışını daşıyır — bəziləri mikroskop altında çətin görünür, digərləri (məsələn onurğa beynindən ayaq barmaqlarına gedənlər) bir metrdən uzun ola bilər. Aksonun somadan ayrıldığı yer, akson təpəciyi, toplanmış siqnalların həddi keçib-keçmədiyinə və atəşin baş verib-verməyəcəyinə qərar verilən yerdir."
+      ),
+      fig(
+        "neuron-structure",
+        "A typical multipolar neuron. Signals come in through the dendrites, are added up in the soma, fire at the axon hillock and leave through the axon terminals.",
+        "Tipik multipolyar neyron. Siqnallar dendritlərdən daxil olur, somada toplanır, akson təpəciyində atəş yaradır və akson terminallarından çıxır."
       ),
       p(
         "Most axons are wrapped in myelin, a fatty insulating sheath that speeds up signal conduction. In the central nervous system it's made by oligodendrocytes; in the peripheral nervous system, by Schwann cells. Myelin isn't continuous — it's broken into segments with small gaps called nodes of Ranvier, and the signal effectively jumps from node to node (saltatory conduction) rather than crawling down the whole membrane. That's the difference between a myelinated axon conducting at up to 120 meters per second and an unmyelinated one crawling along at under 2.",
@@ -67,6 +76,11 @@ var BB_LESSONS = [
         "An action potential is a rapid, all-or-none reversal of this voltage. When depolarization at the axon hillock crosses a threshold (around -55 mV), voltage-gated sodium channels snap open, sodium rushes in, and the membrane potential spikes toward +30 mV. Voltage-gated potassium channels then open (more slowly), potassium rushes out, and the membrane repolarizes — usually overshooting into a brief hyperpolarization before settling back to rest.",
         "Fəaliyyət potensialı bu gərginliyin sürətli, hamısı-ya-heç nə prinsipi ilə tərsinə çevrilməsidir. Akson təpəciyində depolyarizasiya həddi (təxminən -55 mV) keçdikdə gərginliklə idarə olunan natrium kanalları açılır, natrium içəri axır və membran potensialı +30 mV-a doğru sıçrayır. Sonra gərginliklə idarə olunan kalium kanalları (daha yavaş) açılır, kalium xaricə axır və membran repolyarizasiya olunur — adətən qısa müddət istirahət səviyyəsindən aşağı düşür (hiperpolyarizasiya), sonra yenidən istirahət səviyyəsinə qayıdır."
       ),
+      fig(
+        "action-potential",
+        "One action potential: threshold at about −55 mV, peak near +30 mV, then repolarization and a brief undershoot below rest.",
+        "Bir fəaliyyət potensialı: hədd təxminən −55 mV, zirvə +30 mV-a yaxın, sonra repolyarizasiya və istirahət səviyyəsindən qısa enmə."
+      ),
       p(
         "\"All-or-none\" means a stimulus below threshold produces no spike at all, and any stimulus above threshold produces an identical spike — intensity is coded by firing frequency, not spike size. During the rising phase and part of the falling phase, the neuron can't fire again at all (absolute refractory period), and needs a stronger-than-normal stimulus to fire again for a short window after that (relative refractory period) — together they enforce one-way signal travel down the axon and cap how fast a neuron can fire.",
         "\"Hamısı-ya-heç nə\" o deməkdir ki, hədddən aşağı stimul heç bir sıçrayış yaratmır, hədddən yuxarı istənilən stimul isə eyni sıçrayışı yaradır — intensivlik sıçrayışın ölçüsü ilə deyil, atəş tezliyi ilə kodlanır. Yüksəliş fazasında və düşüş fazasının bir hissəsində neyron ümumiyyətlə yenidən atəş edə bilmir (mütləq refrakter dövr), bundan sonra qısa müddət ərzində yenidən atəş etmək üçün normaldan güclü stimul tələb olunur (nisbi refrakter dövr) — birlikdə bunlar siqnalın akson boyunca yalnız bir istiqamətdə getməsini təmin edir və neyronun nə qədər tez atəş edə biləcəyini məhdudlaşdırır."
@@ -86,6 +100,11 @@ var BB_LESSONS = [
       p(
         "Myelin is a fatty, multilayered wrapping around an axon that acts as electrical insulation, produced by oligodendrocytes in the central nervous system and by Schwann cells in the peripheral nervous system. It isn't continuous — it's laid down in segments called internodes, separated by short unmyelinated gaps called the nodes of Ranvier, where the axon membrane is exposed and packed with voltage-gated sodium channels.",
         "Mielin akson ətrafında elektrik izolyasiyası kimi işləyən yağlı, çoxqatlı örtükdür; mərkəzi sinir sistemində oliqodendrositlər, periferik sinir sistemində isə Şvann hüceyrələri tərəfindən yaradılır. Fasiləsiz deyil — internodlar adlanan seqmentlərlə yerləşdirilir, aralarında akson membranının açıq qaldığı və gərginliklə idarə olunan natrium kanalları ilə dolu olan Ranvier düyünləri adlanan qısa mielinsiz boşluqlar var."
+      ),
+      fig(
+        "saltatory-conduction",
+        "In a myelinated axon the action potential is regenerated only at the nodes of Ranvier, so it jumps from node to node.",
+        "Mielinli aksonda fəaliyyət potensialı yalnız Ranvier düyünlərində yenidən yaranır, buna görə düyündən düyünə tullanır."
       ),
       p(
         "Under the myelin, current still flows passively along the axon almost instantly, but that passive spread decays with distance. Because the nodes are spaced close enough that the decaying signal from one node is still strong enough to trigger a fresh action potential at the next, the impulse appears to jump from node to node — saltatory conduction (from the Latin saltare, \"to leap\") — rather than regenerating continuously along every point of the membrane.",
@@ -109,6 +128,11 @@ var BB_LESSONS = [
       p(
         "A synapse is the junction where one neuron communicates with the next — most commonly chemically, across a gap of about 20 nanometers called the synaptic cleft. When an action potential reaches the presynaptic terminal, voltage-gated calcium channels open, calcium floods in, and that triggers synaptic vesicles full of neurotransmitter to fuse with the membrane and release their contents by exocytosis.",
         "Sinaps bir neyronun digəri ilə əlaqə saxladığı qovşaqdır — ən çox kimyəvi yolla, sinaptik yarıq adlanan təxminən 20 nanometrlik boşluq üzərindən. Fəaliyyət potensialı presinaptik terminala çatdıqda gərginliklə idarə olunan kalsium kanalları açılır, kalsium içəri axır və bu, neyrotransmitterlə dolu sinaptik vezikulaların membranla birləşərək ekzositoz yolu ilə məzmununu buraxmasına səbəb olur."
+      ),
+      fig(
+        "synapse",
+        "A chemical synapse, step by step: from the action potential arriving to the signal being cleared.",
+        "Kimyəvi sinaps addım-addım: fəaliyyət potensialının gəlişindən siqnalın təmizlənməsinə qədər."
       ),
       p(
         "The neurotransmitter diffuses across the cleft and binds receptors on the postsynaptic membrane, producing either an excitatory postsynaptic potential (depolarizing, pushing the next neuron toward firing — commonly via glutamate) or an inhibitory postsynaptic potential (hyperpolarizing, pushing it away from firing — commonly via GABA or glycine). A single neuron integrates thousands of these inputs at once; whether it fires depends on the net sum at the axon hillock.",
@@ -134,6 +158,11 @@ var BB_LESSONS = [
         "Three membrane layers, the meninges, wrap the entire central nervous system between the skull/vertebrae and the nervous tissue itself. From outside in: the dura mater is a tough, fibrous outer layer (in the skull it forms folds like the falx cerebri, separating the two hemispheres, and the tentorium cerebelli, separating the cerebrum from the cerebellum); the arachnoid mater is a thin, web-like middle layer; and the pia mater is a delicate membrane that hugs the brain's surface directly. Cerebrospinal fluid (CSF) fills the subarachnoid space between arachnoid and pia, cushioning the brain and reducing its effective weight from about 1,400 grams to roughly 50.",
         "Üç membran qatı, meninges, bütün mərkəzi sinir sistemini kəllə/onurğa sütunu ilə sinir toxuması arasında əhatə edir. Xaricdən içəriyə: dura mater — sərt, lifli xarici qat (kəllədə iki yarımkürəni ayıran falx cerebri, kiçik beyni böyük beyindən ayıran tentorium cerebelli kimi qatlar yaradır); arachnoid mater — nazik, hörümçək toru bənzər orta qat; pia mater isə beynin səthinə birbaşa yapışan nazik membrandır. Beyin-onurğa beyni mayesi (BOM) arachnoid və pia arasındakı subarachnoid boşluğu doldurur, beyni yastıqlayır və onun effektiv çəkisini təxminən 1400 qramdan təxminən 50 qrama endirir."
       ),
+      fig(
+        "meninges-csf",
+        "Left: the three meninges with CSF in the subarachnoid space. Right: the path CSF takes from the ventricles to the blood.",
+        "Solda: üç beyin qişası və subarachnoid boşluqdakı BOM. Sağda: BOM-un mədəciklərdən qana qədər yolu."
+      ),
       p(
         "CSF itself is made inside four fluid-filled cavities called ventricles — two lateral ventricles (one in each hemisphere), a midline third ventricle, and a fourth ventricle near the brainstem — by tissue called the choroid plexus. It circulates from the lateral ventricles through the interventricular foramina into the third ventricle, down the cerebral aqueduct into the fourth ventricle, then out into the subarachnoid space, where it's eventually reabsorbed into the venous bloodstream. Blockage anywhere along that path causes CSF to build up in the ventricles — hydrocephalus — which is why knowing this pathway matters clinically, not just anatomically.",
         "BOM özü mədəciklər adlanan dörd mayeli boşluqda — hər yarımkürədə bir olmaqla iki yan mədəcik, ortada üçüncü mədəcik və beyin gövdəsi yaxınlığında dördüncü mədəcik — xoroid pleksus adlanan toxuma tərəfindən istehsal olunur. Yan mədəciklərdən mədəciklərarası dəliklər vasitəsilə üçüncü mədəciyə, beyin su kəməri ilə dördüncü mədəciyə axır, sonra subarachnoid boşluğa çıxır və nəhayət venoz qan dövranına sorulur. Bu yolun istənilən yerində tıxanma mədəciklərdə BOM-un yığılmasına səbəb olur — hidrosefaliya — buna görə bu yolu bilmək təkcə anatomik deyil, klinik baxımdan da vacibdir."
@@ -153,6 +182,11 @@ var BB_LESSONS = [
       p(
         "The cerebral cortex is the brain's outer, wrinkled sheet of gray matter — about 2-4 millimeters thick, but folded into gyri (ridges) and sulci (grooves) to pack roughly 2,000-2,500 square centimeters (a quarter of a square meter or so — about two-thirds of it hidden inside the folds) of surface area into the skull. Each hemisphere has four lobes. The frontal lobe (bounded behind by the central sulcus) handles voluntary movement (primary motor cortex, the precentral gyrus), planning, and decision-making, and contains Broca's area, involved in speech production. The parietal lobe (behind the central sulcus) processes touch, pressure, temperature, and pain via the primary somatosensory cortex (postcentral gyrus), and integrates that with vision and hearing for spatial awareness.",
         "Beyin qabığı beynin xarici, qırışıq boz maddə təbəqəsidir — təxminən 2-4 millimetr qalınlığında, lakin təxminən 2,000-2,500 kvadrat santimetr (kvadrat metrin dörddə biri qədər — təxminən üçdə ikisi qırışların içində gizlənir) səth sahəsini kəllədə sığdırmaq üçün girus (təpəciklər) və sulkuslara (şırımlar) qatlanmışdır. Hər yarımkürə dörd paydan ibarətdir. Frontal pay (arxadan mərkəzi şırımla hüdudlanır) könüllü hərəkəti (əsas motor qabığı, presentral girus), planlaşdırmanı və qərar qəbulunu idarə edir və nitq istehsalında iştirak edən Broka nahiyəsini ehtiva edir. Parietal pay (mərkəzi şırımın arxasında) toxunma, təzyiq, temperatur və ağrını əsas somatosensor qabıq (postsentral girus) vasitəsilə emal edir və bunu məkan qavrayışı üçün görmə və eşitmə ilə birləşdirir."
+      ),
+      fig(
+        "cortex-lobes",
+        "The four lobes seen from the left, with the motor and somatosensory strips on either side of the central sulcus and the main language, hearing and vision areas.",
+        "Soldan görünən dörd pay: mərkəzi şırımın iki tərəfində motor və somatosensor zolaqlar, əsas dil, eşitmə və görmə sahələri."
       ),
       p(
         "The temporal lobe, at the sides, handles hearing (primary auditory cortex) and contains Wernicke's area, involved in language comprehension, plus structures on its medial surface tied to memory. The occipital lobe, at the back, is almost entirely devoted to vision — the primary visual cortex sits along the calcarine sulcus. A fifth region, the insula, is folded deep inside the lateral sulcus rather than sitting on the surface, and contributes to taste, interoception, and emotional processing.",
@@ -174,6 +208,11 @@ var BB_LESSONS = [
         "The diencephalon sits between the cerebral hemispheres and the brainstem, and its two main structures are the thalamus and hypothalamus. The thalamus is a pair of egg-shaped nuclei that act as the brain's relay station: with the exception of smell, every sensory pathway passes through a specific thalamic nucleus before reaching its cortical target, and the thalamus also relays motor signals between the basal ganglia/cerebellum and the motor cortex.",
         "Diensefalon beyin yarımkürələri ilə beyin gövdəsi arasında yerləşir və onun iki əsas strukturu talamus və hipotalamusdur. Talamus beynin relay stansiyası kimi işləyən yumurta formalı nüvələr cütüdür: qoxu istisna olmaqla, hər sensor yol kortikal hədəfinə çatmazdan əvvəl müəyyən bir talamik nüvədən keçir, talamus həmçinin bazal qanqliyalar/beyincik ilə motor qabıq arasında motor siqnalları da ötürür."
       ),
+      fig(
+        "diencephalon",
+        "Every sense except smell passes through the thalamus on its way to the cortex. Below it, the hypothalamus runs the body through the pituitary.",
+        "Qoxudan başqa hər hiss qabığa gedərkən talamusdan keçir. Onun altında hipotalamus hipofiz vasitəsilə bədəni idarə edir."
+      ),
       p(
         "The hypothalamus, just below the thalamus, is small — about the size of an almond — but controls the autonomic nervous system and, via the pituitary gland hanging just beneath it, the endocrine system. It regulates body temperature, hunger and thirst, and the sleep-wake cycle (via its suprachiasmatic nucleus, the body's master clock), mostly by releasing hormones that cause the pituitary to release its own hormones into the bloodstream. Other diencephalic structures worth knowing: the mammillary bodies (memory circuitry) and the epithalamus, which includes the pineal gland (melatonin secretion) and the habenula.",
         "Talamusun altında yerləşən hipotalamus kiçikdir — badam ölçüsündə — lakin avtonom sinir sistemini və onun altında asılan hipofiz vəzi vasitəsilə endokrin sistemi idarə edir. Bədən temperaturunu, aclıq və susuzluğu, yuxu-oyaqlıq dövrünü (bədənin əsas saatı olan suprakiazmatik nüvəsi vasitəsilə), əsasən hipofizin öz hormonlarını qan dövranına buraxmasına səbəb olan hormonlar ifraz edərək tənzimləyir. Bilinməli digər diensefalik strukturlar: mamillar cisimlər (yaddaş dövrəsi) və şam vəzini (melatonin ifrazı) və habenulanı ehtiva edən epitalamus."
@@ -193,6 +232,11 @@ var BB_LESSONS = [
       p(
         "The limbic system isn't a single structure but a network of interconnected regions handling emotion, memory, and motivation, arranged around the diencephalon. The hippocampus, a curved structure in the medial temporal lobe, is essential for forming new declarative memories and for spatial navigation — the case of patient H.M., who could no longer form new long-term memories after his hippocampi were removed, established this. The amygdala, just in front of the hippocampus, processes emotional salience — especially fear and threat detection — and tags memories with emotional weight, which is why emotionally charged events tend to be remembered more vividly.",
         "Limbik sistem tək bir struktur deyil, diensefalon ətrafında yerləşən, emosiya, yaddaş və motivasiyanı idarə edən qarşılıqlı əlaqəli nahiyələr şəbəkəsidir. Medial temporal payda əyri struktur olan hippokamp yeni deklarativ yaddaşların formalaşması və məkan naviqasiyası üçün vacibdir — hippokampları çıxarıldıqdan sonra yeni uzunmüddətli yaddaş formalaşdıra bilməyən H.M. xəstəsinin nümunəsi bunu sübut etdi. Hippokampın qarşısında yerləşən amiqdala emosional əhəmiyyəti, xüsusən qorxu və təhlükə aşkarlanmasını emal edir və yaddaşları emosional çəki ilə işarələyir, buna görə emosional cəhətdən yüklü hadisələr adətən daha canlı xatırlanır."
+      ),
+      fig(
+        "limbic-system",
+        "The main limbic structures around the thalamus, seen from the midline.",
+        "Talamus ətrafındakı əsas limbik strukturlar, orta xətdən görünüş."
       ),
       p(
         "Other limbic structures include the cingulate gyrus (emotion regulation, pain processing, decision-making), the fornix (a fiber tract carrying signals from the hippocampus to the mammillary bodies), and the septal nuclei (reward and pleasure circuitry). Because the limbic system sits at the interface between the diencephalon and the cortex, it lets cognitive appraisal and automatic emotional/physiological response influence each other constantly.",
@@ -215,6 +259,11 @@ var BB_LESSONS = [
         "The basal ganglia are a group of subcortical nuclei — chiefly the caudate nucleus and putamen (together the striatum), the globus pallidus, the subthalamic nucleus, and the substantia nigra — that shape movement without initiating it directly. Rather than commanding specific muscles, they act as a gatekeeper: the cortex proposes a movement, and the basal ganglia's circuitry either releases the brake on it (a \"direct pathway\" that facilitates the intended movement) or reinforces the brake on competing, unwanted movements (an \"indirect pathway\"), so one smooth, selected action gets through instead of several conflicting ones.",
         "Bazal qanqliyalar — əsasən kaudat nüvə və putamen (birlikdə striatum adlanır), qlobus pallidus, subtalamik nüvə və qara maddə (substantia nigra) — hərəkəti birbaşa başlatmadan formalaşdıran subkortikal nüvələr qrupudur. Müəyyən əzələlərə əmr vermək əvəzinə, qapıçı kimi işləyirlər: qabıq bir hərəkət təklif edir, bazal qanqliyaların dövrəsi isə ya ona qoyulan əyləci açır (\"birbaşa yol\" nəzərdə tutulan hərəkəti asanlaşdırır) ya da rəqib, arzuolunmaz hərəkətlərə əyləci gücləndirir (\"dolayı yol\"), beləliklə bir neçə ziddiyyətli hərəkət əvəzinə yalnız bir hamar, seçilmiş hərəkət keçir."
       ),
+      fig(
+        "basal-ganglia",
+        "The direct pathway releases the brake on the chosen movement; the indirect pathway keeps the brake on everything else. Dopamine from the substantia nigra tips the balance.",
+        "Birbaşa yol seçilmiş hərəkətin əyləcini açır, dolayı yol isə qalan hər şeyi əyləcdə saxlayır. Qara maddədən gələn dofamin tarazlığı dəyişir."
+      ),
       p(
         "The substantia nigra supplies dopamine to the striatum, and that dopamine signal balances the direct and indirect pathways. Parkinson's disease — progressive loss of dopamine-producing substantia nigra neurons — is the clearest illustration of what the basal ganglia normally do: without enough dopamine, the indirect (braking) pathway dominates, producing the disease's hallmark slowness of movement, rigidity, and resting tremor. Huntington's disease, by contrast, involves degeneration of the striatum itself and produces the opposite problem — involuntary, excessive movement (chorea).",
         "Qara maddə striatuma dofamin verir və bu dofamin siqnalı birbaşa və dolayı yolları tarazlaşdırır. Parkinson xəstəliyi — dofamin istehsal edən qara maddə neyronlarının tədricən itirilməsi — bazal qanqliyaların normal funksiyasının ən aydın nümunəsidir: kifayət qədər dofamin olmadıqda dolayı (əyləc) yol üstünlük təşkil edir, xəstəliyin xarakterik simptomları olan hərəkət yavaşlığını, sərtliyi və istirahət tremorunu yaradır. Hantinqton xəstəliyi isə striatumun özünün degenerasiyasını əhatə edir və əks problem yaradır — istəyə bağlı olmayan, artıq hərəkət (xoreya)."
@@ -234,6 +283,11 @@ var BB_LESSONS = [
       p(
         "The brainstem connects the cerebrum and cerebellum to the spinal cord and is made of three parts, top to bottom: the midbrain, pons, and medulla oblongata. Ten of the twelve cranial nerves attach here (all except I, olfactory, and II, optic), and the brainstem houses the nuclei those nerves connect to. It also carries every ascending sensory tract heading up to the thalamus and every descending motor tract heading down to the spinal cord, making it a bottleneck through which nearly all communication between brain and body must pass.",
         "Beyin gövdəsi böyük beyni və beyinciyi onurğa beyni ilə birləşdirir və yuxarıdan aşağıya üç hissədən ibarətdir: orta beyin, körpü (pons) və uzunsov beyin (medulla oblongata). On iki kəllə sinirindən onu buraya bağlanır (I — qoxu və II — görmə sinirləri istisna olmaqla) və beyin gövdəsi bu sinirlərin qoşulduğu nüvələri saxlayır. Həmçinin talamusa qalxan hər sensor yolu və onurğa beyninə enən hər motor yolu daşıyır, bu da onu beyin ilə bədən arasındakı demək olar ki, bütün rabitənin keçməli olduğu darboğaz edir."
+      ),
+      fig(
+        "brainstem",
+        "Midbrain, pons and medulla, with the level where each cranial nerve from III to XII attaches.",
+        "Orta beyin, körpü və uzunsov beyin, III-dən XII-yə qədər hər kəllə sinirinin qoşulduğu səviyyə ilə."
       ),
       p(
         "Beyond relaying, the brainstem's reticular formation — a diffuse network running through all three parts — regulates consciousness and arousal (damage here can cause coma), and dedicated nuclei in the medulla control autonomic functions essential to survival: breathing rhythm, heart rate, and blood pressure. This is why brainstem injury is so much more immediately life-threatening than damage to an equivalent volume of cerebral cortex.",
@@ -259,6 +313,11 @@ var BB_LESSONS = [
         "The rest are mixed. V (trigeminal) carries facial sensation and drives chewing muscles. VII (facial) drives facial expression and carries taste from the front two-thirds of the tongue. IX (glossopharyngeal) handles taste from the back third of the tongue and swallowing. X (vagus) is the longest and most far-reaching — the primary parasympathetic nerve for the heart, lungs, and digestive tract, alongside its role in swallowing and speech.",
         "Qalanları qarışıqdır. V (trigeminal) üz hissiyyatını daşıyır və çeynəmə əzələlərini idarə edir. VII (üz siniri) üz ifadəsini idarə edir və dilin ön üçdə ikisindən dad hissini daşıyır. IX (dilaltı-udlaq siniri) dilin arxa üçdə birindən dad hissini və udmağı idarə edir. X (vaqus) ən uzun və ən geniş təsir dairəsinə malikdir — ürək, ağciyər və həzm traktı üçün əsas parasimpatik sinirdir, həmçinin udma və nitqdə də rol oynayır."
       ),
+      fig(
+        "cranial-nerves",
+        "All twelve cranial nerves with their type and main job.",
+        "On iki kəllə sinirinin hamısı, növü və əsas işi ilə."
+      ),
     ],
     see: { href: "cranial-nerves/index.html", en: "See the cranial nerves in 3D →", az: "Kəllə sinirlərini 3D-də gör →" },
     video: { youtubeId: "lieEQP1GHXU", title: { en: "All 12 Cranial Nerves | Anatomy & Physiology", az: "Bütün 12 Kəllə Siniri | Anatomiya və Fiziologiya (ingiliscə)" } },
@@ -278,6 +337,11 @@ var BB_LESSONS = [
       p(
         "The cerebellum is organized into three functional zones. The vestibulocerebellum coordinates balance and eye movements using vestibular input. The spinocerebellum uses feedback from the body to adjust ongoing movement and posture. The cerebrocerebellum (the largest part in humans) works with the cerebral cortex on planning and timing of complex, learned movements — and increasingly, evidence points to it also contributing to cognitive tasks like language and attention.",
         "Beyincik üç funksional zonaya bölünür. Vestibulyar beyincik vestibulyar girişdən istifadə edərək tarazlığı və göz hərəkətlərini koordinasiya edir. Spinal beyincik davam edən hərəkəti və duruşu tənzimləmək üçün bədəndən gələn əlaqədən istifadə edir. İnsanlarda ən böyük hissə olan serebral beyincik mürəkkəb, öyrənilmiş hərəkətlərin planlaşdırılması və vaxtlaması üzərində beyin qabığı ilə işləyir — və artan sübutlar onun dil və diqqət kimi koqnitiv tapşırıqlara da töhfə verdiyini göstərir."
+      ),
+      fig(
+        "cerebellum-zones",
+        "The cerebellum's three functional zones, laid out flat.",
+        "Beyinciyin üç funksional zonası, düz açılmış şəkildə."
       ),
     ],
     see: { href: "cerebellum/index.html", en: "See the cerebellum in 3D →", az: "Beyinciyi 3D-də gör →" },
@@ -374,6 +438,11 @@ var BB_LESSONS = [
         "Light enters the eye and is focused by the cornea and lens onto the retina, where photoreceptors — rods (dim light, no color) and cones (color) — convert light into electrical signals. Those signals pass through bipolar and ganglion cells, whose axons bundle into the optic nerve. At the optic chiasm, fibers from the nasal half of each retina cross to the opposite side, while fibers from the temporal half stay on the same side — meaning each optic tract carries information about the opposite visual field, not the opposite eye.",
         "İşıq gözə daxil olur və kornea və linza tərəfindən tor qişaya fokuslanır, burada fotoreseptorlar — çubuqlar (zəif işıq, rəngsiz) və kolbalar (rəng) — işığı elektrik siqnallarına çevirir. Bu siqnallar bipolyar və qanqlion hüceyrələrindən keçir, onların aksonları görmə sinirinə birləşir. Görmə xiazmasında hər tor qişanın nazal yarısından gələn liflər əks tərəfə keçir, temporal yarısından gələn liflər isə eyni tərəfdə qalır — bu o deməkdir ki, hər görmə yolu əks gözün deyil, əks görmə sahəsinin məlumatını daşıyır."
       ),
+      fig(
+        "visual-pathway",
+        "Fibres from the nasal half of each retina cross at the chiasm, so each side of the brain handles the opposite half of the visual field.",
+        "Hər tor qişanın nazal yarısından gələn liflər xiazmada çarpazlaşır, buna görə beynin hər tərəfi görmə sahəsinin əks yarısını emal edir."
+      ),
       p(
         "From the optic chiasm, most fibers travel to the lateral geniculate nucleus of the thalamus, then fan out to the primary visual cortex (V1) in the occipital lobe. A smaller branch bypasses the thalamus, going instead to the superior colliculus, which coordinates quick, reflexive eye movements without needing full cortical processing. Damage anywhere along this pathway produces a predictable pattern of vision loss depending on the exact location — a classic localizing tool in neurology.",
         "Görmə xiazmasından əksər liflər talamusun lateral genikulyar nüvəsinə, sonra isə oksipital paydakı əsas görmə qabığına (V1) yayılır. Daha kiçik bir budaq talamusu keçərək tam kortikal emala ehtiyac olmadan sürətli, refleks göz hərəkətlərini koordinasiya edən üstün kollikulusa gedir. Bu yolun istənilən yerindəki zədə dəqiq yerindən asılı olaraq gözlənilən görmə itkisi nümunəsi yaradır — nevrologiyada klassik lokalizasiya vasitəsi."
@@ -394,6 +463,11 @@ var BB_LESSONS = [
       p(
         "Sound waves funnel through the outer ear to the tympanic membrane, which vibrates and drives three tiny middle-ear bones — the malleus, incus, and stapes — that amplify the vibration and transmit it to the fluid-filled cochlea. Inside the cochlea, the vibration bends hair cells along the basilar membrane; different frequencies peak at different positions along the cochlea's spiral, and bending those hair cells converts vibration into an electrical signal carried by the vestibulocochlear nerve.",
         "Səs dalğaları xarici qulaqdan keçərək timpanik membrana çatır, o titrəyir və vibrasiyanı gücləndirən və maye ilə dolu koxleaya ötürən üç kiçik orta qulaq sümüyünü — çəkic, zindan və üzəngi — hərəkətə gətirir. Koxlea daxilində vibrasiya bazilyar membran boyunca yerləşən tük hüceyrələrini əyir; müxtəlif tezliklər koxlenin spiralında müxtəlif mövqelərdə zirvəyə çatır, bu tük hüceyrələrinin əyilməsi vibrasiyanı vestibulokoxlear sinir tərəfindən daşınan elektrik siqnalına çevirir."
+      ),
+      fig(
+        "ear",
+        "Sound travels through the outer and middle ear into the cochlea; the semicircular canals and otolith organs next to it handle balance.",
+        "Səs xarici və orta qulaqdan koxleaya keçir; onun yanındakı yarımdairəvi kanallar və otolit orqanlar tarazlığı idarə edir."
       ),
       p(
         "That signal travels through the cochlear nuclei and superior olivary complex in the brainstem (where input from both ears is first compared, enabling sound localization) up to the primary auditory cortex. Balance uses the same nerve but a separate organ: the vestibular apparatus, made of three semicircular canals (detecting rotational head movement) and two otolith organs (detecting linear acceleration and head tilt). Its output feeds heavily into the cerebellum and into reflexes that stabilize gaze during head movement.",
@@ -420,6 +494,11 @@ var BB_LESSONS = [
         "Touch, temperature, and pain are carried by different receptor types and spinal pathways. Fine touch and proprioception travel up the dorsal column-medial lemniscus pathway, crossing sides in the medulla. Pain and temperature travel up the separate spinothalamic tract, crossing sides almost immediately at the spinal cord — this different crossing point is why certain spinal cord injuries produce a striking dissociation: loss of pain/temperature sensation on one side of the body but loss of fine touch on the other (Brown-Séquard syndrome).",
         "Toxunma, temperatur və ağrı müxtəlif reseptor növləri və müxtəlif onurğa beyni yolları ilə daşınır. Nazik toxunma və proprioseptsiya dorsal sütun-medial lemniskus yolu ilə yuxarı gedir, uzunsov beyində tərəfləri dəyişir. Ağrı və temperatur isə ayrı spinotalamik yol ilə yuxarı gedir, onurğa beyni səviyyəsində demək olar ki, dərhal tərəfləri dəyişir — bu fərqli keçid nöqtəsi müəyyən onurğa beyni zədələrinin çarpıcı bir ayrılma yaratmasının səbəbidir: bədənin bir tərəfində ağrı/temperatur hissinin itirilməsi, digər tərəfində isə nazik toxunmanın itirilməsi (Braun-Sekar sindromu)."
       ),
+      fig(
+        "touch-pain-pathways",
+        "Fine touch crosses in the medulla, pain crosses almost immediately in the cord. That difference explains Brown-Séquard syndrome.",
+        "Nazik toxunma uzunsov beyində, ağrı isə onurğa beynində demək olar dərhal çarpazlaşır. Bu fərq Braun-Sekar sindromunu izah edir."
+      ),
     ],
     video: { youtubeId: "mFm3yA1nslE", title: { en: "Taste & Smell: Crash Course Anatomy & Physiology #16", az: "Dad və Qoxu: Crash Course Anatomiya və Fiziologiya #16 (ingiliscə)" } },
   },
@@ -435,6 +514,11 @@ var BB_LESSONS = [
       p(
         "Memory isn't one system — it splits broadly into declarative memory (facts and events, consciously recallable, dependent on the hippocampus) and non-declarative or procedural memory (skills and habits, which don't require conscious recall and depend more on the basal ganglia and cerebellum). Declarative memory further splits into semantic memory (general facts) and episodic memory (personally experienced events tied to a specific time and place).",
         "Yaddaş tək bir sistem deyil — geniş şəkildə deklarativ yaddaşa (faktlar və hadisələr, şüurlu şəkildə xatırlana bilən, hippokampdan asılı) və deklarativ olmayan və ya prosedural yaddaşa (şüurlu xatırlamaya ehtiyac duymayan və daha çox bazal qanqliyalar və beyincikdən asılı olan bacarıqlar və vərdişlər) bölünür. Deklarativ yaddaş isə semantik yaddaşa (ümumi faktlar) və epizodik yaddaşa (müəyyən vaxt və yerlə bağlı, şəxsən yaşanmış hadisələr) bölünür."
+      ),
+      fig(
+        "memory-systems",
+        "The main memory systems, and how a new memory moves from the hippocampus to long-term storage in the cortex.",
+        "Əsas yaddaş sistemləri və yeni xatirənin hippokampdan qabıqdakı uzunmüddətli yaddaşa necə keçdiyi."
       ),
       p(
         "At the cellular level, learning depends on synaptic plasticity — most famously long-term potentiation (LTP) in the hippocampus, where repeated, strong stimulation of a synapse increases its future responsiveness. Memory formation isn't instantaneous either: newly formed memories go through consolidation, a stabilization process continuing for hours to years, partly during sleep, when the hippocampus is thought to \"replay\" recent experience to gradually transfer a stable copy into cortical long-term storage.",
@@ -461,6 +545,11 @@ var BB_LESSONS = [
         "Wernicke's area, in the posterior superior temporal lobe, is primarily involved in comprehension; damage there produces Wernicke's (receptive) aphasia — fluent, grammatically intact-sounding speech that is often nonsensical, with severely impaired comprehension. The two areas are connected by the arcuate fasciculus; damage there specifically produces conduction aphasia — fluent speech and largely intact comprehension, but a striking inability to repeat spoken phrases back accurately.",
         "Arxa üstün temporal payda yerləşən Vernike nahiyəsi əsasən anlamada iştirak edir; buradakı zədə Vernike (reseptiv) afaziyasına səbəb olur — axıcı, qrammatik cəhətdən bütöv səslənən, lakin tez-tez mənasız nitq, ağır dərəcədə pozulmuş anlama ilə birlikdə. Hər iki nahiyə arkuat fasikulus ilə birləşir; məhz buradakı zədə keçirici afaziyaya səbəb olur — axıcı nitq və əsasən qorunmuş anlama, lakin danışılan ifadələri dəqiq təkrarlamaqda çarpıcı bacarıqsızlıq."
       ),
+      fig(
+        "language-areas",
+        "Where each language area sits, and what damage to each one does.",
+        "Hər dil nahiyəsinin yeri və hər birinin zədəsinin nəyə səbəb olduğu."
+      ),
     ],
     video: { youtubeId: "s9shPouRWCs", title: { en: "Language: Crash Course Psychology #16", az: "Dil: Crash Course Psixologiya #16 (ingiliscə)" } },
     videoAz: { youtubeId: "Ke_bWJP5fiM", title: { en: "Speech and the Brain: Aphasia and Split-Brain Patients (Azerbaijani)", az: "Nitq və beyin: Afaziya və bölünmüş beyinli pasientlər" } },
@@ -477,6 +566,11 @@ var BB_LESSONS = [
       p(
         "Voluntary movement begins in the primary motor cortex, organized as a \"motor homunculus\" — a distorted map where body parts needing fine control (hands, face, tongue) get disproportionately large cortical representation. From there, the corticospinal tract carries the command down through the brainstem, crossing to the opposite side at the medullary pyramids, down the spinal cord, and out via lower motor neurons that directly innervate muscle fibers — the \"final common pathway\" every movement command has to pass through.",
         "Könüllü hərəkət əsas motor qabığında başlayır, \"motor homunkulus\" kimi təşkil olunur — incə idarəetmə tələb edən bədən hissələrinin (əllər, üz, dil) faktiki ölçülərinə nisbətən qeyri-mütənasib böyük kortikal təmsilə malik olduğu təhrif olunmuş xəritə. Oradan kortikospinal yol əmri beyin gövdəsi boyunca (uzunsov beyin piramidalarında əks tərəfə keçərək), onurğa beyni boyunca aşağı daşıyır və birbaşa əzələ liflərini innervasiya edən aşağı motor neyronlar vasitəsilə çıxarır — hər hərəkət əmrinin keçməli olduğu \"son ortaq yol\"."
+      ),
+      fig(
+        "motor-pathway",
+        "The corticospinal tract from the motor cortex to a muscle on the opposite side, and how upper and lower motor neuron damage differ.",
+        "Motor qabıqdan əks tərəfdəki əzələyə gedən kortikospinal yol və yuxarı ilə aşağı motor neyron zədəsinin fərqi."
       ),
       p(
         "That cortical command doesn't act alone — the basal ganglia gate which movement gets released and suppress competing ones, while the cerebellum continuously compares intended versus actual movement and fine-tunes it in real time. Damage at different points produces distinct patterns: an upper motor neuron lesion causes spastic weakness with increased reflexes, while a lower motor neuron lesion causes flaccid weakness with decreased reflexes and muscle wasting — a distinction with real diagnostic value in localizing a lesion.",
@@ -498,6 +592,11 @@ var BB_LESSONS = [
       p(
         "Sleep cycles through two fundamentally different states roughly every 90 minutes: non-REM (NREM) sleep, divided into progressively deeper stages (light drowsiness, the bulk of total sleep time marked by sleep spindles and K-complexes, and \"slow-wave\" deep sleep associated with tissue repair), and REM (rapid eye movement) sleep, marked by vivid dreaming, wake-like brain activity, and near-total skeletal muscle paralysis that normally prevents the sleeper from acting out dreams.",
         "Yuxu təxminən hər 90 dəqiqədə bir-birindən əsaslı şəkildə fərqlənən iki vəziyyət arasında dövr edir: qeyri-REM (NREM) yuxusu, tədricən dərinləşən mərhələlərə bölünür (yüngül mürgüləmə, yuxu iyləri və K-kompleksləri ilə xarakterizə olunan ümumi yuxu vaxtının çoxu, toxuma bərpası ilə əlaqəli \"yavaş dalğa\" dərin yuxu) və REM (sürətli göz hərəkəti) yuxusu, canlı yuxu görmə, oyaqlığa bənzər beyin fəaliyyəti və adətən yatan şəxsin yuxuları canlandırmasının qarşısını alan demək olar ki, tam skelet əzələ iflici ilə xarakterizə olunur."
+      ),
+      fig(
+        "sleep-night",
+        "A typical night: deep N3 sleep comes mostly early, and REM periods get longer towards morning.",
+        "Tipik bir gecə: dərin N3 yuxusu əsasən əvvəldə olur, REM dövrləri isə səhərə doğru uzanır."
       ),
       p(
         "Sleep is driven by two interacting processes: a homeostatic sleep drive that builds the longer you're awake (tied to accumulating adenosine, which is why caffeine promotes wakefulness), and the circadian rhythm, a roughly 24-hour internal clock run by the hypothalamus's suprachiasmatic nucleus and synchronized daily by light hitting the retina. REM-behavior disorder, where muscle atonia fails and people physically act out dreams, and narcolepsy, where REM-related atonia intrudes into wakefulness, both illustrate what goes wrong when this tightly regulated system breaks down.",
@@ -540,6 +639,11 @@ var BB_LESSONS = [
         "The body's central stress response runs through the hypothalamic-pituitary-adrenal (HPA) axis: a perceived threat triggers the hypothalamus to release corticotropin-releasing hormone, which prompts the pituitary to release ACTH, which prompts the adrenal cortex to release cortisol into the bloodstream. Cortisol mobilizes energy and sharpens short-term alertness, and under normal conditions eventually suppresses its own release by feeding back on the hypothalamus and pituitary.",
         "Bədənin əsas stress reaksiyası hipotalamus-hipofiz-adrenal (HPA) oxu vasitəsilə işləyir: qavranılan təhlükə hipotalamusu kortikotropin-buraxan hormonu buraxmağa vadar edir, bu isə hipofizi ACTH buraxmağa, bu da adrenal qabığı kortizolu qan dövranına buraxmağa vadar edir. Kortizol enerjini mobilizasiya edir və qısamüddətli diqqətliliyi artırır, normal şəraitdə isə nəhayət hipotalamus və hipofizə geri əlaqə göndərərək öz buraxılışını boğur."
       ),
+      fig(
+        "stress-pathways",
+        "The slower hormonal HPA axis and the fast sympathetic route both start from the same threat.",
+        "Yavaş hormonal HPA oxu və sürətli simpatik yol eyni təhlükədən başlayır."
+      ),
       p(
         "A separate, faster pathway — the sympathetic-adrenal-medullary system — drives the more immediate \"fight or flight\" response: the sympathetic nervous system directly stimulates the adrenal medulla to release adrenaline within seconds, raising heart rate and blood pressure. Both systems are adaptive for short, acute stress, but chronic activation is associated with impaired hippocampal function and memory, a weakened immune response, and increased cardiovascular risk — a genuine physiological risk factor, not just a subjective discomfort.",
         "Ayrı, daha sürətli bir yol — simpatik-adrenal-medullyar sistem — daha ani \"döyüş və ya qaçış\" reaksiyasını işə salır: simpatik sinir sistemi birbaşa adrenal medullanı bir neçə saniyə ərzində adrenalin buraxmağa stimullaşdırır, ürək döyüntüsünü və qan təzyiqini artırır. Hər iki sistem qısa, kəskin stress üçün adaptivdir, lakin xroniki aktivasiya pozulmuş hippokamp funksiyası və yaddaş, zəifləmiş immun cavabı və artmış ürək-damar riski ilə əlaqələndirilir — sadəcə subyektiv narahatlıq deyil, real fizioloji risk faktoru."
@@ -580,6 +684,11 @@ var BB_LESSONS = [
         "Neuroscience uses tools that trade spatial and temporal resolution against each other and against invasiveness. Functional MRI measures blood-oxygen-level changes as a proxy for neural activity, giving good spatial resolution (millimeters) but poor temporal resolution (seconds), since it tracks a slow metabolic response rather than electrical activity directly. EEG records electrical activity directly from scalp electrodes, giving excellent temporal resolution (milliseconds) but poor spatial resolution, since the signal is smeared by passing through the skull and scalp.",
         "Neyroelm məkan və zaman ayırdetmə qabiliyyətini bir-biri ilə və nə qədər invaziv olduqları ilə mübadilə edən müxtəlif alətlər istifadə edir. Funksional MRT sinir fəaliyyətinin proksisi kimi qan-oksigen səviyyəsi dəyişikliklərini ölçür, yaxşı məkan ayırdetməsi (millimetr) verir, lakin zəif zaman ayırdetməsi (saniyə) verir, çünki birbaşa elektrik fəaliyyətini deyil, yavaş metabolik cavabı izləyir. EEG elektrik fəaliyyətini birbaşa baş dərisindəki elektrodlardan qeyd edir, əla zaman ayırdetməsi (millisaniyə) verir, lakin zəif məkan ayırdetməsi verir, çünki siqnal kəllə və baş dərisindən keçərkən yayılır."
       ),
+      fig(
+        "research-methods",
+        "Each method trades how fine a detail it sees against how fast a change it can follow.",
+        "Hər metod nə qədər kiçik detalı görməsi ilə nə qədər sürətli dəyişikliyi izləməsi arasında seçim edir."
+      ),
       p(
         "More invasive methods trade risk for precision: single-unit recording captures the activity of individual neurons directly, mostly in animal research or in human patients already undergoing surgery. Lesion studies — observing what function is lost when a specific region is damaged — remain one of the oldest and most direct ways to establish that a region is necessary for a function, distinct from merely being active during it, which is what imaging alone can show. Good research design typically combines several of these methods.",
         "Daha invaziv metodlar riski dəqiqliklə mübadilə edir: tək vahid qeydiyyatı fərdi neyronların fəaliyyətini birbaşa tutur, əsasən heyvan tədqiqatlarında və ya artıq cərrahiyyə keçirən insan pasiyentlərində. Zədə tədqiqatları — müəyyən bir beyin nahiyəsi zədələndikdə hansı funksiyanın itirildiyini müşahidə etmək — bir nahiyənin funksiya üçün zəruri olduğunu, sadəcə onun zamanı aktiv olmasından fərqli olaraq, müəyyən etmək üçün ən qədim və ən birbaşa yollardan biri olaraq qalır, ki bunu təkcə görüntüləmə göstərə bilmir. Yaxşı tədqiqat dizaynı adətən bu metodların bir neçəsini birləşdirir."
@@ -619,6 +728,11 @@ var BB_LESSONS = [
       p(
         "Addiction centers on the brain's mesolimbic dopamine system — a pathway from the ventral tegmental area to the nucleus accumbens — which normally reinforces survival-relevant behaviors by releasing dopamine in response to reward. Addictive substances hijack this system, often producing dopamine release far larger than any natural reward, which drives the brain to strongly reinforce drug-seeking behavior over competing, healthier goals. With repeated use, the system down-regulates its own sensitivity — tolerance requiring more of the substance for the same effect.",
         "Asılılıq beynin mezolimbik dofamin sisteminə — ventral tegmental sahədən nukleus akkumbensə gedən yola — əsaslanır, bu yol normalda mükafata cavab olaraq dofamin buraxaraq yaşamaqla bağlı davranışları gücləndirir. Asılılıq yaradan maddələr bu sistemi ələ keçirir, çox vaxt istənilən təbii mükafatdan qat-qat böyük dofamin buraxılışı yaradır, bu isə beyni rəqib, daha sağlam məqsədlərdən üstün olaraq maddə axtarma davranışını güclü şəkildə gücləndirməyə vadar edir. Təkrarlanan istifadə ilə sistem öz həssaslığını aşağı tənzimləyir — eyni təsir üçün daha çox maddə tələb edən tolerantlıq."
+      ),
+      fig(
+        "reward-pathway",
+        "Dopamine neurons in the ventral tegmental area project to the nucleus accumbens and the prefrontal cortex.",
+        "Ventral tegmental sahədəki dofamin neyronları nukleus akkumbensə və prefrontal qabığa uzanır."
       ),
       p(
         "Addiction also progressively recruits and impairs the prefrontal cortex, the region responsible for impulse control — a major reason addiction is now understood as a chronic disease involving altered brain circuitry, not simply a failure of willpower. Withdrawal and craving involve a separate but related process: the amygdala-centered stress system becomes sensitized, so stress and drug-associated cues alike trigger intense craving — part of why relapse rates remain high and why long-term treatment addresses stress and environmental triggers, not only the substance itself.",
