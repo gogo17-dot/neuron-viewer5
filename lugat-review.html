@@ -66,6 +66,9 @@
       label.f { display: grid; gap: 4px; font-size: .85rem; color: var(--muted); }
       .nextbar { display: flex; justify-content: space-between; margin-top: 14px; }
       .linkbtn { background: none; border: 0; color: var(--muted); text-decoration: underline; cursor: pointer; padding: 6px 2px; font-size: .9rem; }
+      .batches { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 10px; }
+      .batches a { padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px; color: inherit; text-decoration: none; font-size: .9rem; }
+      .batches a.on { border-color: var(--accent); color: var(--accent); font-weight: 700; }
       @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
     </style>
   </head>
@@ -75,7 +78,8 @@
         <a class="brand" href="/index.html">AXON<small>Neyroelm Lüğəti</small></a>
       </header>
       <h1>Azərbaycan dilində Neyroelm Lüğəti</h1>
-      <p class="lead">İlk 100 termin. Sözə toxunun, tərifi açılacaq. Düzgündürsə "Düzgündür", deyilsə "Düzəliş" düyməsini basın. İstənilən vaxt dayana bilərsiniz: irəliləyiş bu cihazda yadda saxlanılır.</p>
+      <nav class="batches" id="batches" aria-label="Partiyalar"></nav>
+      <p class="lead"><span id="blead">İlk 100 termin.</span> Sözə toxunun, tərifi açılacaq. Düzgündürsə "Düzgündür", deyilsə "Düzəliş" düyməsini basın. İstənilən vaxt dayana bilərsiniz: irəliləyiş bu cihazda yadda saxlanılır.</p>
 
       <div class="top">
         <div class="meta"><span id="cnt"></span><span id="pct"></span></div>
@@ -107,9 +111,17 @@
 
     <script src="/publish-config.js"></script>
     <script src="/lugat-review-data.js?v=2"></script>
+    <script src="/lugat-review-data-2.js?v=1"></script>
     <script>
     {
-      const D = window.LUGAT_REVIEW;
+      /* Each weekly batch is its own data file and keeps its own saved progress (key uses its version). */
+      const BATCHES = [window.LUGAT_REVIEW, window.LUGAT_REVIEW_2].filter(Boolean);
+      const want = parseInt(new URLSearchParams(location.search).get("p"), 10);
+      const BI = want >= 1 && want <= BATCHES.length ? want - 1 : BATCHES.length - 1;
+      const D = BATCHES[BI];
+      document.getElementById("batches").innerHTML = BATCHES.map((b, i) =>
+        '<a href="?p=' + (i + 1) + '"' + (i === BI ? ' class="on" aria-current="page"' : "") + ">Partiya " + (i + 1) + "</a>").join("");
+      document.getElementById("blead").textContent = BI === 0 ? "Partiya 1: ilk 100 termin." : "Partiya " + (BI + 1) + ": " + D.terms.length + " yeni termin (" + D.title + ").";
       const lc = s => s ? s.charAt(0).toLocaleLowerCase("az") + s.slice(1) : s;
       D.terms.forEach(t => { t.az = lc(t.az); t.site = lc(t.site); });
       const T = D.terms.slice().sort((a, b) => a.az.localeCompare(b.az, "az"));
@@ -184,7 +196,7 @@
       document.addEventListener("keydown", e => { if (e.key === "Escape" && cur) close(); });
 
       function summary() {
-        const L = ["Rəyçi: " + (S.name || "(ad yazılmayıb)"), "Lüğət versiyası: " + D.version, "Yoxlanılıb: " + T.filter(t => S.a[t.id]).length + " / " + T.length, ""];
+        const L = ["Rəyçi: " + (S.name || "(ad yazılmayıb)"), "Lüğət versiyası: " + D.version + " (partiya " + (BI + 1) + ")", "Yoxlanılıb: " + T.filter(t => S.a[t.id]).length + " / " + T.length, ""];
         const eds = T.filter(t => stateOf(t) === "ed"), oks = T.filter(t => stateOf(t) === "ok");
         L.push("DÜZƏLİŞLƏR (" + eds.length + ")");
         eds.forEach(t => { const a = S.a[t.id];
@@ -203,7 +215,7 @@
         if (!Object.keys(S.a).length) { m.className = "msg err"; m.textContent = "Hələ heç bir termin yoxlanılmayıb."; return; }
         b.disabled = true; m.className = "msg"; m.textContent = "Göndərilir…";
         fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({ access_key: cfg.WEB3FORMS_ACCESS_KEY, subject: "AXON lüğət rəyi: " + (S.name || "rəyçi"), from_name: S.name || "Lüğət rəyçisi", message: summary() + "\n\n--- JSON ---\n" + JSON.stringify({ v: D.version, name: S.name, a: S.a }) }) })
+          body: JSON.stringify({ access_key: cfg.WEB3FORMS_ACCESS_KEY, subject: "AXON lüğət rəyi (partiya " + (BI + 1) + "): " + (S.name || "rəyçi"), from_name: S.name || "Lüğət rəyçisi", message: summary() + "\n\n--- JSON ---\n" + JSON.stringify({ v: D.version, name: S.name, a: S.a }) }) })
           .then(r => r.json()).then(j => { if (!j || !j.success) throw 0; m.className = "msg ok"; m.textContent = "Göndərildi. Təşəkkür edirik!"; })
           .catch(() => { m.className = "msg err"; m.textContent = "Göndərmək alınmadı. Zəhmət olmasa bir az sonra yenidən cəhd edin və ya " + (cfg.REVIEW_EMAIL || "") + " ünvanına yazın."; })
           .then(() => { b.disabled = false; });
