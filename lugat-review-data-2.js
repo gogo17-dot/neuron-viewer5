@@ -16,9 +16,9 @@ window.LUGAT_REVIEW_2={
    "en": "Edinger–Westphal nucleus",
    "lat": "Nucleus accessorius nervi oculomotorii",
    "ru": "Ядро Эдингера–Вестфаля",
-   "az": "Edinger–Vestfal nüvəsi",
+   "az": "Edinger–Westphal nüvəsi",
    "def": "Göz hərəkətləndirici sinirin parasimpatik nüvəsi; bəbəyi daraldır və yaxını görmək üçün büllurun formasını dəyişir.",
-   "note": "Latın adının hərfi tərcüməsi: göz hərəkətləndirici sinirin əlavə nüvəsi.",
+   "note": "Latın adının hərfi tərcüməsi: göz hərəkətləndirici sinirin əlavə nüvəsi. Şəxs adı batch 1-dəki Heschl kimi orijinal yazılışda saxlanılıb.",
    "id": 102,
    "kind": "review"
   },
@@ -486,7 +486,7 @@ window.LUGAT_REVIEW_2={
    "lat": "Gyrus frontalis inferior",
    "ru": "Нижняя лобная извилина",
    "az": "aşağı alın qırışığı",
-   "def": "Alın payının aşağı qırışığı; sol yarımkürədə Broka nahiyəsini əhatə edir.",
+   "def": "Alın payının aşağı qırışığı; sol yarımkürədə Broca nahiyəsini əhatə edir.",
    "id": 153,
    "kind": "review"
   },
@@ -495,7 +495,7 @@ window.LUGAT_REVIEW_2={
    "lat": "Gyrus temporalis superior",
    "ru": "Верхняя височная извилина",
    "az": "yuxarı gicgah qırışığı",
-   "def": "Gicgah payının yuxarı qırışığı; eşitmə qabığını və sol yarımkürədə Vernike nahiyəsini əhatə edir.",
+   "def": "Gicgah payının yuxarı qırışığı; eşitmə qabığını və sol yarımkürədə Wernicke nahiyəsini əhatə edir.",
    "id": 154,
    "kind": "review"
   },
@@ -570,19 +570,21 @@ window.LUGAT_REVIEW_2={
    "en": "Broca's area",
    "lat": "Area Broca",
    "ru": "Зона Брока",
-   "az": "Broka nahiyəsi",
+   "az": "Broca nahiyəsi",
    "def": "Sol aşağı alın qırışığında yerləşən, nitqin yaradılmasında iştirak edən sahə.",
    "id": 162,
-   "kind": "review"
+   "kind": "review",
+   "note": "Şəxs adı orijinal yazılışda (batch 1: Heschl; Habitat: Purkinje). Saytın dərslərində \"Broka\" yazılır."
   },
   {
    "en": "Wernicke's area",
    "lat": "Area Wernicke",
    "ru": "Зона Вернике",
-   "az": "Vernike nahiyəsi",
+   "az": "Wernicke nahiyəsi",
    "def": "Sol yuxarı gicgah qırışığının arxa hissəsində yerləşən, nitqin başa düşülməsində iştirak edən sahə.",
    "id": 163,
-   "kind": "review"
+   "kind": "review",
+   "note": "Şəxs adı orijinal yazılışda. Saytın dərslərində \"Vernike\" yazılır."
   },
   {
    "en": "Uncus",
@@ -618,7 +620,8 @@ window.LUGAT_REVIEW_2={
    "az": "qoxu soğanağı",
    "def": "Alın payının altında yerləşən, burundan gələn qoxu siqnallarını ilk emal edən quruluş.",
    "id": 167,
-   "kind": "review"
+   "kind": "review",
+   "note": "Batch 1-də \"qoxu sinirləri\" təsdiqlənib. Habitat Modern Biologiya Lüğətində \"olfactory\" üçün \"iybilmə\" verilib; alternativ: \"iybilmə soğanağı\"."
   },
   {
    "en": "Striatum",
@@ -690,7 +693,7 @@ window.LUGAT_REVIEW_2={
    "lat": "Fasciculus arcuatus",
    "ru": "Дугообразный пучок",
    "az": "qövsvari dəstə",
-   "def": "Vernike və Broka nahiyələrini birləşdirən lif dəstəsi; zədələnməsi keçirici afaziyaya səbəb olur.",
+   "def": "Wernicke və Broca nahiyələrini birləşdirən lif dəstəsi; zədələnməsi keçirici afaziyaya səbəb olur.",
    "note": "Saytın dərsində \"arkuat fasikulus\" işlənir.",
    "id": 175,
    "kind": "review"
@@ -708,10 +711,11 @@ window.LUGAT_REVIEW_2={
    "en": "Pituitary gland",
    "lat": "Hypophysis",
    "ru": "Гипофиз",
-   "az": "hipofiz",
+   "az": "hipofiz vəzi",
    "def": "Kəllə əsasındakı türk yəhərində yerləşən, hipotalamusun nəzarəti altında bir çox hormon ifraz edən vəzi.",
    "id": 177,
-   "kind": "review"
+   "kind": "review",
+   "note": "Habitat Modern Biologiya Lüğətində təsdiqlənmiş ad: \"hipofiz vəzi\"."
   },
   {
    "en": "Pituitary stalk (infundibulum)",
@@ -735,7 +739,7 @@ window.LUGAT_REVIEW_2={
    "en": "Lateral aperture of the fourth ventricle",
    "lat": "Apertura lateralis ventriculi quarti",
    "ru": "Латеральная апертура четвёртого желудочка",
-   "az": "dördüncü mədəciyin yan dəliyi (Luşka dəliyi)",
+   "az": "dördüncü mədəciyin yan dəliyi (Luschka dəliyi)",
    "def": "Dördüncü mədəcikdən beyin-onurğa beyni mayesinin subaraxnoid boşluğa çıxdığı iki yan dəlik.",
    "id": 180,
    "kind": "review"
@@ -744,7 +748,7 @@ window.LUGAT_REVIEW_2={
    "en": "Median aperture of the fourth ventricle",
    "lat": "Apertura mediana ventriculi quarti",
    "ru": "Срединная апертура четвёртого желудочка",
-   "az": "dördüncü mədəciyin orta dəliyi (Majandi dəliyi)",
+   "az": "dördüncü mədəciyin orta dəliyi (Magendie dəliyi)",
    "def": "Dördüncü mədəciyin damında, beyin-onurğa beyni mayesinin subaraxnoid boşluğa çıxdığı orta dəlik.",
    "id": 181,
    "kind": "review"
@@ -801,7 +805,7 @@ window.LUGAT_REVIEW_2={
    "en": "Circle of Willis",
    "lat": "Circulus arteriosus cerebri",
    "ru": "Виллизиев круг",
-   "az": "beynin arterial dairəsi (Villis dairəsi)",
+   "az": "beynin arterial dairəsi (Willis dairəsi)",
    "def": "Beynin əsasında daxili yuxu və əsas arteriyaları birləşdirən arterial halqa; bir damar tıxananda qan axını təmin edə bilər.",
    "id": 187,
    "kind": "review"
@@ -886,7 +890,8 @@ window.LUGAT_REVIEW_2={
    "az": "qan-beyin baryeri",
    "def": "Beyin kapilyarlarının sıx birləşmiş divarları; qandakı bir çox maddənin beyin toxumasına keçməsinin qarşısını alır.",
    "id": 196,
-   "kind": "review"
+   "kind": "review",
+   "note": "Habitat Modern Biologiya Lüğətində \"barrier\" çox vaxt \"sədd\" kimi verilir (reproduktiv sədd); alternativ: \"qan-beyin səddi\"."
   },
   {
    "en": "Vermis of the cerebellum",
@@ -911,7 +916,7 @@ window.LUGAT_REVIEW_2={
    "lat": "Cortex cerebelli",
    "ru": "Кора мозжечка",
    "az": "beyincik qabığı",
-   "def": "Beyinciyin səthindəki üç qatlı boz maddə; Purkinye hüceyrələri burada yerləşir.",
+   "def": "Beyinciyin səthindəki üç qatlı boz maddə; Purkinje hüceyrələri burada yerləşir.",
    "id": 199,
    "kind": "review"
   },
@@ -919,10 +924,11 @@ window.LUGAT_REVIEW_2={
    "en": "Purkinje cell",
    "lat": "Neuron purkinjense",
    "ru": "Клетка Пуркинье",
-   "az": "Purkinye hüceyrəsi",
+   "az": "Purkinje hüceyrəsi",
    "def": "Beyincik qabığının iri, budaqlı dendritli neyronu; beyincik qabığından çıxan yeganə yolu təşkil edir.",
    "id": 200,
-   "kind": "review"
+   "kind": "review",
+   "note": "Habitat Modern Biologiya Lüğətində təsdiqlənmiş ad: \"Purkinje hüceyrəsi, Purkinje neyronu\"."
   }
  ]
 };

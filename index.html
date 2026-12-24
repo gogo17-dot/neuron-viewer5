@@ -45,6 +45,13 @@
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
     <link rel="stylesheet" href="site.css?v=inter2" />
     <style>
+      .netty-hero { display: inline-block; margin: 0 0 0.9rem; }
+      .netty-hero img { display: block; width: 150px; height: auto; transition: transform 0.2s ease; }
+      .netty-foot { display: inline-block; margin: 0 auto 0.8rem; }
+      .netty-foot img { display: block; width: 120px; height: auto; transition: transform 0.2s ease; }
+      html[data-theme="night"] .netty-hero img, html[data-theme="night"] .netty-foot img { filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.45)); }
+      .netty-hero:hover img, .netty-foot:hover img, .netty-hero:focus-visible img, .netty-foot:focus-visible img { transform: scale(1.04); }
+      @media (max-width: 480px) { .netty-hero img { width: 124px; } }
       .netty-badge { display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 0.6rem; padding: 0.4rem 0.8rem; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); text-decoration: none; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
       .netty-badge:hover, .netty-badge:focus-visible { background: var(--accent); color: var(--bg, #0a0a0a); }
       .install-app { display: block; margin: 0 0 0.6rem; padding: 0.45rem 0.9rem; border: 0; border-radius: 999px; background: var(--accent); color: var(--bg, #020810); font: inherit; font-size: 0.78rem; font-weight: 600; cursor: pointer; }
@@ -154,24 +161,7 @@
         <canvas id="scene"></canvas>
         <div class="hero-overlay">
           <div class="hero-copy">
-            <div class="win-bar" id="win-bar">
-              <a class="win-bar__link" href="https://report.az/ikt/netty-2026-milli-internet-mukafatinin-qalibleri-mueyyenlesib" target="_blank" rel="noopener">
-                <span class="win-bar__emoji" aria-hidden="true">🎉</span>
-                <span><strong data-en="AXON won NETTY 2026" data-az="AXON NETTY 2026 qalibidir">AXON won NETTY 2026</strong><span class="win-bar__cat" data-en=" · Science, education and digital literacy" data-az=" · Elm, təhsil və rəqəmsal savadlılıq"> · Science, education and digital literacy</span></span>
-                <span class="win-bar__emoji win-bar__emoji--r" aria-hidden="true">🎊</span>
-              </a>
-              <button type="button" class="win-bar__x" id="win-bar-x" aria-label="Close">✕</button>
-            </div>
-            <script>
-              (function () {
-                var bar = document.getElementById("win-bar");
-                try { if (localStorage.getItem("axon_win_bar_closed") === "netty2026") { bar.hidden = true; return; } } catch (e) {}
-                document.getElementById("win-bar-x").addEventListener("click", function () {
-                  bar.hidden = true;
-                  try { localStorage.setItem("axon_win_bar_closed", "netty2026"); } catch (e) {}
-                });
-              })();
-            </script>
+            <a class="netty-hero" href="https://report.az/ikt/netty-2026-milli-internet-mukafatinin-qalibleri-mueyyenlesib" target="_blank" rel="noopener" aria-label="AXON — NETTY 2026 winner"><picture><source srcset="media/netty-2026-winner.webp" type="image/webp" /><img src="media/netty-2026-winner.png" width="150" height="82" alt="NETTY 2026 Qalib · Winner" /></picture></a>
             <a class="hero-news" href="sinaps-lab.html">
               <span class="hero-news__tag" data-en="New" data-az="Yeni">New</span>
               <span data-en="Synapse &amp; drug lab: see what SSRIs, cocaine and botox really do" data-az="Sinaps və dərmanlar: SSRİ, kokain və botoksun əslində nə etdiyini gör">Synapse &amp; drug lab: see what SSRIs, cocaine and botox really do</span>
@@ -350,7 +340,7 @@
           </nav>
         </div>
         <div class="footer-center">
-          <a class="netty-badge" href="https://report.az/ikt/netty-2026-milli-internet-mukafatinin-qalibleri-mueyyenlesib" target="_blank" rel="noopener"><span class="netty-badge__dot" aria-hidden="true"></span><span data-en="NETTY 2026 · Winner" data-az="NETTY 2026 · Qalib">NETTY 2026 · Winner</span></a>
+          <a class="netty-foot" href="https://report.az/ikt/netty-2026-milli-internet-mukafatinin-qalibleri-mueyyenlesib" target="_blank" rel="noopener" aria-label="NETTY 2026 winner"><picture><source srcset="media/netty-2026-winner.webp" type="image/webp" /><img src="media/netty-2026-winner.png" width="120" height="65" alt="NETTY 2026 Qalib · Winner" /></picture></a>
           <div class="footer-social"><a href="https://www.instagram.com/axon.azerbaijan/" target="_blank" rel="noopener" aria-label="AXON Instagram"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a href="https://www.facebook.com/axon.az" target="_blank" rel="noopener" aria-label="AXON Facebook"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.1v3h2.5V21z"/></svg><span>Facebook</span></a></div>
           <p class="footer-privacy"><a href="privacy.html" data-en="Privacy" data-az="Məxfilik">Privacy</a></p>
           <button class="install-app" id="install-app" type="button" hidden><span data-en="Install AXON on your phone" data-az="AXON-u telefona quraşdır">Install AXON on your phone</span></button>
