@@ -426,6 +426,20 @@
   ];
 
 
+  T.cs = [
+    { t: ["One lesion, three tracts", "Bir zədə, üç yol"],
+      x: ["Pick a syndrome. The damaged tracts turn red on the cross-section, and the body maps show what the patient loses: movement, pain and temperature, vibration and position.",
+          "Sindrom seç. Zədələnmiş yollar kəsikdə qırmızı olur, bədən xəritələri isə pasiyentin nəyi itirdiyini göstərir: hərəkət, ağrı və temperatur, vibrasiya və vəziyyət hissi."] },
+    { el: "#cs-body",
+      t: ["Read the sides", "Tərəfləri oxu"],
+      x: ["The body maps are front views, so the patient's left is on your right. Red is spastic weakness, orange is flaccid weakness with wasting.",
+          "Bədən xəritələri öndən görünüşdür, ona görə pasiyentin solu sizin sağınızdadır. Qırmızı spastik zəiflik, narıncı isə atrofiyalı süst zəiflikdir."] },
+    { el: ".cs-modes",
+      t: ["Test yourself", "Özünü yoxla"],
+      x: ["Case quiz gives you a patient story. Picture quiz shows only the damage. Name the syndrome.",
+          "Hal testi sənə pasiyent hekayəsi verir. Şəkil testi yalnız zədəni göstərir. Sindromu adlandır."] },
+  ];
+
   var UI = {
     next: ["Next", "Növbəti"],
     back: ["Back", "Geri"],
