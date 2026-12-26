@@ -150,3 +150,13 @@
     document.head.appendChild(s);
   } catch (e) {}
 })();
+
+/* Site-wide search: adds the search button to the nav; the index loads on first use. */
+(function () {
+  try {
+    var s = document.createElement("script");
+    s.src = "/search.js?v=1";
+    s.defer = true;
+    document.head.appendChild(s);
+  } catch (e) {}
+})();
