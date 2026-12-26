@@ -3,7 +3,7 @@
  * Drawings in histology/ are schematic illustrations made for AXON, not micrographs.
  * Facts checked against: Ross & Pawlina, Histology: A Text and Atlas (8th ed.);
  * Kandel et al., Principles of Neural Science (6th ed.); Purves et al., Neuroscience (6th ed.).
- * Real photos (histology/photos/) are from Wikimedia Commons; credit + licence in each slide's photo field. Licences checked 19 Dec 2026.
+ * Real photos (histology/photos/) are from Wikimedia Commons; credit + licence in each slide's photo field. Licences checked 19 and 27 Dec 2026.
  * Image files per slide: <id>.svg (EN labels), <id>-az.svg (AZ labels), <id>-q.svg (no labels, for the drill).
  */
 window.AXON_HISTO = {
@@ -17,6 +17,7 @@ window.AXON_HISTO = {
   slides: [
     {
       id: "motor-neuron", stain: "nissl", group: "neurons",
+      photo: { file: "histology/photos/motor-neuron.jpg", stainOk: false, note: { en: "Real micrograph: a smear of spinal cord grey matter. One large motor neuron with several thick dendrites spreading out; the small dark dots around it are glial nuclei.", az: "Real mikrofotoşəkil: onurğa beyni boz maddəsinin yaxması. Bir neçə qalın dendriti yayılan iri motor neyron; ətrafdakı kiçik tünd nöqtələr qliya nüvələridir." }, credit: "Berkshire Community College Bioscience Image Library", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/", source: "https://commons.wikimedia.org/wiki/File:Nervous_Tissue_Spinal_Cord_Motor_Neuron_(41850850452).jpg" },
       name: { en: "Multipolar motor neuron", az: "Multipolyar motor neyron" },
       where: { en: "Ventral horn of the spinal cord", az: "Onurğa beyninin ön buynuzu" },
       keys: {
@@ -27,6 +28,7 @@ window.AXON_HISTO = {
     },
     {
       id: "pyramidal-neuron", stain: "golgi", group: "neurons",
+      photo: { file: "histology/photos/pyramidal-neuron.jpg", stainOk: true, note: { en: "Real micrograph: Golgi-stained pyramidal neuron in the human hippocampus (tissue from a patient with epilepsy). Note the triangular cell body, the long apical dendrite and the spines along the dendrites.", az: "Real mikrofotoşəkil: insan hipokampında Qolci üsulu ilə boyanmış piramidal neyron (epilepsiyalı xəstənin toxuması). Üçbucaq formalı gövdəyə, uzun apikal dendritə və dendritlər boyunca tikanlara bax." }, credit: "MethoxyRoxy", license: "CC BY-SA 2.5", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.5/", source: "https://commons.wikimedia.org/wiki/File:Pyramidal_hippocampal_neuron_40x.jpg" },
       name: { en: "Pyramidal neuron", az: "Piramid neyron" },
       where: { en: "Cerebral cortex (layers III and V) and hippocampus", az: "Beyin qabığı (III və V qatlar) və hipokamp" },
       keys: {
@@ -48,6 +50,7 @@ window.AXON_HISTO = {
     },
     {
       id: "cerebellar-cortex", stain: "nissl", group: "regions",
+      photo: { file: "histology/photos/cerebellar-cortex.jpg", stainOk: false, note: { en: "Real micrograph: cerebellar cortex, H&E stain. Pale pink molecular layer outside, a single row of Purkinje cells at its inner edge, and the crowded purple granular layer in the middle of the folium.", az: "Real mikrofotoşəkil: beyincik qabığı, H&E boyası. Xaricdə solğun çəhrayı molekulyar qat, onun daxili kənarında bir sıra Purkinye hüceyrəsi və yarpaqcığın ortasında sıx bənövşəyi dənəvər qat." }, credit: "Nephron", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", source: "https://commons.wikimedia.org/wiki/File:Cerebellar_cortex_-_intermed_mag.jpg" },
       name: { en: "Cerebellar cortex", az: "Beyincik qabığı" },
       where: { en: "Cerebellum, cut through a folium", az: "Beyincik, yarpaqcıq boyunca kəsik" },
       keys: {
@@ -99,6 +102,7 @@ window.AXON_HISTO = {
     },
     {
       id: "oligodendrocytes", stain: "he", group: "glia",
+      photo: { file: "histology/photos/oligodendrocytes.jpg", stainOk: false, note: { en: "Real micrograph: confocal image of adult mouse brain. An oligodendrocyte (green, Rip antibody) sends processes along several axons; all nuclei are blue.", az: "Real mikrofotoşəkil: yetkin siçan beyninin konfokal təsviri. Oliqodendrosit (yaşıl, Rip antitelası) bir neçə akson boyunca çıxıntılar göndərir; bütün nüvələr mavidir." }, credit: "Oleg Tsupykov", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", source: "https://commons.wikimedia.org/wiki/File:Oligodendrocytes.tif" },
       name: { en: "Oligodendrocytes", az: "Oliqodendrositlər" },
       where: { en: "White matter, in rows between fibres", az: "Ağ maddə, liflər arasında sıra ilə" },
       keys: {
@@ -120,6 +124,7 @@ window.AXON_HISTO = {
     },
     {
       id: "choroid-plexus", stain: "he", group: "regions",
+      photo: { file: "histology/photos/choroid-plexus.jpg", stainOk: true, note: { en: "Real micrograph: human choroid plexus in the lateral ventricle, H&E. Fronds of cuboidal epithelium wrapped around a core of loose stroma and blood vessels full of red cells. Scale bar 50 µm.", az: "Real mikrofotoşəkil: yan mədəcikdə insan damar kələfi, H&E. Kubşəkilli epitel qıvrımları boş stroma və eritrositlərlə dolu qan damarlarından ibarət özəyi əhatə edir. Miqyas xətti 50 µm." }, credit: "Tulemo", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/", source: "https://commons.wikimedia.org/wiki/File:Choroid_plexus_(human).jpg" },
       name: { en: "Choroid plexus", az: "Damar kələfi (xorioid kələf)" },
       where: { en: "Lateral, third and fourth ventricles", az: "Yan, üçüncü və dördüncü mədəciklər" },
       keys: {
@@ -141,6 +146,7 @@ window.AXON_HISTO = {
     },
     {
       id: "drg", stain: "he", group: "neurons",
+      photo: { file: "histology/photos/drg.jpg", stainOk: false, note: { en: "Real micrograph: dorsal root ganglion, labelled. The large round cell bodies of sensory neurons sit in a cluster beside the bundles of axons passing through.", az: "Real mikrofotoşəkil: arxa kök qanqlionu, etiketli. Hissi neyronların iri yumru gövdələri içindən keçən akson dəstələrinin yanında topa halında yerləşir." }, credit: "OpenStax", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/", source: "https://commons.wikimedia.org/wiki/File:1318b_Dorsal_Root_Ganglion.jpg" },
       name: { en: "Dorsal root ganglion", az: "Arxa kök düyünü" },
       where: { en: "Beside the spinal cord, on each dorsal root", az: "Onurğa beyninin yanında, hər arxa kökün üzərində" },
       keys: {
@@ -151,6 +157,7 @@ window.AXON_HISTO = {
     },
     {
       id: "peripheral-nerve", stain: "myelin", group: "fibres",
+      photo: { file: "histology/photos/peripheral-nerve.jpg", stainOk: false, note: { en: "Real micrograph: peripheral nerve in cross section, H&E, labelled. Each round profile is an axon in its myelin sheath; perineurium wraps each fascicle and endoneurium lies between the fibres.", az: "Real mikrofotoşəkil: periferik sinirin eninə kəsiyi, H&E, etiketli. Hər yumru kəsik mielin qişasındakı bir aksondur; perinevri hər dəstəni əhatə edir, endonevri isə liflərin arasındadır." }, credit: "OpenStax", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/", source: "https://commons.wikimedia.org/wiki/File:1319B_Nerve_Mag.jpg" },
       name: { en: "Peripheral nerve, cross-section", az: "Periferik sinir, eninə kəsik" },
       where: { en: "Any spinal or cranial nerve outside the brain and cord", az: "Beyin və onurğa beynindən kənarda istənilən onurğa və ya kəllə siniri" },
       keys: {
@@ -171,6 +178,7 @@ window.AXON_HISTO = {
     },
     {
       id: "ependyma", stain: "he", group: "glia",
+      photo: { file: "histology/photos/ependyma.jpg", stainOk: false, note: { en: "Real micrograph: normal human ependyma, haematoxylin stain, 400×. One row of cuboidal to columnar cells lines the ventricle (the empty space above).", az: "Real mikrofotoşəkil: normal insan ependiması, hematoksilin boyası, 400×. Bir sıra kubşəkilli-silindrik hüceyrə mədəciyi (yuxarıdakı boş sahə) örtür." }, credit: "Martin Hasselblatt MD", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", source: "https://commons.wikimedia.org/wiki/File:Ependyma.png" },
       name: { en: "Ependyma", az: "Ependima" },
       where: { en: "Lining the ventricles and the central canal of the spinal cord", az: "Mədəciklərin və onurğa beyninin mərkəzi kanalının divarı" },
       keys: {
@@ -181,6 +189,7 @@ window.AXON_HISTO = {
     },
     {
       id: "retina", stain: "he", group: "regions",
+      photo: { file: "histology/photos/retina.jpg", stainOk: true, note: { en: "Real micrograph: human retina, H&E, near the optic nerve head. From top: nerve fibres, the ganglion cell layer, the inner and outer nuclear layers (two dark purple bands), photoreceptor segments, then the pigment epithelium at the bottom.", az: "Real mikrofotoşəkil: insan torlu qişası, H&E, görmə siniri diskinin yaxınlığında. Yuxarıdan: sinir lifləri, qanqlioz hüceyrələr qatı, daxili və xarici nüvəli qatlar (iki tünd bənövşəyi zolaq), fotoreseptor seqmentləri və ən aşağıda piqment epiteli." }, credit: "Librepath", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", source: "https://commons.wikimedia.org/wiki/File:Retina_--_high_mag.jpg" },
       name: { en: "Retina", az: "Tor qişa" },
       where: { en: "The back of the eye", az: "Gözün arxa divarı" },
       keys: {
@@ -191,6 +200,7 @@ window.AXON_HISTO = {
     },
     {
       id: "plaques-tangles", stain: "ihc", group: "pathology",
+      photo: { file: "histology/photos/plaques-tangles.jpg", stainOk: true, note: { en: "Real micrograph: human Alzheimer's disease brain. Amyloid-β plaques are brown, neurofibrillary tau tangles inside neurons are black. Scale bar 50 µm.", az: "Real mikrofotoşəkil: Alzheimer xəstəliyi olan insan beyni. Amiloid-β lövhələri qəhvəyi, neyronların içindəki neyrofibrilyar tau yumaqları qaradır. Miqyas xətti 50 µm." }, credit: "Tulemo", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/", source: "https://commons.wikimedia.org/wiki/File:Abeta-Tau-AD.tif" },
       name: { en: "Alzheimer's disease: plaques and tangles", az: "Alsheymer xəstəliyi: lövhələr və yumaqlar" },
       where: { en: "Cerebral cortex and hippocampus", az: "Beyin qabığı və hipokamp" },
       keys: {
@@ -201,6 +211,7 @@ window.AXON_HISTO = {
     },
     {
       id: "lewy-body", stain: "he", group: "pathology",
+      photo: { file: "histology/photos/lewy-body.jpg", stainOk: false, note: { en: "Real micrograph: substantia nigra in Parkinson's disease, immunostain for α-synuclein. The round brown body inside the neuron is a Lewy body.", az: "Real mikrofotoşəkil: Parkinson xəstəliyində qara maddə, α-sinuklein üçün immun boyama. Neyronun içindəki yumru qəhvəyi cisim Levi cisimciyidir." }, credit: "Marvin 101", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", source: "https://commons.wikimedia.org/wiki/File:Lewy_Body_alphaSynuclein.jpg" },
       name: { en: "Parkinson's disease: Lewy body", az: "Parkinson xəstəliyi: Levi cisimciyi" },
       where: { en: "Pigmented dopamine neurons of the substantia nigra", az: "Qara maddənin piqmentli dopamin neyronları" },
       keys: {
