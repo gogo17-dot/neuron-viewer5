@@ -19,22 +19,25 @@
   var ORI = { ax: ["R", "L", "A", "P"], cor: ["R", "L", "S", "I"], sag: ["A", "P", "S", "I"] };
   var ORI_AZ = { R: "Sağ", L: "Sol", A: "Ön", P: "Arxa", S: "Yuxarı", I: "Aşağı" };
   var pick = function (o) { return o ? (o[lang()] || o.en) : ""; };
-  var st = { pl: "ax", idx: {}, names: true, sel: null, mode: "explore", q: null, score: 0, tries: 0, streak: 0 };
-  ["ax", "cor", "sag"].forEach(function (p) {
-    var s = M.P[p].s, mid = 0, want = p === "ax" ? 6 : p === "cor" ? -18 : 12;
-    s.forEach(function (x, i) { if (Math.abs(x.c - want) < Math.abs(s[mid].c - want)) mid = i; });
-    st.idx[p] = mid;
-  });
+  var st = { pl: "ax", seq: "t1", idx: {}, names: true, sel: null, mode: "explore", q: null, score: 0, tries: 0, streak: 0 };
+  var D = M.dims;
+  ["ax", "cor", "sag"].forEach(function (p) { st.idx[p] = Math.round(M.P[p].s.length * (p === "ax" ? 0.55 : p === "cor" ? 0.5 : 0.42)); });
+  var SEQ = {
+    t1: { n: "T1", en: "T1: fat-rich white matter is bright, grey matter grey, fluid (ventricles, CSF) dark. Best for anatomy.", az: "T1: yağla zəngin ağ maddə parlaq, boz maddə boz, maye (mədəciklər, BOS) tünd. Anatomiya üçün ən yaxşısı." },
+    t2: { n: "T2", en: "T2: fluid is bright, so the ventricles and CSF look white and white matter is darker than grey matter. Most diseases (oedema, inflammation) are bright on T2.", az: "T2: maye parlaqdır, ona görə mədəciklər və BOS ağ, ağ maddə isə boz maddədən tünd görünür. Əksər xəstəliklər (ödem, iltihab) T2-də parlaqdır." },
+    flair: { n: "FLAIR", en: "FLAIR: a T2 scan with the signal of free fluid switched off, so the ventricles are dark again and anything abnormally wet next to them, like a multiple sclerosis plaque, stands out. This scan was taken as 5 mm axial slices, as in most hospitals, so it is shown in the axial plane only.", az: "FLAIR: sərbəst mayenin siqnalı söndürülmüş T2 skanı, ona görə mədəciklər yenidən tünd olur və onların yanındakı qeyri-normal nəm sahə, məsələn dağınıq skleroz ocağı, aydın seçilir. Bu skan əksər xəstəxanalarda olduğu kimi 5 mm-lik aksial kəsiklərlə çəkilib, ona görə yalnız aksial müstəvidə göstərilir." }
+  };
   var img = $("mri-img"), ov = $("mri-ov"), wrap = $("mri-wrap");
   var cache = {};
-  function src(f) { return f + "?v=1"; }
-  function preload(p, i) { [i - 2, i - 1, i + 1, i + 2].forEach(function (k) { var s = M.P[p].s[k]; if (s && !cache[s.f]) { var im = new Image(); im.src = src(s.f); cache[s.f] = im; } }); }
+  function fpath(p, sq, s) { return p + "/" + sq + "/" + ("00" + s.k).slice(-3) + ".jpg?v=3"; }
+  function seqOf(p) { return M.P[p].seq.indexOf(st.seq) >= 0 ? st.seq : "t1"; }
+  function preload(p, i) { [i - 2, i - 1, i + 1, i + 2].forEach(function (k) { var s = M.P[p].s[k]; if (!s) return; var f = fpath(p, seqOf(p), s); if (!cache[f]) { var im = new Image(); im.src = f; cache[f] = im; } }); }
   function nameOf(sid, side) { var n = pick({ en: S[sid].en, az: S[sid].az }); return side ? n + " (" + pick(T[side]) + ")" : n; }
   function cur() { return M.P[st.pl].s[st.idx[st.pl]]; }
 
   function draw() {
     var P = M.P[st.pl], s = cur();
-    img.src = src(s.f);
+    img.src = fpath(st.pl, seqOf(st.pl), s);
     ov.setAttribute("viewBox", "0 0 " + P.w + " " + P.h);
     wrap.style.aspectRatio = P.w + " / " + P.h;
     var h = "";
@@ -58,8 +61,10 @@
     ov.innerHTML = h;
     if (st.mode === "explore") placeLabels(labs, P);
     $("mri-slider").max = P.s.length - 1; $("mri-slider").value = st.idx[st.pl];
-    var axis = st.pl === "ax" ? "z" : st.pl === "cor" ? "y" : "x";
-    $("mri-pos").textContent = pick(T.slice) + " " + (st.idx[st.pl] + 1) + " / " + P.s.length + " · " + axis + " = " + (s.c > 0 ? "+" : "") + s.c + " mm" + (st.pl === "sag" && Math.abs(s.c) >= 3 ? " · " + (s.c < 0 ? pick({ en: "left hemisphere", az: "sol yarımkürə" }) : pick({ en: "right hemisphere", az: "sağ yarımkürə" })) : "");
+    var mid = (D[0] - 1) / 2, off = s.k - mid;
+    $("mri-pos").textContent = SEQ[seqOf(st.pl)].n + " · " + pick(T.slice) + " " + (st.idx[st.pl] + 1) + " / " + P.s.length + (st.pl === "sag" && Math.abs(off) >= 4 ? " · " + (off > 0 ? pick({ en: "right hemisphere", az: "sağ yarımkürə" }) : pick({ en: "left hemisphere", az: "sol yarımkürə" })) : "");
+    document.querySelectorAll(".mri-seq").forEach(function (b) { var ok = M.P[st.pl].seq.indexOf(b.dataset.seq) >= 0; b.disabled = !ok; b.classList.toggle("is-active", b.dataset.seq === seqOf(st.pl)); b.setAttribute("aria-pressed", b.dataset.seq === seqOf(st.pl)); });
+    $("mri-seqnote").textContent = pick(SEQ[seqOf(st.pl)]) + (st.seq === "flair" && st.pl !== "ax" ? " " + pick({ en: "(Showing T1 here.)", az: "(Burada T1 göstərilir.)" }) : "");
     drawLoc();
     preload(st.pl, st.idx[st.pl]);
     document.querySelectorAll(".mri-plane").forEach(function (b) { b.classList.toggle("is-active", b.dataset.pl === st.pl); b.setAttribute("aria-pressed", b.dataset.pl === st.pl); });
@@ -96,23 +101,15 @@
   /* locator: thin line on a mini view of another plane */
   function drawLoc() {
     var loc = $("mri-loc"), s = cur();
-    var other = st.pl === "sag" ? "ax" : "sag", OP = M.P[other], os = OP.s, mi = 0;
-    var want = other === "sag" ? 0 : 6; os.forEach(function (x, i) { if (Math.abs(x.c - want) < Math.abs(os[mi].c - want)) mi = i; });
-    var h = '<image href="' + src(os[mi].f) + '" width="' + OP.w + '" height="' + OP.h + '"/>';
-    // mm -> pixel in the mini view. Template origin from slice ranges: use linear map along axis.
-    var px;
-    if (st.pl === "ax") { px = mm2px("z", s.c, other); h += '<line x1="0" x2="' + OP.w + '" y1="' + px + '" y2="' + px + '" class="mri-locl"/>'; }
-    else if (st.pl === "cor") { px = mm2px("y", s.c, other); h += '<line y1="0" y2="' + OP.h + '" x1="' + px + '" x2="' + px + '" class="mri-locl"/>'; }
-    else { px = mm2px("x", s.c, other); h += '<line y1="0" y2="' + OP.h + '" x1="' + px + '" x2="' + px + '" class="mri-locl"/>'; }
+    var other = st.pl === "sag" ? "ax" : "sag", OP = M.P[other], os = OP.s;
+    var want = other === "sag" ? (D[0] - 1) / 2 : D[2] * 0.6, mi = 0;
+    os.forEach(function (x, i) { if (Math.abs(x.k - want) < Math.abs(os[mi].k - want)) mi = i; });
+    var h = '<image href="' + fpath(other, "t1", os[mi]) + '" width="' + OP.w + '" height="' + OP.h + '"/>', px;
+    if (st.pl === "ax") { px = (D[2] - 1 - s.k - OP.r0) * 2; h += '<line x1="0" x2="' + OP.w + '" y1="' + px + '" y2="' + px + '" class="mri-locl"/>'; }
+    else if (st.pl === "cor") { px = (D[1] - 1 - s.k - OP.c0) * 2; h += '<line y1="0" y2="' + OP.h + '" x1="' + px + '" x2="' + px + '" class="mri-locl"/>'; }
+    else { px = (D[0] - 1 - s.k - OP.c0) * 2; h += '<line y1="0" y2="' + OP.h + '" x1="' + px + '" x2="' + px + '" class="mri-locl"/>'; }
     loc.setAttribute("viewBox", "0 0 " + OP.w + " " + OP.h);
     loc.innerHTML = h;
-  }
-  /* template grid: x 197 vox from -98 (cols reversed), y 233 from -134 (cols reversed in sagittal), z 189 from -72 (rows reversed) */
-  function mm2px(axis, c, other) {
-    var SC = 2, OP = M.P[other];
-    if (axis === "z") return (189 - 1 - (c + 72) - OP.r0) * SC;
-    if (axis === "y") return (233 - 1 - (c + 134) - OP.c0) * SC;
-    return (197 - 1 - (c + 98) - OP.c0) * SC;
   }
   function info() {
     var box = $("mri-info");
@@ -174,6 +171,7 @@
   /* ---------- events ---------- */
   document.querySelectorAll(".mri-plane").forEach(function (b) { b.addEventListener("click", function () { st.pl = b.dataset.pl; if (st.mode === "quiz") { newQ(); draw(); quizUI(); } else draw(); }); });
   document.querySelectorAll(".mri-mode").forEach(function (b) { b.addEventListener("click", function () { setMode(b.dataset.mode); }); });
+  document.querySelectorAll(".mri-seq").forEach(function (b) { b.addEventListener("click", function () { st.seq = b.dataset.seq; if (st.seq === "flair" && st.pl !== "ax") st.pl = "ax"; draw(); }); });
   $("mri-slider").addEventListener("input", function () { if (st.mode === "quiz") return; go(+this.value); });
   $("mri-prev").addEventListener("click", function () { if (st.mode !== "quiz") go(st.idx[st.pl] - 1); });
   $("mri-next-s").addEventListener("click", function () { if (st.mode !== "quiz") go(st.idx[st.pl] + 1); });
