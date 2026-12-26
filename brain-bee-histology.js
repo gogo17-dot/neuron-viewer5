@@ -13,6 +13,7 @@
     glia: { en: "Glia", az: "Qliya" },
     regions: { en: "Regions", az: "Bölgələr" },
     fibres: { en: "Fibres", az: "Liflər" },
+    pathology: { en: "Disease", az: "Xəstəlik" },
     stains: { en: "Stains", az: "Boyalar" },
     where: { en: "Where", az: "Harada" },
     stain: { en: "Stain", az: "Boya" },
@@ -68,7 +69,7 @@
   function renderLearn() {
     if (state.open) return renderSlide(byId(state.open));
     var h = '<div class="hx-filters">';
-    ["all", "neurons", "glia", "regions", "fibres", "stains"].forEach(function (f) {
+    ["all", "neurons", "glia", "regions", "fibres", "pathology", "stains"].forEach(function (f) {
       h += '<button type="button" class="hx-chip' + (state.filter === f ? " is-on" : "") + '" data-filter="' + f + '">' + esc(t(f)) + "</button>";
     });
     h += "</div>";

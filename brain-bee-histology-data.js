@@ -139,5 +139,75 @@ window.AXON_HISTO = {
       },
       trap: { en: "CA1 is the most sensitive to lack of oxygen. The main circuit runs entorhinal cortex → dentate gyrus → CA3 → CA1.", az: "CA1 oksigen çatışmazlığına ən həssas sahədir. Əsas dövrə: entorinal qabıq → dişli qırış → CA3 → CA1." },
     },
+    {
+      id: "drg", stain: "he", group: "neurons",
+      name: { en: "Dorsal root ganglion", az: "Arxa kök düyünü" },
+      where: { en: "Beside the spinal cord, on each dorsal root", az: "Onurğa beyninin yanında, hər arxa kökün üzərində" },
+      keys: {
+        en: ["Large round cell bodies with a central nucleus and a clear nucleolus", "Each cell body ringed by small flat satellite cells", "Bundles of nerve fibres running between clusters of cells; no dendrites"],
+        az: ["Mərkəzi nüvəli və aydın nüvəcikli iri yumru hüceyrə gövdələri", "Hər hüceyrə gövdəsini kiçik yastı satellit hüceyrələr halqa kimi əhatə edir", "Hüceyrə qrupları arasında uzanan sinir lifi dəstələri; dendrit yoxdur"],
+      },
+      trap: { en: "DRG neurons are pseudounipolar: one process splits into a branch to the skin or muscle and a branch to the spinal cord, and there are no synapses in the ganglion. Autonomic ganglia look similar but have smaller, multipolar neurons with off-centre nuclei and fewer satellite cells.", az: "Arxa kök düyünü neyronları psevdounipolyardır: bir çıxıntı dəriyə və ya əzələyə gedən və onurğa beyninə gedən iki şaxəyə ayrılır, düyündə sinaps yoxdur. Vegetativ düyünlər oxşar görünür, amma onların neyronları daha kiçik, multipolyar, nüvələri kənarda yerləşir və satellit hüceyrələri azdır." },
+    },
+    {
+      id: "peripheral-nerve", stain: "myelin", group: "fibres",
+      name: { en: "Peripheral nerve, cross-section", az: "Periferik sinir, eninə kəsik" },
+      where: { en: "Any spinal or cranial nerve outside the brain and cord", az: "Beyin və onurğa beynindən kənarda istənilən onurğa və ya kəllə siniri" },
+      keys: {
+        en: ["Several round bundles (fascicles), each wrapped in a thin dense sheath: the perineurium", "Inside, many small rings: myelinated axons, black with osmium, pale in the centre", "Loose connective tissue with blood vessels around everything: the epineurium"],
+        az: ["Hər biri nazik sıx qişa — perinevri ilə örtülmüş bir neçə yumru dəstə", "İçəridə çoxlu kiçik halqalar: osmiumla qaralmış, mərkəzi açıq mielinli aksonlar", "Hər şeyin ətrafında qan damarlı boş birləşdirici toxuma: epinevri"],
+      },
+      trap: { en: "Three wrappings from outside in: epineurium around the whole nerve, perineurium around each fascicle, endoneurium around each axon. The perineurium acts as a blood–nerve barrier.", az: "Xaricdən içəriyə üç örtük: bütün siniri əhatə edən epinevri, hər dəstəni əhatə edən perinevri və hər aksonu əhatə edən endonevri. Perinevri qan–sinir baryeri rolunu oynayır." },
+    },
+    {
+      id: "node-ranvier", stain: "myelin", group: "fibres",
+      name: { en: "Node of Ranvier (teased nerve fibres)", az: "Ranvier düyünü (ayrılmış sinir lifləri)" },
+      where: { en: "Myelinated peripheral nerve, pulled apart lengthwise", az: "Uzununa ayrılmış mielinli periferik sinir" },
+      keys: {
+        en: ["Long dark myelin segments laid end to end", "A short gap between segments where the myelin stops: the node of Ranvier", "A pale axon running through the middle of every segment, and an occasional flat Schwann cell nucleus"],
+        az: ["Ucbauc düzülmüş uzun tünd mielin seqmentləri", "Seqmentlər arasında mielinin kəsildiyi qısa boşluq: Ranvier düyünü", "Hər seqmentin ortasından keçən açıq rəngli akson və arabir yastı Şvann hüceyrəsi nüvəsi"],
+      },
+      trap: { en: "In peripheral nerves one Schwann cell myelinates one segment; in the brain and cord one oligodendrocyte myelinates segments on many axons. Sodium channels cluster at the nodes, so the impulse jumps from node to node (saltatory conduction).", az: "Periferik sinirlərdə bir Şvann hüceyrəsi bir seqmenti mielinləşdirir; beyin və onurğa beynində isə bir oliqodendrosit çoxlu aksonun seqmentlərini mielinləşdirir. Natrium kanalları düyünlərdə toplanır, ona görə impuls düyündən düyünə tullanır (saltatorik keçirilmə)." },
+    },
+    {
+      id: "ependyma", stain: "he", group: "glia",
+      name: { en: "Ependyma", az: "Ependima" },
+      where: { en: "Lining the ventricles and the central canal of the spinal cord", az: "Mədəciklərin və onurğa beyninin mərkəzi kanalının divarı" },
+      keys: {
+        en: ["One layer of cube-to-column-shaped cells along the edge of an empty space", "Tiny hairs (cilia) on the side facing the space", "Ordinary nervous tissue (neuropil with scattered glial nuclei) underneath"],
+        az: ["Boş sahənin kənarı boyunca kubşəkilli və ya silindrik hüceyrələrdən bir qat", "Boşluğa baxan tərəfdə kiçik tükcüklər (kipriklər)", "Altında adi sinir toxuması (səpələnmiş qliya nüvələri olan neyropil)"],
+      },
+      trap: { en: "Ependymal cells are glia. Their cilia help move cerebrospinal fluid. A specialised form of ependyma covers the choroid plexus — but the choroid plexus is folded around blood vessels, while plain ependyma is a flat lining.", az: "Ependima hüceyrələri qliyadır. Onların kiprikləri beyin-onurğa beyni mayesinin hərəkətinə kömək edir. Ependimanın xüsusi forması damar kələfini örtür — lakin damar kələfi qan damarları ətrafında qatlanıb, adi ependima isə düz örtükdür." },
+    },
+    {
+      id: "retina", stain: "he", group: "regions",
+      name: { en: "Retina", az: "Tor qişa" },
+      where: { en: "The back of the eye", az: "Gözün arxa divarı" },
+      keys: {
+        en: ["Neat horizontal bands: three rows of nuclei separated by pale pink layers", "The thickest, densest row of nuclei is the outer nuclear layer (photoreceptor cell bodies)", "Striped rods and cones, then a dark brown pigment line at the back"],
+        az: ["Səliqəli üfüqi zolaqlar: açıq çəhrayı qatlarla ayrılmış üç sıra nüvə", "Ən qalın, ən sıx nüvə sırası xarici nüvəli qatdır (fotoreseptorların hüceyrə gövdələri)", "Zolaqlı çöplər və kolbalar, sonra arxada tünd qəhvəyi piqment xətti"],
+      },
+      trap: { en: "The retina is “inside out”: light passes through every layer before reaching the rods and cones at the back. The ganglion cell axons, on the innermost side, gather to form the optic nerve.", az: "Tor qişa “tərsinə” qurulub: işıq arxadakı çöplərə və kolbalara çatmazdan əvvəl bütün qatlardan keçir. Ən daxili tərəfdəki qanqlion hüceyrələrinin aksonları toplanaraq görmə sinirini yaradır." },
+    },
+    {
+      id: "plaques-tangles", stain: "ihc", group: "pathology",
+      name: { en: "Alzheimer's disease: plaques and tangles", az: "Alsheymer xəstəliyi: lövhələr və yumaqlar" },
+      where: { en: "Cerebral cortex and hippocampus", az: "Beyin qabığı və hipokamp" },
+      keys: {
+        en: ["Round, fuzzy brown deposits outside the cells, often with a dense core: amyloid plaques", "Brown flame-shaped masses filling the cell bodies of neurons: neurofibrillary tangles", "Blue nuclei from the counterstain in the background"],
+        az: ["Hüceyrələrdən kənarda, çox vaxt sıx nüvəli yumru, tüklü qəhvəyi çöküntülər: amiloid lövhələr", "Neyronların hüceyrə gövdələrini dolduran qəhvəyi alov formalı kütlələr: neyrofibrilyar yumaqlar", "Fonda əlavə boyadan mavi nüvələr"],
+      },
+      trap: { en: "Plaques are amyloid-β and lie outside cells; tangles are twisted tau protein and lie inside neurons. Classically they are shown with silver stains or with antibodies against amyloid-β or tau.", az: "Lövhələr amiloid-β-dır və hüceyrələrdən kənarda yerləşir; yumaqlar burulmuş tau zülalıdır və neyronların içindədir. Klassik olaraq gümüş boyaları və ya amiloid-β və tau əleyhinə antitellərlə göstərilir." },
+    },
+    {
+      id: "lewy-body", stain: "he", group: "pathology",
+      name: { en: "Parkinson's disease: Lewy body", az: "Parkinson xəstəliyi: Levi cisimciyi" },
+      where: { en: "Pigmented dopamine neurons of the substantia nigra", az: "Qara maddənin piqmentli dopamin neyronları" },
+      keys: {
+        en: ["A large neuron packed with brown granules of neuromelanin", "Inside it, a round pink body with a darker core", "A pale halo around the pink body"],
+        az: ["Neyromelaninin qəhvəyi dənəcikləri ilə dolu iri neyron", "İçində tünd nüvəli yumru çəhrayı cisim", "Çəhrayı cismin ətrafında açıq halə"],
+      },
+      trap: { en: "Lewy bodies are clumps of α-synuclein inside neurons. In Parkinson's disease the pigmented neurons of the substantia nigra die, so the nigra looks pale to the naked eye.", az: "Levi cisimcikləri neyronların içindəki α-sinuklein topalarıdır. Parkinson xəstəliyində qara maddənin piqmentli neyronları ölür, ona görə qara maddə adi gözlə solğun görünür." },
+    },
   ],
 };

@@ -311,7 +311,7 @@ var BB_LESSONS = [
       ),
       p(
         "The rest are mixed. V (trigeminal) carries facial sensation and drives chewing muscles. VII (facial) drives facial expression and carries taste from the front two-thirds of the tongue. IX (glossopharyngeal) handles taste from the back third of the tongue and swallowing. X (vagus) is the longest and most far-reaching — the primary parasympathetic nerve for the heart, lungs, and digestive tract, alongside its role in swallowing and speech.",
-        "Qalanları qarışıqdır. V (trigeminal) üz hissiyyatını daşıyır və çeynəmə əzələlərini idarə edir. VII (üz siniri) üz ifadəsini idarə edir və dilin ön üçdə ikisindən dad hissini daşıyır. IX (dilaltı-udlaq siniri) dilin arxa üçdə birindən dad hissini və udmağı idarə edir. X (vaqus) ən uzun və ən geniş təsir dairəsinə malikdir — ürək, ağciyər və həzm traktı üçün əsas parasimpatik sinirdir, həmçinin udma və nitqdə də rol oynayır."
+        "Qalanları qarışıqdır. V (trigeminal) üz hissiyyatını daşıyır və çeynəmə əzələlərini idarə edir. VII (üz siniri) üz ifadəsini idarə edir və dilin ön üçdə ikisindən dad hissini daşıyır. IX (dil-udlaq siniri) dilin arxa üçdə birindən dad hissini və udmağı idarə edir. X (vaqus) ən uzun və ən geniş təsir dairəsinə malikdir — ürək, ağciyər və həzm traktı üçün əsas parasimpatik sinirdir, həmçinin udma və nitqdə də rol oynayır."
       ),
       fig(
         "cranial-nerves",
@@ -359,6 +359,11 @@ var BB_LESSONS = [
         "White matter is made of myelinated axons bundled into tracts — it looks white because of all that fatty myelin. Tracts fall into three categories by what they connect. Commissural tracts cross between the two hemispheres — the corpus callosum is the largest. Association tracts connect regions within the same hemisphere — the arcuate fasciculus, for instance, links Broca's and Wernicke's areas and is critical for language.",
         "Ağ maddə yollara birləşdirilmiş mielinli aksonlardan ibarətdir — bütün bu yağlı mielinə görə ağ görünür. Yollar nəyi birləşdirdiyinə görə üç kateqoriyaya bölünür. Komissural yollar iki yarımkürə arasında keçir — ən böyüyü corpus callosum-dur. Assosiativ yollar eyni yarımkürə daxilində nahiyələri birləşdirir — məsələn, arkuat fasikulus Broka və Vernike nahiyələrini birləşdirir və dil üçün kritikdir."
       ),
+      fig(
+        "white-matter",
+        "Commissural fibres cross between hemispheres, association fibres stay on one side, and projection fibres run up and down through the internal capsule.",
+        "Komissural liflər yarımkürələr arasında keçir, assosiativ liflər bir tərəfdə qalır, proyeksiya lifləri isə daxili kapsuldan keçərək yuxarı-aşağı gedir."
+      ),
       p(
         "Projection tracts run vertically, connecting the cortex to lower structures. The corticospinal tract carries voluntary motor commands from the motor cortex down through the brainstem (crossing sides at the medullary pyramids) to the spinal cord. The internal capsule is a dense projection-fiber bottleneck between the thalamus and basal ganglia through which nearly all cortical input and output must pass — a small stroke there can cause disproportionately large deficits.",
         "Proyeksiya yolları şaquli istiqamətdə gedir, qabığı aşağı strukturlara birləşdirir. Kortikospinal yol könüllü motor əmrləri motor qabıqdan beyin gövdəsi boyunca (uzunsov beyin piramidalarında tərəfləri dəyişərək) onurğa beyninə daşıyır. Daxili kapsul talamus və bazal qanqliyalar arasında demək olar ki, bütün kortikal giriş və çıxışın keçməli olduğu sıx proyeksiya-lif darboğazıdır — buradakı kiçik insult qeyri-mütənasib böyük çatışmazlıqlar yarada bilər."
@@ -379,6 +384,11 @@ var BB_LESSONS = [
       p(
         "The nervous system begins as a flat sheet of ectoderm that folds into the neural tube around week 3-4 of human gestation; the tube's front end swells into primary brain vesicles that go on to become the major divisions of the adult brain. Neurons are produced by neural stem cells lining the tube's inner surface, in a process called neurogenesis, at a staggering rate — an estimated 250,000 neurons per minute at the peak of prenatal development.",
         "Sinir sistemi insan hamiləliyinin təxminən 3-4-cü həftəsində sinir borusuna qatlanan düz ektoderma təbəqəsi kimi başlayır; borunun ön ucu şişərək yetkin beynin əsas bölmələrinə çevrilən əsas beyin qovuqlarına çevrilir. Neyronlar borunun daxili səthini örtən sinir kök hüceyrələri tərəfindən neyrogenez adlanan prosesdə, doğuşdan əvvəlki inkişafın zirvəsində dəqiqədə təxminən 250,000 neyron kimi heyrətamiz sürətlə istehsal olunur."
+      ),
+      fig(
+        "neural-development",
+        "The neural plate folds into a tube whose front end forms three vesicles. Later, new neurons climb radial glia past older ones, so the cortex fills in from the inside out.",
+        "Sinir lövhəsi qatlanaraq boruya çevrilir, onun ön ucu üç qovuq yaradır. Sonra yeni neyronlar radial qliya boyunca köhnələrin yanından qalxır, ona görə qabıq içəridən bayıra doğru dolur."
       ),
       p(
         "Once born, a neuron has to travel — often a long distance — to its final position, a process called migration, commonly guided along radial glial cells that act like scaffolding fibers stretching from the ventricular surface to the outer cortex. Cortical neurons are built in an \"inside-out\" pattern: the earliest-born neurons settle in the deepest cortical layer, and each subsequent wave migrates past the earlier ones to form a more superficial layer. Errors in this process are implicated in several neurodevelopmental and epilepsy-related conditions.",
@@ -417,6 +427,11 @@ var BB_LESSONS = [
       p(
         "Neuroplasticity is the nervous system's capacity to change its structure and function in response to experience, and it operates at every scale, from single synapses to whole cortical maps. At the synaptic level, long-term potentiation (LTP) — a lasting strengthening of a synapse after repeated, coordinated activity — is the best-studied cellular mechanism believed to underlie learning and memory, captured in the summary \"neurons that fire together, wire together.\" At a larger scale, cortical remapping can occur after injury or amputation: the cortical area that used to represent an amputated finger gets progressively taken over by the representation of neighboring fingers.",
         "Neyroplastiklik sinir sisteminin təcrübəyə cavab olaraq öz strukturunu və funksiyasını dəyişdirmə qabiliyyətidir və tək sinapslardan bütöv kortikal xəritələrə qədər hər miqyasda fəaliyyət göstərir. Sinaptik səviyyədə uzunmüddətli potensiasiya (LTP) — təkrarlanan, koordinasiyalı fəaliyyətdən sonra sinapsın davamlı güclənməsi — öyrənmə və yaddaşın əsasında dayandığına inanılan ən yaxşı öyrənilmiş hüceyrə mexanizmidir, \"birlikdə atəş edən neyronlar birlikdə simlənir\" xülasəsində əks olunur. Daha böyük miqyasda, zədə və ya amputasiyadan sonra kortikal yenidən xəritələmə baş verə bilər: amputasiya olunmuş barmağı təmsil edən kortikal sahə tədricən qonşu barmaqların təmsilinə keçir."
+      ),
+      fig(
+        "neuroplasticity",
+        "After LTP the same input produces a bigger response: more transmitter, more AMPA receptors and a larger spine.",
+        "LTP-dən sonra eyni siqnal daha güclü cavab yaradır: daha çox mediator, daha çox AMPA reseptoru və daha böyük tikan."
       ),
       p(
         "Plasticity is highest during the critical periods of early development but never disappears entirely — adult brains still show measurable structural change with sustained practice, famously illustrated by London taxi drivers, whose posterior hippocampi are measurably larger than average after years of navigating the city's street layout. This capacity is also central to stroke recovery, where undamaged areas can partially take over functions of a damaged region through intensive, targeted rehabilitation.",
