@@ -62,15 +62,24 @@ export async function syncNow() {
   return changed;
 }
 
+/* Read the cloud copy, merge it with this device, then save the merge to both.
+   Merging before every upload means two devices signed in at once never overwrite each other. */
 async function push() {
   const c = await client();
-  if (!c || !user) return;
-  if (pushing) { schedulePush(); return; }
+  if (!c || !user) return false;
+  if (pushing) { schedulePush(); return false; }
   pushing = true;
   try {
-    await c.from("progress").upsert({ user_id: user.id, data: toRemote(readLocal()), updated_at: new Date().toISOString() });
+    const { data, error } = await c.from("progress").select("data").eq("user_id", user.id).maybeSingle();
+    if (error) throw error;
+    const merged = mergeAll(readLocal(), data ? data.data : null);
+    writeLocal(merged);
+    const { error: upErr } = await c.from("progress").upsert({ user_id: user.id, data: toRemote(merged), updated_at: new Date().toISOString() });
+    if (upErr) throw upErr;
+    return true;
   } catch (e) {
     /* offline: the next change or page load tries again */
+    return false;
   } finally {
     pushing = false;
   }
@@ -93,7 +102,7 @@ function watchStorage() {
 
 export async function sendCode(email) {
   const c = await client();
-  const { error } = await c.auth.signInWithOtp({ email, options: { shouldCreateUser: true } });
+  const { error } = await c.auth.signInWithOtp({ email, options: { shouldCreateUser: true, emailRedirectTo: location.origin + "/signin.html" } });
   if (error) throw error;
 }
 
@@ -117,10 +126,13 @@ export async function signInWithGoogle(next) {
 /** Signing out clears this device's copy, so the next person on a shared computer starts clean. */
 export async function signOut() {
   const c = await client();
-  if (pushTimer) { clearTimeout(pushTimer); await push(); }
-  if (c) await c.auth.signOut();
+  clearTimeout(pushTimer);
+  /* Upload first. If that fails (offline), keep this device's copy so nothing is lost;
+     it merges back in at the next sign-in. */
+  const saved = user ? await push() : true;
+  if (c) await c.auth.signOut().catch(() => {});
   user = null;
-  for (const k of SYNC_KEYS) rawRemove.call(localStorage, k);
+  if (saved) for (const k of SYNC_KEYS) rawRemove.call(localStorage, k);
 }
 
 export async function deleteAccount() {

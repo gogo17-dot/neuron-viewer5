@@ -5,7 +5,7 @@
  * the service_role / secret key here.
  */
 window.AXON_AUTH = {
-  url: "",
-  key: "",
+  url: "https://ixzcfnxchfobupbhhwhq.supabase.co",
+  key: "sb_publishable_8pyIRfw98bx3JN5mI7FLSQ_YFhYcrlx",
   google: false,
 };
