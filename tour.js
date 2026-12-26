@@ -450,6 +450,20 @@
           "Refleks testi yalnız reaksiyaları göstərir: kəsilmiş siniri tap. Zədə hallarında pasiyent və şəkil verilir: siniri və tərəfi adlandır."] },
   ];
 
+  T.bv = [
+    { t: ["Pick an artery", "Arteriya seç"],
+      x: ["Start with the overview to see how the ACA, MCA and PCA share the brain, then pick an artery to see its territory and the syndrome when it is blocked.",
+          "ACA, MCA və PCA-nın beyni necə bölüşdüyünü görmək üçün ümumi baxışdan başla, sonra arteriya seç: sahəsini və tıxananda yaranan sindromu gör."] },
+    { el: "#bv-views",
+      t: ["Read the pictures", "Şəkilləri oxu"],
+      x: ["The shaded area is what dies. The glowing vessel on the base view is the one that is blocked. Brainstem strokes show the damaged nuclei and tracts on a cross-section.",
+          "Rənglənmiş sahə məhv olan yerdir. Əsas görünüşdə parlayan damar tıxanmış damardır. Beyin gövdəsi insultlarında zədələnmiş nüvələr və yollar kəsikdə göstərilir."] },
+    { el: ".bv-modes",
+      t: ["Test yourself", "Özünü yoxla"],
+      x: ["Case quiz gives you a patient; picture quiz shows only the territory. Name the artery.",
+          "Hal testi sənə pasiyent verir; şəkil testi yalnız sahəni göstərir. Arteriyanı adlandır."] },
+  ];
+
   var UI = {
     next: ["Next", "Növbəti"],
     back: ["Back", "Geri"],

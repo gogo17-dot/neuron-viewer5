@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Blood supply of the brain and stroke syndromes by artery — AXON</title>
+    <meta
+      name="description"
+      content="ACA, MCA, PCA, lenticulostriate, anterior choroidal, basilar, SCA, AICA, PICA and more: see the territory of each artery, its place in the circle of Willis and the stroke syndrome it causes, then test yourself. Free, English and Azerbaijani."
+    />
+    <meta name="author" content="Omar Garagozov" />
+    <meta property="og:site_name" content="AXON" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Blood supply and stroke syndromes — AXON" />
+    <meta
+      property="og:description"
+      content="15 arteries: territories, circle of Willis and stroke syndromes with case quizzes."
+    />
+    <meta property="og:url" content="https://axon.az/blood-supply/" />
+    <meta property="og:image" content="https://axon.az/media/og-axon.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
+    <link rel="canonical" href="https://axon.az/blood-supply/" />
+    <script src="../page-base.js?v=r6"></script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <meta name="theme-color" content="#020810" />
+    <link rel="stylesheet" href="../site.css?v=m65" />
+      <style>
+      .bv-layout { align-items: start; }
+      .bv-views { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+      .bv-panel { margin: 0; } .bv-panel figcaption { font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: .3rem; }
+      .bv-svg { display: block; width: 100%; height: auto; }
+      .bv-plate { fill: #fbfaf6; }
+      .bv-brain { fill: #efe6d5; } .bv-edge { fill: none; stroke: #8f8068; stroke-width: 2; }
+      .bv-terr { fill: #e6ddcc; stroke: #fbfaf6; stroke-width: 1.5; } .bv-terr.is-on { fill-opacity: .85; }
+      .bv-cb { fill: #e3d6c0; stroke: #a99a80; stroke-width: 1.5; } .bv-stem { fill: #e3d6c0; stroke: #a99a80; stroke-width: 1.5; }
+      .bv-sulcus { fill: none; stroke: #8f8068; stroke-width: 1.6; opacity: .7; }
+      .bv-cc { fill: #fbfaf6; stroke: #a99a80; stroke-width: 1.4; } .bv-deep { stroke: #a99a80; stroke-width: 1.4; }
+      .bv-ws { fill: none; stroke: #1d2a3a; stroke-width: 9; stroke-dasharray: 3 5; opacity: .25; } .bv-ws.is-on { opacity: .85; }
+      .bv-vent { fill: #9fc0e0; } .bv-deepg { fill: #d7c8ae; stroke: #9e8c6e; stroke-width: 1.2; } .bv-deepg.is-on { fill-opacity: .95; }
+      .bv-ic { stroke: #f7f2e8; stroke-width: 7; stroke-linecap: round; } .bv-ic.is-on { stroke-width: 8; }
+      .bv-mid { stroke: #8f8068; stroke-width: 1.4; }
+      .bv-pons { fill: #ece3d2; stroke: #b8a98e; stroke-width: 1.4; } .bv-chiasm { stroke: #c9b78f; stroke-width: 6; stroke-linecap: round; }
+      .bv-v { fill: none; stroke: #b8483e; stroke-width: 4; stroke-linecap: round; opacity: .55; } .bv-v--thin { stroke-width: 2.2; } .bv-v--ba { stroke-width: 6; }
+      .bv-v.is-on { stroke: #ffb020 !important; opacity: 1; stroke-width: 6.5; filter: drop-shadow(0 0 3px rgba(255,176,32,.8)); } .bv-v--thin.is-on { stroke-width: 4; }
+      .bv-ica { fill: #b8483e; opacity: .7; } .bv-ica.is-on { fill: #ffb020; opacity: 1; }
+      .bv-vlab { font: 700 12px Inter, system-ui, sans-serif; fill: #8a5a00; paint-order: stroke; stroke: #fbfaf6; stroke-width: 3; }
+      .bv-small { font: 600 11px Inter, system-ui, sans-serif; fill: #7d7464; } .bv-side { font: 700 13px Inter, system-ui, sans-serif; fill: #7d7464; }
+      .bv-ori { font: 600 14px Inter, system-ui, sans-serif; fill: #8b8578; } .bv-ori--side { fill: #c98a00; }
+      .bs-tissue { fill: #efe6d5; } .bs-edge { stroke: #9c8f78; stroke-width: 2; fill: none; }
+      .bs-s { stroke-width: 1.4; } .bs-t { fill: #a9cbe8; stroke: #5f8fbd; } .bs-n { fill: #f0c08f; stroke: #b9864f; } .bs-c { fill: #ec9a8e; stroke: #b5584b; } .bs-g { fill: #d9c6a5; stroke: #a48c62; } .bs-v { fill: #5d84b0; stroke: #3d6390; }
+      .bs-s.is-hit { fill: #e8475a; stroke: #9e1f30; stroke-width: 2.2; } .bs-line { fill: none; stroke: #b5584b; stroke-width: 2.6; opacity: .8; } .bs-line.is-hit { stroke: #e8475a; stroke-width: 5; opacity: 1; }
+      .bv-legend { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin: .6rem 0 0; font-size: .8rem; color: var(--text-muted); }
+      .bv-legend span { display: inline-flex; align-items: center; gap: .35rem; } .bv-legend i { width: 14px; height: 12px; border-radius: 3px; display: inline-block; }
+      .bv-legend__note { flex-basis: 100%; }
+      .bv-card { margin-top: .9rem; padding: .9rem 1rem; border: 1px solid var(--border); border-radius: 12px; }
+      .bv-card[hidden], .bv-quiz[hidden], .bv-visual[hidden], .bv-sel[hidden] { display: none; }
+      .bv-name { margin: 0 0 .2rem; font-size: 1.2rem; color: var(--accent); } .bv-side-l { margin: 0 0 .5rem; font-size: .85rem; color: var(--text-muted); }
+      .bv-tell { margin: 0 0 .6rem; padding: .5rem .7rem; border-left: 3px solid #e8475a; background: rgba(232, 71, 90, .08); border-radius: 0 8px 8px 0; font-weight: 600; line-height: 1.5; }
+      .bv-h { margin: .7rem 0 .3rem; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); }
+      .bv-card ul { margin: 0; padding-left: 1.1rem; } .bv-card li, .bv-card p { line-height: 1.55; font-size: .93rem; margin: 0 0 .35rem; } .bv-more a { color: var(--accent); }
+      .bv-list { display: flex; flex-direction: column; gap: .3rem; }
+      .bv-grp { margin-top: .5rem; font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); }
+      .bv-pick { text-align: left; padding: .45rem .7rem; border-radius: 10px; border: 1px solid var(--border); background: transparent; color: var(--text); font-size: .85rem; cursor: pointer; }
+      .bv-pick:hover { border-color: var(--accent); } .bv-pick.is-active { background: var(--accent); border-color: var(--accent); color: #04140c; font-weight: 600; }
+      .bv-modes { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .7rem; } .bv-mode.is-active { border-color: var(--accent); color: var(--accent); }
+      .bv-sel { width: 100%; margin-bottom: .6rem; padding: .55rem .7rem; border-radius: 10px; border: 1px solid var(--border); background: var(--card-bg, transparent); color: var(--text); font-size: .95rem; display: none; }
+      @media (max-width: 900px) { .bv-sel:not([hidden]) { display: block; } }
+      .bv-quiz { margin-bottom: .8rem; padding: .9rem 1rem; border: 1px solid var(--accent); border-radius: 12px; }
+      .bv-qp { margin: 0 0 .4rem; } .bv-qp b { color: var(--accent); } .bv-case { margin: 0 0 .7rem; line-height: 1.6; }
+      .bv-opts { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; margin-bottom: .5rem; }
+      .bv-opt { text-align: left; white-space: normal; } .bv-opt.is-right { border-color: var(--accent); color: var(--accent); } .bv-opt.is-wrong { border-color: #ff5a6a; color: #ff5a6a; }
+      .bv-verdict { font-weight: 600; line-height: 1.5; } .bv-verdict.is-ok { color: var(--accent); } .bv-verdict.is-bad { color: #ff5a6a; }
+      .bv-hint, .bv-score { margin: .4rem 0 0; font-size: .82rem; color: var(--text-muted); }
+      .bv-intro { line-height: 1.6; }
+      @media (max-width: 640px) { .bv-views { grid-template-columns: 1fr; } .bv-opts { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body data-page="blood-supply" class="hh-page">
+    <canvas id="bg-particles" aria-hidden="true"></canvas>
+    <div id="page">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          AXON
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu" />
+        <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+        <label class="nav-burger" for="nav-toggle"><span></span></label>
+        <div class="nav-center" id="primary-navigation">
+          <a class="nav-link" href="../index.html" data-nav="home" data-en="Home" data-az="Ana səhifə">Home</a>
+          <a class="nav-link" href="../brain-bee.html" data-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+          <a class="nav-link" href="../atlas.html" data-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+          <a class="nav-link" href="../brain-scans/index.html" data-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+          <a class="nav-link" href="../book.html" data-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+          <a class="nav-link" href="../about.html" data-nav="about" data-en="About" data-az="Haqqında">About</a>
+        </div>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="lang-en" class="is-active">EN</button>
+            <button type="button" id="lang-az">AZ</button>
+          </div>
+          <button type="button" class="theme-pill" id="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-pill__knob" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <section class="hh-app">
+        <header class="hh-app__head">
+          <div class="hh-app__titles">
+            <div class="tag" data-en="Clinical neuroanatomy · Blood supply" data-az="Klinik neyroanatomiya · Qan təchizatı">Clinical neuroanatomy · Blood supply</div>
+            <h1 class="hh-app__title" data-en="Blood supply and stroke syndromes" data-az="Qan təchizatı və insult sindromları">Blood supply and stroke syndromes</h1>
+            <p class="hh-app__lead" data-en="Every artery that matters for a stroke: its territory on the brain, its place in the circle of Willis, and the syndrome it causes when it is blocked. Fifteen arteries, from the carotid to the vertebral, with case and picture quizzes." data-az="İnsult üçün əhəmiyyətli hər arteriya: beyindəki sahəsi, Villizi dairəsindəki yeri və tıxananda yaratdığı sindrom. Yuxu arteriyasından vertebral arteriyaya qədər on beş arteriya, hal və şəkil testləri ilə.">Every artery that matters for a stroke: its territory on the brain, its place in the circle of Willis, and the syndrome it causes when it is blocked. Fifteen arteries, from the carotid to the vertebral, with case and picture quizzes.</p>
+            <p class="hh-related"><a href="../atlas.html" data-en="All atlases →" data-az="Bütün atlaslar →">All atlases →</a> · <a href="../sindromlar.html" data-en="Syndrome pages →" data-az="Sindrom səhifələri →">Syndrome pages →</a> · <a href="../brainstem-sections/" data-en="Section atlas →" data-az="Kəsiklər atlası →">Section atlas →</a> · <a href="../visual-fields/" data-en="Visual field lab →" data-az="Görmə sahəsi laboratoriyası →">Visual field lab →</a></p>
+          </div>
+        </header>
+        <div class="hh-layout bv-layout">
+          <div class="hh-stage publish-panel" id="bv-stage">
+            <div class="bv-modes" role="group">
+              <button type="button" class="hh-btn hh-btn--ghost bv-mode is-active" data-mode="explore" aria-pressed="true" data-en="Explore" data-az="Araşdır">Explore</button>
+              <button type="button" class="hh-btn hh-btn--ghost bv-mode" data-mode="case" aria-pressed="false" data-en="Case quiz" data-az="Hal testi">Case quiz</button>
+              <button type="button" class="hh-btn hh-btn--ghost bv-mode" data-mode="pic" aria-pressed="false" data-en="Picture quiz" data-az="Şəkil testi">Picture quiz</button>
+            </div>
+            <select class="bv-sel" id="bv-sel" aria-label="Artery"></select>
+            <div class="bv-quiz" id="bv-quiz" hidden></div>
+            <div class="bv-visual" id="bv-visual"><div class="bv-views" id="bv-views"></div><div class="bv-legend" id="bv-legend"></div></div>
+            <div class="bv-card" id="bv-card" aria-live="polite"></div>
+          </div>
+          <aside class="hh-controls publish-panel" aria-label="Arteries">
+            <h2 class="hh-controls__title" data-en="Pick an artery" data-az="Arteriya seç">Pick an artery</h2>
+            <div class="bv-list" id="bv-list"></div>
+          </aside>
+        </div>
+        <article class="hh-prose publish-panel">
+          <h2 class="hh-prose__title" data-en="Localise first, then name the artery" data-az="Əvvəl yeri tap, sonra arteriyanı adlandır">Localise first, then name the artery</h2>
+          <p data-en="Cortical signs (aphasia, neglect, visual field loss, gaze deviation) point to a large cortical artery: ACA, MCA or PCA. Weakness of face, arm and leg equally with no cortical signs points to a small deep artery (a lacune). A cranial nerve problem on one side with long-tract signs on the other points to the brainstem, and the cranial nerve tells you the level." data-az="Qabıq əlamətləri (afaziya, laqeydlik, görmə sahəsi itkisi, baxışın yayınması) böyük qabıq arteriyasını göstərir: ACA, MCA və ya PCA. Qabıq əlamətləri olmadan üz, qol və ayağın eyni dərəcədə zəifliyi kiçik dərin arteriyanı (lakuna) göstərir. Bir tərəfdə kəllə siniri problemi, digər tərəfdə uzun yol əlamətləri beyin gövdəsini göstərir və kəllə siniri səviyyəni bildirir.">Cortical signs (aphasia, neglect, visual field loss, gaze deviation) point to a large cortical artery: ACA, MCA or PCA. Weakness of face, arm and leg equally with no cortical signs points to a small deep artery (a lacune). A cranial nerve problem on one side with long-tract signs on the other points to the brainstem, and the cranial nerve tells you the level.</p>
+          <p data-en="Then use the body map of the motor cortex: the leg lies on the medial surface (ACA), the face and arm on the lateral surface (MCA)." data-az="Sonra hərəki qabığın bədən xəritəsindən istifadə et: ayaq medial səthdə (ACA), üz və qol lateral səthdə (MCA) yerləşir.">Then use the body map of the motor cortex: the leg lies on the medial surface (ACA), the face and arm on the lateral surface (MCA).</p>
+          <p class="hh-prose__note" data-en="Simplified teaching diagrams: real territories vary between people, and the circle of Willis is complete in less than half of them. This page is for learning, not for diagnosing anyone. Sources: Kandel et al., Principles of Neural Science; Blumenfeld, Neuroanatomy through Clinical Cases; Tatu et al., Arterial territories of the human brain (Neurology, 1998)." data-az="Sadələşdirilmiş tədris diaqramları: real sahələr insandan insana dəyişir və Villizi dairəsi insanların yarısından azında tamdır. Bu səhifə öyrənmək üçündür, kiminsə diaqnozu üçün deyil. Mənbələr: Kandel və b., Principles of Neural Science; Blumenfeld, Neuroanatomy through Clinical Cases; Tatu və b., Arterial territories of the human brain (Neurology, 1998).">Simplified teaching diagrams: real territories vary between people, and the circle of Willis is complete in less than half of them. This page is for learning, not for diagnosing anyone. Sources: Kandel et al., Principles of Neural Science; Blumenfeld, Neuroanatomy through Clinical Cases; Tatu et al., Arterial territories of the human brain (Neurology, 1998).</p>
+          <p class="hh-credit">© Omar Garagozov 2026</p>
+        </article>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-stack">
+          <a class="footer-brand" href="../index.html">AXON</a>
+          <nav class="footer-links" aria-label="Site">
+            <div class="footer-links__col">
+              <a href="../atlas.html" data-footer-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+              <a href="../brain-bee.html" data-footer-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+              <a href="../brain-scans/index.html" data-footer-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+              <a href="../hodgkin-huxley/" data-footer-nav="hodgkin-huxley" data-en="Neuron simulator" data-az="Neyron simulyatoru">Neuron simulator</a>
+              <a href="../publish.html" data-footer-nav="publish" data-en="Publish" data-az="Nəşr et">Publish</a>
+            </div>
+            <div class="footer-links__col">
+              <a href="../articles.html" data-footer-nav="articles" data-en="Articles" data-az="Məqalələr">Articles</a>
+              <a href="../teachers.html" data-footer-nav="teachers" data-en="For teachers" data-az="Müəllimlər üçün">For teachers</a>
+              <a href="../book.html" data-footer-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+              <a href="../about.html" data-footer-nav="about" data-en="About" data-az="Haqqında">About</a>
+            </div>
+          </nav>
+        </div>
+        <div class="footer-center">© 2026 AXON</div>
+      </footer>
+    </div>
+
+    <script src="../site-shell.js?v=r1"></script>
+    <script src="../particles-bg.js?v=r1"></script>
+    <script src="../brainstem-sections/levels.js?v=1"></script>
+    <script src="data.js?v=1"></script>
+    <script src="app.js?v=1"></script>
+    <script src="../tour.js?v=12" data-tour="bv"></script>
+    <script src="../page-sources.js?v=r1" defer></script>
+  </body>
+</html>
