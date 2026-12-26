@@ -411,6 +411,20 @@
           "“Tap” rejimində struktur adlanır, sən ona toxunursan. “Adını de” rejimində biri işıqlanır, sən adını seçirsən. İmtahan tipli məşq üçün “Bütün səviyyələr”i seç."] },
   ];
 
+  T.lc = [
+    { t: ["Think like a neurologist", "Nevroloq kimi düşün"],
+      x: ["Each case is a short patient story. Your job: work out where in the nervous system the damage is.",
+          "Hər hal qısa pasiyent hekayəsidir. Sənin işin: zədənin sinir sisteminin harasında olduğunu tapmaq."] },
+    { el: ".lc-filters",
+      t: ["Pick a topic", "Mövzu seç"],
+      x: ["Practise everything mixed, or focus on the brainstem, the spinal cord, or the brain and vision.",
+          "Hamısını qarışıq məşq et və ya beyin gövdəsinə, onurğa beyninə, ya da beyin və görməyə fokuslan."] },
+    { el: "#lc-box",
+      t: ["Answer, then explore", "Cavab ver, sonra araşdır"],
+      x: ["After you answer, read why — then tap the buttons to see the lesion highlighted in the section atlas, the pathway tracer or the visual field lab.",
+          "Cavab verdikdən sonra səbəbini oxu — sonra düymələrə toxunaraq zədəni kəsiklər atlasında, sinir yollarında və ya görmə sahəsi laboratoriyasında işıqlanmış gör."] },
+  ];
+
 
   var UI = {
     next: ["Next", "Növbəti"],

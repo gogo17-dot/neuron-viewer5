@@ -63,8 +63,9 @@
       .bs-f .bs-line { stroke-dasharray: none; stroke-width: 2.6; opacity: .85; }
       .bs-hitline { fill: none; stroke: transparent; stroke-width: 16; }
       .bs-s:hover ellipse, .bs-s:hover path:not(.bs-hitline), .bs-s:focus-visible ellipse { filter: brightness(1.08); stroke-width: 2.4; }
-      .bs-s.is-sel ellipse, .bs-s.is-sel path:not(.bs-line):not(.bs-hitline), .bs-s.is-q ellipse, .bs-s.is-q path:not(.bs-line):not(.bs-hitline) { fill: #ffd166; stroke: #c98a00; stroke-width: 2.6; }
-      .bs-s.is-sel .bs-line, .bs-s.is-q .bs-line { stroke: #e09f00; stroke-width: 4.5; }
+      .bs-s ellipse.hl, .bs-s path.hl:not(.bs-line) { fill: #ffd166; stroke: #c98a00; stroke-width: 2.6; }
+      .bs-s .bs-line.hl { stroke: #e09f00; stroke-width: 4.5; }
+      .bs-ori--side { fill: #c98a00; }
       .bs-s.is-wrong ellipse, .bs-s.is-wrong path:not(.bs-hitline) { fill: #ff8a96; stroke: #d6334a; }
       .bs-lab { pointer-events: none; }
       .bs-leader { fill: none; stroke: #6f6a60; stroke-width: 1; opacity: .7; }
@@ -77,6 +78,9 @@
       .bs-alt { margin: .15rem 0 .55rem; font-size: .82rem; color: var(--text-muted); }
       .bs-fn, .bs-les { margin: 0 0 .5rem; font-size: .92rem; line-height: 1.55; }
       .bs-les { padding: .5rem .7rem; border-left: 3px solid #ff5a6a; background: rgba(255, 90, 106, .07); border-radius: 0 8px 8px 0; }
+      .bs-multi { margin: .7rem 0 0; font-size: .82rem; color: var(--text-muted); line-height: 2; }
+      .bs-chip { margin: 0 .2rem .2rem 0; padding: .2rem .6rem; border-radius: 999px; border: 1px solid #c98a00; background: transparent; color: var(--text); font-size: .8rem; cursor: pointer; }
+      .bs-chip.is-on { background: #ffd166; color: #2b2823; }
       .bs-see { margin: 0; font-size: .88rem; } .bs-see a { color: var(--accent); }
       .bs-quiz { margin-top: .7rem; padding: .8rem 1rem; border: 1px solid var(--accent); border-radius: 12px; }
       .bs-quiz[hidden] { display: none; }
@@ -141,7 +145,7 @@
             <div class="tag" data-en="Atlas · Cross-sections" data-az="Atlas · Kəsiklər">Atlas · Cross-sections</div>
             <h1 class="hh-app__title" data-en="Brainstem and spinal cord sections" data-az="Beyin gövdəsi və onurğa beyni kəsikləri">Brainstem and spinal cord sections</h1>
             <p class="hh-app__lead" data-en="Nine levels from the midbrain to the lumbar cord — the slices every neuroanatomy exam asks about. Tap any structure to see what it does and what happens when it is damaged, then test yourself." data-az="Orta beyindən bel onurğa beyninə qədər doqquz səviyyə — hər neyroanatomiya imtahanında soruşulan kəsiklər. Nə etdiyini və zədələnəndə nə baş verdiyini görmək üçün istənilən struktura toxun, sonra özünü yoxla.">Nine levels from the midbrain to the lumbar cord — the slices every neuroanatomy exam asks about. Tap any structure to see what it does and what happens when it is damaged, then test yourself.</p>
-            <p class="hh-related"><a href="../atlas.html" data-en="All atlases →" data-az="Bütün atlaslar →">All atlases →</a> · <a href="../yollar.html" data-en="Pathway tracer →" data-az="Sinir yolları →">Pathway tracer →</a></p>
+            <p class="hh-related"><a href="../atlas.html" data-en="All atlases →" data-az="Bütün atlaslar →">All atlases →</a> · <a href="../yollar.html" data-en="Pathway tracer →" data-az="Sinir yolları →">Pathway tracer →</a> · <a href="../lesion-cases/" data-en="Where's the lesion? cases →" data-az="Zədə haradadır? halları →">Where's the lesion? cases →</a></p>
           </div>
         </header>
         <div class="hh-layout bs-layout">
@@ -215,8 +219,8 @@
     <script src="../particles-bg.js?v=r1"></script>
     <script src="structures.js?v=1"></script>
     <script src="levels.js?v=1"></script>
-    <script src="app.js?v=1"></script>
-    <script src="../tour.js?v=8" data-tour="bss"></script>
+    <script src="app.js?v=4"></script>
+    <script src="../tour.js?v=9" data-tour="bss"></script>
     <script src="../page-sources.js?v=r1" defer></script>
   </body>
 </html>

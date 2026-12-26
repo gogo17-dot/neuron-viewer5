@@ -41,7 +41,7 @@
   function mk(tag, a, parent) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); (parent || svg).appendChild(e); return e; }
 
   /* ---------- state ---------- */
-  var st = { li: 0, sel: null, mode: "explore", labels: window.innerWidth > 720, q: null, score: 0, tries: 0, streak: 0, mix: false };
+  var st = { li: 0, sel: null, multi: [], side: null, mode: "explore", labels: window.innerWidth > 720, q: null, score: 0, tries: 0, streak: 0, mix: false };
 
   function level() { return L[st.li]; }
   function idsOf(lv) { var seen = {}, out = []; lv.s.forEach(function (sh) { if (!seen[sh.id]) { seen[sh.id] = 1; out.push(sh.id); } }); return out; }
@@ -56,6 +56,10 @@
     // orientation
     var t1 = mk("text", { x: MX, y: 30, class: "bs-ori", "text-anchor": "middle" }); t1.textContent = "↑ " + pick(T.dorsal);
     var t2 = mk("text", { x: MX, y: H - 14, class: "bs-ori", "text-anchor": "middle" }); t2.textContent = "↓ " + pick(T.ventral);
+    if (st.side) {
+      var lx = mk("text", { x: showLab ? 175 : 160, y: H - 14, class: "bs-ori bs-ori--side" }); lx.textContent = "← " + (lang() === "az" ? "pasiyentin solu" : "patient's left");
+      var rx = mk("text", { x: showLab ? W - 175 : 600, y: H - 14, class: "bs-ori bs-ori--side", "text-anchor": "end" }); rx.textContent = (lang() === "az" ? "pasiyentin sağı" : "patient's right") + " →";
+    }
     // outline
     if (lv.cord) {
       var c = lv.cord;
@@ -73,23 +77,26 @@
     lv.s.forEach(function (sh) {
       var g = groups[sh.id];
       if (!g) {
-        g = groups[sh.id] = mk("g", { class: "bs-s " + COL[sh.k] + (st.sel === sh.id ? " is-sel" : ""), "data-id": sh.id, tabindex: 0, role: "button", "aria-label": pick(S[sh.id].n) });
+        g = groups[sh.id] = mk("g", { class: "bs-s " + COL[sh.k] + (st.sel === sh.id || st.multi.indexOf(sh.id) >= 0 ? " is-sel" : ""), "data-id": sh.id, tabindex: 0, role: "button", "aria-label": pick(S[sh.id].n) });
       }
-      var signs = (sh.m || (sh.e && sh.e[0] === 0)) ? [1] : [1, -1];
+      var single = sh.m || (sh.e && sh.e[0] === 0);
+      var signs = single ? [1] : [1, -1];
+      var on = st.sel === sh.id || st.multi.indexOf(sh.id) >= 0 || (st.mode === "name" && st.q && st.q.id === sh.id);
       signs.forEach(function (sg) {
+        /* sg = -1 is the patient's left (drawn on the viewer's left) */
+        var hl = on && (single || !st.side || (st.side === "L" ? sg === -1 : sg === 1)) ? " hl" : "";
         if (sh.e) {
           var e = sh.e;
-          mk("ellipse", { cx: MX + sg * e[0], cy: e[1], rx: e[2], ry: e[3], transform: e[4] ? "rotate(" + (sg * e[4]) + " " + (MX + sg * e[0]) + " " + e[1] + ")" : "" }, g);
+          mk("ellipse", { cx: MX + sg * e[0], cy: e[1], rx: e[2], ry: e[3], class: hl.trim(), transform: e[4] ? "rotate(" + (sg * e[4]) + " " + (MX + sg * e[0]) + " " + e[1] + ")" : "" }, g);
         } else if (sh.p) {
-          mk("path", { d: pathD(sh.p, sg) }, g);
+          mk("path", { d: pathD(sh.p, sg), class: hl.trim() }, g);
         } else {
           mk("path", { d: pathD(sh.f, sg), class: "bs-hitline" }, g);
-          mk("path", { d: pathD(sh.f, sg), class: "bs-line" }, g);
+          mk("path", { d: pathD(sh.f, sg), class: "bs-line" + hl }, g);
         }
       });
     });
     if (st.labels && st.mode === "explore") drawLabels(lv);
-    if (st.mode === "name" && st.q) { var g = svg.querySelector('[data-id="' + st.q.id + '"]'); if (g) g.classList.add("is-q"); }
   }
 
   function drawLabels(lv) {
@@ -101,7 +108,11 @@
     });
     items.sort(function (a, b) { return a.ay - b.ay; });
     var cols = { L: [], R: [] };
-    items.forEach(function (it, i) { it.side = (i % 2 === 0) ? "R" : "L"; cols[it.side].push(it); });
+    items.forEach(function (it, i) {
+      it.side = (i % 2 === 0) ? "R" : "L";
+      if (st.side && !it.mid && (st.sel === it.id || st.multi.indexOf(it.id) >= 0)) it.side = st.side;
+      cols[it.side].push(it);
+    });
     var GAP = 19, TOP = 48, BOT = H - 34;
     ["L", "R"].forEach(function (side) {
       var arr = cols[side];
@@ -113,7 +124,7 @@
       arr.forEach(function (it) {
         var ax = it.mid ? MX : (side === "R" ? MX + it.ax : MX - it.ax);
         var tx = side === "R" ? W - 170 : 170;
-        var g = mk("g", { class: "bs-lab" + (st.sel === it.id ? " is-sel" : ""), "data-id": it.id });
+        var g = mk("g", { class: "bs-lab" + (st.sel === it.id || st.multi.indexOf(it.id) >= 0 ? " is-sel" : ""), "data-id": it.id });
         mk("path", { d: "M" + (side === "R" ? tx - 6 : tx + 6) + " " + it.ly + " L" + (side === "R" ? tx - 16 : tx + 16) + " " + it.ly + " L" + ax + " " + it.ay, class: "bs-leader" }, g);
         mk("circle", { cx: ax, cy: it.ay, r: 2.2, class: "bs-dot" }, g);
         var t = mk("text", { x: tx, y: it.ly + 4, "text-anchor": side === "R" ? "start" : "end", class: "bs-ltext" }, g);
@@ -132,7 +143,12 @@
     h += '<p class="bs-fn">' + pick(s.fn) + "</p>";
     if (s.les) h += '<p class="bs-les"><b>' + pick(T.ifd) + ":</b> " + pick(s.les) + "</p>";
     if (s.see) h += '<p class="bs-see"><a href="' + s.see[0] + '">' + (lang() === "az" ? s.see[2] : s.see[1]) + " →</a></p>";
+    if (st.multi.length > 1) {
+      h += '<p class="bs-multi">' + (st.side ? (lang() === "az" ? "Bu zədədə tutulanlar (" + (st.side === "L" ? "sol" : "sağ") + " tərəf):" : "Damaged in this lesion (" + (st.side === "L" ? "left" : "right") + " side):") : (lang() === "az" ? "Bu zədədə tutulanlar:" : "Damaged in this lesion:")) + " ";
+      h += st.multi.map(function (m) { return '<button type="button" class="bs-chip' + (m === id ? " is-on" : "") + '" data-id="' + m + '">' + pick(S[m].sh || S[m].n) + "</button>"; }).join(" ") + "</p>";
+    }
     box.innerHTML = h;
+    box.querySelectorAll(".bs-chip").forEach(function (c) { c.addEventListener("click", function () { st.sel = c.dataset.id; draw(); card(st.sel); }); });
   }
 
   /* ---------- level nav + locator ---------- */
@@ -144,7 +160,7 @@
     if (loc) loc.querySelectorAll(".bs-loc-tick").forEach(function (t) { t.classList.toggle("is-active", +t.dataset.i === st.li); });
   }
   function go(i) {
-    st.li = (i + L.length) % L.length; st.sel = null;
+    st.li = (i + L.length) % L.length; st.sel = null; st.multi = []; st.side = null;
     if (st.mode !== "explore") newQ(); else { draw(); card(null); }
     nav();
     try { history.replaceState(null, "", "?level=" + level().id + location.hash); } catch (e) {}
@@ -158,7 +174,7 @@
     var opts = [id], pool = ids.filter(function (x) { return x !== id; });
     while (opts.length < 4 && pool.length) opts.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
     opts.sort(function () { return Math.random() - 0.5; });
-    st.q = { id: id, opts: opts, done: false }; st.sel = null;
+    st.q = { id: id, opts: opts, done: false }; st.sel = null; st.multi = []; st.side = null;
     draw(); nav(); quizUI(null);
   }
   function quizUI(res) {
@@ -191,7 +207,7 @@
     var id = g.getAttribute("data-id");
     if (st.mode === "find") { answer(id); return; }
     if (st.mode === "name") return;
-    st.sel = st.sel === id ? null : id; draw(); card(st.sel);
+    st.multi = []; st.side = null; st.sel = st.sel === id ? null : id; draw(); card(st.sel);
   }
   svg.addEventListener("click", pickStruct);
   svg.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); pickStruct(ev); } });
@@ -212,7 +228,7 @@
       $("bs-quiz").hidden = st.mode === "explore";
       $("bs-mixwrap").hidden = st.mode === "explore";
       $("bs-labwrap").hidden = st.mode !== "explore";
-      if (st.mode === "explore") { st.q = null; st.sel = null; draw(); card(null); } else { newQ(); card(null); }
+      if (st.mode === "explore") { st.q = null; st.sel = null; st.multi = []; st.side = null; draw(); card(null); } else { newQ(); card(null); }
     });
   });
   new MutationObserver(function () { draw(); nav(); if (st.mode !== "explore" && st.q) quizUI(st.q.done ? { ok: st.sel === st.q.id && st.streak > 0 } : null); card(st.sel); })
@@ -222,7 +238,9 @@
   (function fromUrl() {
     var q = new URLSearchParams(location.search), lv = q.get("level"), s = q.get("s");
     L.forEach(function (x, i) { if (x.id === lv) st.li = i; });
-    if (s && S[s] && idsOf(level()).indexOf(s) >= 0) st.sel = s;
+    var ids = (s || "").split(",").filter(function (x) { return S[x] && idsOf(level()).indexOf(x) >= 0; });
+    if (ids.length) { st.sel = ids[0]; st.multi = ids; }
+    var sd = q.get("side"); if (ids.length && (sd === "L" || sd === "R")) st.side = sd;
   })();
   $("bs-labels").checked = st.labels;
   draw(); nav(); card(st.sel);
