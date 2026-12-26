@@ -4426,3 +4426,7 @@ body.hh-page #page {
 .bb-exam-resume {
   border-color: var(--accent);
 }
+
+.bb-bf { margin: -.2rem 0 1.2rem; padding: .5rem .8rem; border-left: 3px solid var(--accent); border-radius: 0 8px 8px 0; background: var(--card-bg); font-size: .85rem; color: var(--text-muted); }
+.bb-bf span { font-weight: 600; color: var(--text); }
+.bb-bf a { color: var(--accent); }

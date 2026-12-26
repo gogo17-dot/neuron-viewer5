@@ -61,6 +61,18 @@
       .replace(/"/g, "&quot;");
   }
 
+
+  /* Which chapter of Brain Facts (SfN, 2018 edition) each lesson covers. */
+  var BF_CH = { 1: ["Brain Basics", "Beyin əsasları"], 2: ["Senses & Perception", "Hisslər və qavrayış"], 3: ["Movement", "Hərəkət"], 4: ["Learning, Memory & Emotions", "Öyrənmə, yaddaş və emosiyalar"], 5: ["Thinking, Planning & Language", "Düşünmə, planlaşdırma və dil"], 6: ["The Developing Brain", "İnkişaf edən beyin"], 7: ["Infant, Child & Adolescent Brain", "Körpə, uşaq və yeniyetmə beyni"], 8: ["Adult & Aging Brain", "Yetkin və qocalan beyin"], 9: ["Brain States", "Beyin halları"], 10: ["The Body in Balance", "Tarazlıqda bədən"], 11: ["Childhood Disorders", "Uşaqlıq pozğunluqları"], 12: ["Psychiatric Disorders", "Psixiatrik pozğunluqlar"], 13: ["Addiction", "Asılılıq"], 14: ["Injury & Illness", "Zədə və xəstəlik"], 15: ["Neurodegenerative Diseases", "Neyrodegenerativ xəstəliklər"], 16: ["Kinds of Research", "Tədqiqat növləri"], 17: ["Solving Human Problems", "İnsan problemlərinin həlli"], 18: ["Neuroscience in Society", "Cəmiyyətdə neyroelm"] };
+  var BF_MAP = { "neuron-structure": [1], "neuron-action-potential": [1], "neuron-conduction": [1], "synapse-transmitters": [1], "brain-overview": [1], "cortex-lobes": [1], "diencephalon": [1], "limbic-system": [1, 4], "basal-ganglia": [3], "brainstem": [1], "cranial-nerves": [1, 2], "cerebellum": [3], "white-matter": [1], "neural-development": [6], "critical-periods": [6, 7], "neuroplasticity": [4, 6], "vision": [2], "hearing-balance": [2], "taste-smell-touch-pain": [2], "learning-memory": [4], "language-brain": [5], "movement": [3], "sleep": [9], "attention-emotion": [4, 5], "stress": [10], "aging": [8], "kinds-of-research": [16], "childhood-disorders": [11], "addiction": [13], "degenerative-disorders": [15], "psychiatric-disorders": [12], "injury-illness": [14], "potential-therapies": [17], "neuroethics": [18] };
+  function bfHtml(lesson) {
+    var chs = BF_MAP[lesson.id]; if (!chs) return "";
+    var az = document.documentElement.lang === "az";
+    var txt = chs.map(function (c) { return (az ? "Fəsil " + c + ": " : "Chapter " + c + ": ") + BF_CH[c][az ? 1 : 0]; }).join(" · ");
+    return '<p class="bb-bf"><span>' + (az ? "Brain Facts kitabında" : "In the Brain Facts book") + ':</span> ' + esc(txt) +
+      ' · <a href="https://www.brainfacts.org/book" target="_blank" rel="noopener">' + (az ? "pulsuz PDF" : "free PDF") + " ↗</a></p>";
+  }
+
   function currentLessonId() {
     return new URLSearchParams(location.search).get("lesson");
   }
@@ -252,7 +264,7 @@
     }
     var html =
       '<div class="tag">' + esc(pick(lesson.part)) + " · " + esc(pick(lesson.chapterTitle)) + "</div>" +
-      '<h1 class="section-title about-title">' + esc(lesson.chapter) + " " + esc(pick(lesson.title)) + "</h1>";
+      '<h1 class="section-title about-title">' + esc(lesson.chapter) + " " + esc(pick(lesson.title)) + "</h1>" + bfHtml(lesson);
 
     if (lesson.body && lesson.body.length) {
       html += bodyHtml(lesson) + seeHtml(lesson) + videoHtml(lesson) +
