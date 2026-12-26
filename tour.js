@@ -393,6 +393,24 @@
           "Sinapsları əllə bir-bir işə sal. O1-ə üç dəfə tez, sonra üç dəfə yavaş toxunmağı sına. Hamısı budur — uğurlar!"] },
   ];
 
+  T.bss = [
+    { t: ["Slice through the brainstem", "Beyin gövdəsini kəs"],
+      x: ["Nine cross-sections from the midbrain to the lumbar cord, the levels exam questions love. Each is drawn with the back of the brainstem at the top.",
+          "Orta beyindən bel onurğa beyninə qədər doqquz kəsik — imtahan suallarının sevdiyi səviyyələr. Hər biri beyin gövdəsinin arxası yuxarıda olmaqla çəkilib."] },
+    { el: ".bs-nav",
+      t: ["Pick a level", "Səviyyə seç"],
+      x: ["Jump between midbrain, pons, medulla and spinal cord here — or use the ↑ ↓ arrows next to the title.",
+          "Orta beyin, körpü, uzunsov beyin və onurğa beyni arasında buradan keç — və ya başlığın yanındakı ↑ ↓ oxlarından istifadə et."] },
+    { el: "#bs-svg",
+      t: ["Tap a structure", "Struktura toxun"],
+      x: ["Tap any nucleus or tract. It lights up on both sides, and the card below tells you what it does and what happens when it is damaged.",
+          "İstənilən nüvəyə və ya yola toxun. O hər iki tərəfdə işıqlanır, aşağıdakı kart isə onun nə etdiyini və zədələnəndə nə baş verdiyini deyir."] },
+    { el: ".bs-modes",
+      t: ["Test yourself", "Özünü yoxla"],
+      x: ["“Find it” names a structure and you tap it. “Name it” highlights one and you pick its name. Tick “Mix all levels” for exam-style practice.",
+          "“Tap” rejimində struktur adlanır, sən ona toxunursan. “Adını de” rejimində biri işıqlanır, sən adını seçirsən. İmtahan tipli məşq üçün “Bütün səviyyələr”i seç."] },
+  ];
+
 
   var UI = {
     next: ["Next", "Növbəti"],

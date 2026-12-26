@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Brainstem and spinal cord cross-sections atlas: interactive, with quizzes — AXON</title>
+    <meta
+      name="description"
+      content="Interactive cross-section atlas of the midbrain, pons, medulla and spinal cord: tap any nucleus or tract to see its function and lesion signs, then quiz yourself. Free, in English and Azerbaijani."
+    />
+    <meta name="author" content="Omar Garagozov" />
+    <meta property="og:site_name" content="AXON" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Brainstem and spinal cord sections — AXON" />
+    <meta
+      property="og:description"
+      content="Nine interactive cross-sections from midbrain to lumbar cord, with lesion notes and quizzes."
+    />
+    <meta property="og:url" content="https://axon.az/brainstem-sections/" />
+    <meta property="og:image" content="https://axon.az/media/og-axon.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
+    <link rel="canonical" href="https://axon.az/brainstem-sections/" />
+    <script src="../page-base.js?v=r6"></script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <meta name="theme-color" content="#020810" />
+    <link rel="stylesheet" href="../site.css?v=m65" />
+      <style>
+      .bs-layout { align-items: start; }
+      .bs-svg { display: block; width: 100%; height: auto; touch-action: manipulation; }
+      .bs-top { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-bottom: .6rem; }
+      .bs-check { display: inline-flex; align-items: center; gap: .35rem; font-size: .85rem; color: var(--text-muted); cursor: pointer; }
+      .bs-check[hidden] { display: none; }
+      .bs-head { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .6rem; margin-bottom: .4rem; }
+      .bs-lvname { margin: 0; font-size: 1.05rem; color: var(--accent); }
+      .bs-lvnote { margin: .15rem 0 0; font-size: .82rem; line-height: 1.45; color: var(--text-muted); }
+      .bs-arrow { width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--border); background: transparent; color: var(--text); font-size: 1.1rem; cursor: pointer; }
+      .bs-arrow:hover { border-color: var(--accent); color: var(--accent); }
+      .bs-plate { fill: #fbfaf6; }
+      .bs-ori { font: 600 12px Inter, system-ui, sans-serif; fill: #8b8578; letter-spacing: .04em; }
+      .bs-tissue { fill: #efe6d5; stroke: none; pointer-events: none; }
+      .bs-edge, .bs-tissue:not(.bs-tissue--half) { stroke: #9c8f78; stroke-width: 2; fill: none; }
+      ellipse.bs-tissue { fill: #efe6d5; }
+      .bs-fissure, .bs-septum { stroke: #9c8f78; stroke-width: 2; fill: none; }
+      .bs-s { cursor: pointer; outline: none; }
+      .bs-s ellipse, .bs-s path:not(.bs-line):not(.bs-hitline) { stroke-width: 1.4; transition: fill .15s; }
+      .bs-t ellipse, .bs-t path { fill: #a9cbe8; stroke: #5f8fbd; }
+      .bs-n ellipse, .bs-n path { fill: #f0c08f; stroke: #b9864f; }
+      .bs-c ellipse, .bs-c path { fill: #ec9a8e; stroke: #b5584b; }
+      .bs-g ellipse, .bs-g path { fill: #d9c6a5; stroke: #a48c62; }
+      .bs-v ellipse, .bs-v path { fill: #5d84b0; stroke: #3d6390; }
+      .bs-line { fill: none; stroke: #b5584b; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1 6; }
+      .bs-f .bs-line { stroke-dasharray: none; stroke-width: 2.6; opacity: .85; }
+      .bs-hitline { fill: none; stroke: transparent; stroke-width: 16; }
+      .bs-s:hover ellipse, .bs-s:hover path:not(.bs-hitline), .bs-s:focus-visible ellipse { filter: brightness(1.08); stroke-width: 2.4; }
+      .bs-s.is-sel ellipse, .bs-s.is-sel path:not(.bs-line):not(.bs-hitline), .bs-s.is-q ellipse, .bs-s.is-q path:not(.bs-line):not(.bs-hitline) { fill: #ffd166; stroke: #c98a00; stroke-width: 2.6; }
+      .bs-s.is-sel .bs-line, .bs-s.is-q .bs-line { stroke: #e09f00; stroke-width: 4.5; }
+      .bs-s.is-wrong ellipse, .bs-s.is-wrong path:not(.bs-hitline) { fill: #ff8a96; stroke: #d6334a; }
+      .bs-lab { pointer-events: none; }
+      .bs-leader { fill: none; stroke: #6f6a60; stroke-width: 1; opacity: .7; }
+      .bs-dot { fill: #3f3a33; }
+      .bs-ltext { font: 500 12.5px Inter, system-ui, sans-serif; fill: #2b2823; }
+      .bs-lab.is-sel .bs-ltext { font-weight: 700; fill: #a86f00; }
+      .bs-card { margin-top: .8rem; padding: .9rem 1rem; border: 1px solid var(--border); border-radius: 12px; min-height: 4.5rem; }
+      .bs-hint { margin: 0; color: var(--text-muted); font-size: .9rem; }
+      .bs-name { margin: 0; font-size: 1.15rem; color: var(--accent); }
+      .bs-alt { margin: .15rem 0 .55rem; font-size: .82rem; color: var(--text-muted); }
+      .bs-fn, .bs-les { margin: 0 0 .5rem; font-size: .92rem; line-height: 1.55; }
+      .bs-les { padding: .5rem .7rem; border-left: 3px solid #ff5a6a; background: rgba(255, 90, 106, .07); border-radius: 0 8px 8px 0; }
+      .bs-see { margin: 0; font-size: .88rem; } .bs-see a { color: var(--accent); }
+      .bs-quiz { margin-top: .7rem; padding: .8rem 1rem; border: 1px solid var(--accent); border-radius: 12px; }
+      .bs-quiz[hidden] { display: none; }
+      .bs-qp { margin: 0 0 .5rem; font-size: .98rem; } .bs-qp b { color: var(--accent); }
+      .bs-opts { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; margin-bottom: .5rem; }
+      .bs-opt { text-align: left; }
+      .bs-verdict { margin: .2rem 0 .5rem; font-weight: 600; } .bs-verdict.is-ok { color: var(--accent); } .bs-verdict.is-bad { color: #ff5a6a; }
+      .bs-score { margin: .5rem 0 0; font-size: .8rem; color: var(--text-muted); }
+      .bs-nav { display: flex; flex-direction: column; gap: .7rem; }
+      .bs-grp__t { display: block; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); margin-bottom: .3rem; }
+      .bs-grp__b { display: flex; flex-wrap: wrap; gap: .35rem; }
+      .bs-lv { padding: .45rem .7rem; border-radius: 999px; border: 1px solid var(--border); background: transparent; color: var(--text); font-size: .84rem; cursor: pointer; }
+      .bs-lv:hover { border-color: var(--accent); }
+      .bs-lv.is-active { background: var(--accent); border-color: var(--accent); color: #04140c; font-weight: 600; }
+      .bs-key p { display: flex; align-items: center; gap: .5rem; margin: .3rem 0; font-size: .85rem; color: var(--text-muted); }
+      .bs-sw { display: inline-block; width: 16px; height: 12px; border-radius: 4px; border: 1px solid rgba(0,0,0,.25); }
+      .bs-sw--t { background: #a9cbe8; } .bs-sw--n { background: #f0c08f; } .bs-sw--c { background: #ec9a8e; } .bs-sw--g { background: #d9c6a5; } .bs-sw--v { background: #5d84b0; }
+      .bs-sw--f { height: 3px; border: 0; background: #b5584b; }
+      @media (max-width: 640px) { .bs-ltext { font-size: 15.5px; } .bs-ori { font-size: 17px; } .bs-opts { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body data-page="brainstem-sections" class="hh-page">
+    <canvas id="bg-particles" aria-hidden="true"></canvas>
+    <div id="page">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          AXON
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu" />
+        <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+        <label class="nav-burger" for="nav-toggle"><span></span></label>
+        <div class="nav-center" id="primary-navigation">
+          <a class="nav-link" href="../index.html" data-nav="home" data-en="Home" data-az="Ana səhifə">Home</a>
+          <a class="nav-link" href="../brain-bee.html" data-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+          <a class="nav-link" href="../atlas.html" data-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+          <a class="nav-link" href="../brain-scans/index.html" data-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+          <a class="nav-link" href="../book.html" data-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+          <a class="nav-link" href="../about.html" data-nav="about" data-en="About" data-az="Haqqında">About</a>
+        </div>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="lang-en" class="is-active">EN</button>
+            <button type="button" id="lang-az">AZ</button>
+          </div>
+          <button type="button" class="theme-pill" id="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-pill__knob" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <section class="hh-app">
+        <header class="hh-app__head">
+          <div class="hh-app__titles">
+            <div class="tag" data-en="Atlas · Cross-sections" data-az="Atlas · Kəsiklər">Atlas · Cross-sections</div>
+            <h1 class="hh-app__title" data-en="Brainstem and spinal cord sections" data-az="Beyin gövdəsi və onurğa beyni kəsikləri">Brainstem and spinal cord sections</h1>
+            <p class="hh-app__lead" data-en="Nine levels from the midbrain to the lumbar cord — the slices every neuroanatomy exam asks about. Tap any structure to see what it does and what happens when it is damaged, then test yourself." data-az="Orta beyindən bel onurğa beyninə qədər doqquz səviyyə — hər neyroanatomiya imtahanında soruşulan kəsiklər. Nə etdiyini və zədələnəndə nə baş verdiyini görmək üçün istənilən struktura toxun, sonra özünü yoxla.">Nine levels from the midbrain to the lumbar cord — the slices every neuroanatomy exam asks about. Tap any structure to see what it does and what happens when it is damaged, then test yourself.</p>
+            <p class="hh-related"><a href="../atlas.html" data-en="All atlases →" data-az="Bütün atlaslar →">All atlases →</a> · <a href="../yollar.html" data-en="Pathway tracer →" data-az="Sinir yolları →">Pathway tracer →</a></p>
+          </div>
+        </header>
+        <div class="hh-layout bs-layout">
+          <div class="hh-stage publish-panel">
+            <div class="bs-top">
+              <div class="hh-speed bs-modes" role="group">
+                <button type="button" class="hh-btn hh-btn--ghost bs-mode is-active" data-mode="explore" aria-pressed="true" data-en="Explore" data-az="Araşdır">Explore</button>
+                <button type="button" class="hh-btn hh-btn--ghost bs-mode" data-mode="find" aria-pressed="false" data-en="Find it" data-az="Tap">Find it</button>
+                <button type="button" class="hh-btn hh-btn--ghost bs-mode" data-mode="name" aria-pressed="false" data-en="Name it" data-az="Adını de">Name it</button>
+              </div>
+              <label class="bs-check" id="bs-labwrap"><input type="checkbox" id="bs-labels" /> <span data-en="Labels" data-az="Adlar">Labels</span></label>
+              <label class="bs-check" id="bs-mixwrap" hidden><input type="checkbox" id="bs-mix" /> <span data-en="Mix all levels" data-az="Bütün səviyyələr">Mix all levels</span></label>
+            </div>
+            <div class="bs-head">
+              <button type="button" class="bs-arrow" id="bs-prev" aria-label="Previous level">↑</button>
+              <div><h2 class="bs-lvname" id="bs-level-name"></h2><p class="bs-lvnote" id="bs-level-note"></p></div>
+              <button type="button" class="bs-arrow" id="bs-nextlv" aria-label="Next level">↓</button>
+            </div>
+            <svg class="bs-svg" id="bs-svg" viewBox="0 0 760 470" role="img" aria-label="Cross-section"></svg>
+            <div class="bs-quiz" id="bs-quiz" hidden></div>
+            <div class="bs-card" id="bs-card" aria-live="polite"></div>
+          </div>
+          <aside class="hh-controls publish-panel" aria-label="Levels">
+            <h2 class="hh-controls__title" data-en="Pick a level" data-az="Səviyyə seç">Pick a level</h2>
+            <div class="bs-nav"><div class="bs-grp"><span class="bs-grp__t" data-en="Midbrain" data-az="Orta beyin">Midbrain</span><div class="bs-grp__b"><button type="button" class="bs-lv" data-i="0" aria-pressed="false" data-en="Sup. colliculus" data-az="Yuxarı təpəcik">Sup. colliculus</button><button type="button" class="bs-lv" data-i="1" aria-pressed="false" data-en="Inf. colliculus" data-az="Aşağı təpəcik">Inf. colliculus</button></div></div><div class="bs-grp"><span class="bs-grp__t" data-en="Pons" data-az="Körpü">Pons</span><div class="bs-grp__b"><button type="button" class="bs-lv" data-i="2" aria-pressed="false" data-en="Upper · V" data-az="Yuxarı · V">Upper · V</button><button type="button" class="bs-lv" data-i="3" aria-pressed="false" data-en="Lower · VI, VII" data-az="Aşağı · VI, VII">Lower · VI, VII</button></div></div><div class="bs-grp"><span class="bs-grp__t" data-en="Medulla" data-az="Uzunsov beyin">Medulla</span><div class="bs-grp__b"><button type="button" class="bs-lv" data-i="4" aria-pressed="false" data-en="Upper · olive" data-az="Yuxarı · zeytun">Upper · olive</button><button type="button" class="bs-lv" data-i="5" aria-pressed="false" data-en="Lower · decussation" data-az="Aşağı · dekussasiya">Lower · decussation</button></div></div><div class="bs-grp"><span class="bs-grp__t" data-en="Spinal cord" data-az="Onurğa beyni">Spinal cord</span><div class="bs-grp__b"><button type="button" class="bs-lv" data-i="6" aria-pressed="false" data-en="Cervical C7" data-az="Boyun C7">Cervical C7</button><button type="button" class="bs-lv" data-i="7" aria-pressed="false" data-en="Thoracic T4" data-az="Döş T4">Thoracic T4</button><button type="button" class="bs-lv" data-i="8" aria-pressed="false" data-en="Lumbar L4" data-az="Bel L4">Lumbar L4</button></div></div></div>
+            <div class="bs-key">
+              <h2 class="hh-controls__title hh-controls__title--gap" data-en="Colour key" data-az="Rəng açarı">Colour key</h2>
+              <p><i class="bs-sw bs-sw--t"></i><span data-en="Tracts (white matter)" data-az="Yollar (ağ maddə)">Tracts (white matter)</span></p>
+              <p><i class="bs-sw bs-sw--n"></i><span data-en="Nuclei" data-az="Nüvələr">Nuclei</span></p>
+              <p><i class="bs-sw bs-sw--c"></i><span data-en="Cranial nerve nuclei, lateral horn" data-az="Kəllə sinir nüvələri, yan buynuz">Cranial nerve nuclei, lateral horn</span></p>
+              <p><i class="bs-sw bs-sw--g"></i><span data-en="Grey matter areas" data-az="Boz maddə sahələri">Grey matter areas</span></p>
+              <p><i class="bs-sw bs-sw--f"></i><span data-en="Nerve fibres and roots" data-az="Sinir lifləri və köklər">Nerve fibres and roots</span></p>
+              <p><i class="bs-sw bs-sw--v"></i><span data-en="Fluid spaces" data-az="Maye boşluqları">Fluid spaces</span></p>
+            </div>
+            <p class="hh-drug-hint" data-en="Tip: use the ↑ ↓ arrow keys to move between levels." data-az="İpucu: səviyyələr arasında keçmək üçün ↑ ↓ düymələrindən istifadə et.">Tip: use the ↑ ↓ arrow keys to move between levels.</p>
+          </aside>
+        </div>
+        <article class="hh-prose publish-panel">
+          <h2 class="hh-prose__title" data-en="How to read a section" data-az="Kəsiyi necə oxumalı">How to read a section</h2>
+          <p data-en="Every slice is drawn with the back (dorsal) side up. In the brainstem, the sensory and cranial nerve nuclei sit near the floor of the ventricle at the back, the long tracts run in the middle, and the motor fibres from the cortex run along the front. In the spinal cord, the grey matter makes a butterfly: dorsal horns at the back for sensation, ventral horns at the front for movement, with the white matter tracts all around." data-az="Hər kəsik arxa (dorsal) tərəfi yuxarıda çəkilib. Beyin gövdəsində hissi və kəllə sinir nüvələri arxada, mədəciyin döşəməsi yaxınlığında yerləşir, uzun yollar ortadan keçir, qabıqdan gələn hərəki liflər isə ön tərəfdə gedir. Onurğa beynində boz maddə kəpənək şəkli yaradır: arxada hiss üçün arxa buynuzlar, önündə hərəkət üçün ön buynuzlar, ətrafında isə ağ maddə yolları.">Every slice is drawn with the back (dorsal) side up. In the brainstem, the sensory and cranial nerve nuclei sit near the floor of the ventricle at the back, the long tracts run in the middle, and the motor fibres from the cortex run along the front. In the spinal cord, the grey matter makes a butterfly: dorsal horns at the back for sensation, ventral horns at the front for movement, with the white matter tracts all around.</p>
+          <p data-en="The trick to localising a brainstem lesion is the “rule of crossed signs”: a cranial nerve problem on one side plus weakness or numbness of the opposite body means the lesion is in the brainstem, at the level of that cranial nerve, on the side of the cranial nerve problem." data-az="Beyin gövdəsi zədəsini tapmağın açarı “çarpaz əlamətlər qaydası”dır: bir tərəfdə kəllə siniri problemi və bədənin əks tərəfində zəiflik və ya keyləşmə zədənin beyin gövdəsində, həmin kəllə sinirinin səviyyəsində və kəllə siniri problemi olan tərəfdə olduğunu göstərir.">The trick to localising a brainstem lesion is the “rule of crossed signs”: a cranial nerve problem on one side plus weakness or numbness of the opposite body means the lesion is in the brainstem, at the level of that cranial nerve, on the side of the cranial nerve problem.</p>
+          <p class="hh-prose__note" data-en="These are simplified teaching diagrams, not tracings of real slices: shapes and sizes are approximate and only the structures most often examined are shown. Check them against a stained-section atlas when you study for an exam." data-az="Bunlar real kəsiklərin surəti deyil, sadələşdirilmiş tədris diaqramlarıdır: forma və ölçülər təxminidir və yalnız ən çox soruşulan strukturlar göstərilib. İmtahana hazırlaşanda onları boyanmış kəsiklər atlası ilə müqayisə edin.">These are simplified teaching diagrams, not tracings of real slices: shapes and sizes are approximate and only the structures most often examined are shown. Check them against a stained-section atlas when you study for an exam.</p>
+          <p class="hh-credit">© Omar Garagozov 2026</p>
+        </article>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-stack">
+          <a class="footer-brand" href="../index.html">AXON</a>
+          <nav class="footer-links" aria-label="Site">
+            <div class="footer-links__col">
+              <a href="../atlas.html" data-footer-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+              <a href="../brain-bee.html" data-footer-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+              <a href="../brain-scans/index.html" data-footer-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+              <a href="../hodgkin-huxley/" data-footer-nav="hodgkin-huxley" data-en="Neuron simulator" data-az="Neyron simulyatoru">Neuron simulator</a>
+              <a href="../publish.html" data-footer-nav="publish" data-en="Publish" data-az="Nəşr et">Publish</a>
+            </div>
+            <div class="footer-links__col">
+              <a href="../articles.html" data-footer-nav="articles" data-en="Articles" data-az="Məqalələr">Articles</a>
+              <a href="../teachers.html" data-footer-nav="teachers" data-en="For teachers" data-az="Müəllimlər üçün">For teachers</a>
+              <a href="../book.html" data-footer-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+              <a href="../about.html" data-footer-nav="about" data-en="About" data-az="Haqqında">About</a>
+            </div>
+          </nav>
+        </div>
+        <div class="footer-center">© 2026 AXON</div>
+      </footer>
+    </div>
+
+    <script src="../site-shell.js?v=r1"></script>
+    <script src="../particles-bg.js?v=r1"></script>
+    <script src="structures.js?v=1"></script>
+    <script src="levels.js?v=1"></script>
+    <script src="app.js?v=1"></script>
+    <script src="../tour.js?v=8" data-tour="bss"></script>
+    <script src="../page-sources.js?v=r1" defer></script>
+  </body>
+</html>
