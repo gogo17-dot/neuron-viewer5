@@ -440,6 +440,16 @@
           "Hal testi sənə pasiyent hekayəsi verir. Şəkil testi yalnız zədəni göstərir. Sindromu adlandır."] },
   ];
 
+  T.cn = [
+    { t: ["Break a reflex", "Refleksi qır"],
+      x: ["Pick a reflex, cut one nerve with the scissors buttons, then test each side. Blue is the sensory (afferent) path, orange the motor (efferent) path.",
+          "Refleks seç, qayçı düymələri ilə bir siniri kəs, sonra hər tərəfi yoxla. Mavi hissi (afferent), narıncı hərəki (efferent) yoldur."] },
+    { el: ".cn-modes",
+      t: ["Then read it backwards", "Sonra tərsinə oxu"],
+      x: ["Reflex quiz shows only the responses: find the cut nerve. Lesion cases give a patient and a drawing: name the nerve and the side.",
+          "Refleks testi yalnız reaksiyaları göstərir: kəsilmiş siniri tap. Zədə hallarında pasiyent və şəkil verilir: siniri və tərəfi adlandır."] },
+  ];
+
   var UI = {
     next: ["Next", "Növbəti"],
     back: ["Back", "Geri"],
