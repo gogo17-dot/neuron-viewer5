@@ -1,6 +1,7 @@
 /**
  * AXON — Hodgkin–Huxley squid giant axon teaching simulator.
- * Forward Euler, dt = 0.01 ms. Classic 1952 parameters, modern sign convention.
+ * Rush–Larsen (exponential Euler for m, h, n; forward Euler for V), dt = 0.01 ms.
+ * Classic 1952 parameters, modern sign convention.
  */
 (function () {
   "use strict";
@@ -241,6 +242,13 @@
     pulses.push({ t0: t0, t1: t0 + duration, a: amplitude });
   }
 
+  function gateStep(x, a, b) {
+    var s = a + b;
+    if (!(s > 0)) return x;
+    var xinf = a / s;
+    return xinf + (x - xinf) * Math.exp(-DT * s);
+  }
+
   function stepOnce() {
     var r = ratesNow(V);
     var gNa = ttx ? 0 : gNaMax;
@@ -252,14 +260,14 @@
     var IL = gL * (V - EL);
 
     var dV = (Istim - INa - IK - IL) / Cm;
-    var dm = r.am * (1 - m) - r.bm * m;
-    var dh = r.ah * (1 - h) - r.bh * h;
-    var dn = r.an * (1 - n) - r.bn * n;
 
+    // Rush–Larsen: voltage by forward Euler, each gate by its exact
+    // exponential relaxation toward x∞ over one step (stable even when
+    // high temperatures make the rates very fast).
     V += dV * DT;
-    m += dm * DT;
-    h += dh * DT;
-    n += dn * DT;
+    m = gateStep(m, r.am, r.bm);
+    h = gateStep(h, r.ah, r.bh);
+    n = gateStep(n, r.an, r.bn);
 
     // clamp gates to [0,1] against tiny numerical overshoot
     if (m < 0) m = 0;

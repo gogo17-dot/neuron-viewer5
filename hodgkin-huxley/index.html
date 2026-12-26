@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>AXON — Neuron simulator</title>
+    <title>Hodgkin–Huxley neuron simulator (interactive, free) — AXON</title>
     <meta
       name="description"
       content="Interactive neuron simulator: inject current, watch the action potential, and see how Na⁺ and K⁺ gating (m, h, n) shape the spike — Hodgkin–Huxley teaching model."
@@ -11,7 +11,7 @@
     <meta name="author" content="Omar Garagozov" />
     <meta property="og:site_name" content="AXON" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="AXON — Neuron simulator" />
+    <meta property="og:title" content="Hodgkin–Huxley neuron simulator — AXON" />
     <meta
       property="og:description"
       content="Watch membrane voltage and gating variables, block channels with TTX/TEA, and learn why a spike looks the way it does."
@@ -23,7 +23,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
     <link rel="canonical" href="https://axon.az/hodgkin-huxley/" />
-    <script src="../page-base.js?v=r5"></script>
+    <script src="../page-base.js?v=r6"></script>
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -34,7 +34,7 @@
     <link rel="icon" href="../favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
     <meta name="theme-color" content="#020810" />
-    <link rel="stylesheet" href="../site.css?v=inter1" />
+    <link rel="stylesheet" href="../site.css?v=m65" />
   </head>
   <body data-page="hodgkin-huxley" class="hh-page">
     <canvas id="bg-particles" aria-hidden="true"></canvas>
@@ -77,7 +77,7 @@
         <header class="hh-app__head">
           <div class="hh-app__titles">
             <div class="tag" data-en="Action potential model" data-az="Aksiyon potensialı modeli">Action potential model</div>
-            <h1 class="hh-app__title" data-en="Neuron simulator" data-az="Neyron simulyatoru">Neuron simulator</h1>
+            <h1 class="hh-app__title" data-en="Hodgkin–Huxley neuron simulator" data-az="Neyron simulyatoru">Hodgkin–Huxley neuron simulator</h1>
             <p
               class="hh-app__lead"
               data-en="Inject current into a model neuron and watch why the spike shape follows from Na⁺ and K⁺ gating — m rises fast, h falls, n lags. Pick Squid axon for the classic 1952 equations, or Mammalian-like for a faster cortical-style rate set."
@@ -317,8 +317,8 @@
 
     <script src="../site-shell.js?v=r1"></script>
     <script src="../particles-bg.js?v=r1"></script>
-    <script src="app.js?v=r1"></script>
-      <script src="../tour.js?v=3" data-tour="hh"></script>
+    <script src="app.js?v=r2"></script>
+      <script src="../tour.js?v=4" data-tour="hh"></script>
     <script src="../page-sources.js?v=r1" defer></script>
   </body>
 </html>

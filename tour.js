@@ -277,7 +277,7 @@
   function markSeen() { try { localStorage.setItem(KEY, "1"); } catch (e) {} }
 
   var css =
-    ".ax-tour-btn{position:fixed;right:14px;top:72px;z-index:900;display:inline-flex;align-items:center;gap:.4rem;padding:.5rem .85rem;border:1px solid var(--accent,#00ff8c);border-radius:999px;background:var(--card-bg,#06141c);color:var(--accent,#00ff8c);font:600 .8rem Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.35)}" +
+    ".ax-tour-btn{position:absolute;right:14px;top:72px;z-index:900;display:inline-flex;align-items:center;gap:.4rem;padding:.5rem .85rem;border:1px solid var(--accent,#00ff8c);border-radius:999px;background:var(--card-bg,#06141c);color:var(--accent,#00ff8c);font:600 .8rem Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.35)}" +
     ".ax-tour-btn b{display:grid;place-items:center;width:1.2rem;height:1.2rem;border-radius:50%;background:var(--accent,#00ff8c);color:#02100a;font-size:.75rem}" +
     ".ax-tour{position:fixed;inset:0;z-index:2000}" +
     ".ax-tour__shade{position:fixed;inset:0;background:rgba(2,10,16,.72)}" +

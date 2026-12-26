@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Membrane potential lab · Membran potensialı laboratoriyası — AXON</title>
+    <title>Nernst &amp; Goldman (GHK) equation calculator: membrane potential lab — AXON</title>
     <meta
       name="description"
       content="Change ion concentrations and permeabilities and watch the resting membrane potential move. Nernst and Goldman equations, live, in English and Azerbaijani."
@@ -23,7 +23,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
     <link rel="canonical" href="https://axon.az/membrane-potential/" />
-    <script src="../page-base.js?v=r5"></script>
+    <script src="../page-base.js?v=r6"></script>
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -34,7 +34,7 @@
     <link rel="icon" href="../favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
     <meta name="theme-color" content="#020810" />
-    <link rel="stylesheet" href="../site.css?v=l59" />
+    <link rel="stylesheet" href="../site.css?v=m65" />
       <style>
       .mp-svg { display: block; width: 100%; height: auto; }
       .mp-read { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; margin-bottom: .9rem; }
@@ -46,6 +46,12 @@
       .mp-k { color: #a466d4; } .mp-na { color: #4a8fe0; } .mp-cl { color: #3fb36b; }
       [data-theme="day"] .mp-k { color: #7b3fa6; } [data-theme="day"] .mp-na { color: #1f5fae; } [data-theme="day"] .mp-cl { color: #23824a; }
       .mp-eq { font-family: "Inter", system-ui, sans-serif; font-size: .9rem; padding: .7rem .9rem; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 6%, transparent); margin: 0 0 1rem; overflow-x: auto; white-space: nowrap; color: var(--text); }
+      .mp-eq--frac { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem; }
+      .mp-frac { display: inline-flex; flex-direction: column; text-align: center; }
+      .mp-frac > span { padding: 0 .3rem; }
+      .mp-frac > span:first-child { border-bottom: 1.5px solid currentColor; padding-bottom: .2rem; }
+      .mp-frac > span:last-child { padding-top: .2rem; }
+      @media (max-width: 640px) { .mp-eq { font-size: .8rem; padding: .6rem .6rem; } .mp-eq--frac { white-space: normal; } .mp-frac > span { padding: 0 .1rem; } }
       .hh-prose ol { margin: 0 0 1rem 1.2rem; padding: 0; color: var(--text-muted); font-size: .95rem; line-height: 1.6; max-width: 52rem; }
       .hh-prose li { margin-bottom: .5rem; }
       @media (max-width: 600px) { .mp-read { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -209,7 +215,7 @@
           <p data-en="Each ion is pulled two ways: down its concentration gradient, and by the voltage across the membrane. The voltage at which the two pulls cancel is that ion's equilibrium potential (E), given by the Nernst equation. K⁺ is crowded inside, so it wants to leave and E for K⁺ is negative; Na⁺ is crowded outside, so E for Na⁺ is positive." data-az="Hər iona iki qüvvə təsir edir: qatılıq qradiyenti və membran üzərindəki gərginlik. Bu iki qüvvənin bir-birini tarazladığı gərginlik həmin ionun tarazlıq potensialıdır (E) və Nernst tənliyi ilə hesablanır. K⁺ içəridə sıxdır, ona görə çıxmaq istəyir və K⁺ üçün E mənfidir; Na⁺ xaricdə sıxdır, ona görə Na⁺ üçün E müsbətdir.">Each ion is pulled two ways: down its concentration gradient, and by the voltage across the membrane. The voltage at which the two pulls cancel is that ion's equilibrium potential (E), given by the Nernst equation. K⁺ is crowded inside, so it wants to leave and E for K⁺ is negative; Na⁺ is crowded outside, so E for Na⁺ is positive.</p>
           <p class="mp-eq">E<sub>ion</sub> = (RT / zF) · ln([ion]<sub>out</sub> / [ion]<sub>in</sub>)</p>
           <p data-en="The real membrane potential is a weighted average of all three, and the weights are the permeabilities. That is the Goldman (GHK) equation. At rest the membrane is far more permeable to K⁺ than to Na⁺, so the potential sits close to E for K⁺." data-az="Həqiqi membran potensialı hər üçünün çəkili ortalamasıdır, çəkilər isə keçiriciliklərdir. Bu, Goldman (GHK) tənliyidir. Sakit vəziyyətdə membran K⁺ üçün Na⁺-dan qat-qat keçiricidir, buna görə potensial K⁺ üçün E-yə yaxın dayanır.">The real membrane potential is a weighted average of all three, and the weights are the permeabilities. That is the Goldman (GHK) equation. At rest the membrane is far more permeable to K⁺ than to Na⁺, so the potential sits close to E for K⁺.</p>
-          <p class="mp-eq">V<sub>m</sub> = (RT / F) · ln( (P<sub>K</sub>[K⁺]<sub>out</sub> + P<sub>Na</sub>[Na⁺]<sub>out</sub> + P<sub>Cl</sub>[Cl⁻]<sub>in</sub>) / (P<sub>K</sub>[K⁺]<sub>in</sub> + P<sub>Na</sub>[Na⁺]<sub>in</sub> + P<sub>Cl</sub>[Cl⁻]<sub>out</sub>) )</p>
+          <p class="mp-eq mp-eq--frac">V<sub>m</sub> = (RT / F) · ln <span class="mp-frac"><span>P<sub>K</sub>[K⁺]<sub>out</sub> + P<sub>Na</sub>[Na⁺]<sub>out</sub> + P<sub>Cl</sub>[Cl⁻]<sub>in</sub></span><span>P<sub>K</sub>[K⁺]<sub>in</sub> + P<sub>Na</sub>[Na⁺]<sub>in</sub> + P<sub>Cl</sub>[Cl⁻]<sub>out</sub></span></span></p>
           <h2 class="hh-prose__title" data-en="Try this" data-az="Bunu sınayın">Try this</h2>
           <ol>
             <li data-en="Press Spike peak. Na⁺ permeability jumps about 400-fold and the potential swings up towards E for Na⁺. That is the top of an action potential." data-az="Spike zirvəsi düyməsini basın. Na⁺ keçiriciliyi təxminən 400 dəfə artır və potensial Na⁺ üçün E-yə doğru qalxır. Bu, fəaliyyət potensialının zirvəsidir.">Press Spike peak. Na⁺ permeability jumps about 400-fold and the potential swings up towards E for Na⁺. That is the top of an action potential.</li>
@@ -247,7 +253,7 @@
 
     <script src="../site-shell.js?v=r1"></script>
     <script src="../particles-bg.js?v=r1"></script>
-    <script src="app.js?v=1"></script>
+    <script src="app.js?v=2"></script>
     <script src="../page-sources.js?v=r1" defer></script>
   </body>
 </html>

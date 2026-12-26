@@ -42,6 +42,12 @@
     var t = localStorage.getItem("neyron_theme");
     if (t === "day" || t === "night") document.documentElement.setAttribute("data-theme", t);
     var l = localStorage.getItem("neyron_lang");
+    /* A shared link can pick the language: ?lang=en or ?lang=az (remembered). */
+    var q = (location.search.match(/[?&]lang=(en|az)\b/) || [])[1];
+    if (q) {
+      l = q;
+      localStorage.setItem("neyron_lang", l);
+    }
     /* First visit: open in Azerbaijani. The EN/AZ toggle still switches and is remembered. */
     if (l !== "az" && l !== "en") {
       l = "az";

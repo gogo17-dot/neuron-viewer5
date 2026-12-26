@@ -125,13 +125,19 @@
       { v: v.ecl, col: c.cl, t: "E Cl⁻" },
       { v: v.ena, col: c.na, t: "E Na⁺" },
     ].sort(function (a, b) { return a.v - b.v; });
-    var lastX = -999, row = 0;
+    var lastX = -999, row = 0, vmX = px(v.vm);
     marks.forEach(function (m) {
       var x = px(m.v);
       row = x - lastX < 46 ? row + 1 : 0;
       lastX = x;
       svg += '<path d="M' + x.toFixed(1) + "," + (Y - 2) + ' l-5,-7 h10 z" fill="' + m.col + '"/>';
-      svg += '<text x="' + x.toFixed(1) + '" y="' + (Y - 16 - row * 15) + '" font-size="11.5" text-anchor="middle" font-weight="700" fill="' + m.col + '">' + m.t + "</text>";
+      // keep a label off the Vm line when an E sits right next to Vm
+      var tx = x, anchor = "middle";
+      if (Math.abs(x - vmX) < 24) {
+        if (x + 50 < X1) { tx = Math.max(x, vmX) + 7; anchor = "start"; }
+        else { tx = Math.min(x, vmX) - 7; anchor = "end"; }
+      }
+      svg += '<text x="' + tx.toFixed(1) + '" y="' + (Y - 16 - row * 15) + '" font-size="11.5" text-anchor="' + anchor + '" font-weight="700" fill="' + m.col + '">' + m.t + "</text>";
     });
     var vx = px(v.vm);
     var lx = Math.max(X0 + 30, Math.min(X1 - 30, vx));

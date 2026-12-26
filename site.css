@@ -2373,7 +2373,7 @@ body.synapse-atlas-page .atlas-embed-frame.synapse-embed-wrap {
 
 /* —— Neuron dynamics (LIF teaching sim) —— */
 .neuron-dynamics-page .ndyn-main {
-  padding-top: clamp(1.5rem, 4vw, 2.5rem);
+  padding-top: calc(60px + clamp(1.5rem, 4vw, 2.5rem));
   padding-bottom: clamp(2rem, 5vw, 3.5rem);
 }
 
@@ -2593,7 +2593,7 @@ body.hh-page #page {
   flex: 1 1 auto;
   width: min(1180px, 100%);
   margin: 0 auto;
-  padding: clamp(1.1rem, 3vw, 2rem) max(16px, env(safe-area-inset-left, 0px))
+  padding: calc(60px + clamp(1.1rem, 3vw, 2rem)) max(16px, env(safe-area-inset-left, 0px))
     clamp(2rem, 5vw, 3.5rem) max(16px, env(safe-area-inset-right, 0px));
   box-sizing: border-box;
 }
