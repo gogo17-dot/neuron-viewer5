@@ -464,6 +464,20 @@
           "Hal testi sənə pasiyent verir; şəkil testi yalnız sahəni göstərir. Arteriyanı adlandır."] },
   ];
 
+  T.ct = [
+    { t: ["Real patients, real bleeds", "Real xəstələr, real qansızmalar"],
+      x: ["Six real head CTs. Start with case 1, the normal brain, then open the bleeds one by one.",
+          "Altı real baş KT-si. Normal beyin olan hal 1-dən başla, sonra qansızmaları bir-bir aç."] },
+    { el: "#ct-wrap",
+      t: ["Scroll and look", "Vərəqlə və bax"],
+      x: ["Drag up and down to move through the head. The red outline is the blood, the green arrow points at it. The patient's left is on your right.",
+          "Başın içində hərəkət etmək üçün yuxarı-aşağı sürüşdür. Qırmızı kontur qandır, yaşıl ox onu göstərir. Pasiyentin solu sizin sağınızdadır."] },
+    { el: ".ct-mode[data-mode=quiz]",
+      t: ["Name the bleed", "Qansızmanı adlandır"],
+      x: ["A random scan, no outline, no name. Say which bleed it is from its shape and place.",
+          "Təsadüfi skan, kontursuz və adsız. Forması və yerinə görə hansı qansızma olduğunu de."] },
+  ];
+
   T.mri = [
     { t: ["Scroll like a radiologist", "Radioloq kimi vərəqlə"],
       x: ["Pick a plane, then drag up and down on the scan (or use the slider) to move through the brain slice by slice.",
