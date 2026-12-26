@@ -131,3 +131,22 @@
     });
   } catch (e) {}
 })();
+
+/* Accounts (optional): load the config; only when it has a Supabase url and key,
+   load the sync module. With an empty config nothing else is loaded. */
+(function () {
+  try {
+    var s = document.createElement("script");
+    s.src = "/axon-auth-config.js?v=1";
+    s.onload = function () {
+      var C = window.AXON_AUTH;
+      if (!C || !C.url || !C.key || window.__axonAcctLoaded) return;
+      window.__axonAcctLoaded = true;
+      var m = document.createElement("script");
+      m.type = "module";
+      m.src = "/axon-account.js?v=1";
+      document.head.appendChild(m);
+    };
+    document.head.appendChild(s);
+  } catch (e) {}
+})();

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Sign in — AXON</title>
+    <meta
+      name="description"
+      content="Sign in to AXON to keep your progress on all your devices."
+    />
+    <meta name="author" content="Omar Garagozov" />
+    <meta property="og:site_name" content="AXON" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sign in — AXON" />
+    <meta
+      property="og:description"
+      content="Keep your AXON progress on all your devices."
+    />
+    <meta property="og:url" content="https://axon.az/signin.html" />
+    <meta property="og:image" content="https://axon.az/media/og-axon.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
+    <link rel="canonical" href="https://axon.az/signin.html" />
+    <script src="page-base.js?v=r7"></script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="theme-color" content="#020810" />
+    <link rel="stylesheet" href="site.css?v=acct1" />
+      <style>
+      .si-box { max-width: 460px; margin: 0 auto; padding: 1.4rem 1.3rem; border: 1px solid var(--border); border-radius: 16px; }
+      .si-box[hidden], .si-box form[hidden], .si-sec[hidden] { display: none; }
+      .si-box h2 { margin: 0 0 .4rem; font-size: 1.25rem; color: var(--accent); }
+      .si-box p { line-height: 1.55; color: var(--text-muted); font-size: .93rem; }
+      .si-box label.si-l { display: block; margin: .8rem 0 .3rem; font-size: .85rem; color: var(--text-muted); }
+      .si-box input[type=email], .si-box input[type=text] { width: 100%; box-sizing: border-box; padding: .7rem .8rem; border-radius: 10px; border: 1px solid var(--border); background: transparent; color: var(--text); font-size: 1rem; }
+      .si-code-in { letter-spacing: .4em; font-size: 1.3rem !important; text-align: center; }
+      .si-age { display: flex; gap: .5rem; align-items: flex-start; margin: .8rem 0; font-size: .88rem; color: var(--text-muted); }
+      .si-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .9rem; }
+      .si-msg { min-height: 1.2em; font-size: .88rem; } .si-msg.is-err { color: #ff5a6a; }
+      .si-or { text-align: center; margin: .9rem 0 .2rem; font-size: .8rem; color: var(--text-muted); }
+      .si-link { background: none; border: 0; color: var(--accent); cursor: pointer; padding: 0; font: inherit; text-decoration: underline; }
+      .si-why { max-width: 460px; margin: 1rem auto 0; font-size: .85rem; color: var(--text-muted); line-height: 1.55; }
+    </style>
+  </head>
+  <body data-page="signin" class="hh-page">
+    <canvas id="bg-particles" aria-hidden="true"></canvas>
+    <div id="page">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          AXON
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu" />
+        <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+        <label class="nav-burger" for="nav-toggle"><span></span></label>
+        <div class="nav-center" id="primary-navigation">
+          <a class="nav-link" href="index.html" data-nav="home" data-en="Home" data-az="Ana səhifə">Home</a>
+          <a class="nav-link" href="brain-bee.html" data-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+          <a class="nav-link" href="atlas.html" data-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+          <a class="nav-link" href="brain-scans/index.html" data-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+          <a class="nav-link" href="book.html" data-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+          <a class="nav-link" href="about.html" data-nav="about" data-en="About" data-az="Haqqında">About</a>
+        </div>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="lang-en" class="is-active">EN</button>
+            <button type="button" id="lang-az">AZ</button>
+          </div>
+          <button type="button" class="theme-pill" id="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-pill__knob" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <section class="hh-app">
+        <header class="hh-app__head">
+          <div class="hh-app__titles">
+            <div class="tag" data-en="Account" data-az="Hesab">Account</div>
+            <h1 class="hh-app__title" data-en="Sign in to AXON" data-az="AXON-a daxil ol">Sign in to AXON</h1>
+            <p class="hh-app__lead" data-en="Signing in keeps your progress the same on your phone and your computer: practice history, spaced review, best scores and streaks. AXON stays free, and you can use everything without an account." data-az="Daxil olmaq irəliləyişini telefonunda və kompüterində eyni saxlayır: məşq tarixçəsi, aralıqlı təkrar, ən yaxşı nəticələr və ardıcıllıqlar. AXON pulsuz qalır və hesabsız da hər şeydən istifadə edə bilərsən.">Signing in keeps your progress the same on your phone and your computer: practice history, spaced review, best scores and streaks. AXON stays free, and you can use everything without an account.</p>
+          </div>
+        </header>
+        <div class="publish-panel">
+          <div class="si-box" id="si-off" hidden>
+            <h2 data-en="Accounts are coming soon" data-az="Hesablar tezliklə">Accounts are coming soon</h2>
+            <p data-en="For now your progress is saved on this device." data-az="Hələlik irəliləyişin bu cihazda saxlanılır.">For now your progress is saved on this device.</p>
+            <div class="si-row"><a class="hh-btn" id="si-off-go" href="brain-bee.html" data-en="Continue →" data-az="Davam et →">Continue →</a></div>
+          </div>
+          <div class="si-box" id="si-in" hidden>
+            <h2 data-en="You're signed in" data-az="Daxil olmusan">You're signed in</h2>
+            <p id="si-in-who"></p>
+            <div class="si-row"><a class="hh-btn" id="si-in-go" href="brain-bee.html" data-en="Continue →" data-az="Davam et →">Continue →</a></div>
+            <div data-axon-account data-full style="margin-top:1rem"></div>
+          </div>
+          <div class="si-sec" id="si-email-sec">
+            <form id="si-email" class="si-box" hidden novalidate>
+              <h2 data-en="Get a sign-in code" data-az="Giriş kodu al">Get a sign-in code</h2>
+              <p data-en="No password. We email you a 6-digit code." data-az="Parol yoxdur. E-poçtuna 6 rəqəmli kod göndəririk.">No password. We email you a 6-digit code.</p>
+              <label class="si-l" for="si-email-input" data-en="Email" data-az="E-poçt">Email</label>
+              <input type="email" id="si-email-input" autocomplete="email" inputmode="email" />
+              <label class="si-age"><input type="checkbox" id="si-age" /> <span data-en="I am 13 or older." data-az="13 yaşım və ya daha çoxdur.">I am 13 or older.</span></label>
+              <p class="si-msg" id="si-msg-1" aria-live="polite"></p>
+              <div class="si-row"><button type="submit" class="hh-btn" id="si-send" data-en="Send code" data-az="Kodu göndər">Send code</button></div>
+              <div id="si-google-wrap" hidden><p class="si-or" data-en="or" data-az="və ya">or</p><button type="button" class="hh-btn hh-btn--ghost" id="si-google" data-en="Continue with Google" data-az="Google ilə davam et">Continue with Google</button></div>
+              <p class="si-or"><button type="button" class="si-link" id="si-guest" data-en="Not now, continue without an account" data-az="İndi yox, hesabsız davam et">Not now, continue without an account</button></p>
+            </form>
+            <form id="si-code" class="si-box" hidden novalidate>
+              <h2 data-en="Check your email" data-az="E-poçtunu yoxla">Check your email</h2>
+              <label class="si-l" for="si-code-input" id="si-code-label"></label>
+              <input type="text" id="si-code-input" class="si-code-in" inputmode="numeric" autocomplete="one-time-code" maxlength="8" />
+              <p class="si-msg" id="si-msg-2" aria-live="polite"></p>
+              <div class="si-row"><button type="submit" class="hh-btn" id="si-verify" data-en="Sign in" data-az="Daxil ol">Sign in</button><button type="button" class="hh-btn hh-btn--ghost" id="si-back" data-en="Use another email" data-az="Başqa e-poçt">Use another email</button></div>
+            </form>
+            <div id="si-down" class="si-box" hidden>
+              <h2 data-en="Sign-in is not available right now" data-az="Giriş hazırda mümkün deyil">Sign-in is not available right now</h2>
+              <p data-en="Your progress is still saved on this device. Please try again later." data-az="İrəliləyişin yenə də bu cihazda saxlanılır. Zəhmət olmasa sonra yenidən cəhd et.">Your progress is still saved on this device. Please try again later.</p>
+            </div>
+          </div>
+          <p class="si-why" data-en="We only store your email and your AXON progress, never anything else. You can delete your account and everything in it at any time. See the privacy page." data-az="Yalnız e-poçtunu və AXON irəliləyişini saxlayırıq, başqa heç nə. Hesabını və içindəki hər şeyi istənilən vaxt silə bilərsən. Məxfilik səhifəsinə bax.">We only store your email and your AXON progress, never anything else. You can delete your account and everything in it at any time. See the privacy page.</p>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-stack">
+          <a class="footer-brand" href="index.html">AXON</a>
+          <nav class="footer-links" aria-label="Site">
+            <div class="footer-links__col">
+              <a href="atlas.html" data-footer-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+              <a href="brain-bee.html" data-footer-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+              <a href="brain-scans/index.html" data-footer-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+              <a href="hodgkin-huxley/" data-footer-nav="hodgkin-huxley" data-en="Neuron simulator" data-az="Neyron simulyatoru">Neuron simulator</a>
+              <a href="publish.html" data-footer-nav="publish" data-en="Publish" data-az="Nəşr et">Publish</a>
+            </div>
+            <div class="footer-links__col">
+              <a href="articles.html" data-footer-nav="articles" data-en="Articles" data-az="Məqalələr">Articles</a>
+              <a href="teachers.html" data-footer-nav="teachers" data-en="For teachers" data-az="Müəllimlər üçün">For teachers</a>
+              <a href="book.html" data-footer-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+              <a href="about.html" data-footer-nav="about" data-en="About" data-az="Haqqında">About</a>
+            </div>
+          </nav>
+        </div>
+        <div class="footer-center">© 2026 AXON</div>
+      </footer>
+    </div>
+
+    <script src="site-shell.js?v=r1"></script>
+    <script src="particles-bg.js?v=r1"></script>
+    <script src="/axon-auth-config.js?v=1"></script>
+    <script type="module" src="/signin.js?v=1"></script>
+    <script src="page-sources.js?v=r1" defer></script>
+  </body>
+</html>
