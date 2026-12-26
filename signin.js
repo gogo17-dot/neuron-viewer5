@@ -1,4 +1,4 @@
-import "/axon-account.js?v=1";
+import "/axon-account.js?v=2";
 
 const A = window.AXON_ACCOUNT;
 const C = window.AXON_AUTH || {};
@@ -11,6 +11,7 @@ const T = {
   codeFor: { en: "Enter the code we sent to {e}", az: "{e} ünvanına göndərdiyimiz kodu yazın" },
   checkSpam: { en: "It can take a minute. Check your spam folder too.", az: "Bir dəqiqə çəkə bilər. Spam qovluğunu da yoxlayın." },
   tooMany: { en: "Too many tries. Wait a minute and try again.", az: "Çox cəhd oldu. Bir dəqiqə gözləyib yenidən cəhd edin." },
+  sendFail: { en: "Couldn't send a code to that address. Check it and try again.", az: "Bu ünvana kod göndərmək alınmadı. Yoxlayıb yenidən cəhd edin." },
   badCode: { en: "That code didn't work. Check it, or send a new one.", az: "Bu kod işləmədi. Yoxlayın və ya yenisini göndərin." },
   saving: { en: "Signed in. Saving your progress…", az: "Daxil oldunuz. İrəliləyişiniz saxlanılır…" },
   who: { en: "You're signed in as {e}.", az: "{e} kimi daxil olmusunuz." },
@@ -84,7 +85,7 @@ $("si-email").addEventListener("submit", async (e) => {
   } catch (err) {
     if ((err && err.status) === 429) msg("si-msg-1", "tooMany", true);
     else if (isDown(err)) show("si-down");
-    else msg("si-msg-1", "tooMany", true);
+    else msg("si-msg-1", "sendFail", true);
   } finally {
     $("si-send").disabled = false;
   }

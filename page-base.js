@@ -144,7 +144,7 @@
       window.__axonAcctLoaded = true;
       var m = document.createElement("script");
       m.type = "module";
-      m.src = "/axon-account.js?v=1";
+      m.src = "/axon-account.js?v=2";
       document.head.appendChild(m);
     };
     document.head.appendChild(s);
