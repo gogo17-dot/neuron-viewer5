@@ -6,7 +6,7 @@
     <title>Labelled brain MRI atlas: scroll axial, coronal and sagittal slices — AXON</title>
     <meta
       name="description"
-      content="Scroll a real T1 brain MRI in axial, coronal and sagittal planes with 45 labelled structures, search any structure and quiz yourself. Free, in English and Azerbaijani."
+      content="Scroll a real person&#39;s brain MRI in axial, coronal and sagittal planes, switch between T1, T2 and FLAIR, with 45 labelled structures and a quiz. Free, in English and Azerbaijani."
     />
     <meta name="author" content="Omar Garagozov" />
     <meta property="og:site_name" content="AXON" />
@@ -38,7 +38,9 @@
       <style>
       .mri-layout { align-items: start; }
       .mri-top { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin-bottom: .6rem; }
-      .mri-plane.is-active, .mri-mode.is-active { border-color: var(--accent); color: var(--accent); }
+      .mri-seqnote { max-width: 560px; margin: 0 auto .6rem; font-size: .84rem; line-height: 1.5; color: var(--text-muted); }
+      .mri-seq:disabled { opacity: .35; cursor: not-allowed; }
+      .mri-plane.is-active, .mri-mode.is-active, .mri-seq.is-active { border-color: var(--accent); color: var(--accent); }
       .mri-wrap { position: relative; width: 100%; max-width: 560px; margin: 0 auto; background: #000; border-radius: 12px; overflow: hidden; touch-action: none; cursor: ns-resize; user-select: none; }
       .mri-wrap img, .mri-wrap svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
       .mri-wrap img { pointer-events: none; }
@@ -112,7 +114,7 @@
           <div class="hh-app__titles">
             <div class="tag" data-en="Atlas · MRI" data-az="Atlas · MRT">Atlas · MRI</div>
             <h1 class="hh-app__title" data-en="Labelled brain MRI" data-az="Etiketli beyin MRT-si">Labelled brain MRI</h1>
-            <p class="hh-app__lead" data-en="Scroll through a real T1 MRI brain in three planes, like a radiologist. Every slice is labelled automatically from brain atlases: 45 structures from the cortex to the medulla. Then test yourself on the pin." data-az="Radioloq kimi real T1 MRT beynini üç müstəvidə vərəqlə. Hər kəsik beyin atlaslarından avtomatik etiketlənib: qabıqdan uzunsov beyinə qədər 45 struktur. Sonra sancaq üzərində özünü yoxla.">Scroll through a real T1 MRI brain in three planes, like a radiologist. Every slice is labelled automatically from brain atlases: 45 structures from the cortex to the medulla. Then test yourself on the pin.</p>
+            <p class="hh-app__lead" data-en="Scroll through one real person's brain MRI in three planes, like a radiologist, and switch between T1, T2 and FLAIR. Brain atlases were fitted to his own anatomy to label 45 structures, from the cortex to the medulla. Then test yourself on the pin." data-az="Bir real insanın beyin MRT-sini radioloq kimi üç müstəvidə vərəqlə və T1, T2 və FLAIR arasında keç. Beyin atlasları onun öz anatomiyasına uyğunlaşdırılaraq 45 struktur etiketlənib: qabıqdan uzunsov beyinə qədər. Sonra sancaq üzərində özünü yoxla.">Scroll through one real person's brain MRI in three planes, like a radiologist, and switch between T1, T2 and FLAIR. Brain atlases were fitted to his own anatomy to label 45 structures, from the cortex to the medulla. Then test yourself on the pin.</p>
             <p class="hh-related"><a href="../atlas.html" data-en="All atlases →" data-az="Bütün atlaslar →">All atlases →</a> · <a href="../brain-scans/index.html" data-en="Brain scans →" data-az="Beyin skanları →">Brain scans →</a> · <a href="../blood-supply/" data-en="Blood supply →" data-az="Qan təchizatı →">Blood supply →</a></p>
           </div>
         </header>
@@ -126,6 +128,12 @@
               <button type="button" class="hh-btn hh-btn--ghost mri-mode is-active" data-mode="explore" aria-pressed="true" data-en="Explore" data-az="Araşdır">Explore</button>
               <button type="button" class="hh-btn hh-btn--ghost mri-mode" data-mode="quiz" aria-pressed="false" data-en="Name the pin" data-az="Sancağı adlandır">Name the pin</button>
             </div>
+            <div class="mri-top mri-top--seq" role="group" aria-label="Sequence">
+              <button type="button" class="hh-btn hh-btn--ghost mri-seq is-active" data-seq="t1" aria-pressed="true">T1</button>
+              <button type="button" class="hh-btn hh-btn--ghost mri-seq" data-seq="t2" aria-pressed="false">T2</button>
+              <button type="button" class="hh-btn hh-btn--ghost mri-seq" data-seq="flair" aria-pressed="false">FLAIR</button>
+            </div>
+            <p class="mri-seqnote" id="mri-seqnote"></p>
             <div class="mri-wrap" id="mri-wrap"><img id="mri-img" alt="MRI slice" /><svg id="mri-ov" role="img" aria-label="Labels"></svg></div>
             <div class="mri-bar"><button type="button" class="mri-step" id="mri-prev" aria-label="Previous slice">−</button><input type="range" id="mri-slider" min="0" max="10" value="0" aria-label="Slice" /><button type="button" class="mri-step" id="mri-next-s" aria-label="Next slice">+</button></div>
             <p class="mri-pos" id="mri-pos"></p>
@@ -144,8 +152,8 @@
         </div>
         <article class="hh-prose publish-panel">
           <h2 class="hh-prose__title" data-en="How to read a T1 scan" data-az="T1 skanını necə oxumalı">How to read a T1 scan</h2>
-          <p data-en="On a T1-weighted MRI, fat-rich white matter is bright, grey matter is grey and fluid (the ventricles, CSF) is dark. Axial slices are seen from the feet, coronal slices from the front, so in both the patient's left is on your right. Sagittal slices are shown with the face to the left." data-az="T1-çəkili MRT-də yağla zəngin ağ maddə parlaq, boz maddə boz, maye (mədəciklər, BOS) isə tünd görünür. Aksial kəsiklərə ayaq tərəfdən, koronal kəsiklərə öndən baxılır, ona görə hər ikisində pasiyentin solu sizin sağınızdadır. Sagittal kəsiklər üz sola baxmaqla göstərilir.">On a T1-weighted MRI, fat-rich white matter is bright, grey matter is grey and fluid (the ventricles, CSF) is dark. Axial slices are seen from the feet, coronal slices from the front, so in both the patient's left is on your right. Sagittal slices are shown with the face to the left.</p>
-          <p class="hh-prose__note" data-en="The scan is the MNI ICBM 2009a symmetric template: an average of 152 adult T1 MRI scans (Fonov et al., NeuroImage 2011; © McConnell Brain Imaging Centre, used under its permissive licence). Because it is an average, it is a little smoother than a single patient's scan. Labels were placed automatically at the deepest point of each structure using the Neuromorphometrics atlas (via SPM) and the Jülich histological atlas, so a few may sit near a border. Educational use only." data-az="Skan MNI ICBM 2009a simmetrik şablonudur: 152 yetkin insanın T1 MRT skanının ortalaması (Fonov və b., NeuroImage 2011; © McConnell Brain Imaging Centre, icazəli lisenziyası əsasında). Ortalama olduğu üçün bir pasiyentin skanından bir az hamardır. Etiketlər Neuromorphometrics atlası (SPM vasitəsilə) və Jülich histoloji atlası ilə hər strukturun ən dərin nöqtəsinə avtomatik yerləşdirilib, ona görə bəziləri sərhədə yaxın ola bilər. Yalnız tədris məqsədi üçündür.">The scan is the MNI ICBM 2009a symmetric template: an average of 152 adult T1 MRI scans (Fonov et al., NeuroImage 2011; © McConnell Brain Imaging Centre, used under its permissive licence). Because it is an average, it is a little smoother than a single patient's scan. Labels were placed automatically at the deepest point of each structure using the Neuromorphometrics atlas (via SPM) and the Jülich histological atlas, so a few may sit near a border. Educational use only.</p>
+          <p data-en="On a T1-weighted MRI, fat-rich white matter is bright, grey matter is grey and fluid (the ventricles, CSF) is dark. On T2 the fluid turns bright, and FLAIR is a T2 with the fluid signal switched off. Axial slices are seen from the feet, coronal slices from the front, so in both the patient's left is on your right. Sagittal slices are shown with the face to the left." data-az="T1-çəkili MRT-də yağla zəngin ağ maddə parlaq, boz maddə boz, maye (mədəciklər, BOS) isə tünd görünür. T2-də maye parlaq olur, FLAIR isə maye siqnalı söndürülmüş T2-dir. Aksial kəsiklərə ayaq tərəfdən, koronal kəsiklərə öndən baxılır, ona görə hər ikisində pasiyentin solu sizin sağınızdadır. Sagittal kəsiklər üz sola baxmaqla göstərilir.">On a T1-weighted MRI, fat-rich white matter is bright, grey matter is grey and fluid (the ventricles, CSF) is dark. On T2 the fluid turns bright, and FLAIR is a T2 with the fluid signal switched off. Axial slices are seen from the feet, coronal slices from the front, so in both the patient's left is on your right. Sagittal slices are shown with the face to the left.</p>
+          <p class="hh-prose__note" data-en="This is a real scan of one healthy volunteer, a man aged 20 to 25, from the MPI-Leipzig Mind-Brain-Body dataset (Babayan et al., Scientific Data 2019; OpenNeuro ds000221, released under CC0). The face was removed by the researchers to protect his identity. To label it, the MNI ICBM 2009a template (© McConnell Brain Imaging Centre) was warped onto his brain with ANTs, carrying the Neuromorphometrics atlas (via SPM) and the Jülich histological atlas with it, and cortical labels were kept inside his own grey matter. Each dot sits at the deepest point of its structure on that slice. Automatic labels can still be off near borders. Educational use only." data-az="Bu, bir sağlam könüllünün, 20–25 yaşlı kişinin real skanıdır: MPI-Leipzig Mind-Brain-Body verilənlər bazası (Babayan və b., Scientific Data 2019; OpenNeuro ds000221, CC0 lisenziyası ilə). Kimliyini qorumaq üçün tədqiqatçılar üzü silib. Etiketləmək üçün MNI ICBM 2009a şablonu (© McConnell Brain Imaging Centre) ANTs ilə onun beyninə uyğunlaşdırılıb, Neuromorphometrics (SPM vasitəsilə) və Jülich histoloji atlasları da onunla köçürülüb, qabıq etiketləri isə onun öz boz maddəsinin içində saxlanılıb. Hər nöqtə həmin kəsikdə strukturun ən dərin nöqtəsindədir. Avtomatik etiketlər sərhədlərə yaxın yerlərdə yenə də səhv ola bilər. Yalnız tədris məqsədi üçündür.">This is a real scan of one healthy volunteer, a man aged 20 to 25, from the MPI-Leipzig Mind-Brain-Body dataset (Babayan et al., Scientific Data 2019; OpenNeuro ds000221, released under CC0). The face was removed by the researchers to protect his identity. To label it, the MNI ICBM 2009a template (© McConnell Brain Imaging Centre) was warped onto his brain with ANTs, carrying the Neuromorphometrics atlas (via SPM) and the Jülich histological atlas with it, and cortical labels were kept inside his own grey matter. Each dot sits at the deepest point of its structure on that slice. Automatic labels can still be off near borders. Educational use only.</p>
           <p class="hh-credit">© Omar Garagozov 2026</p>
         </article>
       </section>
@@ -175,9 +183,9 @@
 
     <script src="../site-shell.js?v=r1"></script>
     <script src="../particles-bg.js?v=r1"></script>
-    <script src="data.js?v=1"></script>
-    <script src="app.js?v=1"></script>
-    <script src="../tour.js?v=13" data-tour="mri"></script>
+    <script src="data.js?v=3"></script>
+    <script src="app.js?v=3"></script>
+    <script src="../tour.js?v=14" data-tour="mri"></script>
     <script src="../page-sources.js?v=r1" defer></script>
   </body>
 </html>

@@ -478,6 +478,16 @@
           "Sancaq təsadüfi bir struktura düşür. Onu adlandır: Brain Bee praktikasındakı MRT stansiyası ilə eyni bacarıq."] },
   ];
 
+  T.sp = [
+    { t: ["Real brains, real pins", "Real beyinlər, real sancaqlar"],
+      x: ["These are photographs of real dissected human brains. Pick a specimen and tap any numbered pin to see its name.",
+          "Bunlar real disseksiya edilmiş insan beyinlərinin fotolarıdır. Preparat seç və adını görmək üçün istənilən nömrəli sancağa toxun."] },
+    { el: ".sp-modes",
+      t: ["Then sit the practical", "Sonra praktikadan keç"],
+      x: ["Quick quiz gives four options. Timed practical is the real thing: 20 pins, 30 seconds each, and you type the name yourself.",
+          "Sürətli testdə dörd variant olur. Vaxtlı praktika isə realdır: 20 sancaq, hər biri 30 saniyə, adı özün yazırsan."] },
+  ];
+
   var UI = {
     next: ["Next", "Növbəti"],
     back: ["Back", "Geri"],
