@@ -377,6 +377,7 @@ export class CerebralCortexScene {
     if (!name) return '';
     const data =
       cerebralCortexStructures[name] ?? brainstemDetailStructures[name];
+    if (document.documentElement.lang === 'az' && data?.titleAz) return data.titleAz;
     return displayTitleForKey(name, data?.title);
   }
 

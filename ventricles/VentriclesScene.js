@@ -176,6 +176,7 @@ export class VentriclesScene {
   getLabelText(name) {
     if (!name) return '';
     const data = ventriclesStructures[name];
+    if (document.documentElement.lang === 'az' && data?.titleAz) return data.titleAz;
     return displayTitleForKey(name, data?.title);
   }
 

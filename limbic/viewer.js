@@ -87,9 +87,22 @@ export function frameObject(camera, controls, object) {
   const size = box.getSize(new THREE.Vector3());
   const maxDim = Math.max(size.x, size.y, size.z);
 
-  const fovRad = (camera.fov * Math.PI) / 180;
-  const fitDistance = maxDim / (2 * Math.tan(fovRad / 2));
-  const distance = fitDistance * 1.85;
+  // Fit the box to the actual viewport (height and width), not just its largest side.
+  const tanHalf = Math.tan((camera.fov * Math.PI) / 360);
+  const aspect = camera.aspect || 1;
+  const fitH = size.y / 2 / tanHalf;
+  const fitW = size.x / 2 / (tanHalf * aspect);
+  let distance = Math.max(fitH, fitW, maxDim * 0.6) * 1.22 + size.z / 2;
+  // A single small structure: keep some of the surrounding anatomy in view.
+  let top = object;
+  while (top.parent && !top.parent.isScene) top = top.parent;
+  if (top !== object) {
+    const whole = new THREE.Box3().setFromObject(top, true);
+    if (!whole.isEmpty()) {
+      const ws = whole.getSize(new THREE.Vector3());
+      distance = Math.max(distance, Math.max(ws.x, ws.y, ws.z) * 0.95);
+    }
+  }
 
   controls.target.copy(center);
   camera.position.set(

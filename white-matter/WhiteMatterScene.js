@@ -186,6 +186,7 @@ export class WhiteMatterScene {
   getLabelText(name) {
     if (!name) return '';
     const data = whiteMatterStructures[name];
+    if (document.documentElement.lang === 'az' && data?.titleAz) return data.titleAz;
     return displayTitleForKey(name, data?.title);
   }
 

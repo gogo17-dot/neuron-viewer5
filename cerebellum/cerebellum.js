@@ -1,6 +1,8 @@
 import { initTheme, getTheme } from './theme.js';
 import { initPopup, showPopup, hidePopup, setPopupLang } from './popup.js';
 import { CerebellumScene } from './CerebellumScene.js';
+import cerebellumStructures_K from './cerebellumStructures.js';
+import { attachKit } from '../atlas-kit.js?v=1';
 
 const loadingEl = document.getElementById('loading-banner');
 
@@ -49,3 +51,5 @@ window.addEventListener('error', (event) => {
 window.__neyronAfterSetLang = function (lang) {
   if (typeof setPopupLang === 'function') setPopupLang(lang);
 };
+
+attachKit(scene, cerebellumStructures_K, { onReset: () => { try { hidePopup(); } catch (e) {} } });

@@ -2,6 +2,8 @@ import { initTheme, getTheme } from './theme.js';
 import { initPopup, showPopup, hidePopup, setPopupLang } from './popup.js';
 import { BasalGangliaScene } from './BasalGangliaScene.js?v=nt1';
 import { NTOverlay } from './ntOverlay.js';
+import basalGangliaStructures_K from './basalGangliaStructures.js';
+import { attachKit } from '../atlas-kit.js?v=1';
 
 const loadingEl = document.getElementById('loading-banner');
 
@@ -64,3 +66,5 @@ window.__neyronAfterSetLang = function (lang) {
   if (typeof setPopupLang === 'function') setPopupLang(lang);
   overlay?.setLang(lang);
 };
+
+attachKit(scene, basalGangliaStructures_K, { onReset: () => { try { hidePopup(); } catch (e) {} } });

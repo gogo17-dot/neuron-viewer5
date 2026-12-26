@@ -1,6 +1,8 @@
 ﻿import { initTheme, getTheme } from './theme.js';
 import { initInfoPanel, showInfoPanel, hideInfoPanel, setInfoPanelLang } from './infoPanel.js?v=2';
 import { EarPathwayScene } from './EarPathwayScene.js?v=44';
+import earPathwayStructures_K from './earPathwayStructures.js';
+import { attachKit } from '../atlas-kit.js?v=1';
 
 const TIP_KEY = 'ear-pathway-viewer-tip-v1';
 
@@ -94,3 +96,5 @@ window.addEventListener('error', (event) => {
 window.__neyronAfterSetLang = function (lang) {
   if (typeof setInfoPanelLang === 'function') setInfoPanelLang(lang);
 };
+
+attachKit(scene, earPathwayStructures_K, { onReset: () => { try { hideInfoPanel(); } catch (e) {} } });

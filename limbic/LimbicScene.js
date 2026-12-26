@@ -198,6 +198,7 @@ export class LimbicScene {
   getLabelText(name) {
     if (!name) return '';
     const data = limbicStructures[name];
+    if (document.documentElement.lang === 'az' && data?.titleAz) return data.titleAz;
     return displayTitleForKey(name, data?.title);
   }
 

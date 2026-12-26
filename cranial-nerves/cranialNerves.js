@@ -1,6 +1,8 @@
 import { initTheme, getTheme } from './theme.js';
 import { initInfoPanel, showInfoPanel, hideInfoPanel, setInfoPanelLang } from './infoPanel.js?v=2';
 import { CranialNervesScene } from './CranialNervesScene.js?v=3';
+import cranialNervesStructures_K from './cranialNervesStructures.js';
+import { attachKit } from '../atlas-kit.js?v=1';
 
 const TIP_KEY = 'cranial-nerves-viewer-tip-v1';
 
@@ -94,3 +96,4 @@ window.__neyronAfterSetLang = function (lang) {
   if (typeof setInfoPanelLang === 'function') setInfoPanelLang(lang);
 };
 
+attachKit(scene, cranialNervesStructures_K, { onReset: () => { try { hideInfoPanel(); } catch (e) {} } });

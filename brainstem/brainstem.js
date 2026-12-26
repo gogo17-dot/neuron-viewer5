@@ -1,6 +1,8 @@
 import { initTheme, getTheme } from './theme.js';
 import { initPopup, showPopup, hidePopup, setPopupLang } from './popup.js?v=2';
 import { BrainstemScene } from './BrainstemScene.js';
+import brainstemStructures_K from './brainstemStructures.js';
+import { attachKit } from '../atlas-kit.js?v=1';
 
 const loadingEl = document.getElementById('loading-banner');
 
@@ -50,3 +52,4 @@ window.__neyronAfterSetLang = function (lang) {
   if (typeof setPopupLang === 'function') setPopupLang(lang);
 };
 
+attachKit(scene, brainstemStructures_K, { onReset: () => { try { hidePopup(); } catch (e) {} } });

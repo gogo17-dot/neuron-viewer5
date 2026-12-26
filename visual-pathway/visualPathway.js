@@ -2,6 +2,8 @@ import { initTheme, getTheme } from './theme.js';
 import { initInfoPanel, showInfoPanel, hideInfoPanel, setInfoPanelLang } from './infoPanel.js';
 import { VisualPathwayScene } from './VisualPathwayScene.js?v=2';
 import { initOrDtiToggle } from './orDtiLayer.js';
+import visualPathwayStructures_K from './visualPathwayStructures.js';
+import { attachKit } from '../atlas-kit.js?v=1';
 
 const TIP_KEY = 'visual-pathway-viewer-tip-v1';
 
@@ -96,3 +98,4 @@ window.__neyronAfterSetLang = function (lang) {
   if (typeof setInfoPanelLang === 'function') setInfoPanelLang(lang);
 };
 
+attachKit(scene, visualPathwayStructures_K, { onReset: () => { try { hideInfoPanel(); } catch (e) {} } });

@@ -1,6 +1,8 @@
 import { initTheme, getTheme } from './theme.js';
 import { initInfoPanel, showInfoPanel, hideInfoPanel, setInfoPanelLang } from './infoPanel.js';
 import { DiencephalonScene } from './DiencephalonScene.js?v=2';
+import diencephalonStructures_K from './diencephalonStructures.js';
+import { attachKit } from '../atlas-kit.js?v=1';
 
 const TIP_KEY = 'diencephalon-viewer-tip-v1';
 
@@ -94,3 +96,4 @@ window.__neyronAfterSetLang = function (lang) {
   if (typeof setInfoPanelLang === 'function') setInfoPanelLang(lang);
 };
 
+attachKit(scene, diencephalonStructures_K, { onReset: () => { try { hideInfoPanel(); } catch (e) {} } });

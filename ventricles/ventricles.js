@@ -1,6 +1,8 @@
 ﻿import { initTheme, getTheme } from './theme.js';
 import { initInfoPanel, showInfoPanel, hideInfoPanel, setInfoPanelLang } from './infoPanel.js';
 import { VentriclesScene } from './VentriclesScene.js?v=1';
+import ventriclesStructures_K from './ventriclesStructures.js';
+import { attachKit } from '../atlas-kit.js?v=1';
 
 const TIP_KEY = 'ventricles-viewer-tip-v1';
 
@@ -94,3 +96,4 @@ window.__neyronAfterSetLang = function (lang) {
   if (typeof setInfoPanelLang === 'function') setInfoPanelLang(lang);
 };
 
+attachKit(scene, ventriclesStructures_K, { onReset: () => { try { hideInfoPanel(); } catch (e) {} } });

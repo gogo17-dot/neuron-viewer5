@@ -198,6 +198,7 @@ export class VisualPathwayScene {
   getLabelText(name) {
     if (!name) return '';
     const data = visualPathwayStructures[name];
+    if (document.documentElement.lang === 'az' && data?.titleAz) return data.titleAz;
     return displayTitleForKey(name, data?.title);
   }
 

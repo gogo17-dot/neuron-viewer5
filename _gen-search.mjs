@@ -52,7 +52,7 @@ for (const L of load("brain-bee-lessons-data.js").BB_LESSONS) {
 /* 3. 3D structures */
 const VIEWER_PAGE = (v) => (fs.existsSync(v + "/index.html") ? "/" + v + "/" : "/brain-bee-anatomy.html?viewer=" + v);
 for (const s of load("brain-bee-structures.js").BB_STRUCTURES) {
-  add("3d", bi(s.name), VIEWER_PAGE(s.viewer), bi(s.note), [...(s.accept?.en || []), ...(s.accept?.az || [])]);
+  add("3d", bi(s.name), VIEWER_PAGE(s.viewer) + (fs.existsSync(s.viewer + "/index.html") && s.viewer !== "cerebral-cortex" ? "?s=" + encodeURIComponent(s.mesh) : ""), bi(s.note), [...(s.accept?.en || []), ...(s.accept?.az || [])]);
 }
 
 /* 4. MRI structures */

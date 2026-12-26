@@ -1,6 +1,8 @@
 import { initTheme, getTheme } from './theme.js';
 import { initInfoPanel, showInfoPanel, hideInfoPanel, setInfoPanelLang } from './infoPanel.js';
 import { WhiteMatterScene } from './WhiteMatterScene.js?v=3';
+import whiteMatterStructures_K from './whiteMatterStructures.js';
+import { attachKit } from '../atlas-kit.js?v=1';
 
 const TIP_KEY = 'white-matter-viewer-tip-v1';
 
@@ -94,3 +96,4 @@ window.__neyronAfterSetLang = function (lang) {
   if (typeof setInfoPanelLang === 'function') setInfoPanelLang(lang);
 };
 
+attachKit(scene, whiteMatterStructures_K, { onReset: () => { try { hideInfoPanel(); } catch (e) {} } });

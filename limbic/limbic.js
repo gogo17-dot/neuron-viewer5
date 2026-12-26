@@ -1,6 +1,8 @@
 import { initTheme, getTheme } from './theme.js';
 import { initInfoPanel, showInfoPanel, hideInfoPanel, setInfoPanelLang } from './infoPanel.js';
 import { LimbicScene } from './LimbicScene.js?v=1';
+import limbicStructures_K from './limbicStructures.js';
+import { attachKit } from '../atlas-kit.js?v=1';
 
 const TIP_KEY = 'limbic-viewer-tip-v1';
 
@@ -94,3 +96,4 @@ window.__neyronAfterSetLang = function (lang) {
   if (typeof setInfoPanelLang === 'function') setInfoPanelLang(lang);
 };
 
+attachKit(scene, limbicStructures_K, { onReset: () => { try { hideInfoPanel(); } catch (e) {} } });

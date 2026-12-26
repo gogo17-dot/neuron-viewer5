@@ -7,6 +7,8 @@ import {
   getLang,
 } from './infoPanel.js';
 import { MeningesScene } from './MeningesScene.js?v=2';
+import meningesStructures_K from './meningesStructures.js';
+import { attachKit } from '../atlas-kit.js?v=1';
 
 const TIP_KEY = 'meninges-viewer-tip-v1';
 
@@ -122,3 +124,5 @@ window.addEventListener('error', (event) => {
   loadingEl.hidden = false;
   loadingEl.textContent = copy.startFail(event.message);
 });
+
+attachKit(scene, meningesStructures_K, { onReset: () => { try { hideInfoPanel(); } catch (e) {} } });

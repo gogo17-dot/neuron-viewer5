@@ -207,6 +207,7 @@ export class CranialNervesScene {
   getLabelText(name) {
     if (!name) return '';
     const data = cranialNervesStructures[name];
+    if (document.documentElement.lang === 'az' && data?.titleAz) return data.titleAz;
     return displayTitleForKey(name, data?.title);
   }
 

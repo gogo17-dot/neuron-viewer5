@@ -247,6 +247,7 @@ export class EarPathwayScene {
   getLabelText(name) {
     if (!name) return '';
     const data = earPathwayStructures[name];
+    if (document.documentElement.lang === 'az' && data?.titleAz) return data.titleAz;
     return displayTitleForKey(name, data?.title);
   }
 
