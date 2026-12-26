@@ -119,7 +119,7 @@
 
   function pos(lv, s, z, nudge) {
     var zone = D.ZONES[lv][z];
-    var sign = s === "L" ? -1 : s === "R" ? 1 : 0;
+    var sign = s === "L" ? 1 : s === "R" ? -1 : 0; // patient's left on the viewer's right, like a scan
     return { x: CX + sign * (zone.dx + (nudge || 0)), y: LEVEL[lv].y + zone.dy };
   }
 
@@ -399,9 +399,9 @@
     ["cortex", "cerv"].forEach(function (lv) {
       var y = LEVEL[lv].y + 4;
       var a = el("text", { x: 14, y: y, class: "yl-side", "text-anchor": "middle" }, gStatic);
-      a.textContent = lang() === "az" ? "Sol" : "L";
+      a.textContent = lang() === "az" ? "Sağ" : "R";
       var b = el("text", { x: W - 14, y: y, class: "yl-side", "text-anchor": "middle" }, gStatic);
-      b.textContent = lang() === "az" ? "Sağ" : "R";
+      b.textContent = lang() === "az" ? "Sol" : "L";
     });
     drawHits();
   }

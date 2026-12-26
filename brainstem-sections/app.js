@@ -56,10 +56,8 @@
     // orientation
     var t1 = mk("text", { x: MX, y: 30, class: "bs-ori", "text-anchor": "middle" }); t1.textContent = "↑ " + pick(T.dorsal);
     var t2 = mk("text", { x: MX, y: H - 14, class: "bs-ori", "text-anchor": "middle" }); t2.textContent = "↓ " + pick(T.ventral);
-    if (st.side) {
-      var lx = mk("text", { x: showLab ? 175 : 160, y: H - 14, class: "bs-ori bs-ori--side" }); lx.textContent = "← " + (lang() === "az" ? "pasiyentin solu" : "patient's left");
-      var rx = mk("text", { x: showLab ? W - 175 : 600, y: H - 14, class: "bs-ori bs-ori--side", "text-anchor": "end" }); rx.textContent = (lang() === "az" ? "pasiyentin sağı" : "patient's right") + " →";
-    }
+    var lx = mk("text", { x: showLab ? 175 : 160, y: H - 14, class: "bs-ori bs-ori--side" }); lx.textContent = "← " + (lang() === "az" ? "pasiyentin sağı" : "patient's right");
+    var rx = mk("text", { x: showLab ? W - 175 : 600, y: H - 14, class: "bs-ori bs-ori--side", "text-anchor": "end" }); rx.textContent = (lang() === "az" ? "pasiyentin solu" : "patient's left") + " →";
     // outline
     if (lv.cord) {
       var c = lv.cord;
@@ -83,8 +81,8 @@
       var signs = single ? [1] : [1, -1];
       var on = st.sel === sh.id || st.multi.indexOf(sh.id) >= 0 || (st.mode === "name" && st.q && st.q.id === sh.id);
       signs.forEach(function (sg) {
-        /* sg = -1 is the patient's left (drawn on the viewer's left) */
-        var hl = on && (single || !st.side || (st.side === "L" ? sg === -1 : sg === 1)) ? " hl" : "";
+        /* sg = +1 is the patient's left (drawn on the viewer's right, like a scan) */
+        var hl = on && (single || !st.side || (st.side === "L" ? sg === 1 : sg === -1)) ? " hl" : "";
         if (sh.e) {
           var e = sh.e;
           mk("ellipse", { cx: MX + sg * e[0], cy: e[1], rx: e[2], ry: e[3], class: hl.trim(), transform: e[4] ? "rotate(" + (sg * e[4]) + " " + (MX + sg * e[0]) + " " + e[1] + ")" : "" }, g);
@@ -110,7 +108,7 @@
     var cols = { L: [], R: [] };
     items.forEach(function (it, i) {
       it.side = (i % 2 === 0) ? "R" : "L";
-      if (st.side && !it.mid && (st.sel === it.id || st.multi.indexOf(it.id) >= 0)) it.side = st.side;
+      if (st.side && !it.mid && (st.sel === it.id || st.multi.indexOf(it.id) >= 0)) it.side = st.side === "L" ? "R" : "L"; // patient's left is drawn on the right
       cols[it.side].push(it);
     });
     var GAP = 19, TOP = 48, BOT = H - 34;

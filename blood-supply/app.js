@@ -28,7 +28,7 @@
     base: { en: "Arteries at the base of the brain (seen from below)", az: "Beyin əsasındakı arteriyalar (aşağıdan görünüş)" },
     sec: { en: "Brainstem cross-section", az: "Beyin gövdəsinin kəsiyi" },
     front: { en: "front", az: "ön" },
-    radio: { en: "Seen from below: the patient's left is on your right.", az: "Aşağıdan görünüş: pasiyentin solu sizin sağınızdadır." },
+    radio: { en: "In every picture the patient's left is on your right, as on a scan.", az: "Bütün şəkillərdə, skanda olduğu kimi, pasiyentin solu sizin sağınızdadır." },
     pl: { en: "patient's left", az: "pasiyentin solu" }, pr: { en: "patient's right", az: "pasiyentin sağı" },
     dorsal: { en: "dorsal (back)", az: "dorsal (arxa)" },
     R: { en: "R", az: "Sağ" }, L: { en: "L", az: "Sol" },
@@ -199,7 +199,7 @@
     lv.s.forEach(function (sh) {
       var single = sh.m || (sh.e && sh.e[0] === 0);
       (single ? [1] : [1, -1]).forEach(function (sg) {
-        var sd = sg === -1 ? "L" : "R";
+        var sd = sg === -1 ? "R" : "L";
         var hit = art.bs.hit.indexOf(sh.id) >= 0 && (single || art.side === "B" || art.side === sd);
         var cls = "bs-s bs-" + sh.k + (hit ? " is-hit" : "");
         if (sh.e) { var e = sh.e; mk("ellipse", { cx: MX + sg * e[0], cy: e[1], rx: e[2], ry: e[3], class: cls, transform: e[4] ? "rotate(" + (sg * e[4]) + " " + (MX + sg * e[0]) + " " + e[1] + ")" : "" }, svg); }
@@ -208,7 +208,7 @@
       });
     });
     txt(svg, MX, 42, "↑ " + pick(T.dorsal), "bv-ori");
-    txt(svg, 132, 448, "← " + pick(T.pl), "bv-ori bv-ori--side", "start"); txt(svg, 628, 448, pick(T.pr) + " →", "bv-ori bv-ori--side", "end");
+    txt(svg, 132, 448, "← " + pick(T.pr), "bv-ori bv-ori--side", "start"); txt(svg, 628, 448, pick(T.pl) + " →", "bv-ori bv-ori--side", "end");
     return svg;
   }
 

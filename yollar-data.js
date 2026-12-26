@@ -3,7 +3,7 @@
  *
  * The diagram is a stack of cross-sections, cortex at the top and lumbar cord
  * at the bottom. Every section is drawn dorsal-up and seen from above and
- * behind, so the patient's left is on the viewer's left.
+ * below, so the patient's left is on the viewer's right (the same as a scan).
  *
  * A zone is a spot inside one section that a lesion can hit. Zones on the
  * left and right are mirror images (dx is the distance from the midline);

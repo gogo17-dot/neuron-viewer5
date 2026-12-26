@@ -11,7 +11,7 @@
     dorsal: { en: "dorsal (back)", az: "dorsal (arxa)" }, ventral: { en: "ventral (front)", az: "ventral (ön)" },
     pl: { en: "patient's left", az: "pasiyentin solu" }, pr: { en: "patient's right", az: "pasiyentin sağı" },
     motor: { en: "Motor", az: "Hərəkət" }, pain: { en: "Pain & temperature", az: "Ağrı və temperatur" }, vib: { en: "Vibration & position", az: "Vibrasiya və vəziyyət" },
-    front: { en: "Body maps are front views: the patient's left is on your right.", az: "Bədən xəritələri öndən görünüşdür: pasiyentin solu sizin sağınızdadır." },
+    front: { en: "In every picture the patient's left is on your right, as on a scan.", az: "Bütün şəkillərdə, skanda olduğu kimi, pasiyentin solu sizin sağınızdadır." },
     umn: { en: "Upper motor neuron (spastic)", az: "Yuxarı motor neyron (spastik)" }, lmn: { en: "Lower motor neuron (flaccid, wasting)", az: "Aşağı motor neyron (süst, atrofiya)" },
     mix: { en: "Mixed upper + lower", az: "Qarışıq yuxarı + aşağı" }, mild: { en: "Paler = partial or variable", az: "Solğun = qismən və ya dəyişkən" },
     lost: { en: "Sensation lost", az: "Hiss itib" }, none: { en: "spared", az: "qorunub" },
@@ -65,7 +65,7 @@
       var hs = hitSides(syn, sh.id);
       var single = sh.m || (sh.e && sh.e[0] === 0);
       (single ? [1] : [1, -1]).forEach(function (sg) {
-        var side = sg === -1 ? "L" : "R";
+        var side = sg === -1 ? "R" : "L";
         var hit = single ? (hs.L || hs.R) : hs[side];
         var cls = "cs-s cs-" + sh.k + (hit ? " is-hit" : "");
         if (sh.e) { var e = sh.e; mk("ellipse", { cx: MX + sg * e[0], cy: e[1], rx: e[2], ry: e[3], class: cls, transform: e[4] ? "rotate(" + (sg * e[4]) + " " + (MX + sg * e[0]) + " " + e[1] + ")" : "" }, svg); }
@@ -78,8 +78,8 @@
     }
     var t1 = mk("text", { x: MX, y: c.cy - c.h - 12, class: "cs-ori", "text-anchor": "middle" }, svg); t1.textContent = "↑ " + pick(T.dorsal);
     var t2 = mk("text", { x: MX, y: c.cy + c.h + 26, class: "cs-ori", "text-anchor": "middle" }, svg); t2.textContent = "↓ " + pick(T.ventral);
-    var l = mk("text", { x: 150, y: 96, class: "cs-ori cs-ori--side" }, svg); l.textContent = "← " + pick(T.pl);
-    var r = mk("text", { x: 610, y: 96, class: "cs-ori cs-ori--side", "text-anchor": "end" }, svg); r.textContent = pick(T.pr) + " →";
+    var l = mk("text", { x: 150, y: 96, class: "cs-ori cs-ori--side" }, svg); l.textContent = "← " + pick(T.pr);
+    var r = mk("text", { x: 610, y: 96, class: "cs-ori cs-ori--side", "text-anchor": "end" }, svg); r.textContent = pick(T.pl) + " →";
     $("cs-lvl").textContent = reveal ? pick(syn.lvl) : "";
   }
 

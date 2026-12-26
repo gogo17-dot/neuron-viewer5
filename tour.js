@@ -432,8 +432,8 @@
           "Sindrom seç. Zədələnmiş yollar kəsikdə qırmızı olur, bədən xəritələri isə pasiyentin nəyi itirdiyini göstərir: hərəkət, ağrı və temperatur, vibrasiya və vəziyyət hissi."] },
     { el: "#cs-body",
       t: ["Read the sides", "Tərəfləri oxu"],
-      x: ["The body maps are front views, so the patient's left is on your right. Red is spastic weakness, orange is flaccid weakness with wasting.",
-          "Bədən xəritələri öndən görünüşdür, ona görə pasiyentin solu sizin sağınızdadır. Qırmızı spastik zəiflik, narıncı isə atrofiyalı süst zəiflikdir."] },
+      x: ["In every picture the patient's left is on your right, as on a scan. Red is spastic weakness, orange is flaccid weakness with wasting.",
+          "Bütün şəkillərdə, skanda olduğu kimi, pasiyentin solu sizin sağınızdadır. Qırmızı spastik zəiflik, narıncı isə atrofiyalı süst zəiflikdir."] },
     { el: ".cs-modes",
       t: ["Test yourself", "Özünü yoxla"],
       x: ["Case quiz gives you a patient story. Picture quiz shows only the damage. Name the syndrome.",
@@ -462,6 +462,20 @@
       t: ["Test yourself", "Özünü yoxla"],
       x: ["Case quiz gives you a patient; picture quiz shows only the territory. Name the artery.",
           "Hal testi sənə pasiyent verir; şəkil testi yalnız sahəni göstərir. Arteriyanı adlandır."] },
+  ];
+
+  T.mri = [
+    { t: ["Scroll like a radiologist", "Radioloq kimi vərəqlə"],
+      x: ["Pick a plane, then drag up and down on the scan (or use the slider) to move through the brain slice by slice.",
+          "Müstəvi seç, sonra beyində kəsik-kəsik hərəkət etmək üçün skanın üzərində yuxarı-aşağı sürüşdür (və ya sürgüdən istifadə et)."] },
+    { el: "#mri-wrap",
+      t: ["Tap a dot", "Nöqtəyə toxun"],
+      x: ["Each dot marks a structure. Tap it to read what it does, or type a name in the search box to jump to it. The patient's left is on your right.",
+          "Hər nöqtə bir strukturu göstərir. Nə etdiyini oxumaq üçün ona toxun və ya ona keçmək üçün axtarışa adını yaz. Pasiyentin solu sizin sağınızdadır."] },
+    { el: ".mri-mode[data-mode=quiz]",
+      t: ["Name the pin", "Sancağı adlandır"],
+      x: ["A pin lands on a random structure. Name it: the same skill as the MRI station at the Brain Bee practical.",
+          "Sancaq təsadüfi bir struktura düşür. Onu adlandır: Brain Bee praktikasındakı MRT stansiyası ilə eyni bacarıq."] },
   ];
 
   var UI = {
