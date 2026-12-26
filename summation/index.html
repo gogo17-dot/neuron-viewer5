@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Synaptic summation simulator: EPSPs, IPSPs, spatial and temporal summation — AXON</title>
+    <meta
+      name="description"
+      content="Tap excitatory and inhibitory synapses and watch EPSPs and IPSPs add up at the axon hillock: spatial and temporal summation, and why inhibition on the soma is a veto. Free, in English and Azerbaijani."
+    />
+    <meta name="author" content="Omar Garagozov" />
+    <meta property="og:site_name" content="AXON" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Synaptic summation lab — AXON" />
+    <meta
+      property="og:description"
+      content="See EPSPs and IPSPs add up to a spike, or cancel out."
+    />
+    <meta property="og:url" content="https://axon.az/summation/" />
+    <meta property="og:image" content="https://axon.az/media/og-axon.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
+    <link rel="canonical" href="https://axon.az/summation/" />
+    <script src="../page-base.js?v=r6"></script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <meta name="theme-color" content="#020810" />
+    <link rel="stylesheet" href="../site.css?v=m65" />
+      <style>
+      .sm-svg { display: block; width: 100%; height: auto; }
+      .sm-trace { display: block; width: 100%; margin-top: .4rem; border: 1px solid var(--border); border-radius: 10px; }
+      .sm-read { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin-bottom: .6rem; }
+      .sm-read div { padding: .5rem .7rem; border: 1px solid var(--border); border-radius: 10px; transition: border-color .3s, box-shadow .3s; }
+      .sm-read small { display: block; font-size: .72rem; color: var(--text-muted); }
+      .sm-read b { display: block; font-family: Inter, system-ui, sans-serif; font-size: 1.2rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+      .sm-read .is-n b { color: var(--accent); }
+      .sm-read .is-fire { animation: smpulse .6s ease-out; }
+      @keyframes smpulse { 0% { border-color: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 35%, transparent); } 100% { box-shadow: 0 0 0 0 transparent; } }
+      .sm-lbl { font: 12px Inter, system-ui, sans-serif; fill: var(--text-muted); }
+      .sm-lbl--b { font-weight: 600; fill: var(--text); }
+      .sm-lbl--in { fill: var(--text); font-weight: 600; }
+      .sm-lbl--muted { opacity: .7; }
+      .sm-dend { fill: none; stroke: color-mix(in srgb, var(--text) 35%, transparent); stroke-width: 7; stroke-linecap: round; }
+      .sm-route { fill: none; stroke: none; }
+      .sm-soma { fill: color-mix(in srgb, var(--text) 12%, transparent); stroke: color-mix(in srgb, var(--text) 45%, transparent); stroke-width: 2; }
+      .sm-hill { fill: color-mix(in srgb, var(--text) 25%, transparent); }
+      .sm-axon { stroke: color-mix(in srgb, var(--text) 35%, transparent); stroke-width: 5; stroke-linecap: round; }
+      .sm-hillglow { fill: var(--accent); filter: blur(5px); }
+      .sm-spike { fill: var(--accent); filter: drop-shadow(0 0 8px var(--accent)); }
+      .sm-knob { cursor: pointer; outline: none; }
+      .sm-hit { fill: transparent; }
+      .sm-knob.is-ex .sm-core { fill: var(--accent); } .sm-knob.is-in .sm-core { fill: #ff5a6a; }
+      .sm-ring { fill: none; stroke-width: 2; opacity: .55; }
+      .sm-knob.is-ex .sm-ring { stroke: var(--accent); } .sm-knob.is-in .sm-ring { stroke: #ff5a6a; }
+      .sm-knob:hover .sm-ring, .sm-knob:focus-visible .sm-ring { opacity: 1; }
+      .sm-knob.is-fire .sm-ring { animation: smring .5s ease-out; }
+      @keyframes smring { 0% { r: 9; opacity: 1; stroke-width: 4; } 100% { r: 22; opacity: 0; stroke-width: 1; } }
+      .sm-psp.is-ex { fill: var(--accent); opacity: .9; } .sm-psp.is-in { fill: #ff5a6a; opacity: .9; }
+      .sm-presets, .sm-fires { display: flex; flex-wrap: wrap; gap: .4rem; }
+      .sm-presets .hh-btn { flex: 1 1 46%; }
+      .sm-fire.is-ex { border-color: color-mix(in srgb, var(--accent) 60%, transparent); }
+      .sm-fire.is-in { border-color: rgba(255, 90, 106, .6); color: #ff8a96; }
+      .hh-prose ol { margin: 0 0 1rem 1.2rem; padding: 0; color: var(--text-muted); font-size: .95rem; line-height: 1.6; max-width: 52rem; }
+      .hh-prose li { margin-bottom: .5rem; }
+      @media (max-width: 600px) { .sm-lbl { font-size: 18px; } }
+
+    </style>
+  </head>
+  <body data-page="summation" class="hh-page">
+    <canvas id="bg-particles" aria-hidden="true"></canvas>
+    <div id="page">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          AXON
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu" />
+        <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+        <label class="nav-burger" for="nav-toggle"><span></span></label>
+        <div class="nav-center" id="primary-navigation">
+          <a class="nav-link" href="../index.html" data-nav="home" data-en="Home" data-az="Ana səhifə">Home</a>
+          <a class="nav-link" href="../brain-bee.html" data-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+          <a class="nav-link" href="../atlas.html" data-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+          <a class="nav-link" href="../brain-scans/index.html" data-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+          <a class="nav-link" href="../book.html" data-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+          <a class="nav-link" href="../about.html" data-nav="about" data-en="About" data-az="Haqqında">About</a>
+        </div>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="lang-en" class="is-active">EN</button>
+            <button type="button" id="lang-az">AZ</button>
+          </div>
+          <button type="button" class="theme-pill" id="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-pill__knob" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <section class="hh-app">
+        <header class="hh-app__head">
+          <div class="hh-app__titles">
+            <div class="tag" data-en="EPSPs · IPSPs · Summation" data-az="EPSP · İPSP · Toplanma">EPSPs · IPSPs · Summation</div>
+            <h1 class="hh-app__title" data-en="Synaptic summation lab" data-az="Sinaptik toplanma laboratoriyası">Synaptic summation lab</h1>
+            <p class="hh-app__lead" data-en="A neuron listens to thousands of synapses, and no single one can make it fire. Tap excitatory and inhibitory synapses near and far from the soma, and see how their small voltages add up at the axon hillock — or cancel out." data-az="Neyron minlərlə sinapsı dinləyir və heç biri təkbaşına onu işə sala bilmir. Somaya yaxın və uzaq oyadıcı və tormozlayıcı sinapslara toxun və onların kiçik gərginliklərinin akson təpəciyində necə toplandığını — ya da bir-birini necə neytrallaşdırdığını gör.">A neuron listens to thousands of synapses, and no single one can make it fire. Tap excitatory and inhibitory synapses near and far from the soma, and see how their small voltages add up at the axon hillock — or cancel out.</p>
+            <p class="hh-related"><a href="../simulators.html" data-en="All simulators →" data-az="Bütün simulyatorlar →">All simulators →</a></p>
+          </div>
+        </header>
+        <div class="hh-layout">
+          <div class="hh-stage publish-panel">
+            <div class="sm-read">
+              <div><small data-en="Soma voltage" data-az="Soma gərginliyi">Soma voltage</small><b id="sm-v">−70 mV</b></div>
+              <div class="is-n"><small data-en="Spikes fired" data-az="Verilən impulslar">Spikes fired</small><b id="sm-n">0</b></div>
+            </div>
+            <svg class="sm-svg" id="sm-svg" viewBox="0 0 640 300" role="img" aria-label="A neuron with five synapses on its dendrites and soma"></svg>
+            <canvas class="sm-trace" id="sm-trace" aria-label="Soma voltage over time"></canvas>
+            <p class="hh-caption" id="sm-caption" aria-live="polite"></p>
+          </div>
+          <aside class="hh-controls publish-panel" aria-label="Lab controls">
+            <h2 class="hh-controls__title" data-en="Try a pattern" data-az="Nümunə sına">Try a pattern</h2>
+            <div class="sm-presets">
+              <button type="button" class="hh-btn hh-btn--ghost sm-preset" data-preset="single" data-en="One EPSP" data-az="Bir EPSP">One EPSP</button>
+              <button type="button" class="hh-btn hh-btn--ghost sm-preset" data-preset="spatial" data-en="Spatial summation" data-az="Məkan toplanması">Spatial summation</button>
+              <button type="button" class="hh-btn hh-btn--ghost sm-preset" data-preset="temporal" data-en="Temporal summation" data-az="Zaman toplanması">Temporal summation</button>
+              <button type="button" class="hh-btn hh-btn--ghost sm-preset" data-preset="slowtemp" data-en="Same input, too slow" data-az="Eyni giriş, çox yavaş">Same input, too slow</button>
+              <button type="button" class="hh-btn hh-btn--ghost sm-preset" data-preset="inhnear" data-en="+ inhibition on the soma" data-az="+ somada tormozlanma">+ inhibition on the soma</button>
+              <button type="button" class="hh-btn hh-btn--ghost sm-preset" data-preset="inhfar" data-en="+ inhibition far away" data-az="+ uzaqda tormozlanma">+ inhibition far away</button>
+            </div>
+            <h2 class="hh-controls__title hh-controls__title--gap" data-en="Fire one synapse" data-az="Bir sinapsı işə sal">Fire one synapse</h2>
+            <div class="sm-fires">
+              <button type="button" class="hh-btn hh-btn--ghost sm-fire is-ex" data-syn="a" data-en="E1 · near" data-az="O1 · yaxın">E1 · near</button>
+              <button type="button" class="hh-btn hh-btn--ghost sm-fire is-ex" data-syn="b" data-en="E2 · near" data-az="O2 · yaxın">E2 · near</button>
+              <button type="button" class="hh-btn hh-btn--ghost sm-fire is-ex" data-syn="c" data-en="E3 · far" data-az="O3 · uzaq">E3 · far</button>
+              <button type="button" class="hh-btn hh-btn--ghost sm-fire is-in" data-syn="i" data-en="I1 · soma" data-az="T1 · soma">I1 · soma</button>
+              <button type="button" class="hh-btn hh-btn--ghost sm-fire is-in" data-syn="j" data-en="I2 · far" data-az="T2 · uzaq">I2 · far</button>
+            </div>
+            <p class="hh-drug-hint" data-en="Tip: tap E1 three times quickly — that is temporal summation by hand." data-az="İpucu: O1-ə üç dəfə tez-tez toxun — bu, əl ilə zaman toplanmasıdır.">Tip: tap E1 three times quickly — that is temporal summation by hand.</p>
+            <div class="hh-actions hh-actions--foot">
+              <button type="button" class="hh-btn hh-btn--ghost" id="sm-reset" data-en="Reset" data-az="Sıfırla">Reset</button>
+            </div>
+          </aside>
+        </div>
+        <article class="hh-prose publish-panel">
+          <h2 class="hh-prose__title" data-en="What is going on" data-az="Nə baş verir">What is going on</h2>
+          <p data-en="When an excitatory synapse is active, positive ions flow in and the membrane near it depolarises a little: an excitatory postsynaptic potential (EPSP), usually just a few millivolts. An inhibitory synapse does the opposite, often by letting Cl⁻ in or K⁺ out: an inhibitory postsynaptic potential (IPSP). These small potentials are graded, not all-or-nothing, and they fade as they spread." data-az="Oyadıcı sinaps aktiv olanda müsbət ionlar içəri axır və onun yanındakı membran bir az depolyarizasiya olur: oyadıcı postsinaptik potensial (EPSP), adətən cəmi bir neçə millivolt. Tormozlayıcı sinaps əksini edir, çox vaxt Cl⁻-u içəri və ya K⁺-u çölə buraxaraq: tormozlayıcı postsinaptik potensial (İPSP). Bu kiçik potensiallar dərəcəlidir, “hamısı və ya heç nə” deyil və yayıldıqca sönür.">When an excitatory synapse is active, positive ions flow in and the membrane near it depolarises a little: an excitatory postsynaptic potential (EPSP), usually just a few millivolts. An inhibitory synapse does the opposite, often by letting Cl⁻ in or K⁺ out: an inhibitory postsynaptic potential (IPSP). These small potentials are graded, not all-or-nothing, and they fade as they spread.</p>
+          <p data-en="All of them meet at the axon hillock, where voltage-gated Na⁺ channels are densest. If the sum reaches threshold, about −55 mV, an action potential fires. Inputs from different synapses at the same time add up (spatial summation), and repeated inputs from one synapse add up if they come faster than each EPSP fades (temporal summation). Synapses far out on the dendrites lose more of their signal on the way, and an inhibitory synapse right on the soma can veto many excitatory ones." data-az="Hamısı gərginliklə idarə olunan Na⁺ kanallarının ən sıx olduğu akson təpəciyində görüşür. Cəm həddə, təxminən −55 mV-a çatsa, fəaliyyət potensialı yaranır. Eyni anda müxtəlif sinapslardan gələn girişlər toplanır (məkan toplanması), bir sinapsdan təkrarlanan girişlər isə hər EPSP sönməzdən əvvəl gəlsə toplanır (zaman toplanması). Dendritlərin uzaq ucundakı sinapslar yolda siqnalının daha çoxunu itirir, birbaşa somadakı tormozlayıcı sinaps isə bir çox oyadıcı sinapsı veto edə bilər.">All of them meet at the axon hillock, where voltage-gated Na⁺ channels are densest. If the sum reaches threshold, about −55 mV, an action potential fires. Inputs from different synapses at the same time add up (spatial summation), and repeated inputs from one synapse add up if they come faster than each EPSP fades (temporal summation). Synapses far out on the dendrites lose more of their signal on the way, and an inhibitory synapse right on the soma can veto many excitatory ones.</p>
+          <h2 class="hh-prose__title" data-en="Try this" data-az="Bunu sınayın">Try this</h2>
+          <ol>
+            <li data-en="Fire E1 and E2 together. Close, but no spike. Now add E3. Why does it take three?" data-az="O1 və O2-ni birlikdə işə salın. Yaxındır, amma impuls yoxdur. İndi O3-ü əlavə edin. Niyə üçü lazımdır?">Fire E1 and E2 together. Close, but no spike. Now add E3. Why does it take three?</li>
+            <li data-en="Compare “Temporal summation” with “Same input, too slow”. The inputs are identical; only the gaps change." data-az="“Zaman toplanması” ilə “Eyni giriş, çox yavaş”ı müqayisə edin. Girişlər eynidir; yalnız fasilələr dəyişir.">Compare “Temporal summation” with “Same input, too slow”. The inputs are identical; only the gaps change.</li>
+            <li data-en="Run the two inhibition patterns. Same inhibitory synapse strength at the synapse, very different effect at the hillock." data-az="İki tormozlanma nümunəsini işə salın. Sinapsda eyni güc, akson təpəciyində isə çox fərqli təsir.">Run the two inhibition patterns. Same inhibitory synapse strength at the synapse, very different effect at the hillock.</li>
+          </ol>
+          <p class="hh-prose__note" data-en="Model note: the soma is a single leaky compartment (time constant 15 ms). Dendrites are simplified to a delay plus a weaker, slower input; real dendrites have their own channels and can even generate spikes. Time is slowed 40 times so you can tap inputs by hand." data-az="Model qeydi: soma tək “sızan” kompartmentdir (zaman sabiti 15 ms). Dendritlər gecikmə və daha zəif, yavaş giriş kimi sadələşdirilib; real dendritlərin öz kanalları var və hətta impuls yarada bilirlər. Zaman 40 dəfə yavaşladılıb ki, girişlərə əllə toxuna biləsiniz.">Model note: the soma is a single leaky compartment (time constant 15 ms). Dendrites are simplified to a delay plus a weaker, slower input; real dendrites have their own channels and can even generate spikes. Time is slowed 40 times so you can tap inputs by hand.</p>
+          <p class="hh-credit">© Omar Garagozov 2026</p>
+        </article>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-stack">
+          <a class="footer-brand" href="../index.html">AXON</a>
+          <nav class="footer-links" aria-label="Site">
+            <div class="footer-links__col">
+              <a href="../atlas.html" data-footer-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+              <a href="../brain-bee.html" data-footer-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+              <a href="../brain-scans/index.html" data-footer-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+              <a href="../hodgkin-huxley/" data-footer-nav="hodgkin-huxley" data-en="Neuron simulator" data-az="Neyron simulyatoru">Neuron simulator</a>
+              <a href="../publish.html" data-footer-nav="publish" data-en="Publish" data-az="Nəşr et">Publish</a>
+            </div>
+            <div class="footer-links__col">
+              <a href="../articles.html" data-footer-nav="articles" data-en="Articles" data-az="Məqalələr">Articles</a>
+              <a href="../teachers.html" data-footer-nav="teachers" data-en="For teachers" data-az="Müəllimlər üçün">For teachers</a>
+              <a href="../book.html" data-footer-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+              <a href="../about.html" data-footer-nav="about" data-en="About" data-az="Haqqında">About</a>
+            </div>
+          </nav>
+        </div>
+        <div class="footer-center">© 2026 AXON</div>
+      </footer>
+    </div>
+
+    <script src="../site-shell.js?v=r1"></script>
+    <script src="../particles-bg.js?v=r1"></script>
+    <script src="app.js?v=1"></script>
+    <script src="../tour.js?v=7" data-tour="sm"></script>
+    <script src="../page-sources.js?v=r1" defer></script>
+  </body>
+</html>

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Myelin &amp; conduction speed simulator: saltatory conduction and MS — AXON</title>
+    <meta
+      name="description"
+      content="Race a bare axon against a myelinated one, change the diameter, and damage the myelin the way multiple sclerosis does. Free, interactive, in English and Azerbaijani."
+    />
+    <meta name="author" content="Omar Garagozov" />
+    <meta property="og:site_name" content="AXON" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Myelin and conduction speed lab — AXON" />
+    <meta
+      property="og:description"
+      content="Watch saltatory conduction beat a bare axon, then see what multiple sclerosis does."
+    />
+    <meta property="og:url" content="https://axon.az/conduction/" />
+    <meta property="og:image" content="https://axon.az/media/og-axon.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
+    <link rel="canonical" href="https://axon.az/conduction/" />
+    <script src="../page-base.js?v=r6"></script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <meta name="theme-color" content="#020810" />
+    <link rel="stylesheet" href="../site.css?v=m65" />
+      <style>
+      .cv-svg { display: block; width: 100%; height: auto; overflow: visible; }
+      .cv-read { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; margin-bottom: .9rem; }
+      .cv-read div { padding: .55rem .7rem; border: 1px solid var(--border); border-radius: 10px; }
+      .cv-read small { display: block; font-size: .72rem; color: var(--text-muted); }
+      .cv-read b { display: block; font-family: Inter, system-ui, sans-serif; font-size: 1.15rem; font-weight: 600; }
+      .cv-read span { font-size: .75rem; color: var(--text-muted); }
+      .cv-read .is-m { border-color: var(--accent); } .cv-read .is-m b { color: var(--accent); }
+      .cv-lane { font: 600 13px Inter, system-ui, sans-serif; fill: var(--text); }
+      .cv-key, .cv-tick { font: 11px Inter, system-ui, sans-serif; fill: var(--text-muted); }
+      .cv-done { font: 600 12px Inter, system-ui, sans-serif; fill: var(--accent); }
+      .cv-done.is-bad { fill: #ff5a6a; }
+      .cv-axon { fill: color-mix(in srgb, var(--text) 10%, transparent); stroke: color-mix(in srgb, var(--text) 30%, transparent); stroke-width: 1; }
+      .cv-axon--none { stroke-dasharray: 4 4; fill: none; }
+      .cv-trail { fill: color-mix(in srgb, var(--accent) 35%, transparent); }
+      .cv-head { fill: var(--accent); filter: drop-shadow(0 0 8px var(--accent)); }
+      .cv-sheath { fill: color-mix(in srgb, #f3e6c4 75%, transparent); stroke: #d9c79a; stroke-width: 1; }
+      [data-theme="night"] .cv-sheath { fill: rgba(243, 230, 196, .22); stroke: rgba(243, 230, 196, .55); }
+      .cv-sheath--bad { fill: none !important; stroke: #ff5a6a !important; stroke-dasharray: 3 4; opacity: .8; }
+      .cv-node { fill: color-mix(in srgb, var(--text) 25%, transparent); transition: fill .15s; }
+      .cv-node.is-lit { fill: var(--accent); }
+      .cv-finish { stroke: var(--text-muted); stroke-dasharray: 2 4; }
+      .cv-ruler { stroke: var(--text-muted); stroke-width: 1; }
+      .cv-block path { stroke: #ff5a6a; stroke-width: 3.5; stroke-linecap: round; }
+      .cv-read .is-bad { border-color: #ff5a6a; } .cv-read .is-bad b { color: #ff5a6a; }
+      @media (max-width: 600px) { .cv-lane { font-size: 22px; } .cv-key, .cv-tick { font-size: 18px; } .cv-done { font-size: 19px; } }
+      .hh-prose ol { margin: 0 0 1rem 1.2rem; padding: 0; color: var(--text-muted); font-size: .95rem; line-height: 1.6; max-width: 52rem; }
+      .hh-prose li { margin-bottom: .5rem; }
+      @media (max-width: 600px) { .cv-read { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; } .cv-read div { padding: .45rem .5rem; } .cv-read b { font-size: .98rem; } .cv-read small { font-size: .66rem; } }
+
+    </style>
+  </head>
+  <body data-page="conduction" class="hh-page">
+    <canvas id="bg-particles" aria-hidden="true"></canvas>
+    <div id="page">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          AXON
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu" />
+        <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+        <label class="nav-burger" for="nav-toggle"><span></span></label>
+        <div class="nav-center" id="primary-navigation">
+          <a class="nav-link" href="../index.html" data-nav="home" data-en="Home" data-az="Ana səhifə">Home</a>
+          <a class="nav-link" href="../brain-bee.html" data-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+          <a class="nav-link" href="../atlas.html" data-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+          <a class="nav-link" href="../brain-scans/index.html" data-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+          <a class="nav-link" href="../book.html" data-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+          <a class="nav-link" href="../about.html" data-nav="about" data-en="About" data-az="Haqqında">About</a>
+        </div>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="lang-en" class="is-active">EN</button>
+            <button type="button" id="lang-az">AZ</button>
+          </div>
+          <button type="button" class="theme-pill" id="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-pill__knob" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <section class="hh-app">
+        <header class="hh-app__head">
+          <div class="hh-app__titles">
+            <div class="tag" data-en="Myelin · Conduction speed" data-az="Mielin · Keçirilmə sürəti">Myelin · Conduction speed</div>
+            <h1 class="hh-app__title" data-en="Myelin and conduction speed lab" data-az="Mielin və keçirilmə sürəti laboratoriyası">Myelin and conduction speed lab</h1>
+            <p class="hh-app__lead" data-en="Two axons of the same thickness race over 10 cm: one bare, one wrapped in myelin. Make the axon thicker or thinner, damage the myelin the way multiple sclerosis does, and see how much the wrapping matters." data-az="Eyni qalınlıqda iki akson 10 sm məsafədə yarışır: biri çılpaq, digəri mielinlə örtülü. Aksonu qalınlaşdır və ya nazikləşdir, mielini dağınıq skleroz kimi zədələ və örtüyün nə qədər vacib olduğunu gör.">Two axons of the same thickness race over 10 cm: one bare, one wrapped in myelin. Make the axon thicker or thinner, damage the myelin the way multiple sclerosis does, and see how much the wrapping matters.</p>
+            <p class="hh-related"><a href="../simulators.html" data-en="All simulators →" data-az="Bütün simulyatorlar →">All simulators →</a></p>
+          </div>
+        </header>
+        <div class="hh-layout">
+          <div class="hh-stage publish-panel">
+            <div class="cv-read">
+              <div><small data-en="Unmyelinated speed" data-az="Mielinsiz sürət">Unmyelinated speed</small><b id="cv-vb"></b><span id="cv-tb"></span></div>
+              <div class="is-m"><small data-en="Myelinated speed" data-az="Mielinli sürət">Myelinated speed</small><b id="cv-vm"></b><span id="cv-tm"></span></div>
+              <div class="is-x"><small data-en="Myelin makes it" data-az="Mielin onu edir">Myelin makes it</small><b id="cv-x"></b><span data-en="faster" data-az="daha sürətli">faster</span></div>
+            </div>
+            <svg class="cv-svg" id="cv-svg" viewBox="0 0 640 356" role="img" aria-label="Two axons racing: unmyelinated and myelinated"></svg>
+            <div class="hh-actions">
+              <button type="button" class="hh-btn" id="cv-fire" data-en="⚡ Fire again" data-az="⚡ Yenidən impuls">⚡ Fire again</button>
+            </div>
+            <p class="hh-caption" id="cv-caption" aria-live="polite"></p>
+          </div>
+          <aside class="hh-controls publish-panel" aria-label="Lab controls">
+            <h2 class="hh-controls__title" data-en="Pick a nerve fibre" data-az="Sinir lifi seç">Pick a nerve fibre</h2>
+            <div class="hh-speed cv-presets">
+              <button type="button" class="hh-btn hh-btn--ghost cv-preset" data-preset="c" data-en="Pain fibre (C)" data-az="Ağrı lifi (C)">Pain fibre (C)</button>
+              <button type="button" class="hh-btn hh-btn--ghost cv-preset" data-preset="ab" data-en="Touch fibre (Aβ)" data-az="Toxunma lifi (Aβ)">Touch fibre (Aβ)</button>
+              <button type="button" class="hh-btn hh-btn--ghost cv-preset" data-preset="aa" data-en="Motor fibre (Aα)" data-az="Hərəki lif (Aα)">Motor fibre (Aα)</button>
+              <button type="button" class="hh-btn hh-btn--ghost cv-preset" data-preset="squid" data-en="Squid giant axon" data-az="Kalmarın nəhəng aksonu">Squid giant axon</button>
+            </div>
+            <h2 class="hh-controls__title hh-controls__title--gap" data-en="Disease" data-az="Xəstəlik">Disease</h2>
+            <div class="hh-speed">
+              <button type="button" class="hh-btn hh-btn--ghost cv-preset" data-preset="ms" data-en="Multiple sclerosis" data-az="Dağınıq skleroz">Multiple sclerosis</button>
+              <button type="button" class="hh-btn hh-btn--ghost cv-preset" data-preset="ms2" data-en="Severe MS" data-az="Ağır dağınıq skleroz">Severe MS</button>
+            </div>
+            <h2 class="hh-controls__title hh-controls__title--gap" data-en="Your own axon" data-az="Öz aksonun">Your own axon</h2>
+            <label class="hh-slider">
+              <span class="hh-slider__label">
+                <span data-en="Axon diameter" data-az="Akson diametri">Axon diameter</span>
+                <strong id="cv-d-val"></strong>
+                <span class="hh-unit">µm</span>
+              </span>
+              <input id="cv-d" type="range" min="0" max="1000" step="1" value="700" />
+            </label>
+            <label class="hh-slider">
+              <span class="hh-slider__label">
+                <span data-en="Myelin damage" data-az="Mielin zədəsi">Myelin damage</span>
+                <strong id="cv-dmg-val"></strong>
+                <span class="hh-unit">%</span>
+              </span>
+              <input id="cv-dmg" type="range" min="0" max="100" step="5" value="0" />
+            </label>
+            <div class="hh-actions hh-actions--foot">
+              <button type="button" class="hh-btn hh-btn--ghost" id="cv-reset" data-en="Reset" data-az="Sıfırla">Reset</button>
+            </div>
+          </aside>
+        </div>
+        <article class="hh-prose publish-panel">
+          <h2 class="hh-prose__title" data-en="What is going on" data-az="Nə baş verir">What is going on</h2>
+          <p data-en="An action potential spreads because the active patch of membrane pushes current into the next patch and brings it to threshold. On a bare axon every patch has to fire in turn, so the signal crawls. Making the axon thicker lowers its internal resistance, but speed only rises with the square root of the diameter, which is why the squid needs an axon half a millimetre wide." data-az="Fəaliyyət potensialı yayılır, çünki aktiv membran sahəsi növbəti sahəyə cərəyan ötürür və onu həddə çatdırır. Çılpaq aksonda hər sahə növbə ilə impuls verməlidir, ona görə siqnal sürünür. Aksonu qalınlaşdırmaq onun daxili müqavimətini azaldır, amma sürət diametrin yalnız kvadrat kökü ilə artır — kalmarın yarım millimetrlik aksona ehtiyacı buna görədir.">An action potential spreads because the active patch of membrane pushes current into the next patch and brings it to threshold. On a bare axon every patch has to fire in turn, so the signal crawls. Making the axon thicker lowers its internal resistance, but speed only rises with the square root of the diameter, which is why the squid needs an axon half a millimetre wide.</p>
+          <p data-en="Myelin, made by oligodendrocytes in the brain and spinal cord and by Schwann cells in the nerves, insulates the axon so current cannot leak out. The voltage-gated Na⁺ channels are packed into the short gaps between sheaths, the nodes of Ranvier, and the signal jumps from node to node. This saltatory conduction is up to about 100 times faster and uses far less energy." data-az="Beyin və onurğa beynində oliqodendrositlərin, sinirlərdə isə Şvann hüceyrələrinin yaratdığı mielin aksonu izolyasiya edir ki, cərəyan çölə sızmasın. Gərginliklə idarə olunan Na⁺ kanalları örtüklər arasındakı qısa boşluqlarda — Ranvier düyünlərində toplanıb və siqnal düyündən düyünə tullanır. Bu saltatorik keçirilmə təxminən 100 dəfəyə qədər sürətlidir və xeyli az enerji sərf edir.">Myelin, made by oligodendrocytes in the brain and spinal cord and by Schwann cells in the nerves, insulates the axon so current cannot leak out. The voltage-gated Na⁺ channels are packed into the short gaps between sheaths, the nodes of Ranvier, and the signal jumps from node to node. This saltatory conduction is up to about 100 times faster and uses far less energy.</p>
+          <p data-en="In multiple sclerosis the immune system attacks myelin in the central nervous system. Where a patch is stripped, the signal slows down; where too much is lost, the current leaks away before reaching the next node and conduction fails altogether. Guillain–Barré syndrome does the same to the peripheral nerves." data-az="Dağınıq sklerozda immun sistemi mərkəzi sinir sistemindəki mielinə hücum edir. Mielini qopmuş sahədə siqnal yavaşlayır; həddən çox mielin itəndə isə cərəyan növbəti düyünə çatmamış sızır və keçirilmə tamamilə dayanır. Guillain–Barré sindromu periferik sinirlərdə eyni şeyi edir.">In multiple sclerosis the immune system attacks myelin in the central nervous system. Where a patch is stripped, the signal slows down; where too much is lost, the current leaks away before reaching the next node and conduction fails altogether. Guillain–Barré syndrome does the same to the peripheral nerves.</p>
+          <h2 class="hh-prose__title" data-en="Try this" data-az="Bunu sınayın">Try this</h2>
+          <ol>
+            <li data-en="Press Pain fibre (C), then Motor fibre (Aα). Count how many times faster the motor signal arrives." data-az="Ağrı lifi (C), sonra Hərəki lif (Aα) düyməsini basın. Hərəki siqnalın neçə dəfə tez çatdığını sayın.">Press Pain fibre (C), then Motor fibre (Aα). Count how many times faster the motor signal arrives.</li>
+            <li data-en="Press Squid giant axon. Then drag the diameter down until the myelinated axon matches its speed. How much thinner is it?" data-az="Kalmarın nəhəng aksonu düyməsini basın. Sonra diametri mielinli akson onun sürətinə çatana qədər azaldın. O neçə dəfə nazikdir?">Press Squid giant axon. Then drag the diameter down until the myelinated axon matches its speed. How much thinner is it?</li>
+            <li data-en="Slowly raise Myelin damage. First the signal is only delayed; past about 60% it is blocked. Delay and block are the two ways demyelination causes symptoms." data-az="Mielin zədəsini yavaş-yavaş artırın. Əvvəl siqnal yalnız gecikir; təxminən 60%-dən sonra bloklanır. Gecikmə və blok — demielinləşmənin simptom yaratmasının iki yoludur.">Slowly raise Myelin damage. First the signal is only delayed; past about 60% it is blocked. Delay and block are the two ways demyelination causes symptoms.</li>
+          </ol>
+          <p class="hh-prose__note" data-en="Model note: speeds use the classic rules of thumb, about 6 m/s per µm of diameter for myelinated axons and about √d m/s for bare ones. The block threshold is a teaching simplification; in real demyelination it depends on how much of each segment is lost, on temperature and on the axon itself." data-az="Model qeydi: sürətlər klassik qaydalara əsaslanır — mielinli aksonlar üçün diametrin hər µm-inə təxminən 6 m/s, çılpaq aksonlar üçün isə təxminən √d m/s. Blok həddi tədris üçün sadələşdirmədir; real demielinləşmədə o, hər seqmentin nə qədər itdiyindən, temperaturdan və aksonun özündən asılıdır.">Model note: speeds use the classic rules of thumb, about 6 m/s per µm of diameter for myelinated axons and about √d m/s for bare ones. The block threshold is a teaching simplification; in real demyelination it depends on how much of each segment is lost, on temperature and on the axon itself.</p>
+          <p class="hh-credit">© Omar Garagozov 2026</p>
+        </article>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-stack">
+          <a class="footer-brand" href="../index.html">AXON</a>
+          <nav class="footer-links" aria-label="Site">
+            <div class="footer-links__col">
+              <a href="../atlas.html" data-footer-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+              <a href="../brain-bee.html" data-footer-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+              <a href="../brain-scans/index.html" data-footer-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+              <a href="../hodgkin-huxley/" data-footer-nav="hodgkin-huxley" data-en="Neuron simulator" data-az="Neyron simulyatoru">Neuron simulator</a>
+              <a href="../publish.html" data-footer-nav="publish" data-en="Publish" data-az="Nəşr et">Publish</a>
+            </div>
+            <div class="footer-links__col">
+              <a href="../articles.html" data-footer-nav="articles" data-en="Articles" data-az="Məqalələr">Articles</a>
+              <a href="../teachers.html" data-footer-nav="teachers" data-en="For teachers" data-az="Müəllimlər üçün">For teachers</a>
+              <a href="../book.html" data-footer-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+              <a href="../about.html" data-footer-nav="about" data-en="About" data-az="Haqqında">About</a>
+            </div>
+          </nav>
+        </div>
+        <div class="footer-center">© 2026 AXON</div>
+      </footer>
+    </div>
+
+    <script src="../site-shell.js?v=r1"></script>
+    <script src="../particles-bg.js?v=r1"></script>
+    <script src="app.js?v=1"></script>
+    <script src="../tour.js?v=7" data-tour="cv"></script>
+    <script src="../page-sources.js?v=r1" defer></script>
+  </body>
+</html>

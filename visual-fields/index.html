@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Visual field defects simulator: optic chiasm, hemianopia, quadrantanopia — AXON</title>
+    <meta
+      name="description"
+      content="Cut the visual pathway anywhere and see the visual field defect: bitemporal hemianopia, homonymous hemianopia, pie in the sky. Plus a diagnose mode. Free, in English and Azerbaijani."
+    />
+    <meta name="author" content="Omar Garagozov" />
+    <meta property="og:site_name" content="AXON" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Visual field lesion lab — AXON" />
+    <meta
+      property="og:description"
+      content="Cut the visual pathway and see what the patient loses. Then diagnose lesions from field defects."
+    />
+    <meta property="og:url" content="https://axon.az/visual-fields/" />
+    <meta property="og:image" content="https://axon.az/media/og-axon.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
+    <link rel="canonical" href="https://axon.az/visual-fields/" />
+    <script src="../page-base.js?v=r6"></script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <meta name="theme-color" content="#020810" />
+    <link rel="stylesheet" href="../site.css?v=m65" />
+      <style>
+      .vf-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+      .vf-svg, .vf-fields { display: block; width: 100%; height: auto; }
+      .vf-modes { margin-bottom: .6rem; }
+      .vf-lbl { font: 12px Inter, system-ui, sans-serif; fill: var(--text-muted); }
+      .vf-lbl--b { font-weight: 600; fill: var(--text); font-size: 13px; }
+      .vf-lbl--s { font-size: 11px; }
+      .vf-eye circle:first-child { fill: color-mix(in srgb, var(--text) 6%, transparent); stroke: color-mix(in srgb, var(--text) 40%, transparent); stroke-width: 1.5; }
+      .vf-lens { fill: color-mix(in srgb, var(--accent) 18%, transparent); stroke: color-mix(in srgb, var(--text) 30%, transparent); }
+      .vf-retina { fill: none; stroke: #ff7b9c; stroke-width: 4; stroke-linecap: round; }
+      .vf-nuc { fill: color-mix(in srgb, var(--text) 12%, transparent); stroke: color-mix(in srgb, var(--text) 45%, transparent); }
+      .vf-v1 { fill: none; stroke: color-mix(in srgb, var(--text) 45%, transparent); stroke-width: 10; stroke-linecap: round; opacity: .5; }
+      .vf-fib { fill: none; stroke-width: 4.5; stroke-linecap: round; transition: stroke .25s, opacity .25s; }
+      .vf-fib--L { stroke: #4fa8ff; } .vf-fib--R { stroke: #ff8a3d; }
+      .vf-fib.is-cut { stroke: color-mix(in srgb, var(--text) 30%, transparent); stroke-dasharray: 3 5; opacity: .6; }
+      .vf-dot { cursor: pointer; outline: none; }
+      .vf-hit { fill: transparent; }
+      .vf-mark { fill: #ff5a6a; stroke: var(--bg, #020810); stroke-width: 2; opacity: .75; transition: r .15s; }
+      .vf-dot:hover .vf-mark, .vf-dot:focus-visible .vf-mark { opacity: 1; r: 8; }
+      .vf-dot.is-on .vf-mark { opacity: 1; fill: #ff5a6a; }
+      .vf-x { stroke: #fff; stroke-width: 2.5; stroke-linecap: round; pointer-events: none; }
+      .vf-legend { margin: .4rem 0 0; font-size: .74rem; color: var(--text-muted); display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem; }
+      .vf-sw { display: inline-block; width: 18px; height: 4px; border-radius: 2px; } .vf-sw--L { background: #4fa8ff; } .vf-sw--R { background: #ff8a3d; }
+      .vf-cap { margin: 0 0 .3rem; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); }
+      .vf-fieldbg { fill: #f2f6f9; } [data-theme="night"] .vf-fieldbg { fill: #dfe8ee; }
+      .vf-lost { fill: #11161b; }
+      .vf-spare { fill: #f2f6f9; } [data-theme="night"] .vf-spare { fill: #dfe8ee; }
+      .vf-axis { stroke: rgba(80, 90, 100, .35); stroke-width: 1; }
+      .vf-ring { fill: none; stroke: color-mix(in srgb, var(--text) 45%, transparent); stroke-width: 1.5; }
+      .vf-fix { fill: #ff5a6a; }
+      .vf-result { margin-top: .6rem; }
+      .vf-where { margin: 0; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: #ff5a6a; min-height: 1em; }
+      .vf-name { margin: .15rem 0 .35rem; font-size: 1.12rem; color: var(--accent); }
+      .vf-why { margin: 0; font-size: .88rem; line-height: 1.55; color: var(--text); }
+      .vf-sites { display: flex; flex-direction: column; gap: .4rem; }
+      .vf-sites .hh-btn { text-align: left; }
+      .vf-side:disabled { opacity: .4; cursor: default; }
+      .vf-quiz { margin-top: .6rem; padding: .7rem .8rem; border: 1px solid var(--accent); border-radius: 10px; }
+      .vf-quiz p { margin: 0 0 .4rem; font-size: .9rem; }
+      .vf-q { font-weight: 600; }
+      .vf-streak { color: var(--text-muted); font-size: .78rem !important; margin: .4rem 0 0 !important; }
+      .vf-verdict.is-ok { color: var(--accent); font-weight: 600; } .vf-verdict.is-bad { color: #ff5a6a; font-weight: 600; }
+      .hh-prose ol { margin: 0 0 1rem 1.2rem; padding: 0; color: var(--text-muted); font-size: .95rem; line-height: 1.6; max-width: 52rem; }
+      .hh-prose li { margin-bottom: .5rem; }
+      @media (max-width: 900px) { .vf-grid { grid-template-columns: 1fr; } }
+      @media (max-width: 600px) { .vf-lbl { font-size: 17px; } .vf-lbl--b { font-size: 18px; } .vf-lbl--s { font-size: 15px; } .vf-hit { r: 22; } }
+
+    </style>
+  </head>
+  <body data-page="visual-fields" class="hh-page">
+    <canvas id="bg-particles" aria-hidden="true"></canvas>
+    <div id="page">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          AXON
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu" />
+        <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+        <label class="nav-burger" for="nav-toggle"><span></span></label>
+        <div class="nav-center" id="primary-navigation">
+          <a class="nav-link" href="../index.html" data-nav="home" data-en="Home" data-az="Ana səhifə">Home</a>
+          <a class="nav-link" href="../brain-bee.html" data-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+          <a class="nav-link" href="../atlas.html" data-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+          <a class="nav-link" href="../brain-scans/index.html" data-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+          <a class="nav-link" href="../book.html" data-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+          <a class="nav-link" href="../about.html" data-nav="about" data-en="About" data-az="Haqqında">About</a>
+        </div>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="lang-en" class="is-active">EN</button>
+            <button type="button" id="lang-az">AZ</button>
+          </div>
+          <button type="button" class="theme-pill" id="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-pill__knob" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <section class="hh-app">
+        <header class="hh-app__head">
+          <div class="hh-app__titles">
+            <div class="tag" data-en="Visual pathway · Lesions" data-az="Görmə yolu · Zədələr">Visual pathway · Lesions</div>
+            <h1 class="hh-app__title" data-en="Visual field lesion lab" data-az="Görmə sahəsi zədələri laboratoriyası">Visual field lesion lab</h1>
+            <p class="hh-app__lead" data-en="Cut the visual pathway anywhere from the eye to the cortex and see exactly what the patient loses. Then switch to Diagnose and work backwards: from the field defect to the lesion, like a neurologist." data-az="Görmə yolunu gözdən qabığa qədər istənilən yerdə kəs və pasiyentin nəyi itirdiyini dəqiq gör. Sonra “Diaqnoz qoy” rejiminə keç və nevroloq kimi əksinə düşün: görmə sahəsi defektindən zədəyə.">Cut the visual pathway anywhere from the eye to the cortex and see exactly what the patient loses. Then switch to Diagnose and work backwards: from the field defect to the lesion, like a neurologist.</p>
+            <p class="hh-related"><a href="../simulators.html" data-en="All simulators →" data-az="Bütün simulyatorlar →">All simulators →</a></p>
+          </div>
+        </header>
+        <div class="hh-layout">
+          <div class="hh-stage publish-panel">
+            <div class="hh-speed vf-modes" role="group">
+              <button type="button" class="hh-btn hh-btn--ghost vf-mode is-active" data-mode="lab" aria-pressed="true" data-en="Explore" data-az="Araşdır">Explore</button>
+              <button type="button" class="hh-btn hh-btn--ghost vf-mode" data-mode="quiz" aria-pressed="false" data-en="Diagnose" data-az="Diaqnoz qoy">Diagnose</button>
+            </div>
+            <div class="vf-grid">
+              <div class="vf-pathbox">
+                <svg class="vf-svg" id="vf-svg" viewBox="0 0 640 524" role="img" aria-label="The visual pathway seen from above"></svg>
+                <p class="vf-legend"><span class="vf-sw vf-sw--L"></span><span data-en="left half of the world" data-az="dünyanın sol yarısı">left half of the world</span> <span class="vf-sw vf-sw--R"></span><span data-en="right half of the world" data-az="dünyanın sağ yarısı">right half of the world</span></p>
+              </div>
+              <div class="vf-fieldbox">
+                <p class="vf-cap" data-en="What the patient sees" data-az="Pasiyentin gördüyü">What the patient sees</p>
+                <svg class="vf-fields" id="vf-fields" viewBox="0 0 520 244" role="img" aria-label="Visual field of each eye"></svg>
+                <div class="vf-quiz" id="vf-quiz" hidden></div>
+                <div class="vf-result">
+                  <p class="vf-where" id="vf-where"></p>
+                  <h3 class="vf-name" id="vf-name"></h3>
+                  <p class="vf-why" id="vf-why"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <aside class="hh-controls publish-panel" aria-label="Lab controls">
+            <h2 class="hh-controls__title" data-en="Where to cut" data-az="Harada kəsmək">Where to cut</h2>
+            <div class="vf-sites">
+              <button type="button" class="hh-btn hh-btn--ghost vf-site is-active" data-site="none" data-en="No lesion" data-az="Zədə yoxdur">No lesion</button>
+              <button type="button" class="hh-btn hh-btn--ghost vf-site" data-site="nerve" data-en="Optic nerve" data-az="Görmə siniri">Optic nerve</button>
+              <button type="button" class="hh-btn hh-btn--ghost vf-site" data-site="chiasm" data-en="Optic chiasm (middle)" data-az="Görmə xiazması (orta)">Optic chiasm (middle)</button>
+              <button type="button" class="hh-btn hh-btn--ghost vf-site" data-site="chiasmL" data-en="Edge of the chiasm" data-az="Xiazmanın kənarı">Edge of the chiasm</button>
+              <button type="button" class="hh-btn hh-btn--ghost vf-site" data-site="tract" data-en="Optic tract" data-az="Görmə yolu">Optic tract</button>
+              <button type="button" class="hh-btn hh-btn--ghost vf-site" data-site="meyer" data-en="Meyer's loop (temporal lobe)" data-az="Meyer ilgəyi (temporal pay)">Meyer's loop (temporal lobe)</button>
+              <button type="button" class="hh-btn hh-btn--ghost vf-site" data-site="parietal" data-en="Parietal radiation" data-az="Parietal şüalanma">Parietal radiation</button>
+              <button type="button" class="hh-btn hh-btn--ghost vf-site" data-site="cortex" data-en="Visual cortex (occipital)" data-az="Görmə qabığı (oksipital)">Visual cortex (occipital)</button>
+            </div>
+            <h2 class="hh-controls__title hh-controls__title--gap" data-en="Which side" data-az="Hansı tərəf">Which side</h2>
+            <div class="hh-speed vf-sides">
+              <button type="button" class="hh-btn hh-btn--ghost vf-side" data-side="L" data-en="Left" data-az="Sol">Left</button>
+              <button type="button" class="hh-btn hh-btn--ghost vf-side is-active" data-side="R" data-en="Right" data-az="Sağ">Right</button>
+            </div>
+            <p class="hh-drug-hint" data-en="You can also tap the red dots on the diagram." data-az="Diaqramdakı qırmızı nöqtələrə də toxuna bilərsən.">You can also tap the red dots on the diagram.</p>
+          </aside>
+        </div>
+        <article class="hh-prose publish-panel">
+          <h2 class="hh-prose__title" data-en="What is going on" data-az="Nə baş verir">What is going on</h2>
+          <p data-en="Each retina is split in two. The inner (nasal) half looks out to the side, and the outer (temporal) half looks towards the nose. At the optic chiasm the fibres from the nasal halves cross; the temporal fibres stay on their own side. The result is that each side of the brain gets the opposite half of the world from both eyes." data-az="Hər tor qişa iki yerə bölünür. Daxili (nazal) yarı yana, xarici (temporal) yarı isə burna tərəf baxır. Görmə xiazmasında nazal yarılardan gələn liflər çarpazlaşır, temporal liflər isə öz tərəfində qalır. Nəticədə beynin hər tərəfi hər iki gözdən dünyanın əks yarısını alır.">Each retina is split in two. The inner (nasal) half looks out to the side, and the outer (temporal) half looks towards the nose. At the optic chiasm the fibres from the nasal halves cross; the temporal fibres stay on their own side. The result is that each side of the brain gets the opposite half of the world from both eyes.</p>
+          <p data-en="So the rule is simple. In front of the chiasm, a lesion affects one eye. At the chiasm, it affects the outer halves of both. Behind the chiasm, it takes the same half of the world from both eyes (homonymous). After the lateral geniculate nucleus (LGN) the fibres fan out: the upper field through Meyer's loop in the temporal lobe, the lower field through the parietal lobe, both ending in the primary visual cortex (V1) of the occipital lobe." data-az="Deməli, qayda sadədir. Xiazmadan önə zədə bir gözü tutur. Xiazmada hər iki gözün xarici yarısını. Xiazmadan arxada isə hər iki gözdən dünyanın eyni yarısını aparır (homonim). Lateral genikulyar nüvədən (LGN) sonra liflər yelpik kimi açılır: yuxarı sahə temporal paydakı Meyer ilgəyindən, aşağı sahə parietal paydan keçir və hər ikisi oksipital paydakı əsas görmə qabığında (V1) bitir.">So the rule is simple. In front of the chiasm, a lesion affects one eye. At the chiasm, it affects the outer halves of both. Behind the chiasm, it takes the same half of the world from both eyes (homonymous). After the lateral geniculate nucleus (LGN) the fibres fan out: the upper field through Meyer's loop in the temporal lobe, the lower field through the parietal lobe, both ending in the primary visual cortex (V1) of the occipital lobe.</p>
+          <h2 class="hh-prose__title" data-en="Try this" data-az="Bunu sınayın">Try this</h2>
+          <ol>
+            <li data-en="Cut the right optic tract, then the right visual cortex. The defects look almost the same. What is different in the very centre?" data-az="Sağ görmə yolunu, sonra sağ görmə qabığını kəsin. Defektlər demək olar eynidir. Ən mərkəzdə nə fərqlidir?">Cut the right optic tract, then the right visual cortex. The defects look almost the same. What is different in the very centre?</li>
+            <li data-en="Cut the middle of the chiasm. Why does a pituitary tumour often first show up as bumping into things at the sides?" data-az="Xiazmanın ortasını kəsin. Hipofiz şişi niyə çox vaxt ilk dəfə yanlardakı əşyalara toxunmaqla özünü göstərir?">Cut the middle of the chiasm. Why does a pituitary tumour often first show up as bumping into things at the sides?</li>
+            <li data-en="Switch to Diagnose and get a streak of five. The trick: one eye or both? Same half or outer halves? Whole half or a quarter?" data-az="“Diaqnoz qoy” rejiminə keçin və ardıcıl beş düzgün cavab verin. Açar: bir göz, yoxsa hər ikisi? Eyni yarı, yoxsa xarici yarılar? Bütöv yarı, yoxsa dörddəbir?">Switch to Diagnose and get a streak of five. The trick: one eye or both? Same half or outer halves? Whole half or a quarter?</li>
+          </ol>
+          <p class="hh-prose__note" data-en="Model note: the defects are drawn as clean halves and quarters. Real lesions are rarely this tidy: tract lesions are often incongruous (slightly different in the two eyes), and quadrantanopias can be partial." data-az="Model qeydi: defektlər təmiz yarılar və dörddəbirlər kimi çəkilib. Real zədələr nadir hallarda bu qədər səliqəli olur: görmə yolu zədələri çox vaxt qeyri-konqruentdir (iki gözdə bir az fərqli), kvadrantanopsiyalar isə qismən ola bilər.">Model note: the defects are drawn as clean halves and quarters. Real lesions are rarely this tidy: tract lesions are often incongruous (slightly different in the two eyes), and quadrantanopias can be partial.</p>
+          <p class="hh-credit">© Omar Garagozov 2026</p>
+        </article>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-stack">
+          <a class="footer-brand" href="../index.html">AXON</a>
+          <nav class="footer-links" aria-label="Site">
+            <div class="footer-links__col">
+              <a href="../atlas.html" data-footer-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+              <a href="../brain-bee.html" data-footer-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+              <a href="../brain-scans/index.html" data-footer-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+              <a href="../hodgkin-huxley/" data-footer-nav="hodgkin-huxley" data-en="Neuron simulator" data-az="Neyron simulyatoru">Neuron simulator</a>
+              <a href="../publish.html" data-footer-nav="publish" data-en="Publish" data-az="Nəşr et">Publish</a>
+            </div>
+            <div class="footer-links__col">
+              <a href="../articles.html" data-footer-nav="articles" data-en="Articles" data-az="Məqalələr">Articles</a>
+              <a href="../teachers.html" data-footer-nav="teachers" data-en="For teachers" data-az="Müəllimlər üçün">For teachers</a>
+              <a href="../book.html" data-footer-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+              <a href="../about.html" data-footer-nav="about" data-en="About" data-az="Haqqında">About</a>
+            </div>
+          </nav>
+        </div>
+        <div class="footer-center">© 2026 AXON</div>
+      </footer>
+    </div>
+
+    <script src="../site-shell.js?v=r1"></script>
+    <script src="../particles-bg.js?v=r1"></script>
+    <script src="app.js?v=1"></script>
+    <script src="../tour.js?v=7" data-tour="vf"></script>
+    <script src="../page-sources.js?v=r1" defer></script>
+  </body>
+</html>

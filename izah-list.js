@@ -119,5 +119,53 @@ window.AXON_IZAH = [
    "az": "Həkimlərə kəllənin içini görməyə imkan verən iki aparat — biri rentgen şüalarından, digəri nəhəng maqnitdən istifadə edir."
   },
   "m": 4
+ },
+ {
+  "href": "izah-parkinson.html",
+  "t": {
+   "en": "Parkinson's disease: when movement runs out of dopamine",
+   "az": "Parkinson xəstəliyi: hərəkətin dopamini tükənəndə"
+  },
+  "l": {
+   "en": "A shaking hand is the sign everyone knows, but Parkinson's starts years earlier and goes far beyond tremor. It is a story about a few hundred thousand dopamine neurons.",
+   "az": "Titrəyən əl hamının tanıdığı əlamətdir, amma Parkinson bundan illər əvvəl başlayır və titrəmədən çox-çox kənara çıxır. Bu, bir neçə yüz min dopamin neyronunun hekayəsidir."
+  },
+  "m": 4
+ },
+ {
+  "href": "izah-alzheimer.html",
+  "t": {
+   "en": "Alzheimer's disease: how memory fades",
+   "az": "Alsheymer xəstəliyi: yaddaş necə solur"
+  },
+  "l": {
+   "en": "It usually starts with forgetting what happened yesterday while still remembering childhood. That pattern is a map of where the disease strikes first.",
+   "az": "Adətən dünən baş verəni unutmaqla başlayır, uşaqlıq isə hələ yadda qalır. Bu qanunauyğunluq xəstəliyin ilk harada vurduğunun xəritəsidir."
+  },
+  "m": 4
+ },
+ {
+  "href": "izah-skleroz.html",
+  "t": {
+   "en": "Multiple sclerosis: when the body attacks myelin",
+   "az": "Dağınıq skleroz: orqanizm mielinə hücum edəndə"
+  },
+  "l": {
+   "en": "A young adult suddenly loses vision in one eye, and it comes back weeks later. Months on, a leg goes numb. The common thread is damaged insulation in the brain's wiring.",
+   "az": "Gənc insan birdən bir gözündə görməni itirir və həftələr sonra görmə geri qayıdır. Aylar sonra bir ayaq keyləşir. Ortaq səbəb beyin “naqillərindəki” zədələnmiş izolyasiyadır."
+  },
+  "m": 4
+ },
+ {
+  "href": "izah-agri.html",
+  "t": {
+   "en": "Pain and anaesthesia: how hurt travels and how we stop it",
+   "az": "Ağrı və anesteziya: ağrı necə gedir və onu necə dayandırırıq"
+  },
+  "l": {
+   "en": "Stub your toe and you feel two pains: a sharp one at once, then a dull ache a moment later. That delay is neuroscience you can feel.",
+   "az": "Ayağını bir yerə vur — iki ağrı hiss edəcəksən: dərhal kəskin, bir an sonra isə küt ağrı. Bu gecikmə hiss edə biləcəyin neyroelmdir."
+  },
+  "m": 4
  }
 ];
