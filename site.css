@@ -4438,3 +4438,9 @@ body.hh-page #page {
 .axon-acct__btn { display: inline-flex; align-items: center; padding: .4rem .8rem; border-radius: 999px; border: 1px solid var(--accent); background: transparent; color: var(--accent); font: inherit; font-size: .85rem; cursor: pointer; text-decoration: none; }
 .axon-acct__btn:hover { background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .axon-acct__btn--danger { border-color: #ff5a6a; color: #ff5a6a; }
+
+/* 7 nav items: tighten spacing on mid-width screens */
+@media (min-width: 1181px) and (max-width: 1360px) {
+  .nav-center { gap: 18px; }
+  .nav-link { letter-spacing: 0.12em; }
+}
