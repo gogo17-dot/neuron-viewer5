@@ -3,7 +3,7 @@
  * Anatomical pathway GLBs stay in Three.js; streamlines are MNI-space measured fibres.
  */
 
-import { Niivue } from 'https://cdn.jsdelivr.net/npm/@niivue/niivue@0.69.0/dist/index.js';
+import NiiVue, { SLICE_TYPE } from 'https://cdn.jsdelivr.net/npm/@niivue/niivue@1.0.0-rc.367/dist/standalone/niivue.js';
 
 const MNI_URL = '../brain-scans/scans-data/mni152.nii.gz';
 const OR_TRACTS = [
@@ -61,33 +61,33 @@ async function ensureLoaded() {
 
     // Panel must be visible for WebGL size
     panel.hidden = false;
-    nv = new Niivue({
-      backColor: [0.027, 0.031, 0.039, 1],
-      show3Dcrosshair: false,
-      isColorbar: false,
+    nv = new NiiVue({
+      backgroundColor: [0.027, 0.031, 0.039, 1],
+      is3DCrosshairVisible: false,
+      isColorbarVisible: false,
+      isLegendVisible: false,
+      isOrientCubeVisible: false,
+      sliceType: SLICE_TYPE.RENDER,
+      // Fibres sit inside the brain: let them show through the translucent MNI
+      meshXRay: 0.6,
     });
-    await nv.attachTo('or-dti-gl');
+    await nv.attachToCanvas(canvas);
     if (status) status.textContent = L('Loading MNI152…', 'MNI152 yüklənir…');
     await nv.loadVolumes([{ url: MNI_URL, opacity: 0.28, colormap: 'gray' }]);
-    nv.setSliceType(nv.sliceTypeRender);
+    nv.sliceType = SLICE_TYPE.RENDER;
 
     if (status) status.textContent = L('Loading optic radiation…', 'Optik radiasiya yüklənir…');
     await nv.loadMeshes(
       OR_TRACTS.map((spec) => ({
         url: spec.url,
-        rgba255: spec.rgba255,
+        tractOptions: {
+          colorBy: 'fixed',
+          fixedColor: spec.rgba255,
+          fiberRadius: 0.12,
+        },
       })),
     );
-    for (let i = 0; i < nv.meshes.length; i++) {
-      const mesh = nv.meshes[i];
-      const rgba = OR_TRACTS[i]?.rgba255 || [251, 191, 36, 255];
-      nv.setMeshProperty(mesh.id, 'fiberColor', 'Fixed');
-      nv.setMeshProperty(mesh.id, 'rgba255', rgba);
-      nv.setMeshProperty(mesh.id, 'fiberRadius', 0.12);
-      nv.setMeshProperty(mesh.id, 'fiberDither', 0.1);
-    }
     if (status) status.hidden = true;
-    nv.drawScene();
     return nv;
   })().catch((err) => {
     loadPromise = null;
@@ -115,7 +115,7 @@ export async function setOrLayerVisible(visible) {
 
   panel.hidden = false;
   await ensureLoaded();
-  nv?.drawScene();
+  nv?.resize();
 }
 
 export function initOrDtiToggle() {

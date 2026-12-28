@@ -1,0 +1,573 @@
+### sp3-cord-blood | spinal-cord | 2 | 2
+Q: Which arteries supply the spinal cord?
+QA: Onurğa beynini hansı arteriyalar təmin edir?
++ One anterior spinal artery and two posterior spinal arteries, fed by segmental arteries || Seqmentar arteriyalarla qidalanan bir ön və iki arxa onurğa arteriyası
+- Only the internal carotid arteries || Yalnız daxili yuxu arteriyaları
+- The middle cerebral arteries || Orta beyin arteriyaları
+- The coronary arteries || Koronar arteriyalar
+W: The anterior spinal artery supplies the front two-thirds of the cord; the posterior spinal arteries supply the dorsal columns.
+WA: Ön onurğa arteriyası onurğa beyninin ön üçdə ikisini, arxa onurğa arteriyaları isə arxa sütunları təmin edir.
+S: cord-syndromes/ | Try the cord syndromes lab → | Onurğa beyni sindromları laboratoriyasını yoxla →
+
+### sp3-posterior-cord | spinal-cord | 2 | 3
+Q: Damage limited to the back of the spinal cord causes which loss below the lesion?
+QA: Yalnız onurğa beyninin arxa hissəsinin zədəsi zədədən aşağıda hansı itkiyə səbəb olur?
++ Loss of vibration and joint position sense on both sides, with strength and pain sensation kept || Güc və ağrı hissi qalmaqla hər iki tərəfdə vibrasiya və oynaq mövqe hissinin itməsi
+- Loss of pain and temperature only || Yalnız ağrı və temperaturun itməsi
+- Paralysis with normal sensation || Normal hissiyyatla iflic
+- Loss of all function || Bütün funksiyaların itməsi
+W: Posterior cord syndrome causes a sensory ataxia with a positive Romberg test. Causes include B12 deficiency, copper deficiency and syphilis.
+WA: Arxa onurğa beyni sindromu müsbət Romberq testi ilə hissi ataksiya yaradır. Səbəblərə B12 çatışmazlığı, mis çatışmazlığı və sifilis daxildir.
+S: cord-syndromes/ | Try the cord syndromes lab → | Onurğa beyni sindromları laboratoriyasını yoxla →
+
+### sp3-syrinx | spinal-cord | 3 | 3
+Q: A fluid-filled cavity in the centre of the cervical cord (syrinx) first damages which fibres?
+QA: Boyun onurğa beyninin mərkəzində mayeli boşluq (siringomieliya) əvvəlcə hansı lifləri zədələyir?
++ Pain and temperature fibres crossing in front of the central canal || Mərkəzi kanalın önündən çarpazlaşan ağrı və temperatur lifləri
+- Dorsal column fibres || Arxa sütun lifləri
+- Corticospinal fibres to the legs || Ayaqlara gedən kortikospinal liflər
+- Optic nerve fibres || Görmə siniri lifləri
+W: This gives a cape-like loss of pain and temperature over the shoulders and arms, with touch kept. Patients often have painless burns on their hands. Syrinx is often linked to a Chiari malformation.
+WA: Bu, toxunma qalmaqla çiyinlər və qollar üzərində plaş kimi ağrı və temperatur itkisi verir. Xəstələrin əllərində tez-tez ağrısız yanıqlar olur. Siringomieliya çox vaxt Kiari malformasiyası ilə əlaqəlidir.
+
+### sp3-conus | spinal-cord | 3 | 3
+Q: How does a conus medullaris lesion usually differ from cauda equina syndrome?
+QA: Konus medullaris zədəsi adətən cauda equina sindromundan necə fərqlənir?
++ Conus: sudden, both sides, early bladder problems, little pain. Cauda equina: gradual, often one-sided, root pain, later bladder problems || Konus: qəfil, iki tərəfli, erkən sidik kisəsi problemləri, az ağrı. Cauda equina: tədricən, çox vaxt birtərəfli, kök ağrısı, sonra sidik kisəsi problemləri
+- They are always identical || Həmişə eynidir
+- Conus lesions never affect the bladder || Konus zədələri heç vaxt sidik kisəsinə təsir etmir
+- Cauda equina always causes upper motor neuron signs || Cauda equina həmişə yuxarı motor neyron əlamətləri yaradır
+W: The conus is cord tissue (may show mixed upper and lower motor signs); the cauda equina is nerve roots (lower motor signs only). Both are surgical emergencies when compressed.
+WA: Konus onurğa beyni toxumasıdır (qarışıq yuxarı və aşağı motor əlamətləri verə bilər); cauda equina sinir kökləridir (yalnız aşağı motor əlamətləri). Sıxılanda hər ikisi cərrahi təcili haldır.
+
+### sp3-saddle | spinal-cord | 2 | 2
+Q: Which numbness is a red flag for cauda equina syndrome in someone with back pain?
+QA: Bel ağrısı olan şəxsdə hansı keyimə cauda equina sindromu üçün qırmızı bayraqdır?
++ Numbness around the anus, genitals and inner buttocks (saddle area) || Anus, cinsiyyət orqanları və daxili ombalar ətrafında keyimə (yəhər sahəsi)
+- Numbness of one fingertip || Bir barmaq ucunun keyiməsi
+- Numbness of the forehead || Alnın keyiməsi
+- Numbness of the outer thigh only || Yalnız bud xarici səthinin keyiməsi
+W: Saddle numbness, new bladder or bowel problems, and weakness in both legs need same-day MRI.
+WA: Yəhər keyiməsi, yeni sidik kisəsi və ya bağırsaq problemləri və hər iki ayaqda zəiflik eyni gün MRT tələb edir.
+
+### sp3-reflex-root | spinal-cord | 2 | 2
+Q: Which root does the knee jerk mainly test?
+QA: Diz refleksi əsasən hansı kökü yoxlayır?
++ L4 || L4
+- S1 || S1
+- C5 || C5
+- T10 || T10
+W: Biceps C5-C6, brachioradialis C6, triceps C7, knee L3-L4, ankle S1.
+WA: Biseps C5-C6, bazu-mil C6, triseps C7, diz L3-L4, topuq S1.
+
+### sp3-triceps | spinal-cord | 2 | 2
+Q: Which reflex tests the C7 root?
+QA: Hansı refleks C7 kökünü yoxlayır?
++ Triceps reflex || Triseps refleksi
+- Ankle reflex || Topuq refleksi
+- Knee reflex || Diz refleksi
+- Plantar reflex || Daban refleksi
+W: C7 radiculopathy causes weak elbow extension, a reduced triceps jerk and numbness in the middle finger.
+WA: C7 radikulopatiyası dirsək açılmasının zəifliyinə, triseps refleksinin azalmasına və orta barmağın keyiməsinə səbəb olur.
+
+### sp3-l5 | spinal-cord | 2 | 3
+Q: An L5 root lesion from a disc causes weakness of which movement?
+QA: Diskdən L5 kökü zədəsi hansı hərəkətin zəifliyinə səbəb olur?
++ Lifting the big toe and the foot (dorsiflexion) || Baş barmağı və pəncəni qaldırmaq (dorsifleksiya)
+- Standing on tiptoe || Barmaq ucunda durmaq
+- Straightening the knee || Dizi açmaq
+- Bending the elbow || Dirsəyi bükmək
+W: L5 causes foot drop with numbness over the top of the foot; no common reflex is lost. S1 weakens pushing down and loses the ankle jerk.
+WA: L5 pəncənin üstündə keyimə ilə ayaq düşməsinə səbəb olur; ümumi refleks itmir. S1 aşağı itələməni zəiflədir və topuq refleksini itirir.
+
+### sp3-l5-vs-peroneal | spinal-cord | 3 | 3
+Q: How can you tell foot drop from an L5 root lesion apart from a common peroneal nerve palsy?
+QA: L5 kökü zədəsindən olan ayaq düşməsini ümumi peroneal sinir iflicindən necə ayırmaq olar?
++ L5 also weakens turning the foot inward (tibialis posterior) and hip abduction; peroneal palsy does not || L5 həm də pəncəni içəri döndərməyi (arxa qamışbaldır) və omba abduksiyasını zəiflədir; peroneal iflic etmir
+- L5 never causes foot drop || L5 heç vaxt ayaq düşməsinə səbəb olmur
+- Peroneal palsy always causes back pain || Peroneal iflic həmişə bel ağrısına səbəb olur
+- There is no way to tell || Ayırmaq mümkün deyil
+W: Tibialis posterior is supplied by the tibial nerve (L5 root) and gluteus medius by the superior gluteal nerve (L5), so both are spared in peroneal palsy.
+WA: Arxa qamışbaldır qamış siniri (L5 kökü), orta sağrı əzələsi isə yuxarı sağrı siniri (L5) ilə təmin olunur, ona görə peroneal iflicdə hər ikisi salamat qalır.
+
+### sp3-straight-leg | spinal-cord | 2 | 2
+Q: Raising the straight leg of a lying patient reproduces shooting pain down the leg below the knee. What does this suggest?
+QA: Uzanan xəstənin düz ayağını qaldırmaq dizdən aşağı ayaq boyunca vuran ağrını təkrarlayır. Bu nəyə işarə edir?
++ Irritation of a lower lumbar or sacral nerve root, often from a disc || Çox vaxt diskdən aşağı bel və ya oma sinir kökünün qıcıqlanması
+- Hip arthritis only || Yalnız omba artriti
+- Knee ligament tear || Diz bağının yırtığı
+- Spinal cord tumour in the neck || Boyunda onurğa beyni şişi
+W: Pain usually appears between 30 and 70 degrees. Most disc-related sciatica gets better within weeks without surgery.
+WA: Ağrı adətən 30 ilə 70 dərəcə arasında yaranır. Diskə bağlı işiasın çoxu əməliyyatsız həftələr ərzində yaxşılaşır.
+
+### sp3-disc-level | spinal-cord | 3 | 3
+Q: A common posterolateral disc herniation between L4 and L5 usually compresses which root?
+QA: L4 ilə L5 arasında ümumi posterolateral disk yırtığı adətən hansı kökü sıxır?
++ L5 || L5
+- L4 || L4
+- S1 || S1
+- L3 || L3
+W: In the lumbar spine a posterolateral disc hits the root heading to the next level down. A far lateral disc at L4-L5 hits L4 instead.
+WA: Bel onurğasında posterolateral disk növbəti aşağı səviyyəyə gedən kökə toxunur. L4-L5-də uzaq lateral disk isə L4-ə toxunur.
+
+### sp3-cervical-root-numbering | spinal-cord | 3 | 3
+Q: Why is a C5-C6 disc herniation usually a C6 root problem?
+QA: Niyə C5-C6 disk yırtığı adətən C6 kökü problemidir?
++ Cervical roots exit above the vertebra of the same number || Boyun kökləri eyni nömrəli fəqərənin üstündən çıxır
+- Cervical roots exit below their vertebra || Boyun kökləri öz fəqərəsinin altından çıxır
+- There are only six cervical roots || Yalnız altı boyun kökü var
+- The disc presses on the spinal cord, never on roots || Disk heç vaxt köklərə yox, onurğa beyninə basır
+W: There are 8 cervical roots and 7 cervical vertebrae, so C8 exits between C7 and T1. Below that, roots exit beneath their vertebra.
+WA: 8 boyun kökü və 7 boyun fəqərəsi var, ona görə C8 C7 ilə T1 arasından çıxır. Ondan aşağı köklər öz fəqərəsinin altından çıxır.
+
+### sp3-myelopathy | spinal-cord | 2 | 3
+Q: An older man has clumsy hands, unsteady walking, brisk reflexes and neck stiffness. MRI shows a narrowed cervical canal. Diagnosis?
+QA: Yaşlı kişidə yöndəmsiz əllər, qeyri-sabit yeriş, canlı reflekslər və boyun sərtliyi var. MRT daralmış boyun kanalını göstərir. Diaqnoz?
++ Degenerative cervical myelopathy || Degenerativ boyun mielopatiyası
+- Peripheral neuropathy || Periferik neyropatiya
+- Parkinson's disease || Parkinson xəstəliyi
+- Carpal tunnel syndrome || Karpal tunel sindromu
+W: Arthritis and disc bulges squeeze the cord. It is the most common cause of spinal cord dysfunction in adults; surgery is offered if it is moderate or worsening.
+WA: Artrit və disk qabarmaları onurğa beynini sıxır. Yetkinlərdə onurğa beyni disfunksiyasının ən yayılmış səbəbidir; orta dərəcəli və ya pisləşirsə əməliyyat təklif olunur.
+
+### sp3-hoffmann | spinal-cord | 3 | 3
+Q: Flicking the nail of the middle finger makes the thumb and index finger bend. What does a positive Hoffmann sign suggest?
+QA: Orta barmağın dırnağını çırtmaq baş və şəhadət barmağının bükülməsinə səbəb olur. Müsbət Hofman əlaməti nəyə işarə edir?
++ Upper motor neuron damage affecting the arm, such as cervical myelopathy || Qola təsir edən yuxarı motor neyron zədəsi, məsələn, boyun mielopatiyası
+- Lower motor neuron damage in the hand || Əldə aşağı motor neyron zədəsi
+- Carpal tunnel syndrome || Karpal tunel sindromu
+- Normal finding in all adults || Bütün yetkinlərdə normal tapıntı
+W: It is the arm equivalent of brisk reflexes. Some healthy people have it, so it is read along with other signs.
+WA: Bu, canlı reflekslərin qol ekvivalentidir. Bəzi sağlam insanlarda var, ona görə digər əlamətlərlə birlikdə qiymətləndirilir.
+
+### sp3-clonus | spinal-cord | 2 | 2
+Q: Sharply bending the foot up causes repeated rhythmic beating that continues. What is this sign and what does it mean?
+QA: Pəncəni kəskin yuxarı bükmək davam edən təkrar ritmik döyüntüyə səbəb olur. Bu hansı əlamətdir və nə deməkdir?
++ Sustained ankle clonus, an upper motor neuron sign || Davamlı topuq klonusu, yuxarı motor neyron əlaməti
+- Fasciculation, a lower motor neuron sign || Fassikulyasiya, aşağı motor neyron əlaməti
+- Normal muscle tone || Normal əzələ tonusu
+- Essential tremor || Essensial tremor
+W: A few beats can be normal; more than about five suggests corticospinal tract damage.
+WA: Bir neçə döyüntü normal ola bilər; təxminən beşdən çox kortikospinal yol zədəsinə işarə edir.
+
+### sp3-spasticity-clasp | spinal-cord | 2 | 3
+Q: A stiff limb resists fast stretching strongly then suddenly gives way. What is this pattern called?
+QA: Sərt ətraf sürətli uzanmaya güclü müqavimət göstərir, sonra qəfil boşalır. Bu mənzərə necə adlanır?
++ Clasp-knife spasticity || Qatlanan bıçaq spastikliyi
+- Lead-pipe rigidity || Qurğuşun boru rigidliyi
+- Cogwheel rigidity || Dişli çarx rigidliyi
+- Flaccidity || Flaksidlik
+W: Spasticity depends on speed and comes from upper motor neuron damage. Lead-pipe and cogwheel rigidity are steady through the movement and come from basal ganglia disease.
+WA: Spastiklik sürətdən asılıdır və yuxarı motor neyron zədəsindən yaranır. Qurğuşun boru və dişli çarx rigidliyi hərəkət boyu sabitdir və bazal qanqliya xəstəliyindən yaranır.
+
+### sp3-transverse-myelitis | spinal-cord | 3 | 3
+Q: Over two days, a young woman develops weakness of both legs, a sensory level at T6 and urinary retention. MRI shows cord inflammation with no compression. Diagnosis?
+QA: İki gün ərzində gənc qadında hər iki ayaqda zəiflik, T6-da hissi səviyyə və sidik saxlanması yaranır. MRT sıxılma olmadan onurğa beyni iltihabını göstərir. Diaqnoz?
++ Transverse myelitis || Transvers mielit
+- Guillain-Barré syndrome || Guillain-Barré sindromu
+- Cauda equina syndrome || Cauda equina sindromu
+- Stroke in the brain || Beyində insult
+W: Causes include MS, NMO, MOG antibody disease and infections. A sensory level and bladder problems point to the cord, not the nerves.
+WA: Səbəblərə DS, NMO, MOG anticisim xəstəliyi və infeksiyalar daxildir. Hissi səviyyə və sidik kisəsi problemləri sinirlərə yox, onurğa beyninə işarə edir.
+
+### sp3-cord-compression-cancer | spinal-cord | 2 | 3
+Q: A man with prostate cancer has new back pain and leg weakness. What should happen first?
+QA: Prostat xərçəngi olan kişidə yeni bel ağrısı və ayaq zəifliyi var. Əvvəlcə nə edilməlidir?
++ Steroids and an urgent whole-spine MRI for metastatic cord compression || Metastatik onurğa beyni sıxılması üçün steroidlər və təcili bütün onurğa MRT-si
+- Physiotherapy next month || Gələn ay fizioterapiya
+- Painkillers and rest only || Yalnız ağrıkəsicilər və istirahət
+- A knee X-ray || Diz rentgeni
+W: Walking ability at diagnosis predicts walking after treatment, so speed matters. Radiotherapy or surgery follows.
+WA: Diaqnoz zamanı yeriş qabiliyyəti müalicədən sonrakı yerişi proqnozlaşdırır, ona görə sürət vacibdir. Ardınca radioterapiya və ya əməliyyat edilir.
+
+### sp3-epidural-abscess | spinal-cord | 3 | 3
+Q: A drug injector has fever, severe back pain over one spot and new leg weakness. Most likely?
+QA: Narkotik inyeksiya edən şəxsdə qızdırma, bir nöqtədə şiddətli bel ağrısı və yeni ayaq zəifliyi var. Ən ehtimal olunan?
++ Spinal epidural abscess || Onurğa epidural absesi
+- Muscle strain || Əzələ dartılması
+- Kidney stone || Böyrək daşı
+- Migraine || Miqren
+W: The classic triad of fever, back pain and neurological deficit is often incomplete. Urgent MRI, antibiotics and often surgical drainage are needed.
+WA: Qızdırma, bel ağrısı və nevroloji çatışmazlığın klassik üçlüyü çox vaxt natamamdır. Təcili MRT, antibiotiklər və çox vaxt cərrahi drenaj lazımdır.
+
+### sp3-neurogenic-bladder | spinal-cord | 3 | 3
+Q: A spinal cord injury above the sacral segments usually causes which bladder pattern after the shock phase?
+QA: Oma seqmentlərindən yuxarı onurğa beyni zədəsi şok mərhələsindən sonra adətən hansı sidik kisəsi mənzərəsinə səbəb olur?
++ Small, overactive bladder that empties reflexly, often against a tight sphincter || Çox vaxt sıx sfinkterə qarşı refleks boşalan kiçik, həddən artıq aktiv sidik kisəsi
+- Large floppy bladder that never contracts || Heç vaxt yığılmayan böyük boş sidik kisəsi
+- Normal bladder control || Normal sidik kisəsi nəzarəti
+- No urine is produced || Sidik istehsal olunmur
+W: Higher lesions cut brain control of the sacral reflex centre. Lesions of the conus or cauda equina damage the centre itself and give a floppy, overflowing bladder.
+WA: Daha yuxarı zədələr oma refleks mərkəzinin beyin nəzarətini kəsir. Konus və ya cauda equina zədələri mərkəzin özünü zədələyir və boş, daşan sidik kisəsi verir.
+
+### sp3-asia | spinal-cord | 3 | 3
+Q: On the ASIA scale, what does a grade A spinal cord injury mean?
+QA: ASIA şkalasında A dərəcəli onurğa beyni zədəsi nə deməkdir?
++ Complete: no movement or sensation in the lowest sacral segments || Tam: ən aşağı oma seqmentlərində hərəkət və ya hissiyyat yoxdur
+- Normal function || Normal funksiya
+- Only mild weakness || Yalnız yüngül zəiflik
+- Sensation kept but no movement || Hissiyyat qalıb, amma hərəkət yoxdur
+W: B is sensory incomplete, C and D are motor incomplete, E is normal. Any sacral sparing means an incomplete injury with better recovery chances.
+WA: B hissi natamam, C və D hərəki natamam, E normaldır. Hər hansı oma qorunması daha yaxşı sağalma şansı ilə natamam zədə deməkdir.
+
+### sp3-central-cord-elderly | spinal-cord | 2 | 3
+Q: An older man with neck arthritis falls forward onto his face. His arms are much weaker than his legs. Which injury pattern is this?
+QA: Boyun artriti olan yaşlı kişi üzü üstə yıxılır. Qolları ayaqlarından çox zəifdir. Bu hansı zədə mənzərəsidir?
++ Central cord syndrome || Mərkəzi onurğa beyni sindromu
+- Brown-Séquard syndrome || Braun-Sekar sindromu
+- Anterior cord syndrome || Ön onurğa beyni sindromu
+- Conus syndrome || Konus sindromu
+W: Neck hyperextension squeezes a narrow canal and damages the cord's centre, where arm fibres lie in the corticospinal tract arrangement. It is the most common incomplete cord injury.
+WA: Boynun həddən artıq açılması dar kanalı sıxır və onurğa beyninin mərkəzini zədələyir; kortikospinal yolda qol lifləri orada yerləşir. Ən yayılmış natamam onurğa beyni zədəsidir.
+S: cord-syndromes/ | Try the cord syndromes lab → | Onurğa beyni sindromları laboratoriyasını yoxla →
+
+### sp3-lmn-level | spinal-cord | 3 | 3
+Q: In a spinal cord lesion at C6, which signs appear at the level of the lesion and which below it?
+QA: C6-da onurğa beyni zədəsində zədə səviyyəsində və ondan aşağıda hansı əlamətlər yaranır?
++ Lower motor neuron signs at C6, upper motor neuron signs below || C6-da aşağı motor neyron əlamətləri, aşağıda yuxarı motor neyron əlamətləri
+- Upper motor neuron signs at C6, lower below || C6-da yuxarı motor neyron əlamətləri, aşağıda aşağı
+- No signs at the level || Səviyyədə əlamət yoxdur
+- Only sensory signs everywhere || Hər yerdə yalnız hissi əlamətlər
+W: At the level the anterior horn cells and roots are damaged (weak biceps, lost biceps jerk); below it the corticospinal tract is cut (brisk knee jerks, upgoing toes).
+WA: Səviyyədə ön buynuz hüceyrələri və köklər zədələnir (zəif biseps, itmiş biseps refleksi); aşağıda kortikospinal yol kəsilir (canlı diz refleksləri, yuxarı dönən barmaqlar).
+
+### sp3-inverted-supinator | spinal-cord | 3 | 3
+Q: Tapping the brachioradialis tendon gives no elbow bend but makes the fingers flex. What does this "inverted" reflex point to?
+QA: Bazu-mil vətərinə vurmaq dirsək bükülməsi vermir, amma barmaqları bükür. Bu "tərs" refleks nəyə işarə edir?
++ A lesion at C5-C6 with cord involvement below || C5-C6-da zədə və ondan aşağı onurğa beyninin cəlb olunması
+- A lesion at L4 || L4-də zədə
+- Carpal tunnel syndrome || Karpal tunel sindromu
+- A normal variant only || Yalnız normal variant
+W: The C5-C6 reflex arc is broken (no brachioradialis jerk) while reflexes below are brisk (finger flexion), placing the lesion exactly.
+WA: C5-C6 refleks qövsü qırılıb (bazu-mil refleksi yoxdur), aşağıdakı reflekslər isə canlıdır (barmaq bükülməsi), bu da zədəni dəqiq yerləşdirir.
+
+### sp3-copper | spinal-cord | 3 | 3
+Q: After stomach bypass surgery, a patient has a B12-like myelopathy but normal B12. Which deficiency should be checked?
+QA: Mədə şuntlama əməliyyatından sonra xəstədə B12-yə bənzər mielopatiya var, amma B12 normaldır. Hansı çatışmazlıq yoxlanılmalıdır?
++ Copper || Mis
+- Iron || Dəmir
+- Vitamin C || C vitamini
+- Calcium || Kalsium
+W: Copper deficiency damages the dorsal columns like B12 deficiency. It also follows heavy zinc intake, for example from some denture creams.
+WA: Mis çatışmazlığı B12 çatışmazlığı kimi arxa sütunları zədələyir. Həmçinin, məsələn, bəzi protez kremlərindən çox sink qəbulundan sonra yaranır.
+
+### sp3-hsp | spinal-cord | 3 | 3
+Q: Several generations of a family develop slowly worsening stiff legs with brisk reflexes but little arm or sensory involvement. Likely?
+QA: Ailənin bir neçə nəslində qol və hissi cəlb olunması az olan, canlı reflekslərlə yavaş pisləşən sərt ayaqlar yaranır. Ehtimal olunan?
++ Hereditary spastic paraplegia || İrsi spastik parapleqiya
+- Duchenne muscular dystrophy || Düşenn əzələ distrofiyası
+- Myasthenia gravis || Miasteniya qravis
+- Guillain-Barré syndrome || Guillain-Barré sindromu
+W: The longest corticospinal fibres (to the legs) degenerate. Cord compression and B12 deficiency must be ruled out first.
+WA: Ən uzun kortikospinal liflər (ayaqlara) degenerasiyaya uğrayır. Əvvəlcə onurğa beyninin sıxılması və B12 çatışmazlığı istisna edilməlidir.
+
+### sp3-tethered | spinal-cord | 3 | 3
+Q: A child with a hairy patch over the lower back has worsening leg weakness and bladder problems during growth spurts. What is suspected?
+QA: Belin aşağı hissəsində tüklü ləkəsi olan uşaqda böyümə sıçrayışları zamanı artan ayaq zəifliyi və sidik kisəsi problemləri var. Nədən şübhələnilir?
++ Tethered spinal cord || Bağlanmış onurğa beyni
+- Cerebral palsy || Uşaq serebral iflici
+- Duchenne muscular dystrophy || Düşenn əzələ distrofiyası
+- Polio || Poliomielit
+W: The cord is pinned at its lower end and stretches as the spine grows. Skin markers over the spine (hair tufts, dimples, fatty lumps) can signal hidden spinal dysraphism.
+WA: Onurğa beyni aşağı ucundan bərkidilib və onurğa böyüdükcə dartılır. Onurğa üzərində dəri nişanları (tük dəstələri, çuxurlar, yağlı şişkinliklər) gizli onurğa disrafizminə işarə edə bilər.
+
+### sp3-reflex-arc | spinal-cord | 1 | 2
+Q: In the knee jerk, how many synapses are there between the sensory neuron and the motor neuron?
+QA: Diz refleksində hissi neyron ilə hərəki neyron arasında neçə sinaps var?
++ One: it is a monosynaptic reflex || Bir: bu monosinaptik refleksdir
+- Three || Üç
+- None || Heç biri
+- Ten || On
+W: The muscle spindle's Ia fibre synapses directly on the alpha motor neuron. Relaxation of the opposing muscle uses an extra inhibitory interneuron.
+WA: Əzələ iyciyinin Ia lifi birbaşa alfa hərəki neyrona sinaps edir. Əks əzələnin boşalması əlavə tormozlayıcı ara neyrondan istifadə edir.
+
+### sp3-withdrawal | spinal-cord | 2 | 2
+Q: Stepping on a pin makes you lift that leg while the other leg straightens to hold your weight. What is this?
+QA: Sancağa basmaq həmin ayağı qaldırmağa, digər ayağın isə çəkini saxlamaq üçün açılmasına səbəb olur. Bu nədir?
++ Withdrawal reflex with crossed extension || Çarpaz açılma ilə geri çəkilmə refleksi
+- Stretch reflex || Dartılma refleksi
+- Babinski sign || Babinski əlaməti
+- Startle reflex || Diksinmə refleksi
+W: It is a polysynaptic spinal reflex: interneurons excite flexors on one side and extensors on the other.
+WA: Bu, polisinaptik onurğa refleksidir: ara neyronlar bir tərəfdə bükücüləri, digər tərəfdə açıcıları oyadır.
+
+### sp3-cpg | spinal-cord | 3 | 3
+Q: Networks in the spinal cord can produce rhythmic stepping without input from the brain. What are they called?
+QA: Onurğa beynindəki şəbəkələr beyindən giriş olmadan ritmik addımlama yarada bilir. Onlar necə adlanır?
++ Central pattern generators || Mərkəzi model generatorları
+- Muscle spindles || Əzələ iycikləri
+- Golgi tendon organs || Qolci vətər orqanları
+- Basal ganglia || Bazal qanqliyalar
+W: The brain starts, stops and adjusts them. Spinal stimulation in cord injury research tries to wake these circuits.
+WA: Beyin onları başladır, dayandırır və tənzimləyir. Onurğa beyni zədəsi tədqiqatlarında onurğa stimulyasiyası bu dövrələri oyatmağa çalışır.
+
+### pn3-median-high | peripheral | 3 | 3
+Q: A stab wound above the elbow cuts the median nerve. When the patient makes a fist, which fingers fail to bend?
+QA: Dirsəkdən yuxarı bıçaq yarası median siniri kəsir. Xəstə yumruq düyəndə hansı barmaqlar bükülmür?
++ The thumb, index and middle fingers ("hand of benediction") || Baş, şəhadət və orta barmaqlar ("xeyir-dua əli")
+- The ring and little fingers || Adsız və çeçələ barmaqlar
+- All five fingers || Bütün beş barmaq
+- None, all bend normally || Heç biri, hamısı normal bükülür
+W: A high median lesion paralyses the long flexors of the index and middle fingers and the thumb. Ring and little finger deep flexors are supplied by the ulnar nerve and still work.
+WA: Yüksək median zədəsi şəhadət və orta barmaqların və baş barmağın uzun bükücülərini iflic edir. Adsız və çeçələ barmağın dərin bükücüləri dirsək siniri ilə təmin olunur və işləyir.
+
+### pn3-claw | peripheral | 3 | 3
+Q: Why does a low ulnar lesion at the wrist cause a worse claw hand than a lesion at the elbow?
+QA: Niyə biləkdə aşağı dirsək siniri zədəsi dirsəkdəki zədədən daha pis pəncəvari əl yaradır?
++ The deep finger flexors still work and pull the ring and little fingers into flexion || Dərin barmaq bükücüləri hələ işləyir və adsız və çeçələ barmaqları bükülməyə çəkir
+- The wrist lesion also cuts the radial nerve || Bilək zədəsi mil sinirini də kəsir
+- Elbow lesions cause no weakness || Dirsək zədələri zəiflik yaratmır
+- The median nerve is also cut at the wrist always || Biləkdə median sinir də həmişə kəsilir
+W: This is the "ulnar paradox": the closer to the hand, the more clawing.
+WA: Bu, "dirsək paradoksu"dur: ələ nə qədər yaxın olsa, pəncələnmə o qədər çoxdur.
+
+### pn3-froment | peripheral | 3 | 3
+Q: A patient pinching paper between thumb and index finger bends the thumb tip to hold it. Which nerve is weak?
+QA: Kağızı baş və şəhadət barmaqları arasında sıxan xəstə saxlamaq üçün baş barmağın ucunu bükür. Hansı sinir zəifdir?
++ Ulnar nerve (weak adductor pollicis) || Dirsək siniri (zəif baş barmağı yaxınlaşdıran əzələ)
+- Radial nerve || Mil siniri
+- Musculocutaneous nerve || Əzələ-dəri siniri
+- Axillary nerve || Qoltuq siniri
+W: Froment sign: the median-supplied long thumb flexor substitutes for the weak ulnar-supplied adductor.
+WA: Froment əlaməti: median sinirlə təmin olunan uzun baş barmaq bükücüsü zəif dirsək sinirli yaxınlaşdırıcı əzələni əvəz edir.
+
+### pn3-axillary | peripheral | 2 | 3
+Q: After a shoulder dislocation, a man cannot lift his arm out to the side and has a numb patch over the outer shoulder. Which nerve?
+QA: Çiyin çıxığından sonra kişi qolunu yana qaldıra bilmir və çiyin xarici səthində keyimiş ləkə var. Hansı sinir?
++ Axillary nerve || Qoltuq siniri
+- Radial nerve || Mil siniri
+- Ulnar nerve || Dirsək siniri
+- Median nerve || Median sinir
+W: The axillary nerve wraps around the neck of the humerus and supplies deltoid and teres minor and the "regimental badge" area of skin.
+WA: Qoltuq siniri bazu sümüyünün boynunu sarıyır və deltaəzələni, kiçik girdə əzələni və dərinin "alay nişanı" sahəsini təmin edir.
+
+### pn3-musculocutaneous | peripheral | 3 | 3
+Q: Which nerve supplies the biceps and gives sensation to the outer forearm?
+QA: Hansı sinir biseps əzələsini təmin edir və bazuönünün xarici səthinə hissiyyat verir?
++ Musculocutaneous nerve || Əzələ-dəri siniri
+- Radial nerve || Mil siniri
+- Ulnar nerve || Dirsək siniri
+- Axillary nerve || Qoltuq siniri
+W: It also supplies brachialis and coracobrachialis and becomes the lateral cutaneous nerve of the forearm.
+WA: O, həmçinin bazu və dimdik-bazu əzələlərini təmin edir və bazuönünün lateral dəri sinirinə çevrilir.
+
+### pn3-saturday | peripheral | 2 | 2
+Q: A man falls asleep drunk with his arm over a chair and wakes with wrist drop but a strong triceps. Where is the radial nerve damaged?
+QA: Kişi qolu stulun üstündə sərxoş yuxuya gedir və bilək düşməsi ilə, amma güclü tricepslə oyanır. Mil siniri harada zədələnib?
++ In the spiral groove of the humerus || Bazu sümüyünün spiral şırımında
+- In the armpit || Qoltuqaltında
+- At the wrist || Biləkdə
+- In the neck root || Boyun kökündə
+W: The branches to triceps leave above the spiral groove, so triceps is spared. Most of these "Saturday night palsies" recover within weeks to months.
+WA: Tricepsə gedən şaxələr spiral şırımdan yuxarıda ayrılır, ona görə triceps salamat qalır. Bu "şənbə gecəsi iflicləri"nin çoxu həftələr və ya aylar ərzində sağalır.
+
+### pn3-meralgia | peripheral | 2 | 3
+Q: An overweight man with a tight belt has burning numbness over the outer thigh, with normal strength and reflexes. Which nerve is compressed?
+QA: Sıx kəmər taxan artıq çəkili kişidə bud xarici səthində yandırıcı keyimə var, güc və reflekslər normaldır. Hansı sinir sıxılıb?
++ Lateral femoral cutaneous nerve (meralgia paraesthetica) || Budun lateral dəri siniri (meralgiya parestetika)
+- Femoral nerve || Bud siniri
+- Sciatic nerve || Oturaq siniri
+- Obturator nerve || Qapayıcı sinir
+W: It is a purely sensory nerve squeezed near the front of the hip bone. Weight loss and looser clothing usually help.
+WA: Bu, omba sümüyünün önü yaxınlığında sıxılan saf hissi sinirdir. Arıqlamaq və boş geyim adətən kömək edir.
+
+### pn3-femoral | peripheral | 3 | 3
+Q: After a pelvic operation, a woman cannot straighten her knee and the knee jerk is lost. Which nerve is damaged?
+QA: Çanaq əməliyyatından sonra qadın dizini aça bilmir və diz refleksi itib. Hansı sinir zədələnib?
++ Femoral nerve || Bud siniri
+- Sciatic nerve || Oturaq siniri
+- Tibial nerve || Qamış siniri
+- Obturator nerve || Qapayıcı sinir
+W: The femoral nerve supplies quadriceps and sensation to the front of the thigh and inner leg (saphenous branch).
+WA: Bud siniri dördbaşlı əzələni və budun önünə və baldırın daxili səthinə (dərialtı şaxə) hissiyyatı təmin edir.
+
+### pn3-sciatic-injection | peripheral | 3 | 3
+Q: Why are buttock injections given in the upper outer quarter?
+QA: Niyə omba inyeksiyaları yuxarı xarici dörddəbirə vurulur?
++ To avoid the sciatic nerve, which runs through the lower inner part || Aşağı daxili hissədən keçən oturaq sinirindən qaçmaq üçün
+- Because the muscle is thinner there || Çünki əzələ orada daha nazikdir
+- To reach the hip joint || Omba oynağına çatmaq üçün
+- Because it hurts more || Çünki daha çox ağrıdır
+W: A misplaced injection can damage the sciatic nerve, causing foot drop and pain below the knee.
+WA: Səhv yerə vurulan inyeksiya oturaq sinirini zədələyə bilər və ayaq düşməsinə və dizdən aşağı ağrıya səbəb olur.
+
+### pn3-tarsal | peripheral | 3 | 3
+Q: Burning pain and numbness in the sole of the foot from compression behind the inner ankle suggests which syndrome?
+QA: Daxili topuğun arxasında sıxılmadan ayaq altında yandırıcı ağrı və keyimə hansı sindroma işarə edir?
++ Tarsal tunnel syndrome (tibial nerve) || Tarsal tunel sindromu (qamış siniri)
+- Carpal tunnel syndrome || Karpal tunel sindromu
+- Morton's neuroma only || Yalnız Morton nevroması
+- Meralgia paraesthetica || Meralgiya parestetika
+W: It is the foot version of carpal tunnel, much less common.
+WA: Bu, karpal tunelin ayaq variantıdır və daha az yayılmışdır.
+
+### pn3-ncs-demyelinating | peripheral | 3 | 3
+Q: Nerve conduction studies show very slow conduction speed with delayed responses. What type of nerve damage is this?
+QA: Sinir keçiriciliyi tədqiqatları gecikmiş cavablarla çox yavaş keçiricilik sürəti göstərir. Bu hansı növ sinir zədəsidir?
++ Demyelinating (damage to the myelin) || Demielinizasiya (mielinin zədəsi)
+- Axonal (loss of axons) || Aksonal (aksonların itməsi)
+- Muscle disease || Əzələ xəstəliyi
+- Normal || Normal
+W: Myelin loss slows conduction; axon loss mainly lowers the size of the response. Guillain-Barré and CMT type 1 are demyelinating; diabetes is mostly axonal.
+WA: Mielin itkisi keçiriciliyi yavaşladır; akson itkisi əsasən cavabın ölçüsünü azaldır. Guillain-Barré və 1-ci tip ŞMT demielinizasiyadır; diabet əsasən aksonaldır.
+S: conduction/ | Try the conduction speed lab → | Keçiricilik sürəti laboratoriyasını yoxla →
+
+### pn3-emg | peripheral | 3 | 3
+Q: On EMG, which pattern suggests muscle disease rather than nerve disease?
+QA: EMQ-də hansı mənzərə sinir xəstəliyinə yox, əzələ xəstəliyinə işarə edir?
++ Small, short motor unit potentials recruited early || Erkən cəlb olunan kiçik, qısa hərəki vahid potensialları
+- Large, long motor unit potentials with reduced recruitment || Azalmış cəlb olunma ilə böyük, uzun hərəki vahid potensialları
+- No electrical activity at all || Ümumiyyətlə elektrik fəaliyyəti yoxdur
+- Fasciculations everywhere || Hər yerdə fassikulyasiyalar
+W: In myopathy each unit has fewer working fibres, so potentials are small and many units fire early. After nerve damage surviving axons take over orphaned fibres, giving large potentials.
+WA: Miopatiyada hər vahidin daha az işləyən lifi var, ona görə potensiallar kiçikdir və bir çox vahid erkən boşalır. Sinir zədəsindən sonra qalan aksonlar sahibsiz lifləri ələ keçirir və böyük potensiallar verir.
+
+### pn3-cidp | peripheral | 3 | 3
+Q: Weakness and numbness of arms and legs worsen over three months with lost reflexes and slow nerve conduction. Which condition fits?
+QA: Qollarda və ayaqlarda zəiflik və keyimə itmiş reflekslər və yavaş sinir keçiriciliyi ilə üç ay ərzində pisləşir. Hansı xəstəlik uyğundur?
++ Chronic inflammatory demyelinating polyneuropathy (CIDP) || Xroniki iltihabi demielinizasiyaedici polineyropatiya (XİDP)
+- Guillain-Barré syndrome || Guillain-Barré sindromu
+- ALS || AYS
+- Myasthenia gravis || Miasteniya qravis
+W: Guillain-Barré reaches its worst within 4 weeks; CIDP keeps progressing beyond 8 weeks. CIDP responds to steroids, IVIG or plasma exchange.
+WA: Guillain-Barré 4 həftə ərzində ən pis həddə çatır; XİDP 8 həftədən sonra da irəliləməyə davam edir. XİDP steroidlərə, VİİQ-ə və ya plazma mübadiləsinə cavab verir.
+
+### pn3-miller-fisher | peripheral | 3 | 3
+Q: After a diarrhoeal illness, a man develops double vision, unsteady walking and absent reflexes. Which Guillain-Barré variant is this?
+QA: İshal xəstəliyindən sonra kişidə ikigörmə, qeyri-sabit yeriş və refleks yoxluğu yaranır. Bu Guillain-Barré-nin hansı variantıdır?
++ Miller Fisher syndrome || Miller Fişer sindromu
+- Bell's palsy || Bell iflici
+- Lambert-Eaton syndrome || Lambert-Eaton sindromu
+- Wernicke encephalopathy || Vernike ensefalopatiyası
+W: The triad is eye muscle weakness, ataxia and areflexia, usually with anti-GQ1b antibodies. Wernicke encephalopathy can look similar but usually adds confusion.
+WA: Üçlük göz əzələ zəifliyi, ataksiya və arefleksiyadır, adətən anti-GQ1b anticisimləri ilə. Vernike ensefalopatiyası oxşar görünə bilər, amma adətən çaşqınlıq da əlavə olunur.
+
+### pn3-gbs-breathing | peripheral | 2 | 3
+Q: In Guillain-Barré syndrome, which bedside test is repeated to judge when breathing support is needed?
+QA: Guillain-Barré sindromunda tənəffüs dəstəyinin nə vaxt lazım olduğunu qiymətləndirmək üçün hansı yataq başı testi təkrarlanır?
++ Forced vital capacity || Məcburi həyat tutumu
+- Oxygen saturation alone || Yalnız oksigen saturasiyası
+- Blood glucose || Qan qlükozası
+- Pulse rate alone || Yalnız nəbz tezliyi
+W: Oxygen levels drop late in neuromuscular weakness. A falling vital capacity (for example below 20 ml/kg) warns of the need for intensive care.
+WA: Nevromuskulyar zəiflikdə oksigen səviyyəsi gec düşür. Azalan həyat tutumu (məsələn, 20 ml/kq-dan aşağı) reanimasiya ehtiyacı barədə xəbərdarlıq edir.
+
+### pn3-gbs-treatment | peripheral | 2 | 3
+Q: Which treatments speed recovery in Guillain-Barré syndrome?
+QA: Guillain-Barré sindromunda hansı müalicələr sağalmanı sürətləndirir?
++ Intravenous immunoglobulin or plasma exchange || Venadaxili immunoqlobulin və ya plazma mübadiləsi
+- Steroid tablets alone || Yalnız steroid həbləri
+- Antibiotics || Antibiotiklər
+- Levodopa || Levodopa
+W: Steroids alone do not help in Guillain-Barré, unlike CIDP. Most patients recover well, but some are left with weakness.
+WA: XİDP-dən fərqli olaraq, Guillain-Barré-də yalnız steroidlər kömək etmir. Xəstələrin çoxu yaxşı sağalır, amma bəzilərində zəiflik qalır.
+
+### pn3-diabetic-amyotrophy | peripheral | 3 | 3
+Q: A man with diabetes gets severe thigh pain then weakness and wasting of the thigh on one side, with weight loss. What is this?
+QA: Diabetli kişidə bir tərəfdə şiddətli bud ağrısı, sonra budun zəifliyi və atrofiyası və arıqlama yaranır. Bu nədir?
++ Diabetic amyotrophy (lumbosacral radiculoplexus neuropathy) || Diabetik amiotrofiya (bel-oma radikulopleksus neyropatiyası)
+- Carpal tunnel syndrome || Karpal tunel sindromu
+- Muscle tear || Əzələ yırtığı
+- Duchenne muscular dystrophy || Düşenn əzələ distrofiyası
+W: It is caused by inflammation of small nerve vessels and slowly improves over months to years.
+WA: Kiçik sinir damarlarının iltihabından yaranır və aylar-illər ərzində yavaş yaxşılaşır.
+
+### pn3-small-fibre | peripheral | 3 | 3
+Q: A patient has burning feet but normal strength, reflexes and nerve conduction studies. Which type of neuropathy might still be present?
+QA: Xəstədə ayaqlarda yanma var, amma güc, reflekslər və sinir keçiriciliyi tədqiqatları normaldır. Hansı növ neyropatiya yenə də ola bilər?
++ Small fibre neuropathy || Kiçik lif neyropatiyası
+- Large fibre motor neuropathy || Böyük lif hərəki neyropatiyası
+- Myasthenia gravis || Miasteniya qravis
+- Radial nerve palsy || Mil sinir iflici
+W: Routine nerve tests measure large fibres. Small pain and temperature fibres are checked with a skin biopsy counting nerve endings.
+WA: Rutin sinir testləri böyük lifləri ölçür. Kiçik ağrı və temperatur lifləri sinir uclarını sayan dəri biopsiyası ilə yoxlanılır.
+
+### pn3-vasculitic | peripheral | 3 | 3
+Q: A patient with vasculitis gets sudden painful foot drop, then a week later wrist drop on the other side. Which pattern is this?
+QA: Vaskulitli xəstədə qəfil ağrılı ayaq düşməsi, bir həftə sonra isə digər tərəfdə bilək düşməsi yaranır. Bu hansı mənzərədir?
++ Mononeuritis multiplex, damage to separate nerves one after another || Multipl mononevrit, ayrı sinirlərin bir-birinin ardınca zədəsi
+- Length-dependent polyneuropathy || Uzunluqdan asılı polineyropatiya
+- Myopathy || Miopatiya
+- Spinal cord compression || Onurğa beyninin sıxılması
+W: Blocked nerve blood vessels injure single named nerves at random. It needs urgent treatment of the vasculitis.
+WA: Tıxanmış sinir qan damarları təsadüfi tək adlı sinirləri zədələyir. Vaskulitin təcili müalicəsini tələb edir.
+
+### pn3-leprosy | peripheral | 3 | 3
+Q: Worldwide, which infection is a leading cause of treatable neuropathy, with thickened nerves and numb pale skin patches?
+QA: Dünyada qalınlaşmış sinirlər və keyimiş solğun dəri ləkələri ilə hansı infeksiya müalicə olunan neyropatiyanın əsas səbəbidir?
++ Leprosy || Cüzam
+- Influenza || Qrip
+- Malaria || Malyariya
+- Tetanus || Tetanus
+W: Mycobacterium leprae prefers cool nerves near the skin, such as the ulnar and common peroneal. Multi-drug therapy cures it.
+WA: Mycobacterium leprae dəriyə yaxın soyuq sinirlərə, məsələn dirsək və ümumi peroneal sinirlərə üstünlük verir. Çoxdərmanlı müalicə onu sağaldır.
+
+### pn3-chemo | peripheral | 3 | 3
+Q: During cancer treatment, a woman develops tingling and numbness in her fingers and toes. Which drug group commonly causes this?
+QA: Xərçəng müalicəsi zamanı qadında əl və ayaq barmaqlarında karıncalanma və keyimə yaranır. Hansı dərman qrupu bunu tez-tez yaradır?
++ Platinum drugs, taxanes and vinca alkaloids || Platin dərmanları, taksanlar və vinka alkaloidləri
+- Antihistamines || Antihistaminlər
+- Iron supplements || Dəmir əlavələri
+- Antacids || Antasidlər
+W: Chemotherapy-induced neuropathy is dose-related; reducing or stopping the drug may be needed.
+WA: Kimyaterapiyanın yaratdığı neyropatiya dozadan asılıdır; dərmanın azaldılması və ya dayandırılması lazım ola bilər.
+
+### pn3-b6 | peripheral | 3 | 3
+Q: Too much of which vitamin taken as supplements can cause sensory neuropathy?
+QA: Əlavə kimi qəbul edilən hansı vitaminin çoxluğu hissi neyropatiyaya səbəb ola bilər?
++ Vitamin B6 (pyridoxine) || B6 vitamini (piridoksin)
+- Vitamin C || C vitamini
+- Vitamin K || K vitamini
+- Vitamin A only in the eye || Yalnız gözdə A vitamini
+W: Both too little and too much B6 harm nerves. Isoniazid for TB causes B6 deficiency, so B6 is given with it.
+WA: Həm az, həm də çox B6 sinirlərə zərər verir. Vərəm üçün izoniazid B6 çatışmazlığına səbəb olur, ona görə onunla birlikdə B6 verilir.
+
+### pn3-myasthenia-ice | peripheral | 3 | 3
+Q: Placing an ice pack over a droopy eyelid for two minutes improves it. Which disease does this support?
+QA: Sallaq göz qapağının üzərinə iki dəqiqə buz qoymaq onu yaxşılaşdırır. Bu hansı xəstəliyi dəstəkləyir?
++ Myasthenia gravis || Miasteniya qravis
+- Horner syndrome || Horner sindromu
+- Third nerve palsy || Üçüncü sinir iflici
+- Bell's palsy || Bell iflici
+W: Cold slows acetylcholinesterase, so more acetylcholine stays at the junction. Antibody tests (AChR, MuSK) and repetitive nerve stimulation confirm.
+WA: Soyuq asetilxolinesterazanı yavaşladır, ona görə qovşaqda daha çox asetilxolin qalır. Anticisim testləri (AChR, MuSK) və təkrar sinir stimulyasiyası təsdiqləyir.
+
+### pn3-thymus | peripheral | 3 | 3
+Q: Which organ is often abnormal in myasthenia gravis and may be removed as treatment?
+QA: Miasteniya qravisdə hansı orqan tez-tez anormal olur və müalicə kimi çıxarıla bilər?
++ The thymus || Timus (çəngələbənzər vəz)
+- The spleen || Dalaq
+- The thyroid || Qalxanabənzər vəz
+- The appendix || Soxulcanabənzər çıxıntı
+W: Thymic hyperplasia or thymoma is common. Thymectomy improves outcomes in many patients with AChR antibodies.
+WA: Timus hiperplaziyası və ya timoma yayılmışdır. Timektomiya AChR anticisimləri olan bir çox xəstədə nəticələri yaxşılaşdırır.
+
+### pn3-organophosphate | peripheral | 3 | 3
+Q: A farmer exposed to pesticide has tiny pupils, drooling, sweating, diarrhoea and muscle twitching. What is the antidote?
+QA: Pestisidə məruz qalmış fermerdə çox kiçik bəbəklər, ağız suyu axması, tərləmə, ishal və əzələ seğirməsi var. Antidot nədir?
++ Atropine, with pralidoxime || Pralidoksimlə birlikdə atropin
+- Naloxone || Nalokson
+- Flumazenil || Flumazenil
+- Vitamin K || K vitamini
+W: Organophosphates block acetylcholinesterase, flooding both muscarinic and nicotinic receptors. Atropine blocks the muscarinic effects; pralidoxime can reactivate the enzyme.
+WA: Fosfororqanik birləşmələr asetilxolinesterazanı bloklayır və həm muskarinik, həm də nikotinik reseptorları doldurur. Atropin muskarinik təsirləri bloklayır; pralidoksim fermenti yenidən aktivləşdirə bilər.
+
+### pn3-thoracic-outlet | peripheral | 3 | 3
+Q: A young woman has wasting of the small hand muscles on the thumb side and numbness of the inner forearm. X-ray shows an extra rib. Diagnosis?
+QA: Gənc qadında baş barmaq tərəfdə əlin kiçik əzələlərinin atrofiyası və bazuönünün daxili səthində keyimə var. Rentgen əlavə qabırğa göstərir. Diaqnoz?
++ Neurogenic thoracic outlet syndrome || Neyrogen döş qəfəsi çıxışı sindromu
+- Carpal tunnel syndrome || Karpal tunel sindromu
+- Radial nerve palsy || Mil sinir iflici
+- ALS || AYS
+W: A cervical rib or band stretches the lower trunk of the brachial plexus (C8-T1).
+WA: Boyun qabırğası və ya zolaq bazu kələfinin aşağı kötüyünü (C8-T1) dartır.
+
+### pn3-parsonage | peripheral | 3 | 3
+Q: After a viral illness, a man has days of severe shoulder pain, then weakness and wasting around the shoulder blade. Most likely?
+QA: Viral xəstəlikdən sonra kişidə günlərlə şiddətli çiyin ağrısı, sonra kürək ətrafında zəiflik və atrofiya yaranır. Ən ehtimal olunan?
++ Neuralgic amyotrophy (Parsonage-Turner syndrome) || Nevralgik amiotrofiya (Parsonc-Törner sindromu)
+- Rotator cuff tear || Rotator manjet yırtığı
+- Frozen shoulder || Donmuş çiyin
+- Stroke || İnsult
+W: Inflammation of brachial plexus nerves comes after infection, surgery or vaccination. The pain fades first; strength returns slowly over months.
+WA: Bazu kələfi sinirlərinin iltihabı infeksiya, əməliyyat və ya peyvənddən sonra olur. Ağrı əvvəlcə keçir; güc aylar ərzində yavaş qayıdır.

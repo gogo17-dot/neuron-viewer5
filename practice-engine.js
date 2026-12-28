@@ -42,6 +42,12 @@ export const MODULE_LABELS = {
   diagnosis: { en: "Patient diagnosis", az: "Pasiyent diaqnozu" },
   neuroethics: { en: "Neuroethics", az: "Neyroetika" },
   histology: { en: "Neurohistology", az: "Neyrohistologiya" },
+  localization: { en: "Clinical: find the lesion", az: "Klinik: zədəni tap" },
+  "spinal-cord": { en: "Clinical: spinal cord", az: "Klinik: onurğa beyni" },
+  stroke: { en: "Clinical: stroke and blood supply", az: "Klinik: insult və qan təchizatı" },
+  "neuro-imaging": { en: "Clinical: head CT and MRI", az: "Klinik: baş KT və MRT" },
+  "neuro-disease": { en: "Clinical: neurological diseases", az: "Klinik: nevroloji xəstəliklər" },
+  peripheral: { en: "Clinical: nerves and muscles", az: "Klinik: sinirlər və əzələlər" },
 }
 
 export function moduleLabel(moduleId) {
@@ -77,6 +83,12 @@ export const CURRICULUM_MODULE_ORDER = [
   "addiction",
   "potential-therapies",
   "neuroethics",
+  "localization",
+  "spinal-cord",
+  "stroke",
+  "neuro-imaging",
+  "neuro-disease",
+  "peripheral",
 ]
 
 // Lesson slugs that have a practice pool. Chapter number is the link label

@@ -1,0 +1,390 @@
+### dz-absence | neuro-disease | 2 | 2
+Q: A 7-year-old has many daily episodes of staring for about 10 seconds, then carries on as if nothing happened. The EEG shows 3 per second spike-and-wave. What type of seizure is this?
+QA: 7 yaşlı uşaqda gündə çoxlu, təxminən 10 saniyəlik baxışın donması epizodları olur, sonra heç nə olmamış kimi davam edir. EEQ saniyədə 3 tezlikli pik-dalğa göstərir. Bu, hansı növ tutmadır?
++ Absence seizure || Absans tutma
+- Focal seizure with impaired awareness from the temporal lobe || Gicgah payından şüurun pozulduğu fokal tutma
+- Tonic-clonic seizure || Tonik-klonik tutma
+- Syncope || Sinkopa
+W: Typical absences are brief, very frequent, have no confusion afterwards and show generalised 3 Hz spike-and-wave. Hyperventilation can trigger them in clinic. Ethosuximide or valproate are used.
+WA: Tipik absanslar qısa, çox tez-tez olur, sonra çaşqınlıq olmur və ümumiləşmiş 3 Hz pik-dalğa göstərir. Hiperventilyasiya onları klinikada başlada bilər. Etosuksimid və ya valproat istifadə olunur.
+S: clinical.html | More clinical tools → | Digər klinik alətlər →
+
+### dz-temporal-seizure | neuro-disease | 2 | 2
+Q: Before her seizures a woman feels a rising sensation in her stomach and a strong sense of déjà vu, then she smacks her lips and does not respond. Where do the seizures start?
+QA: Tutmalardan əvvəl qadın mədəsində qalxan hiss və güclü déjà vu hiss edir, sonra dodaqlarını şapıldadır və cavab vermir. Tutmalar haradan başlayır?
++ Medial temporal lobe || Medial gicgah payı
+- Occipital lobe || Ənsə payı
+- Primary motor cortex || İlkin motor qabıq
+- Cerebellum || Beyincik
+W: Epigastric rising, déjà vu, fear and automatisms like lip smacking are typical of mesial temporal lobe epilepsy, often from hippocampal sclerosis.
+WA: Mədədən qalxan hiss, déjà vu, qorxu və dodaq şapıldatma kimi avtomatizmlər medial gicgah payı epilepsiyası üçün tipikdir, çox vaxt hipokamp sklerozundan.
+
+### dz-jacksonian | neuro-disease | 2 | 3
+Q: A seizure starts with twitching of the left thumb, spreads to the hand, then the arm and then the face on the left. Where does it begin and why does it spread like that?
+QA: Tutma sol baş barmağın səyriməsi ilə başlayır, ələ, sonra qola və solda üzə yayılır. Harada başlayır və niyə belə yayılır?
++ Right motor cortex; the activity marches along the body map (homunculus) || Sağ motor qabıq; fəallıq bədən xəritəsi (homunkulus) boyunca irəliləyir
+- Left motor cortex; the activity spreads through the spinal cord || Sol motor qabıq; fəallıq onurğa beyni ilə yayılır
+- Right cerebellum; it controls the left side || Sağ beyincik; o, sol tərəfi idarə edir
+- Left thalamus; it relays the movement || Sol talamus; o, hərəkəti ötürür
+W: A Jacksonian march follows the order of body parts on the opposite motor cortex. The hand and face areas lie next to each other on the homunculus.
+WA: Cekson marşı qarşı motor qabıqda bədən hissələrinin sırasını izləyir. Homunkulusda əl və üz sahələri yan-yanadır.
+
+### dz-todd | neuro-disease | 2 | 2
+Q: After a focal seizure, a patient's right arm is weak for several hours, then recovers fully. What is this?
+QA: Fokal tutmadan sonra xəstənin sağ qolu bir neçə saat zəif qalır, sonra tam bərpa olunur. Bu nədir?
++ Todd's paralysis || Todd iflici
+- A new stroke || Yeni insult
+- Bell's palsy || Bell iflici
+- Guillain-Barré syndrome || Guillain-Barré sindromu
+W: Todd's paralysis is temporary weakness of the body part involved in a seizure, lasting minutes to hours. It can mimic stroke, so the history of a seizure matters.
+WA: Todd iflici tutmada iştirak edən bədən hissəsinin dəqiqələrdən saatlara qədər davam edən müvəqqəti zəifliyidir. İnsultu təqlid edə bilər, ona görə tutma tarixçəsi vacibdir.
+
+### dz-status | neuro-disease | 2 | 2
+Q: A convulsive seizure has lasted 5 minutes and is not stopping. What is the first-line drug class?
+QA: Konvulsiv tutma 5 dəqiqədir davam edir və dayanmır. Birinci sıra dərman qrupu hansıdır?
++ A benzodiazepine, such as lorazepam or buccal midazolam || Benzodiazepin, məsələn lorazepam və ya yanaq altına midazolam
+- An antibiotic || Antibiotik
+- A beta blocker || Beta bloker
+- Paracetamol || Parasetamol
+W: A convulsive seizure lasting 5 minutes or more is treated as status epilepticus. Benzodiazepines come first; if seizures continue, a second-line drug such as levetiracetam, valproate or phenytoin follows.
+WA: 5 dəqiqə və daha çox davam edən konvulsiv tutma epileptik status kimi müalicə olunur. Əvvəlcə benzodiazepinlər verilir; tutmalar davam edərsə, levetirasetam, valproat və ya fenitoin kimi ikinci sıra dərman verilir.
+
+### dz-syncope-vs-seizure | neuro-disease | 2 | 3
+Q: Which feature points to a seizure rather than a simple faint?
+QA: Hansı xüsusiyyət sadə huşunu itirməyə yox, tutmaya işarə edir?
++ Biting the side of the tongue and a long period of confusion afterwards || Dilin yan tərəfini dişləmə və sonra uzun müddət çaşqınlıq
+- Feeling hot and sweaty with the vision greying out before falling || Yıxılmazdan əvvəl isti, tərli hiss və görmənin bozarması
+- Quick recovery within seconds once lying down || Uzandıqdan sonra saniyələr ərzində tez bərpa
+- Fainting after standing for a long time in heat || İstidə uzun müddət ayaq üstə durduqdan sonra huşunu itirmə
+W: Lateral tongue biting and prolonged post-ictal confusion favour seizure. A short faint can also cause a few jerks, so jerking alone does not prove a seizure.
+WA: Dilin yan tərəfinin dişlənməsi və uzun tutmadan sonrakı çaşqınlıq tutmanın xeyrinədir. Qısa huşunu itirmə də bir neçə səyrimə verə bilər, ona görə təkcə səyrimə tutmanı sübut etmir.
+
+### dz-valproate-pregnancy | neuro-disease | 3 | 3
+Q: Why is valproate avoided in women who could become pregnant, when other options exist?
+QA: Niyə digər seçimlər olduqda hamilə qala biləcək qadınlarda valproatdan qaçılır?
++ It causes a high rate of birth defects and developmental problems in the baby || Körpədə doğuş qüsurlarının və inkişaf problemlərinin yüksək tezliyinə səbəb olur
+- It stops working during pregnancy || Hamiləlik zamanı işləməyi dayandırır
+- It causes high blood pressure in the mother || Anada yüksək qan təzyiqi yaradır
+- It is only approved for children || Yalnız uşaqlar üçün təsdiqlənib
+W: Valproate exposure in pregnancy raises the risk of neural tube defects and other malformations, and of lower IQ and autism in the child. Safer options such as lamotrigine or levetiracetam are preferred.
+WA: Hamiləlikdə valproatın təsiri sinir borusu qüsurları və digər malformasiyaların, uşaqda aşağı IQ və autizmin riskini artırır. Lamotrigin və ya levetirasetam kimi daha təhlükəsiz seçimlərə üstünlük verilir.
+
+### dz-migraine-aura | neuro-disease | 1 | 2
+Q: A young woman sees a shimmering zigzag line spreading across her vision over 20 minutes, followed by a one-sided throbbing headache with nausea. What is this?
+QA: Gənc qadın 20 dəqiqə ərzində görmə sahəsində yayılan parıldayan ziqzaq xətt görür, sonra ürəkbulanma ilə birtərəfli döyüntülü baş ağrısı olur. Bu nədir?
++ Migraine with aura || Auralı miqren
+- Transient ischaemic attack || Tranzitor işemik ataka
+- Subarachnoid haemorrhage || Subaraxnoidal qansızma
+- Cluster headache || Dəstəvari baş ağrısı
+W: Aura builds up gradually over 5 to 60 minutes and spreads, reflecting cortical spreading depression. A TIA starts suddenly and causes loss of function rather than positive symptoms.
+WA: Aura 5-60 dəqiqə ərzində tədricən güclənir və yayılır; bu, qabıq yayılan depressiyasını əks etdirir. TİA qəfil başlayır və pozitiv simptomlar yox, funksiya itkisi yaradır.
+
+### dz-cluster | neuro-disease | 2 | 2
+Q: A man gets attacks of severe pain behind one eye lasting about 45 minutes, with a red watering eye and a blocked nostril on that side. They come daily for weeks, often at night. What is this?
+QA: Kişidə bir gözün arxasında təxminən 45 dəqiqə davam edən şiddətli ağrı tutmaları olur, həmin tərəfdə göz qızarır, yaşarır və burun tutulur. Həftələrlə hər gün, çox vaxt gecə gəlir. Bu nədir?
++ Cluster headache || Dəstəvari baş ağrısı
+- Migraine || Miqren
+- Tension-type headache || Gərginlik tipli baş ağrısı
+- Trigeminal neuralgia || Üçlü sinir nevralgiyası
+W: Cluster headache is strictly one-sided with autonomic signs and restlessness, in bouts. High-flow oxygen and triptans treat attacks.
+WA: Dəstəvari baş ağrısı ciddi şəkildə birtərəfli, vegetativ əlamətlər və narahatlıqla, dövrlər şəklində olur. Tutmaları yüksək axınlı oksigen və triptanlar müalicə edir.
+
+### dz-giant-cell | neuro-disease | 3 | 3
+Q: A 75-year-old has a new headache, pain in the jaw when chewing and a tender temple. Why must treatment start urgently?
+QA: 75 yaşlı xəstədə yeni baş ağrısı, çeynəyəndə çənədə ağrı və həssas gicgah var. Niyə müalicə təcili başlamalıdır?
++ Giant cell arteritis can blind the patient; steroids are started at once || Nəhəng hüceyrəli arteriit xəstəni kor edə bilər; steroidlər dərhal başlanır
+- It is a brain tumour that grows quickly || Bu, sürətlə böyüyən beyin şişidir
+- It will cause a subarachnoid haemorrhage within hours || Saatlar ərzində subaraxnoidal qansızmaya səbəb olacaq
+- It is migraine and needs triptans || Bu, miqrendir və triptanlar lazımdır
+W: Inflammation of the temporal and ophthalmic artery branches can cause sudden permanent vision loss. Steroids are started on suspicion, before the biopsy result.
+WA: Gicgah və göz arteriyası şaxələrinin iltihabı qəfil daimi görmə itkisinə səbəb ola bilər. Steroidlər şübhə olan kimi, biopsiya nəticəsindən əvvəl başlanır.
+
+### dz-iih | neuro-disease | 3 | 3
+Q: A young overweight woman has daily headaches worse lying down, brief visual dimming and swollen optic discs. Her brain scan is normal. What is the likely diagnosis?
+QA: Artıq çəkili gənc qadında uzananda pisləşən gündəlik baş ağrıları, qısa görmə qaralmaları və şişmiş görmə diskləri var. Beyin skanı normaldır. Ehtimal olunan diaqnoz?
++ Idiopathic intracranial hypertension || İdiopatik kəllədaxili hipertenziya
+- Migraine without aura || Aurasız miqren
+- Normal pressure hydrocephalus || Normal təzyiqli hidrosefaliya
+- Multiple sclerosis || Dağınıq skleroz
+W: Raised CSF pressure with no mass or hydrocephalus, typically in young obese women. Untreated, papilloedema can permanently damage vision. Weight loss and acetazolamide are first steps.
+WA: Kütlə və hidrosefaliya olmadan artmış BOS təzyiqi, adətən gənc artıq çəkili qadınlarda. Müalicə olunmasa, papilödem görməni daimi zədələyə bilər. İlk addımlar çəki itirmək və asetazolamiddir.
+
+### dz-papilloedema | neuro-disease | 2 | 2
+Q: What does swelling of both optic discs (papilloedema) usually tell you?
+QA: Hər iki görmə diskinin şişməsi (papilödem) adətən nəyi göstərir?
++ The pressure inside the skull is raised || Kəllədaxili təzyiq artıb
+- The patient is short-sighted || Xəstə uzağı pis görür
+- One optic nerve is inflamed || Bir görmə siniri iltihablanıb
+- Blood sugar is low || Qan şəkəri aşağıdır
+W: Raised intracranial pressure is transmitted along the optic nerve sheaths and swells both discs. A lumbar puncture must not be done until a scan has excluded a mass.
+WA: Artmış kəllədaxili təzyiq görmə sinirlərinin qişaları boyunca ötürülür və hər iki diski şişirdir. Skan kütləni istisna etməyənə qədər bel ponksiyası edilməməlidir.
+
+### dz-meningitis | neuro-disease | 2 | 2
+Q: A student has fever, severe headache, neck stiffness and a rash that does not fade when pressed with a glass. What must happen immediately?
+QA: Tələbədə qızdırma, şiddətli baş ağrısı, boyun sərtliyi və stəkanla basanda solmayan səpgi var. Dərhal nə edilməlidir?
++ Give intravenous antibiotics straight away, without waiting for tests || Testləri gözləmədən dərhal venadaxili antibiotiklər vermək
+- Wait for a CT scan before any treatment || Hər hansı müalicədən əvvəl KT skanını gözləmək
+- Send him home with painkillers || Ağrıkəsicilərlə evə göndərmək
+- Do an EEG first || Əvvəlcə EEQ etmək
+W: A non-blanching rash with signs of meningitis suggests meningococcal disease, which can kill within hours. Antibiotics come first; tests must not delay them.
+WA: Meningit əlamətləri ilə solmayan səpgi meninqokok xəstəliyinə işarə edir və saatlar ərzində öldürə bilər. Əvvəlcə antibiotiklər verilir; testlər onları gecikdirməməlidir.
+
+### dz-csf-bacterial | neuro-disease | 3 | 3
+Q: Which CSF result fits bacterial meningitis?
+QA: Hansı BOS nəticəsi bakterial meningitə uyğundur?
++ Many neutrophils, high protein and low glucose || Çoxlu neytrofil, yüksək zülal və aşağı qlükoza
+- Many lymphocytes with normal glucose || Normal qlükoza ilə çoxlu limfosit
+- Completely normal fluid || Tamamilə normal maye
+- Only red blood cells || Yalnız eritrositlər
+W: Bacteria consume glucose and draw in neutrophils, so CSF glucose falls and protein rises. Viral meningitis usually shows lymphocytes with normal glucose.
+WA: Bakteriyalar qlükozanı istehlak edir və neytrofilləri cəlb edir, ona görə BOS qlükozası azalır, zülal isə artır. Virus meningitində adətən normal qlükoza ilə limfositlər olur.
+
+### dz-hsv | neuro-disease | 3 | 3
+Q: A patient with fever, confusion, strange behaviour and seizures has MRI changes in both temporal lobes. Which treatment should start before results return?
+QA: Qızdırma, çaşqınlıq, qəribə davranış və tutmaları olan xəstədə MRT hər iki gicgah payında dəyişikliklər göstərir. Nəticələr gəlməzdən əvvəl hansı müalicə başlamalıdır?
++ Intravenous aciclovir for herpes simplex encephalitis || Herpes simpleks ensefaliti üçün venadaxili asiklovir
+- Oral antibiotics only || Yalnız ağızdan antibiotiklər
+- Steroids alone || Təkcə steroidlər
+- Levodopa || Levodopa
+W: Herpes simplex virus has a strong preference for the temporal and inferior frontal lobes. Untreated, it is often fatal; early aciclovir saves lives.
+WA: Herpes simpleks virusu gicgah və aşağı alın paylarına güclü meyl edir. Müalicə olunmasa çox vaxt ölümcüldür; erkən asiklovir həyat xilas edir.
+
+### dz-alzheimer-first | neuro-disease | 1 | 2
+Q: In Alzheimer's disease, which brain region is usually affected first, explaining the early memory loss?
+QA: Alzheimer xəstəliyində erkən yaddaş itkisini izah edən, adətən ilk zədələnən beyin nahiyəsi hansıdır?
++ Entorhinal cortex and hippocampus || Entorinal qabıq və hipokamp
+- Primary motor cortex || İlkin motor qabıq
+- Cerebellum || Beyincik
+- Occipital cortex || Ənsə qabığı
+W: Tau tangles appear first in the entorhinal cortex and hippocampus, which are needed to form new memories, before spreading through the association cortex.
+WA: Tau yumaqları əvvəlcə yeni xatirələrin yaranması üçün lazım olan entorinal qabıqda və hipokampda görünür, sonra assosiativ qabığa yayılır.
+
+### dz-lewy | neuro-disease | 3 | 3
+Q: An older man has fluctuating confusion, vivid visual hallucinations of people and animals, and mild parkinsonism. He becomes much worse after an antipsychotic. Diagnosis?
+QA: Yaşlı kişidə dəyişkən çaşqınlıq, insanların və heyvanların canlı görmə hallüsinasiyaları və yüngül parkinsonizm var. Antipsixotikdən sonra vəziyyəti xeyli pisləşir. Diaqnoz?
++ Dementia with Lewy bodies || Levi cisimcikləri ilə demensiya
+- Alzheimer's disease || Alzheimer xəstəliyi
+- Frontotemporal dementia || Frontotemporal demensiya
+- Vascular dementia || Damar demensiyası
+W: Fluctuations, visual hallucinations, parkinsonism and REM sleep behaviour disorder are its core features. Severe sensitivity to antipsychotics is a well-known danger.
+WA: Dəyişkənlik, görmə hallüsinasiyaları, parkinsonizm və REM yuxu davranış pozğunluğu onun əsas xüsusiyyətləridir. Antipsixotiklərə ağır həssaslıq məlum təhlükədir.
+
+### dz-ftd | neuro-disease | 3 | 3
+Q: A 55-year-old becomes disinhibited, loses empathy and starts eating sweets compulsively, while his memory stays fairly good. Which dementia is most likely?
+QA: 55 yaşlı kişi ləngimsiz olur, empatiyasını itirir və kompulsiv şəkildə şirniyyat yeməyə başlayır, yaddaşı isə nisbətən yaxşı qalır. Hansı demensiya daha ehtimallıdır?
++ Behavioural variant frontotemporal dementia || Davranış variantlı frontotemporal demensiya
+- Alzheimer's disease || Alzheimer xəstəliyi
+- Dementia with Lewy bodies || Levi cisimcikləri ilə demensiya
+- Normal pressure hydrocephalus || Normal təzyiqli hidrosefaliya
+W: FTD starts younger than Alzheimer's and attacks the frontal and anterior temporal lobes first, so personality and behaviour change before memory.
+WA: FTD Alzheimerdən daha gənc yaşda başlayır və əvvəlcə alın və ön gicgah paylarına hücum edir, ona görə yaddaşdan əvvəl şəxsiyyət və davranış dəyişir.
+
+### dz-vascular-dementia | neuro-disease | 2 | 3
+Q: A man with diabetes and high blood pressure has had several small strokes. His thinking has worsened in steps, with slowness and trouble planning. Most likely type of dementia?
+QA: Diabeti və yüksək qan təzyiqi olan kişi bir neçə kiçik insult keçirib. Düşüncəsi pillə-pillə pisləşib, yavaşlıq və planlaşdırmada çətinlik var. Ən ehtimal olunan demensiya növü?
++ Vascular dementia || Damar demensiyası
+- Alzheimer's disease || Alzheimer xəstəliyi
+- Huntington's disease || Hantinqton xəstəliyi
+- Creutzfeldt-Jakob disease || Kroytsfeldt-Yakob xəstəliyi
+W: Stepwise decline linked to strokes, with slowed processing and executive problems more than early memory loss, is typical of vascular cognitive impairment.
+WA: İnsultlarla bağlı pilləli pisləşmə, erkən yaddaş itkisindən çox yavaşlamış emal və icra funksiyası problemləri damar koqnitiv pozğunluğu üçün tipikdir.
+
+### dz-cjd | neuro-disease | 3 | 3
+Q: A 65-year-old declines from normal to severe dementia over a few months, with jerks set off by noise. Which disease must be considered?
+QA: 65 yaşlı xəstə bir neçə ay ərzində normaldan ağır demensiyaya qədər pisləşir, səsdən başlayan səyrimələr var. Hansı xəstəlik nəzərə alınmalıdır?
++ Creutzfeldt-Jakob disease (prion disease) || Kroytsfeldt-Yakob xəstəliyi (prion xəstəliyi)
+- Alzheimer's disease || Alzheimer xəstəliyi
+- Vascular dementia || Damar demensiyası
+- Parkinson's disease || Parkinson xəstəliyi
+W: CJD is caused by misfolded prion protein. Very fast dementia with startle myoclonus is typical; MRI diffusion changes in the cortex and basal ganglia support it. There is no cure.
+WA: KYX səhv qatlanmış prion zülalından yaranır. Səksənmə mioklonusu ilə çox sürətli demensiya tipikdir; MRT-də qabıq və bazal qanqliyalarda diffuziya dəyişiklikləri onu dəstəkləyir. Müalicəsi yoxdur.
+
+### dz-delirium | neuro-disease | 2 | 2
+Q: An 85-year-old admitted with a urine infection becomes confused overnight, with attention that comes and goes. What is the most likely cause of the confusion?
+QA: Sidik yolu infeksiyası ilə yerləşdirilən 85 yaşlı xəstə bir gecədə çaşqın olur, diqqəti gəlib-gedir. Çaşqınlığın ən ehtimal olunan səbəbi nədir?
++ Delirium triggered by the infection || İnfeksiyanın səbəb olduğu delirium
+- Sudden-onset Alzheimer's disease || Qəfil başlayan Alzheimer xəstəliyi
+- Normal ageing || Normal qocalma
+- Schizophrenia || Şizofreniya
+W: Delirium is acute, fluctuating confusion with poor attention, usually caused by an illness, drug or metabolic problem. Treat the cause. Dementia develops over months to years.
+WA: Delirium diqqətin pozulduğu kəskin, dəyişkən çaşqınlıqdır, adətən xəstəlik, dərman və ya metabolik problem səbəb olur. Səbəb müalicə olunur. Demensiya aylar-illər ərzində inkişaf edir.
+
+### dz-ms-optic | neuro-disease | 2 | 2
+Q: A 26-year-old woman has blurred vision in one eye over a few days, with pain when moving the eye and faded colours. Which disease is she at higher risk of?
+QA: 26 yaşlı qadında bir neçə gün ərzində bir gözdə bulanıq görmə, gözü hərəkət etdirəndə ağrı və solğun rənglər var. Onda hansı xəstəliyin riski daha yüksəkdir?
++ Multiple sclerosis || Dağınıq skleroz
+- Parkinson's disease || Parkinson xəstəliyi
+- Myasthenia gravis || Miasteniya qravis
+- Alzheimer's disease || Alzheimer xəstəliyi
+W: This is optic neuritis. It is often the first event in MS; an MRI showing other white matter lesions raises the risk sharply.
+WA: Bu, görmə nevritidir. Çox vaxt DS-in ilk hadisəsidir; digər ağ maddə ocaqlarını göstərən MRT riski kəskin artırır.
+
+### dz-ms-uhthoff | neuro-disease | 3 | 3
+Q: A patient with multiple sclerosis finds her symptoms get worse in a hot bath and improve when she cools down. Why?
+QA: Dağınıq sklerozu olan xəstə isti vannada simptomlarının pisləşdiyini və soyuyanda yaxşılaşdığını görür. Niyə?
++ Heat makes conduction fail more easily along demyelinated axons || İstilik demiyelinləşmiş aksonlar boyunca keçiriciliyin daha asan pozulmasına səbəb olur
+- Heat causes new plaques within minutes || İstilik dəqiqələr ərzində yeni lövhələr yaradır
+- Heat raises blood sugar || İstilik qan şəkərini qaldırır
+- Heat damages the muscles || İstilik əzələləri zədələyir
+W: Uhthoff's phenomenon: raised temperature shortens sodium channel opening, and demyelinated segments with little safety margin stop conducting. It is temporary.
+WA: Uthof fenomeni: yüksək temperatur natrium kanallarının açıq qalma müddətini qısaldır və ehtiyat payı az olan demiyelinləşmiş seqmentlər keçirməyi dayandırır. Müvəqqətidir.
+
+### dz-ms-oligoclonal | neuro-disease | 3 | 3
+Q: Which CSF finding supports multiple sclerosis?
+QA: Hansı BOS tapıntısı dağınıq sklerozu dəstəkləyir?
++ Oligoclonal bands present in CSF but not in blood || BOS-da olan, qanda olmayan oliqoklonal zolaqlar
+- Very low glucose || Çox aşağı qlükoza
+- Many neutrophils || Çoxlu neytrofil
+- Xanthochromia || Ksantoxromiya
+W: Oligoclonal bands show antibodies made inside the central nervous system. Present in most people with MS, they support the diagnosis but are not specific.
+WA: Oliqoklonal zolaqlar mərkəzi sinir sistemi daxilində istehsal olunan antitelləri göstərir. DS olan insanların çoxunda olur, diaqnozu dəstəkləyir, amma spesifik deyil.
+
+### dz-nmo | neuro-disease | 3 | 3
+Q: A woman has severe optic neuritis and a spinal cord lesion running over many segments. Which antibody should be tested?
+QA: Qadında ağır görmə nevriti və bir çox seqment boyunca uzanan onurğa beyni ocağı var. Hansı antitel yoxlanılmalıdır?
++ Anti-aquaporin-4 (neuromyelitis optica) || Anti-akvaporin-4 (optik neyromielit)
+- Anti-acetylcholine receptor || Anti-asetilxolin reseptoru
+- Anti-NMDA receptor || Anti-NMDA reseptoru
+- Anti-thyroid antibodies || Anti-tiroid antitelləri
+W: NMO targets aquaporin-4 on astrocytes. Long cord lesions over three or more segments and severe optic neuritis are typical; some MS drugs can make it worse, so the distinction matters.
+WA: Optik neyromielit astrositlərdəki akvaporin-4-ü hədəf alır. Üç və daha çox seqmentlik uzun onurğa beyni ocaqları və ağır görmə nevriti tipikdir; bəzi DS dərmanları onu pisləşdirə bilər, ona görə fərqləndirmək vacibdir.
+
+### dz-parkinson-signs | neuro-disease | 1 | 1
+Q: Which set of features is typical of Parkinson's disease?
+QA: Hansı əlamətlər toplusu Parkinson xəstəliyi üçün tipikdir?
++ Slowness, rigidity, resting tremor and a stooped shuffling walk || Yavaşlıq, rigidlik, sükunət tremoru və əyilmiş, sürüşən yeriş
+- Intention tremor, slurred speech and wide-based gait || Niyyət tremoru, dizartriya və geniş əsaslı yeriş
+- Weakness with brisk reflexes and Babinski sign || Canlı reflekslər və Babinski əlaməti ilə zəiflik
+- Fatigable droopy eyelids || Yorulduqca artan sallaq göz qapaqları
+W: Bradykinesia is required, plus rigidity or rest tremor. The tremor is often "pill-rolling" and usually starts on one side.
+WA: Bradikineziya mütləqdir, üstəlik rigidlik və ya sükunət tremoru. Tremor çox vaxt "həb yuvarlama" şəklindədir və adətən bir tərəfdən başlayır.
+
+### dz-levodopa | neuro-disease | 2 | 2
+Q: Why is levodopa given instead of dopamine itself to treat Parkinson's disease?
+QA: Niyə Parkinson xəstəliyini müalicə etmək üçün dopaminin özü yox, levodopa verilir?
++ Dopamine cannot cross the blood-brain barrier, but levodopa can and is converted to dopamine in the brain || Dopamin qan-beyin baryerindən keçə bilmir, levodopa isə keçir və beyində dopamine çevrilir
+- Dopamine is too expensive || Dopamin çox bahadır
+- Levodopa regrows the lost neurons || Levodopa itmiş neyronları yenidən böyüdür
+- Dopamine causes Parkinson's disease || Dopamin Parkinson xəstəliyinə səbəb olur
+W: Levodopa is given with carbidopa or benserazide, which stop it being converted to dopamine in the body before it reaches the brain. It treats symptoms; it does not stop neurons dying.
+WA: Levodopa karbidopa və ya benserazidlə birlikdə verilir; onlar levodopanın beyinə çatmazdan əvvəl bədəndə dopamine çevrilməsinin qarşısını alır. O, simptomları müalicə edir; neyronların ölümünü dayandırmır.
+
+### dz-essential-tremor | neuro-disease | 2 | 2
+Q: A man's hands shake when he holds a cup or writes, but not when they rest in his lap. The tremor improves after a little alcohol and runs in his family. Diagnosis?
+QA: Kişinin əlləri fincan tutanda və ya yazanda titrəyir, dizinin üstündə dincələndə isə yox. Tremor az spirtdən sonra yaxşılaşır və ailəsində var. Diaqnoz?
++ Essential tremor || Essensial tremor
+- Parkinson's disease || Parkinson xəstəliyi
+- Cerebellar stroke || Beyincik insultu
+- Huntington's disease || Hantinqton xəstəliyi
+W: Essential tremor is a postural and action tremor, often familial and alcohol-responsive. It is the most common movement disorder, more common than Parkinson's.
+WA: Essensial tremor postural və hərəkət tremorudur, çox vaxt ailəvi olur və spirtə cavab verir. Ən çox rast gəlinən hərəkət pozğunluğudur, Parkinsondan daha çox.
+
+### dz-wilson | neuro-disease | 3 | 3
+Q: A 19-year-old has a tremor, slurred speech, liver disease and a brown ring around the edge of the cornea. Which substance builds up?
+QA: 19 yaşlı xəstədə tremor, dizartriya, qaraciyər xəstəliyi və buynuz qişanın kənarında qəhvəyi halqa var. Hansı maddə toplanır?
++ Copper || Mis
+- Iron || Dəmir
+- Lead || Qurğuşun
+- Calcium || Kalsium
+W: Wilson's disease is an inherited failure of copper excretion. Copper damages the liver and basal ganglia and forms Kayser-Fleischer rings. It is treatable, so it must be considered in any young person with a movement disorder.
+WA: Vilson xəstəliyi misin xaric olunmasının irsi pozulmasıdır. Mis qaraciyəri və bazal qanqliyaları zədələyir və Kayzer-Fleyşer halqaları əmələ gətirir. Müalicə olunur, ona görə hərəkət pozğunluğu olan hər gəncdə nəzərə alınmalıdır.
+
+### dz-drug-parkinsonism | neuro-disease | 2 | 3
+Q: A patient on high-dose haloperidol develops slowness and stiffness. Why?
+QA: Yüksək dozada haloperidol qəbul edən xəstədə yavaşlıq və sərtlik yaranır. Niyə?
++ The drug blocks dopamine D2 receptors in the striatum || Dərman striatumda dopamin D2 reseptorlarını bloklayır
+- The drug kills substantia nigra neurons || Dərman qara maddə neyronlarını öldürür
+- The drug damages the cerebellum || Dərman beyinciyi zədələyir
+- The drug blocks acetylcholine at muscles || Dərman əzələlərdə asetilxolini bloklayır
+W: Antipsychotics block dopamine receptors, mimicking dopamine loss. Drug-induced parkinsonism is usually symmetrical and improves when the drug is stopped.
+WA: Antipsixotiklər dopamin reseptorlarını bloklayaraq dopamin itkisini təqlid edir. Dərmanla yaranan parkinsonizm adətən simmetrikdir və dərman dayandırılanda yaxşılaşır.
+
+### dz-carpal | peripheral | 2 | 2
+Q: A pregnant woman wakes at night with tingling in her thumb, index and middle fingers, relieved by shaking her hand. Which nerve is compressed?
+QA: Hamilə qadın gecə baş, şəhadət və orta barmaqlarında gizildəmə ilə oyanır, əlini silkələyəndə keçir. Hansı sinir sıxılır?
++ Median nerve at the wrist (carpal tunnel syndrome) || Biləkdə ortanc sinir (karpal tunel sindromu)
+- Ulnar nerve at the elbow || Dirsəkdə dirsək siniri
+- Radial nerve in the arm || Bazuda mil siniri
+- C8 root || C8 kökü
+W: The median nerve supplies sensation to the thumb side of the palm and fingers and passes under the flexor retinaculum. Fluid retention in pregnancy, hypothyroidism and diabetes raise the risk.
+WA: Ortanc sinir ovucun və barmaqların baş barmaq tərəfinin hissiyyatını təmin edir və bükücü saxlayıcının altından keçir. Hamiləlikdə maye toplanması, hipotireoz və diabet riski artırır.
+
+### dz-ulnar | peripheral | 2 | 2
+Q: Numbness of the little finger and half of the ring finger, with weak finger spreading, points to which nerve?
+QA: Kiçik barmağın və adsız barmağın yarısının keyiməsi və barmaqları aralamanın zəifliyi hansı sinirə işarə edir?
++ Ulnar nerve || Dirsək siniri
+- Median nerve || Ortanc sinir
+- Radial nerve || Mil siniri
+- Axillary nerve || Qoltuqaltı sinir
+W: The ulnar nerve supplies the little finger side of the hand and most small hand muscles, including the interossei that spread the fingers. It is often compressed at the elbow.
+WA: Dirsək siniri əlin kiçik barmaq tərəfini və barmaqları aralayan sümüklərarası əzələlər də daxil olmaqla əlin kiçik əzələlərinin çoxunu təmin edir. Çox vaxt dirsəkdə sıxılır.
+
+### dz-radial | peripheral | 2 | 2
+Q: After falling asleep with his arm over a chair back, a man wakes unable to lift his wrist (wrist drop). Which nerve was compressed?
+QA: Qolunu stulun söykənəcəyinin üstünə atıb yatan kişi biləyini qaldıra bilmədən oyanır (bilək sallanması). Hansı sinir sıxılıb?
++ Radial nerve in the spiral groove of the humerus || Bazu sümüyünün spiral şırımında mil siniri
+- Median nerve at the wrist || Biləkdə ortanc sinir
+- Ulnar nerve at the elbow || Dirsəkdə dirsək siniri
+- Musculocutaneous nerve || Əzələ-dəri siniri
+W: "Saturday night palsy": the radial nerve wraps around the humerus and supplies the wrist and finger extensors. It usually recovers over weeks.
+WA: "Şənbə gecəsi iflici": mil siniri bazu sümüyünün ətrafından keçir və bilək və barmaq açıcılarını təmin edir. Adətən həftələr ərzində bərpa olunur.
+
+### dz-peroneal | peripheral | 2 | 2
+Q: After sitting cross-legged for a long time, a man cannot lift his foot and it slaps when he walks. Which nerve is affected?
+QA: Uzun müddət ayaq-ayaq üstə oturduqdan sonra kişi pəncəsini qaldıra bilmir və yeriyəndə ayağı yerə çırpılır. Hansı sinir zədələnib?
++ Common fibular (peroneal) nerve at the fibular neck || Kiçik baldır sümüyünün boynunda ümumi kiçik baldır siniri
+- Tibial nerve || Qamış siniri
+- Femoral nerve || Bud siniri
+- S1 root || S1 kökü
+W: The common fibular nerve winds around the neck of the fibula just under the skin and is easily compressed there, causing foot drop with numbness on top of the foot.
+WA: Ümumi kiçik baldır siniri kiçik baldır sümüyünün boynunun ətrafından dərinin altından keçir və orada asanlıqla sıxılır, ayağın üst səthində keyimə ilə pəncə sallanması yaradır.
+
+### dz-long-thoracic | peripheral | 3 | 3
+Q: After surgery in the armpit, a patient's shoulder blade sticks out when she pushes against a wall. Which nerve was injured?
+QA: Qoltuqaltı nahiyədə əməliyyatdan sonra xəstə divara itələyəndə kürək sümüyü qabarır. Hansı sinir zədələnib?
++ Long thoracic nerve (serratus anterior) || Uzun döş siniri (ön dişli əzələ)
+- Axillary nerve || Qoltuqaltı sinir
+- Radial nerve || Mil siniri
+- Accessory nerve only || Yalnız əlavə sinir
+W: Serratus anterior holds the scapula against the chest wall. Without it the scapula "wings". The long thoracic nerve runs on the side of the chest and is at risk in axillary surgery.
+WA: Ön dişli əzələ kürək sümüyünü döş qəfəsinə sıxır. O olmadan kürək "qanadlanır". Uzun döş siniri döş qəfəsinin yan səthi ilə keçir və qoltuqaltı əməliyyatlarda risk altındadır.
+
+### dz-diabetic-neuropathy | peripheral | 2 | 2
+Q: A man with long-standing diabetes has numbness and burning in both feet, spreading up to the shins, with lost ankle reflexes. What pattern is this?
+QA: Uzun müddətdir diabeti olan kişidə hər iki pəncədə baldırlara qədər yayılan keyimə və yanma var, axil refleksləri itib. Bu, hansı mənzərədir?
++ Length-dependent "glove and stocking" polyneuropathy || Uzunluqdan asılı "əlcək və corab" polineyropatiyası
+- A single nerve lesion || Tək sinir zədəsi
+- A spinal cord lesion at T10 || T10-da onurğa beyni zədəsi
+- A stroke in both hemispheres || Hər iki yarımkürədə insult
+W: The longest axons fail first, so symptoms start in the toes and rise; the hands follow when the legs are affected to about the knee. Numb feet risk unnoticed ulcers.
+WA: Ən uzun aksonlar ilk pozulur, ona görə simptomlar barmaqlardan başlayıb yuxarı qalxır; ayaqlar təxminən dizə qədər tutulanda əllər də qoşulur. Keyimiş ayaqlarda görünməyən yara riski var.
+
+### dz-lambert-eaton | peripheral | 3 | 3
+Q: A smoker has weak hips and shoulders that get stronger for a moment after exercise, a dry mouth and low reflexes. Which cancer should be looked for?
+QA: Siqaret çəkən xəstədə məşqdən sonra bir anlıq güclənən zəif omba və çiyin əzələləri, ağız quruluğu və zəif reflekslər var. Hansı xərçəng axtarılmalıdır?
++ Small cell lung cancer (Lambert-Eaton syndrome) || Kiçik hüceyrəli ağciyər xərçəngi (Lambert-Eaton sindromu)
+- Breast cancer || Döş xərçəngi
+- Melanoma || Melanoma
+- Thyroid cancer || Qalxanabənzər vəz xərçəngi
+W: Antibodies against presynaptic calcium channels reduce acetylcholine release. Unlike myasthenia, strength briefly improves with use. Over half of cases are linked to small cell lung cancer.
+WA: Presinaptik kalsium kanallarına qarşı antitellər asetilxolin ifrazını azaldır. Miasteniyadan fərqli olaraq güc istifadə ilə qısa müddət yaxşılaşır. Halların yarıdan çoxu kiçik hüceyrəli ağciyər xərçəngi ilə bağlıdır.
+
+### dz-botulism | peripheral | 3 | 3
+Q: After eating home-canned vegetables, a family develops double vision, droopy eyelids, trouble swallowing and descending weakness with large pupils. What is the cause?
+QA: Evdə konservləşdirilmiş tərəvəz yedikdən sonra ailədə ikigörmə, sallaq göz qapaqları, udqunma çətinliyi və böyük bəbəklərlə enən zəiflik yaranır. Səbəb nədir?
++ Botulinum toxin blocking acetylcholine release || Asetilxolin ifrazını bloklayan botulinum toksini
+- Guillain-Barré syndrome || Guillain-Barré sindromu
+- Myasthenia gravis || Miasteniya qravis
+- Food allergy || Qida allergiyası
+W: Botulinum toxin cleaves SNARE proteins at cholinergic terminals, causing descending paralysis and autonomic signs like fixed dilated pupils. Antitoxin and breathing support are needed.
+WA: Botulinum toksini xolinergik terminallarda SNARE zülallarını parçalayır, enən iflic və sabit genəlmiş bəbəklər kimi vegetativ əlamətlər yaradır. Antitoksin və tənəffüs dəstəyi lazımdır.
+
+### dz-muscle-vs-nerve | peripheral | 2 | 2
+Q: A patient has symmetrical weakness of the shoulders and hips, normal sensation, normal reflexes and a high creatine kinase. Where is the problem?
+QA: Xəstədə çiyin və omba əzələlərinin simmetrik zəifliyi, normal hissiyyat, normal reflekslər və yüksək kreatin kinaza var. Problem haradadır?
++ In the muscle itself (myopathy) || Əzələnin özündə (miopatiya)
+- In the dorsal columns || Arxa sütunlarda
+- In the motor cortex || Motor qabıqda
+- In a single peripheral nerve || Tək periferik sinirdə
+W: Proximal symmetrical weakness with normal sensation and a raised CK suggests a myopathy such as polymyositis. Nerve problems usually affect sensation or are distal first.
+WA: Normal hissiyyat və artmış KK ilə proksimal simmetrik zəiflik polimiozit kimi miopatiyaya işarə edir. Sinir problemləri adətən hissiyyatı tutur və ya əvvəlcə distaldır.

@@ -89,10 +89,20 @@
     var kb = $("ct-key"); if (kb) kb.onclick = function () { st.k = c.key; st.meas = []; draw(); };
   }
   function cases() {
-    var h = "";
-    IMG.forEach(function (c, i) { h += '<button type="button" class="hh-btn hh-btn--ghost ct-case' + (i === st.ci ? " is-active" : "") + '" data-i="' + i + '" aria-pressed="' + (i === st.ci) + '">' + (i + 1) + ". " + esc(pick(D.types[c.type]).replace(" with intraventricular extension", " + IVH").replace("Mədəciyə keçmiş parenximatoz qansızma", "Mədəciyə keçmiş qansızma")) + "</button>"; });
+    var h = '<label class="ct-sel-l"><span>' + (lang() === "az" ? "Hal" : "Case") + '</span> <select id="ct-sel">';
+    var groups = ["normal", "edh", "sdh", "sah", "iph", "ivh"];
+    groups.forEach(function (g) {
+      var items = IMG.map(function (c, i) { return [c, i]; }).filter(function (x) { return x[0].type === g; });
+      if (!items.length) return;
+      h += '<optgroup label="' + esc(pick(D.types[g])) + '">';
+      items.forEach(function (x) { h += '<option value="' + x[1] + '"' + (x[1] === st.ci ? " selected" : "") + ">" + (x[1] + 1) + ". " + esc(pick(D.cases[x[0].id].t)) + "</option>"; });
+      h += "</optgroup>";
+    });
+    h += '</select></label> <button type="button" class="hh-btn hh-btn--ghost ct-nav" data-d="-1" aria-label="Previous case">←</button><button type="button" class="hh-btn hh-btn--ghost ct-nav" data-d="1" aria-label="Next case">→</button>';
     $("ct-cases").innerHTML = h;
-    document.querySelectorAll(".ct-case").forEach(function (b) { b.onclick = function () { st.ci = +b.dataset.i; st.k = IMG[st.ci].key; st.meas = []; cases(); info(); draw(); }; });
+    var go = function (i) { st.ci = (i + IMG.length) % IMG.length; st.k = IMG[st.ci].key; st.meas = []; cases(); info(); draw(); };
+    $("ct-sel").onchange = function () { go(+this.value); };
+    document.querySelectorAll(".ct-nav").forEach(function (b) { b.onclick = function () { go(st.ci + (+b.dataset.d)); }; });
   }
   /* quiz */
   var TYPES = ["normal", "edh", "sdh", "sah", "iph", "ivh"];

@@ -1,4 +1,10 @@
-import { Niivue } from 'https://cdn.jsdelivr.net/npm/@niivue/niivue@0.69.0/dist/index.js';
+import NiiVue, {
+  SLICE_TYPE,
+  MULTIPLANAR_TYPE,
+  SHOW_RENDER,
+  DRAG_MODE,
+  VOLUME_RENDER_MODE,
+} from 'https://cdn.jsdelivr.net/npm/@niivue/niivue@1.0.0-rc.367/dist/standalone/niivue.js';
 import { initTheme, getTheme } from './theme.js';
 import { initLang, t, onLangChange, syncFromSiteShell } from './lang.js';
 import {
@@ -10,15 +16,6 @@ const REMOTE_BASE = 'https://niivue.github.io/niivue-demo-images';
 const LOCAL_BASE = './scans-data';
 const TIP_KEY = 'scans-viewer-tip-v1';
 const DEFAULT_OPACITY = 0.65;
-/** NiiVue MultiplanarLayout enum */
-const MULTIPLANAR_AUTO = 0;
-const MULTIPLANAR_COLUMN = 1;
-const MULTIPLANAR_GRID = 2;
-const MULTIPLANAR_ROW = 3;
-/** NiiVue DragMode.crosshair / contrast / pan */
-const DRAG_CROSSHAIR = 8;
-const DRAG_CONTRAST = 1;
-const DRAG_PAN = 3;
 
 /** Files mirrored under scans-data/ (offline-friendly teaching set). */
 const LOCAL_FILES = new Set([
@@ -155,6 +152,9 @@ let atlasCmap = null;
 let busy = false;
 let lastRegionName = null;
 let showMoreScans = false;
+let cinematic = false;
+/** Last locationChange detail from NiiVue. */
+let lastLocation = null;
 /** Inbound deep-link from 3D / ?region= (consumed by seedLocation). */
 let deepLinkTarget = resolveScanQuery();
 
@@ -269,6 +269,16 @@ function renderControls() {
       }),
     );
   }
+  if (viewId === 'render') {
+    rv.appendChild(
+      makePill(t('view.cinematic'), cinematic, () => {
+        if (busy) return;
+        cinematic = !cinematic;
+        renderControls();
+        applyRenderMode();
+      }, { warm: true, title: t('view.cinematicTip') }),
+    );
+  }
 
   $('opacity-wrap').hidden = atlasId === 'none';
   updateSpaceNotice();
@@ -286,24 +296,60 @@ function updateSpaceNotice() {
 function applyView() {
   if (!nv) return;
   const map = {
-    multi: nv.sliceTypeMultiplanar,
-    axial: nv.sliceTypeAxial,
-    coronal: nv.sliceTypeCoronal,
-    sagittal: nv.sliceTypeSagittal,
-    render: nv.sliceTypeRender,
+    multi: SLICE_TYPE.MULTIPLANAR,
+    axial: SLICE_TYPE.AXIAL,
+    coronal: SLICE_TYPE.CORONAL,
+    sagittal: SLICE_TYPE.SAGITTAL,
+    render: SLICE_TYPE.RENDER,
   };
   const sliceType = map[viewId];
-  if (sliceType !== undefined) nv.setSliceType(sliceType);
+  if (sliceType !== undefined) nv.sliceType = sliceType;
   if (viewId === 'multi') fitMultiplanarLayout();
+  applyRenderMode();
   // Re-fit tiles after layout changes
   requestAnimationFrame(() => {
     try {
-      nv.resizeListener?.();
-      nv.drawScene?.();
+      nv.resize();
     } catch {
       /* ignore */
     }
   });
+}
+
+/**
+ * Atlases the path tracer can draw as labels: one plain (non-PAQD) label
+ * volume. CIT168 and the cerebellum atlas are PAQD; Julich is two volumes.
+ */
+const CINEMATIC_LABEL_ATLASES = new Set(['pd25']);
+
+function cinematicZoomed(v) {
+  return Math.abs((Number(v.scaleMultiplier) || 1) - 2.2) < 1e-6;
+}
+
+/** Path-traced ("cinematic") 3D only in the 3D view, where it is worth the cost. */
+function applyRenderMode() {
+  if (!nv) return;
+  const want =
+    cinematic && viewId === 'render'
+      ? VOLUME_RENDER_MODE.CINEMATIC
+      : VOLUME_RENDER_MODE.COMPOSITE;
+  try {
+    if (want === VOLUME_RENDER_MODE.CINEMATIC) {
+      // The path tracer takes one plain label volume. With such an atlas on,
+      // trace only the labelled structures as solid objects (the cortex would
+      // hide them); otherwise trace the brain surface itself.
+      const labelsOnly = CINEMATIC_LABEL_ATLASES.has(atlasId) && overlaysAllowed();
+      const labelMode = labelsOnly ? 'only' : 'none';
+      if (nv.volumeCinematic?.labelMode !== labelMode) nv.volumeCinematic = { labelMode };
+      const zoom = labelsOnly ? 2.2 : 1;
+      if (nv.scaleMultiplier !== zoom) nv.scaleMultiplier = zoom;
+    } else if (cinematicZoomed(nv)) {
+      nv.scaleMultiplier = 1;
+    }
+    if (nv.volumeRenderMode !== want) nv.volumeRenderMode = want;
+  } catch {
+    /* ignore */
+  }
 }
 
 /**
@@ -317,18 +363,14 @@ function fitMultiplanarLayout() {
   const w = canvas?.clientWidth || 1;
   const h = canvas?.clientHeight || 1;
   const ratio = w / h;
-  let layout = MULTIPLANAR_GRID;
-  if (ratio >= 2.4) layout = MULTIPLANAR_ROW;
-  else if (ratio <= 0.45) layout = MULTIPLANAR_COLUMN;
+  let layout = MULTIPLANAR_TYPE.GRID;
+  if (ratio >= 2.4) layout = MULTIPLANAR_TYPE.ROW;
+  else if (ratio <= 0.45) layout = MULTIPLANAR_TYPE.COLUMN;
   try {
-    if (nv.opts) {
-      nv.opts.multiplanarForceRender = true;
-      nv.opts.multiplanarShowRender = 1; // ALWAYS — fill 4th cell (or 4th in row/col)
-      nv.opts.multiplanarEqualSize = true;
-      nv.opts.multiplanarPadPixels = 0;
-      nv.opts.multiplanarLayout = layout;
-    }
-    nv.setMultiplanarLayout?.(layout);
+    nv.showRender = SHOW_RENDER.ALWAYS; // fill the 4th cell (or 4th in row/col)
+    nv.isEqualSize = true;
+    nv.tileMargin = 0;
+    nv.multiplanarType = layout;
   } catch {
     /* ignore */
   }
@@ -337,15 +379,14 @@ function fitMultiplanarLayout() {
 function applyNvTheme(theme = getTheme()) {
   const bg = NV_BG[theme] || NV_BG.dark;
   const stage = document.querySelector('.page--scans .stage');
-  // NiiVue attachTo() hardcodes parentElement.style.backgroundColor = "black"
+  // Keep the stage behind the canvas the same colour while NiiVue loads
   if (stage) {
     const [r, g, b] = bg;
     stage.style.backgroundColor = `rgb(${Math.round(r * 255)}, ${Math.round(g * 255)}, ${Math.round(b * 255)})`;
   }
   if (!nv) return;
-  nv.opts.backColor = bg.slice();
   try {
-    nv.drawScene?.();
+    nv.backgroundColor = bg.slice();
   } catch {
     /* ignore */
   }
@@ -367,8 +408,7 @@ function refitNvStage(force = false) {
   }
   try {
     fitMultiplanarLayout();
-    nv.resizeListener?.();
-    nv.drawScene?.();
+    nv.resize();
   } catch {
     /* ignore */
   }
@@ -446,21 +486,36 @@ function updateRegionNote(name) {
   }
 }
 
+/** Atlas label of one locationChange value, from NiiVue's label or our LUT. */
+function labelOfValue(entry) {
+  if (!entry) return null;
+  if (entry.label && String(entry.label).trim()) return String(entry.label).trim();
+  const raw = Number(Array.isArray(entry.value) ? entry.value[0] : entry.value);
+  const idx = Math.round(raw);
+  if (!atlasLabels || !Number.isFinite(idx) || idx <= 0) return null;
+  return atlasLabels[idx] || null;
+}
+
 function onLocation(data) {
   if (!data) return;
+  lastLocation = data;
 
   const mm = data.mm;
   $('out-mm').textContent = mm
     ? `${fmt(mm[0], 0)} ${fmt(mm[1], 0)} ${fmt(mm[2], 0)}`
     : '—';
 
-  const vox = data.vox;
-  $('out-vox').textContent = vox ? `${vox[0]} ${vox[1]} ${vox[2]}` : '—';
+  const vals = Array.isArray(data.values) ? data.values : [];
+  const vox = vals[0]?.vox || data.vox;
+  $('out-vox').textContent = vox
+    ? `${Math.round(vox[0])} ${Math.round(vox[1])} ${Math.round(vox[2])}`
+    : '—';
 
-  const vals = data.values;
-  const bgVal = Array.isArray(vals) && vals.length ? readValue(vals[0]) : null;
+  const bgVal = vals.length ? readValue(vals[0]) : null;
   $('out-val').textContent =
-    bgVal === undefined || bgVal === null ? '—' : Number(bgVal).toFixed(1);
+    bgVal === undefined || bgVal === null || !Number.isFinite(Number(bgVal))
+      ? '—'
+      : Number(bgVal).toFixed(1);
 
   const labelEl = $('out-label');
   if (atlasId === 'none' || !atlasLabels) {
@@ -473,24 +528,7 @@ function onLocation(data) {
   }
 
   let name = null;
-  if (Array.isArray(vals)) {
-    for (let i = 1; i < vals.length; i++) {
-      const entry = vals[i];
-      // RGBA overlays may report value as array [R,G,B,A] with label in R
-      const raw = Array.isArray(entry)
-        ? Number(entry[0])
-        : Array.isArray(entry?.value)
-          ? Number(entry.value[0])
-          : Number(readValue(entry));
-      const idx = Math.round(raw);
-      if (!Number.isFinite(idx) || idx <= 0) continue;
-      const candidate = atlasLabels[idx];
-      if (candidate) {
-        name = candidate;
-        break;
-      }
-    }
-  }
+  for (let i = 1; i < vals.length && !name; i++) name = labelOfValue(vals[i]);
 
   lastRegionName = name;
   labelEl.textContent = name || '—';
@@ -501,89 +539,92 @@ function onLocation(data) {
 function setOverlayOpacity(opacity) {
   if (!nv?.volumes) return;
   for (let i = 1; i < nv.volumes.length; i++) {
-    nv.setOpacity(i, opacity);
+    nv.setVolume(i, { opacity }).catch(() => {});
   }
 }
 
-function applyAtlasColormaps() {
-  if (!nv?.volumes || !atlasCmap?.labels) return;
-  for (let i = 1; i < nv.volumes.length; i++) {
-    const vol = nv.volumes[i];
-    if (!vol) continue;
-    // CIT168 / Cerebellum are RGBA32 packs with label index in R — NOT baked colours.
-    // NiiVue only paints them when colormapLabel is set (PAQD atlas shader).
-    try {
-      if (typeof vol.setColormapLabel === 'function') {
-        vol.setColormapLabel(atlasCmap);
-      } else if (typeof nv.setColormapLabel === 'function') {
-        nv.setColormapLabel(i, atlasCmap);
-      }
-    } catch {
-      /* non-fatal per volume */
-    }
-  }
+/** Register the atlas JSON (R, G, B, labels) as a NiiVue label colormap. */
+function registerAtlasColormap() {
+  if (!nv || !atlasCmap?.R || !atlasCmap?.G || !atlasCmap?.B) return null;
+  const name = `axon-${atlasId}`;
   try {
-    nv.updateGLVolume?.();
-    nv.drawScene?.();
+    if (!nv.hasColormap(name)) nv.addColormap(name, atlasCmap);
+    return name;
   } catch {
-    /* non-fatal */
+    return null;
   }
 }
 
+/** [nx, ny, nz] of a volume in its stored (native) voxel order. */
 function volumeDims(vol) {
-  const d = vol?.dimsRAS || vol?.dims || vol?.hdr?.dims;
-  if (!d || d.length < 3) return null;
-  // NiiVue dimsRAS is typically [ndim, nx, ny, nz]
-  if (d.length >= 4 && d[0] <= 7 && d[1] > 8) return [d[1], d[2], d[3]];
-  if (d.length >= 3 && d[0] > 8) return [d[0], d[1], d[2]];
-  if (d.length >= 4) return [d[1], d[2], d[3]];
-  return null;
+  const d = vol?.hdr?.dims || vol?.dims;
+  if (!d || d.length < 4) return null;
+  return [d[1], d[2], d[3]];
 }
 
-/** Scan overlay for a label index — handles scalar + interpolated RGBA atlases. */
-function findVoxelForLabel(vol, labelIdx) {
-  if (!vol || labelIdx == null) return null;
+/** Native voxel → world mm through the NIfTI header affine. */
+function nativeVox2mm(vol, v) {
+  const a = vol?.hdr?.affine;
+  if (!a || a.length < 3) return null;
+  const mm = [0, 1, 2].map(
+    (r) => a[r][0] * v[0] + a[r][1] * v[1] + a[r][2] * v[2] + a[r][3],
+  );
+  return mm.every(Number.isFinite) ? mm : null;
+}
+
+/** World mm → nearest native voxel (inverse of the header affine). */
+function mm2nativeVox(vol, mm) {
+  const a = vol?.hdr?.affine;
+  if (!a || a.length < 3) return null;
+  const [[a0, a1, a2], [b0, b1, b2], [c0, c1, c2]] = a;
+  const det =
+    a0 * (b1 * c2 - b2 * c1) - a1 * (b0 * c2 - b2 * c0) + a2 * (b0 * c1 - b1 * c0);
+  if (!det) return null;
+  const x = mm[0] - a[0][3];
+  const y = mm[1] - a[1][3];
+  const z = mm[2] - a[2][3];
+  const inv = [
+    [(b1 * c2 - b2 * c1) / det, (a2 * c1 - a1 * c2) / det, (a1 * b2 - a2 * b1) / det],
+    [(b2 * c0 - b0 * c2) / det, (a0 * c2 - a2 * c0) / det, (a2 * b0 - a0 * b2) / det],
+    [(b0 * c1 - b1 * c0) / det, (a1 * c0 - a0 * c1) / det, (a0 * b1 - a1 * b0) / det],
+  ];
+  return inv.map((r) => Math.round(r[0] * x + r[1] * y + r[2] * z));
+}
+
+/**
+ * Label index stored at a native voxel. Plain label volumes hold one value per
+ * voxel; RGBA / PAQD packs (CIT168, cerebellum) hold the label in the first byte.
+ */
+function labelIndexAtVox(vol, v) {
   const dims = volumeDims(vol);
-  if (!dims) return null;
+  const img = vol?.img;
+  if (!dims || !img || !v) return 0;
   const [nx, ny, nz] = dims;
-  const frame = vol.frame4D || 0;
-  const margin = Math.min(2, Math.floor(Math.min(nx, ny, nz) / 8));
-
-  // Fast path: raw Uint8/Uint16 label volumes (e.g. PD25)
-  const img = vol.img;
+  const [x, y, z] = v;
+  if (x < 0 || y < 0 || z < 0 || x >= nx || y >= ny || z >= nz) return 0;
   const nVox = nx * ny * nz;
-  if (img && img.length >= nVox && img.length < nVox * 3) {
-    const hits = [];
-    for (let z = margin; z < nz - margin; z++) {
-      for (let y = margin; y < ny - margin; y++) {
-        for (let x = margin; x < nx - margin; x++) {
-          const i = x + nx * (y + ny * z);
-          if (Number(img[i]) === labelIdx) hits.push([x, y, z]);
-        }
+  const stride = img.length >= nVox * 3 ? Math.round(img.length / nVox) : 1;
+  return Math.round(Number(img[(x + nx * (y + ny * z)) * stride]) || 0);
+}
+
+/** Centre-most voxel carrying a label index (native order), or null. */
+function findVoxelForLabel(vol, labelIdx) {
+  const dims = volumeDims(vol);
+  const img = vol?.img;
+  if (!dims || !img || labelIdx == null) return null;
+  const [nx, ny, nz] = dims;
+  const nVox = nx * ny * nz;
+  const stride = img.length >= nVox * 3 ? Math.round(img.length / nVox) : 1;
+  const margin = Math.min(2, Math.floor(Math.min(nx, ny, nz) / 8));
+  const hits = [];
+  for (let z = margin; z < nz - margin; z++) {
+    for (let y = margin; y < ny - margin; y++) {
+      for (let x = margin; x < nx - margin; x++) {
+        if (Number(img[(x + nx * (y + ny * z)) * stride]) === labelIdx) hits.push([x, y, z]);
       }
     }
-    if (hits.length) return centroidVoxel(hits);
   }
-
-  if (typeof vol.getValue !== 'function') return null;
-
-  // Pass 1: tight near-integer match; Pass 2: looser (RGBA atlases)
-  for (const tol of [0.2, 0.45]) {
-    const hits = [];
-    for (let z = margin; z < nz - margin; z++) {
-      for (let y = margin; y < ny - margin; y++) {
-        for (let x = margin; x < nx - margin; x++) {
-          const raw = labelFromGetValue(vol.getValue(x, y, z, frame));
-          if (!Number.isFinite(raw)) continue;
-          if (Math.round(raw) !== labelIdx) continue;
-          if (Math.abs(raw - labelIdx) > tol) continue;
-          hits.push([x, y, z]);
-        }
-      }
-    }
-    if (hits.length) return centroidVoxel(hits);
-  }
-  return null;
+  return hits.length ? centroidVoxel(hits) : null;
 }
 
 function centroidVoxel(hits) {
@@ -630,68 +671,23 @@ function preferredLabelIndex() {
   return i > 0 ? i : null;
 }
 
-/** Scalar label from getValue — RGBA atlases return [R,G,B,A] with label in R. */
-function labelFromGetValue(gv) {
-  if (gv == null) return NaN;
-  if (Array.isArray(gv)) return Number(gv[0]);
-  return Number(gv);
-}
-
-function overlayLabelAtFrac(frac) {
-  if (!nv?.volumes || !atlasLabels) return null;
-  try {
-    const mm =
-      typeof nv.frac2mm === 'function' ? nv.frac2mm(frac, 0, true) : null;
-    if (!mm) return null;
-    for (let i = 1; i < nv.volumes.length; i++) {
-      const vol = nv.volumes[i];
-      if (!vol || typeof vol.mm2vox !== 'function') continue;
-      const vox = vol.mm2vox(mm);
-      const raw = labelFromGetValue(
-        vol.getValue(vox[0], vox[1], vox[2], vol.frame4D),
-      );
-      if (!Number.isFinite(raw)) continue;
-      const val = Math.round(raw);
-      if (val > 0 && Math.abs(raw - val) <= 0.35 && atlasLabels[val]) {
-        return atlasLabels[val];
-      }
-    }
-  } catch {
-    return null;
+/** Atlas region name at a world-mm point, read straight from the overlay data. */
+function overlayLabelAtMM(mm) {
+  if (!nv?.volumes || !atlasLabels || !mm) return null;
+  for (let i = 1; i < nv.volumes.length; i++) {
+    const vol = nv.volumes[i];
+    const idx = labelIndexAtVox(vol, mm2nativeVox(vol, mm));
+    if (idx > 0 && atlasLabels[idx]) return atlasLabels[idx];
   }
   return null;
 }
 
-function setCrosshairFromOverlayVox(vol, vox) {
-  if (!nv || !vol || !vox) return false;
+/** Move the crosshair to a world-mm point (NiiVue emits locationChange). */
+function moveCrosshairMM(mm) {
+  if (!nv || !mm || !mm.every(Number.isFinite)) return false;
   try {
-    // Prefer explicit RAS mm (vox2frac alone can place far outside for some atlases)
-    let mm = null;
-    if (typeof vol.vox2mm === 'function' && vol.matRAS) {
-      mm = vol.vox2mm(vox, vol.matRAS);
-    }
-    if (mm && Number.isFinite(mm[0])) {
-      const frac = nv.mm2frac(mm);
-      if (frac && frac.length >= 3 && Number.isFinite(frac[0])) {
-        nv.scene.crosshairPos = frac.map((v) =>
-          Math.min(0.95, Math.max(0.05, Number(v) || 0.5)),
-        );
-        return true;
-      }
-    }
-    const volIdx = nv.volumes.indexOf(vol);
-    if (typeof nv.vox2frac === 'function' && volIdx >= 0) {
-      const frac = nv.vox2frac(vox, volIdx);
-      if (frac && frac.length >= 3 && Number.isFinite(frac[0])) {
-        nv.scene.crosshairPos = [
-          Math.min(0.95, Math.max(0.05, Number(frac[0]) || 0.5)),
-          Math.min(0.95, Math.max(0.05, Number(frac[1]) || 0.5)),
-          Math.min(0.95, Math.max(0.05, Number(frac[2]) || 0.5)),
-        ];
-        return true;
-      }
-    }
-    return false;
+    nv.setCrosshairPos([mm[0], mm[1], mm[2]]);
+    return true;
   } catch {
     return false;
   }
@@ -699,10 +695,11 @@ function setCrosshairFromOverlayVox(vol, vox) {
 
 function fireLocation() {
   if (!nv) return;
-  if (typeof nv.createOnLocationChange === 'function') {
+  try {
     nv.createOnLocationChange();
+  } catch {
+    /* ignore */
   }
-  nv.drawScene?.();
 }
 
 /** Atlas-aware mm fallbacks when voxel search fails. */
@@ -748,29 +745,17 @@ function seedLocation() {
 
     // 0) Deep-link from 3D mesh / region query
     if (deepLinkTarget) {
-      if (deepLinkTarget.mm && typeof nv.mm2frac === 'function') {
-        const frac = nv.mm2frac(deepLinkTarget.mm);
-        if (frac) {
-          nv.scene.crosshairPos = frac;
-          const name = overlayLabelAtFrac(frac);
-          if (
-            name &&
-            (!deepLinkTarget.label || deepLinkTarget.label.test(name))
-          ) {
-            fireLocation();
-            return;
-          }
+      if (deepLinkTarget.mm) {
+        const name = overlayLabelAtMM(deepLinkTarget.mm);
+        if (name && (!deepLinkTarget.label || deepLinkTarget.label.test(name))) {
+          moveCrosshairMM(deepLinkTarget.mm);
+          return;
         }
       }
       if (deepLinkTarget.label && overlay) {
         const idx = labelIndexMatching(deepLinkTarget.label);
-        if (idx) {
-          const vox = findVoxelForLabel(overlay, idx);
-          if (vox && setCrosshairFromOverlayVox(overlay, vox)) {
-            fireLocation();
-            return;
-          }
-        }
+        const vox = idx ? findVoxelForLabel(overlay, idx) : null;
+        if (vox && moveCrosshairMM(nativeVox2mm(overlay, vox))) return;
       }
     }
 
@@ -778,33 +763,21 @@ function seedLocation() {
     const labelIdx = preferredLabelIndex();
     if (labelIdx && overlay) {
       const vox = findVoxelForLabel(overlay, labelIdx);
-      if (vox && setCrosshairFromOverlayVox(overlay, vox)) {
-        // Verify the landing label is sensible; otherwise keep searching
-        const name = overlayLabelAtFrac(nv.scene.crosshairPos);
-        if (name && (prefs.some((re) => re.test(name)) || name)) {
-          fireLocation();
-          return;
-        }
-      }
+      if (vox && moveCrosshairMM(nativeVox2mm(overlay, vox))) return;
     }
 
     // 2) Curated mm points
-    let anyLabelFrac = null;
+    let anyLabelMM = null;
     for (const mm of mmList) {
-      if (typeof nv.mm2frac !== 'function') break;
-      const frac = nv.mm2frac(mm);
-      if (!frac) continue;
-      nv.scene.crosshairPos = frac;
-      const name = overlayLabelAtFrac(frac);
+      const name = overlayLabelAtMM(mm);
       if (!name) continue;
       if (prefs.some((re) => re.test(name))) {
-        fireLocation();
+        moveCrosshairMM(mm);
         return;
       }
-      if (!anyLabelFrac) anyLabelFrac = frac;
+      if (!anyLabelMM) anyLabelMM = mm;
     }
-
-    if (anyLabelFrac) nv.scene.crosshairPos = anyLabelFrac;
+    if (anyLabelMM && moveCrosshairMM(anyLabelMM)) return;
   } catch {
     /* keep default crosshair */
   }
@@ -832,23 +805,21 @@ function syncFrameControls() {
   valEl.textContent = t('scans.frameVal', { frame: cur + 1, total: n });
 }
 
-function setFrame(frame) {
+async function setFrame(frame) {
   if (!nv?.volumes?.length) return;
   const vol = nv.volumes[0];
   const n = Number(vol.nFrame4D) || 1;
   if (n <= 1) return;
   const clamped = Math.min(Math.max(0, Math.round(frame)), n - 1);
-  if (typeof nv.setFrame4D === 'function') {
-    nv.setFrame4D(vol.id, clamped);
-  } else {
-    vol.frame4D = clamped;
-    nv.updateGLVolume?.();
-    nv.drawScene?.();
-  }
   $('frame-val').textContent = t('scans.frameVal', {
     frame: clamped + 1,
     total: n,
   });
+  try {
+    await nv.setFrame4D(vol.id, clamped);
+  } catch {
+    /* ignore */
+  }
   fireLocation();
 }
 
@@ -860,47 +831,36 @@ async function load() {
   const useAtlas = atlas?.files && overlaysAllowed();
   showOverlay(t('scans.loading', { name: t(`scan.${scan.id}`).toLowerCase() }));
 
-  const opacity = Number($('opacity').value);
-  const list = [
-    { url: assetUrl(scan.file), colormap: scan.colormap || 'gray' },
-  ];
-  if (useAtlas) {
-    for (const file of atlas.files) {
-      // No continuous colormap — labels get setColormapLabel after load
-      list.push({
-        url: assetUrl(file),
-        opacity,
-      });
-    }
-  }
-
   atlasLabels = null;
   atlasCmap = null;
   lastRegionName = null;
   updateRegionNote(null);
   try {
-    const jobs = [nv.loadVolumes(list)];
+    // Labels first: the overlay needs its label colormap at load time
     if (useAtlas && atlas.labels) {
-      jobs.push(
-        fetchAtlasMeta(atlas.labels).then((meta) => {
-          atlasLabels = meta.labels;
-          atlasCmap = meta.cmap;
-        }),
-      );
+      const meta = await fetchAtlasMeta(atlas.labels);
+      atlasLabels = meta.labels;
+      atlasCmap = meta.cmap;
     }
-    await Promise.all(jobs);
+    const cmapName = useAtlas ? registerAtlasColormap() : null;
+    const opacity = Number($('opacity').value) || DEFAULT_OPACITY;
+    const list = [
+      { url: assetUrl(scan.file), colormap: scan.colormap || 'gray' },
+    ];
+    if (useAtlas) {
+      for (const file of atlas.files) {
+        const spec = { url: assetUrl(file), opacity };
+        if (cmapName) spec.colormap = cmapName;
+        list.push(spec);
+      }
+    }
+    await nv.loadVolumes(list);
 
     // Volumes are on screen — never report later UI/seed issues as a load failure
     try {
-      applyAtlasColormaps();
-    } catch {
-      /* optional */
-    }
-    try {
       applyView();
       syncFrameControls();
-      ensureMriVisible();
-      setOverlayOpacity(Number($('opacity')?.value) || DEFAULT_OPACITY);
+      await ensureMriVisible();
     } catch {
       /* non-fatal display tweaks */
     }
@@ -964,114 +924,28 @@ function initTip() {
   );
 }
 
-/**
- * Make left-click / touch move the crosshair.
- * NiiVue expects device pixels (CSS × dpr). Our earlier helper used CSS pixels,
- * so taps often mapped outside the tile and the crosshair never moved.
- */
-function bindCrosshairInteraction() {
-  if (!nv) return;
-
-  try {
-    nv.opts.dragModePrimary = DRAG_CROSSHAIR;
-    nv.opts.dragMode = DRAG_CONTRAST;
-    nv.setMouseEventConfig?.({
-      leftButton: { primary: DRAG_CROSSHAIR },
-      rightButton: DRAG_CONTRAST,
-      centerButton: DRAG_PAN,
-    });
-    nv.setTouchEventConfig?.({
-      singleTouch: DRAG_CROSSHAIR,
-      doubleTouch: DRAG_PAN,
-    });
-  } catch {
-    /* non-fatal */
-  }
-
-  const canvas = $('gl');
-  const stage = document.querySelector('.page--scans .stage');
-  if (!canvas) return;
-
-  canvas.style.touchAction = 'none';
-  if (stage) stage.style.touchAction = 'none';
-
-  let dragging = false;
-  let pointerId = null;
-
-  const moveToEvent = (ev) => {
-    if (!nv || typeof nv.canvasPos2frac !== 'function') return;
-    const rect = canvas.getBoundingClientRect();
-    const dpr = Number(nv.uiData?.dpr) || window.devicePixelRatio || 1;
-    const x = (ev.clientX - rect.left) * dpr;
-    const y = (ev.clientY - rect.top) * dpr;
-    try {
-      const frac = nv.canvasPos2frac([x, y]);
-      if (!frac || frac.length < 3) return;
-      if (frac.some((v) => !Number.isFinite(v) || v < 0 || v > 1)) return;
-      nv.scene.crosshairPos = frac.map((v) =>
-        Math.min(0.99, Math.max(0.01, Number(v))),
-      );
-      nv.drawScene?.();
-      fireLocation();
-    } catch {
-      /* ignore */
-    }
-  };
-
-  const onDown = (ev) => {
-    if (ev.target?.closest?.('button, a, input, label')) return;
-    if (ev.pointerType === 'mouse' && ev.button !== 0) return;
-    dragging = true;
-    pointerId = ev.pointerId;
-    moveToEvent(ev);
-  };
-
-  const onMove = (ev) => {
-    if (!dragging || (pointerId != null && ev.pointerId !== pointerId)) return;
-    moveToEvent(ev);
-  };
-
-  const onUp = (ev) => {
-    if (!dragging) return;
-    if (pointerId != null && ev.pointerId !== pointerId) return;
-    dragging = false;
-    pointerId = null;
-  };
-
-  // Listen on the canvas so coords match NiiVue's own mouse path
-  canvas.addEventListener('pointerdown', onDown, { passive: true });
-  canvas.addEventListener('pointermove', onMove, { passive: true });
-  canvas.addEventListener('pointerup', onUp, { passive: true });
-  canvas.addEventListener('pointercancel', onUp, { passive: true });
-}
-
-function ensureMriVisible() {
+async function ensureMriVisible() {
   if (!nv?.volumes?.length) return;
+  const base = nv.volumes[0];
+  const update = { opacity: 1 };
+  // Recover if a contrast-drag crushed the window to flat/black
+  const gmin = Number(base?.globalMin);
+  const gmax = Number(base?.globalMax);
+  const cmin = Number(base?.calMin);
+  const cmax = Number(base?.calMax);
+  if (
+    Number.isFinite(cmin) &&
+    Number.isFinite(cmax) &&
+    cmax - cmin < 1e-3 &&
+    Number.isFinite(gmin) &&
+    Number.isFinite(gmax) &&
+    gmax > gmin
+  ) {
+    update.calMin = gmin;
+    update.calMax = gmax;
+  }
   try {
-    // Base MRI/CT must stay fully opaque under the atlas
-    if (typeof nv.setOpacity === 'function') nv.setOpacity(0, 1);
-    const base = nv.volumes[0];
-    if (base) {
-      base.opacity = 1;
-      const gmin = Number(base.global_min);
-      const gmax = Number(base.global_max);
-      const cmin = Number(base.cal_min);
-      const cmax = Number(base.cal_max);
-      // Recover if a contrast-drag crushed the window to flat/black
-      if (
-        Number.isFinite(cmin) &&
-        Number.isFinite(cmax) &&
-        cmax - cmin < 1e-3 &&
-        Number.isFinite(gmin) &&
-        Number.isFinite(gmax) &&
-        gmax > gmin
-      ) {
-        base.cal_min = gmin;
-        base.cal_max = gmax;
-      }
-    }
-    nv.updateGLVolume?.();
-    nv.drawScene?.();
+    await nv.setVolume(0, update);
   } catch {
     /* ignore */
   }
@@ -1105,30 +979,35 @@ async function main() {
   }
 
   try {
-    nv = new Niivue({
-      backColor: NV_BG[getTheme()] || NV_BG.dark,
+    nv = new NiiVue({
+      backgroundColor: NV_BG[getTheme()] || NV_BG.dark,
       crosshairColor: [0.13, 0.83, 0.93, 1],
-      show3Dcrosshair: true,
-      isColorbar: false,
-      loadingText: '',
+      is3DCrosshairVisible: true,
+      isColorbarVisible: false,
+      isLegendVisible: false,
+      isOrientCubeVisible: false,
+      placeholderText: '',
       // Fill the stage: equal tiles + always show 3D in the 4th cell
-      multiplanarForceRender: true,
-      multiplanarShowRender: 1, // ALWAYS
-      multiplanarEqualSize: true,
-      multiplanarPadPixels: 0,
-      multiplanarLayout: MULTIPLANAR_AUTO,
-      // Primary pointer / single-touch moves the crosshair
-      dragModePrimary: DRAG_CROSSHAIR,
-      dragMode: DRAG_CONTRAST,
-      touchEventConfig: {
-        singleTouch: DRAG_CROSSHAIR,
-        doubleTouch: DRAG_PAN,
-      },
+      sliceType: SLICE_TYPE.MULTIPLANAR,
+      multiplanarType: MULTIPLANAR_TYPE.AUTO,
+      showRender: SHOW_RENDER.ALWAYS,
+      isEqualSize: true,
+      tileMargin: 0,
+      // Primary pointer / single touch moves the crosshair; right drag sets contrast
+      primaryDragMode: DRAG_MODE.crosshair,
+      secondaryDragMode: DRAG_MODE.contrast,
+      // Probabilistic (PAQD) atlases: same easing as the 0.69 viewer, so the
+      // label colours stay as bright as before
+      volumePaqdUniforms: [0.3, 0.5, 0.5, 1],
+      // Gentle path-tracing defaults for the optional cinematic 3D view
+      volumeCinematic: { maxFrames: 256 },
     });
-    nv.onLocationChange = onLocation;
-    await nv.attachTo('gl');
+    nv.addEventListener('locationChange', (ev) => onLocation(ev.detail));
+    window.__axonNv = nv;
+    const canvas = $('gl');
+    canvas.style.touchAction = 'none';
+    await nv.attachToCanvas(canvas);
     applyNvTheme(getTheme());
-    bindCrosshairInteraction();
     // Window resize only — NiiVue already observes the canvas parent.
     // Extra stage ResizeObserver + scrollIntoView caused a grow/zoom loop while dragging.
     window.addEventListener('resize', scheduleRefitNvStage);

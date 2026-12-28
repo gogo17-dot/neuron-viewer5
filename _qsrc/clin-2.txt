@@ -1,0 +1,419 @@
+### st-aca-leg | stroke | 1 | 2
+Q: A stroke causes weakness and numbness mainly of the right leg, with the face and arm much less affected. Which artery is blocked?
+QA: İnsult əsasən sağ ayaqda zəiflik və keyimə yaradır, üz və qol isə çox az zədələnib. Hansı arteriya tıxanıb?
++ Left anterior cerebral artery || Sol ön beyin arteriyası
+- Left middle cerebral artery || Sol orta beyin arteriyası
+- Right anterior cerebral artery || Sağ ön beyin arteriyası
+- Left posterior cerebral artery || Sol arxa beyin arteriyası
+W: The leg area of the motor and sensory cortex lies on the medial surface of the hemisphere, supplied by the anterior cerebral artery. A left ACA stroke weakens the right leg.
+WA: Hərəki və hissi qabığın ayaq sahəsi yarımkürənin medial səthindədir və ön beyin arteriyası ilə qidalanır. Sol ACA insultu sağ ayağı zəiflədir.
+
+### st-mca-dominant | stroke | 1 | 1
+Q: A right-handed man suddenly has a weak right face and arm and cannot get words out, though he understands what is said. Which artery is affected?
+QA: Sağ əlli kişidə qəfil sağ üz və qolda zəiflik yaranır və o sözləri deyə bilmir, amma deyilənləri anlayır. Hansı arteriya zədələnib?
++ Superior division of the left middle cerebral artery || Sol orta beyin arteriyasının yuxarı şaxəsi
+- Inferior division of the left middle cerebral artery || Sol orta beyin arteriyasının aşağı şaxəsi
+- Right middle cerebral artery || Sağ orta beyin arteriyası
+- Left posterior cerebral artery || Sol arxa beyin arteriyası
+W: Face and arm weakness with expressive (Broca) aphasia places the stroke in the left frontal lobe, supplied by the superior division of the left MCA.
+WA: Üz və qol zəifliyi ilə ekspressiv (Broka) afaziya insultu sol orta beyin arteriyasının yuxarı şaxəsinin qidalandırdığı sol alın payına yerləşdirir.
+
+### st-wernicke | stroke | 2 | 2
+Q: An elderly woman speaks fluently but her words make no sense and she cannot follow simple commands. She has no weakness. Which artery is likely blocked?
+QA: Yaşlı qadın səlis danışır, amma sözlərinin mənası yoxdur və sadə əmrləri yerinə yetirə bilmir. Zəifliyi yoxdur. Hansı arteriya ehtimalən tıxanıb?
++ Inferior division of the left middle cerebral artery || Sol orta beyin arteriyasının aşağı şaxəsi
+- Superior division of the left middle cerebral artery || Sol orta beyin arteriyasının yuxarı şaxəsi
+- Left anterior cerebral artery || Sol ön beyin arteriyası
+- Basilar artery || Bazilyar arteriya
+W: Fluent aphasia with poor comprehension is Wernicke's aphasia from the left posterior superior temporal lobe, supplied by the inferior MCA division. Motor cortex is spared, so there is often no weakness.
+WA: Anlamanın pozulduğu səlis afaziya sol arxa-yuxarı gicgah payından Vernike afaziyasıdır; bu nahiyəni MCA-nın aşağı şaxəsi qidalandırır. Hərəki qabıq salamatdır, ona görə çox vaxt zəiflik olmur.
+
+### st-neglect | stroke | 2 | 2
+Q: After a stroke, a man shaves only the right half of his face and eats only from the right side of his plate. Where is the damage?
+QA: İnsultdan sonra kişi üzünün yalnız sağ yarısını qırxır və boşqabın yalnız sağ tərəfindən yeyir. Zədə haradadır?
++ Right parietal lobe || Sağ təpə payı
+- Left parietal lobe || Sol təpə payı
+- Left occipital lobe || Sol ənsə payı
+- Right cerebellum || Sağ beyincik
+W: Hemispatial neglect of the left side comes from damage to the right (usually non-dominant) parietal lobe, most often from a right MCA stroke. Left-sided lesions rarely cause severe neglect.
+WA: Sol tərəfin yarımməkan laqeydliyi sağ (adətən qeyri-dominant) təpə payının zədəsindən yaranır, ən çox sağ MCA insultundan. Sol tərəfli zədələr nadir hallarda ağır laqeydlik verir.
+
+### st-pca-hemianopia | stroke | 2 | 2
+Q: A patient suddenly loses the left half of the visual field in both eyes, but the centre of vision is spared. Strength is normal. Which artery is involved?
+QA: Xəstə qəfil hər iki gözdə görmə sahəsinin sol yarısını itirir, amma görmənin mərkəzi saxlanılıb. Güc normaldır. Hansı arteriya zədələnib?
++ Right posterior cerebral artery || Sağ arxa beyin arteriyası
+- Left posterior cerebral artery || Sol arxa beyin arteriyası
+- Right anterior cerebral artery || Sağ ön beyin arteriyası
+- Left ophthalmic artery || Sol göz arteriyası
+W: The right occipital cortex sees the left visual field. A right PCA infarct causes a left homonymous hemianopia, often with macular sparing because the occipital pole has a dual blood supply from the MCA.
+WA: Sağ ənsə qabığı sol görmə sahəsini görür. Sağ PCA infarktı sol homonim hemianopiya verir, çox vaxt makula saxlanılır, çünki ənsə qütbü MCA-dan ikinci qan təchizatı alır.
+
+### st-alexia | stroke | 3 | 3
+Q: After a left posterior cerebral artery stroke, a man can write a sentence but cannot read it back. What is this called?
+QA: Sol arxa beyin arteriyası insultundan sonra kişi cümlə yaza bilir, amma onu oxuya bilmir. Bu necə adlanır?
++ Alexia without agraphia || Aqrafiyasız aleksiya
+- Broca's aphasia || Broka afaziyası
+- Gerstmann syndrome || Gerstman sindromu
+- Hemispatial neglect || Yarımməkan laqeydliyi
+W: The left PCA stroke destroys the left visual cortex and the splenium of the corpus callosum, so what the right visual cortex sees cannot reach the left-hemisphere language areas. Writing, which uses those areas directly, is preserved.
+WA: Sol PCA insultu sol görmə qabığını və döyənəyin qalınlaşmış arxa hissəsini məhv edir, ona görə sağ görmə qabığının gördüyü sol yarımkürənin dil sahələrinə çata bilmir. Bu sahələrdən birbaşa istifadə edən yazı saxlanılır.
+
+### st-lacunar-pure-motor | stroke | 2 | 2
+Q: A man with long-standing high blood pressure develops weakness of the left face, arm and leg equally, with no sensory loss, no aphasia and no visual loss. Where is the small stroke?
+QA: Uzun müddətdir yüksək təzyiqi olan kişidə sol üz, qol və ayaqda bərabər zəiflik yaranır, hissi itki, afaziya və görmə itkisi yoxdur. Kiçik insult haradadır?
++ Posterior limb of the right internal capsule || Sağ daxili kapsulun arxa ayağı
+- Right motor cortex || Sağ motor qabıq
+- Left internal capsule || Sol daxili kapsul
+- Right occipital lobe || Sağ ənsə payı
+W: In the internal capsule the motor fibres for face, arm and leg are packed tightly, so a tiny lacunar infarct from a lenticulostriate artery weakens all three equally. Cortical signs are absent.
+WA: Daxili kapsulda üz, qol və ayaq üçün hərəki liflər sıx yığılıb, ona görə lentikulostriar arteriyadan kiçik lakunar infarkt hər üçünü bərabər zəiflədir. Qabıq əlamətləri olmur.
+
+### st-lacunar-sensory | stroke | 2 | 3
+Q: A small stroke causes numbness of the whole left side of the face, arm and leg, with no weakness. Where is it most likely?
+QA: Kiçik insult üzün, qolun və ayağın bütün sol tərəfində keyimə yaradır, zəiflik yoxdur. Ən çox haradadır?
++ Right thalamus (ventral posterior nuclei) || Sağ talamus (ventral arxa nüvələr)
+- Right internal capsule, anterior limb || Sağ daxili kapsul, ön ayaq
+- Left thalamus || Sol talamus
+- Right lateral medulla || Sağ lateral medulla
+W: Pure sensory stroke comes from a small infarct in the ventral posterior thalamus, where all body sensation from the opposite side relays. Some patients later develop thalamic pain (Dejerine-Roussy).
+WA: Saf hissi insult qarşı tərəfdən bütün bədən hissiyyatının ötürüldüyü ventral arxa talamusdakı kiçik infarktdan yaranır. Bəzi xəstələrdə sonradan talamik ağrı (Dejerin-Russi) inkişaf edir.
+
+### st-amaurosis | stroke | 2 | 2
+Q: A woman describes a curtain coming down over her right eye for two minutes, then vision returned. Which vessel should be studied urgently?
+QA: Qadın sağ gözünün üzərinə iki dəqiqəlik pərdə düşdüyünü, sonra görmənin qayıtdığını deyir. Hansı damar təcili müayinə edilməlidir?
++ Right internal carotid artery || Sağ daxili yuxu arteriyası
+- Left internal carotid artery || Sol daxili yuxu arteriyası
+- Basilar artery || Bazilyar arteriya
+- Right posterior cerebral artery || Sağ arxa beyin arteriyası
+W: Amaurosis fugax is a transient ischaemic attack of the retina, usually from an embolus from the same-side carotid. The ophthalmic artery is the first branch of the internal carotid. A carotid ultrasound is needed quickly.
+WA: Ötəri amavroz tor qişanın tranzitor işemik atakasıdır, adətən eyni tərəfdəki yuxu arteriyasından emboldan. Göz arteriyası daxili yuxu arteriyasının ilk şaxəsidir. Yuxu arteriyasının USM-i tez edilməlidir.
+
+### st-tia-window | stroke | 2 | 2
+Q: Within what time from the start of symptoms is clot-dissolving treatment (IV thrombolysis) usually given for an ischaemic stroke?
+QA: İşemik insultda laxtanı həll edən müalicə (venadaxili tromboliz) adətən simptomların başlanğıcından nə qədər vaxt ərzində verilir?
++ Within about 4.5 hours || Təxminən 4,5 saat ərzində
+- Within about 48 hours || Təxminən 48 saat ərzində
+- Within about 2 weeks || Təxminən 2 həftə ərzində
+- At any time, if the CT is normal || KT normaldırsa, istənilən vaxt
+W: Standard IV thrombolysis is given up to about 4.5 hours after the patient was last seen well, after a CT has ruled out bleeding. Mechanical removal of a large-vessel clot can be done later in selected patients. Time is brain.
+WA: Standart venadaxili tromboliz KT qansızmanı istisna etdikdən sonra, xəstənin son dəfə sağlam görüldüyü vaxtdan təxminən 4,5 saata qədər verilir. Böyük damardakı laxtanın mexaniki çıxarılması seçilmiş xəstələrdə daha gec edilə bilər. Vaxt beyindir.
+
+### st-ct-first | stroke | 1 | 1
+Q: Why is a non-contrast head CT the first scan in almost every suspected acute stroke?
+QA: Niyə şübhəli kəskin insultların demək olar ki, hamısında ilk skan kontrastsız baş KT-sidir?
++ It quickly rules out bleeding, which would make clot-dissolving drugs dangerous || Qansızmanı tez istisna edir, qansızma olsa laxtanı həll edən dərmanlar təhlükəli olar
+- It shows every ischaemic stroke clearly within minutes || Hər işemik insultu dəqiqələr ərzində aydın göstərir
+- It is the only scan that shows the cerebellum || Beyinciyi göstərən yeganə skandır
+- It measures blood sugar || Qan şəkərini ölçür
+W: Early ischaemic strokes are often invisible on CT, but fresh blood is bright. The first question is bleed or no bleed, because thrombolysis in a haemorrhage can be fatal.
+WA: Erkən işemik insultlar KT-də çox vaxt görünmür, amma təzə qan parlaqdır. İlk sual qansızma var, ya yoxdur, çünki qansızmada tromboliz ölümcül ola bilər.
+
+### st-hyperdense-mca | neuro-imaging | 3 | 3
+Q: On a CT taken one hour after stroke symptoms began, the left middle cerebral artery looks unusually bright, but the brain looks normal. What does the bright artery mean?
+QA: İnsult simptomları başlayandan bir saat sonra çəkilmiş KT-də sol orta beyin arteriyası qeyri-adi parlaq görünür, beyin isə normal görünür. Parlaq arteriya nə deməkdir?
++ A clot inside the artery (hyperdense vessel sign) || Arteriyanın içində laxta (hiperdens damar əlaməti)
+- A subarachnoid haemorrhage || Subaraxnoidal qansızma
+- Calcification of the artery with no meaning || Mənası olmayan arteriya kalsifikasiyası
+- An old stroke || Köhnə insult
+W: Fresh clot is denser than flowing blood, so an occluded MCA can look bright before any brain change appears. It points to a large-vessel occlusion that may need thrombectomy.
+WA: Təzə laxta axan qandan sıxdır, ona görə tıxanmış MCA beyində heç bir dəyişiklik görünməzdən əvvəl parlaq görünə bilər. Bu, trombektomiya tələb edə bilən böyük damar tıxanmasına işarə edir.
+
+### st-watershed | stroke | 3 | 3
+Q: After a cardiac arrest with very low blood pressure, a patient can move his hands and feet but cannot raise his shoulders or hips ("man in a barrel"). Where is the damage?
+QA: Çox aşağı qan təzyiqi ilə ürək dayanmasından sonra xəstə əl və ayaqlarını tərpədə bilir, amma çiyin və omba əzələlərini qaldıra bilmir ("çəlləkdəki adam"). Zədə haradadır?
++ Watershed zones between the anterior and middle cerebral arteries on both sides || Hər iki tərəfdə ön və orta beyin arteriyaları arasındakı sərhəd zonaları
+- Both internal capsules || Hər iki daxili kapsul
+- The cervical spinal cord only || Yalnız boyun onurğa beyni
+- Both occipital lobes || Hər iki ənsə payı
+W: When perfusion pressure drops, the border zones at the far ends of two arterial territories die first. The ACA-MCA border runs over the cortex for the shoulders and hips.
+WA: Perfuziya təzyiqi düşəndə iki arterial ərazinin uzaq uclarındakı sərhəd zonalar ilk ölür. ACA-MCA sərhəddi çiyin və omba üçün qabıq sahəsinin üzərindən keçir.
+
+### st-circle-willis | stroke | 1 | 2
+Q: What is the main job of the circle of Willis?
+QA: Villis dairəsinin əsas vəzifəsi nədir?
++ To let blood reach a brain region by another route if one artery feeding the circle is blocked || Dairəni qidalandıran bir arteriya tıxanarsa, qanın beyin nahiyəsinə başqa yolla çatmasına imkan vermək
+- To produce cerebrospinal fluid || Beyin-onurğa beyni mayesi istehsal etmək
+- To drain venous blood from the brain || Beyindən venoz qanı axıtmaq
+- To filter toxins out of the blood || Qanı toksinlərdən təmizləmək
+W: The circle links the carotid and vertebrobasilar systems through the communicating arteries. If one carotid narrows slowly, the others can supply its territory, although in many people the circle is incomplete.
+WA: Dairə birləşdirici arteriyalar vasitəsilə yuxu və vertebrobazilyar sistemləri əlaqələndirir. Bir yuxu arteriyası yavaş-yavaş daralarsa, digərləri onun ərazisini qidalandıra bilər, baxmayaraq ki, bir çox insanda dairə natamamdır.
+
+### st-acomm | stroke | 2 | 2
+Q: Where is the most common site of a berry aneurysm that causes subarachnoid haemorrhage?
+QA: Subaraxnoidal qansızmaya səbəb olan giləmeyvəvari anevrizmanın ən çox rast gəlinən yeri haradadır?
++ The anterior communicating artery || Ön birləşdirici arteriya
+- The basilar artery tip || Bazilyar arteriyanın zirvəsi
+- The vertebral artery || Vertebral arteriya
+- The middle meningeal artery || Orta meningeal arteriya
+W: Most saccular aneurysms are in the anterior circulation at branch points of the circle of Willis; the anterior communicating artery is the single most common site, followed by the posterior communicating and MCA bifurcation.
+WA: Kisəvari anevrizmaların çoxu Villis dairəsinin şaxələnmə nöqtələrində, ön dövranda olur; ən çox rast gəlinən yer ön birləşdirici arteriyadır, ondan sonra arxa birləşdirici və MCA-nın ikiləşməsi gəlir.
+
+### st-sah-symptoms | stroke | 1 | 1
+Q: Which presentation is most typical of a ruptured brain aneurysm?
+QA: Partlamış beyin anevrizması üçün hansı mənzərə ən tipikdir?
++ A sudden, explosive "worst ever" headache, often with a stiff neck and vomiting || Qəfil, partlayışvari "həyatımın ən pis" baş ağrısı, çox vaxt boyun sərtliyi və qusma ilə
+- A slowly worsening headache over months || Aylar ərzində yavaş-yavaş pisləşən baş ağrısı
+- Painless loss of vision in one eye || Bir gözdə ağrısız görmə itkisi
+- Tingling in both feet || Hər iki ayaqda gizildəmə
+W: Thunderclap headache peaking within a minute is the hallmark of subarachnoid haemorrhage. Blood irritates the meninges, giving neck stiffness and vomiting.
+WA: Bir dəqiqə ərzində zirvəyə çatan ildırım baş ağrısı subaraxnoidal qansızmanın əsas əlamətidir. Qan beyin qişalarını qıcıqlandırır, boyun sərtliyi və qusma yaranır.
+
+### st-sah-lp | stroke | 2 | 3
+Q: A patient with a thunderclap headache has a normal CT 10 hours after onset. What test can still detect a subarachnoid haemorrhage?
+QA: İldırım baş ağrısı olan xəstədə başlanğıcdan 10 saat sonra KT normaldır. Hansı test hələ subaraxnoidal qansızmanı aşkar edə bilər?
++ Lumbar puncture looking for xanthochromia (yellow CSF from broken-down blood) || Ksantoxromiya (parçalanmış qandan sarı BOS) axtarmaq üçün bel ponksiyası
+- Electroencephalogram || Elektroensefaloqramma
+- Nerve conduction study || Sinir keçiriciliyi müayinəsi
+- Blood glucose || Qan qlükozası
+W: CT sensitivity for SAH falls with time after onset. A lumbar puncture done at least 12 hours after the headache can show xanthochromia, which separates a real bleed from blood from the needle.
+WA: SAH üçün KT-nin həssaslığı başlanğıcdan keçən vaxtla azalır. Baş ağrısından ən azı 12 saat sonra edilən bel ponksiyası ksantoxromiyanı göstərə bilər; bu, real qansızmanı iynədən gələn qandan ayırır.
+
+### st-vasospasm | stroke | 3 | 3
+Q: Five days after a ruptured aneurysm was clipped, a patient becomes newly confused and weak. What complication is classic at this time?
+QA: Partlamış anevrizma klipləndikdən beş gün sonra xəstədə yeni çaşqınlıq və zəiflik yaranır. Bu vaxt hansı ağırlaşma klassikdir?
++ Cerebral vasospasm causing delayed ischaemia || Gecikmiş işemiyaya səbəb olan beyin vazospazmı
+- Re-rupture of the clipped aneurysm || Kliplənmiş anevrizmanın yenidən partlaması
+- Brain abscess || Beyin absesi
+- Spinal shock || Spinal şok
+W: Arterial spasm after SAH peaks around days 4 to 14 and can cause delayed strokes. Nimodipine is given to reduce this risk.
+WA: SAH-dan sonra arterial spazm təxminən 4-14-cü günlərdə zirvəyə çatır və gecikmiş insultlara səbəb ola bilər. Bu riski azaltmaq üçün nimodipin verilir.
+
+### st-hypertensive-sites | stroke | 2 | 2
+Q: Which group lists the typical sites of bleeding from long-standing high blood pressure?
+QA: Hansı qrup uzunmüddətli yüksək qan təzyiqindən qansızmanın tipik yerlərini göstərir?
++ Putamen, thalamus, pons and cerebellum || Qabıq (putamen), talamus, körpü və beyincik
+- Frontal pole, occipital pole and corpus callosum || Alın qütbü, ənsə qütbü və döyənək
+- Hippocampus, amygdala and olfactory bulb || Hipokamp, badamcıq və iy soğanağı
+- Spinal cord, optic nerve and retina || Onurğa beyni, görmə siniri və tor qişa
+W: Chronic hypertension damages small deep penetrating arteries, so hypertensive haemorrhages sit deep: putamen most often, then thalamus, pons and cerebellum. Lobar bleeds in the elderly suggest amyloid angiopathy instead.
+WA: Xroniki hipertenziya kiçik dərin nüfuzedici arteriyaları zədələyir, ona görə hipertenziv qansızmalar dərində olur: ən çox putamen, sonra talamus, körpü və beyincik. Yaşlılarda pay qansızmaları əvəzinə amiloid angiopatiyaya işarə edir.
+
+### st-amyloid | stroke | 3 | 3
+Q: An 80-year-old without high blood pressure has a bleed in the outer part of the right parietal lobe and many tiny old bleeds near the cortex on MRI. Most likely cause?
+QA: Yüksək təzyiqi olmayan 80 yaşlı xəstədə sağ təpə payının xarici hissəsində qansızma və MRT-də qabığın yaxınlığında çoxlu kiçik köhnə qansızmalar var. Ən ehtimal olunan səbəb?
++ Cerebral amyloid angiopathy || Beyin amiloid angiopatiyası
+- Hypertensive small vessel disease || Hipertenziv kiçik damar xəstəliyi
+- Berry aneurysm || Giləmeyvəvari anevrizma
+- Epidural haematoma || Epidural hematoma
+W: Amyloid deposits weaken small cortical and leptomeningeal vessels in older people, causing lobar haemorrhages and cortical microbleeds rather than deep bleeds.
+WA: Amiloid çöküntüləri yaşlılarda kiçik qabıq və yumşaq qişa damarlarını zəiflədir, dərin qansızmalar yox, pay qansızmaları və qabıq mikroqansızmaları yaradır.
+
+### st-venous | stroke | 3 | 3
+Q: A young woman on the contraceptive pill has a worsening headache for days, then a seizure. Scans show a bleed that does not fit any arterial territory. What should be suspected?
+QA: Kontraseptiv həb qəbul edən gənc qadında günlərlə pisləşən baş ağrısı, sonra tutma olur. Skanlar heç bir arterial əraziyə uyğun gəlməyən qansızma göstərir. Nədən şübhələnmək lazımdır?
++ Cerebral venous sinus thrombosis || Beyin venoz sinus trombozu
+- Lacunar stroke || Lakunar insult
+- Berry aneurysm rupture || Giləmeyvəvari anevrizmanın partlaması
+- Tabes dorsalis || Tabes dorsalis
+W: A clot in a venous sinus backs up blood, causing raised pressure, venous infarcts and haemorrhages that cross arterial borders. Pregnancy, the pill and dehydration raise the risk. CT or MR venography confirms it.
+WA: Venoz sinusdakı laxta qanın axınını dayandırır, artmış təzyiq, venoz infarktlar və arterial sərhədləri keçən qansızmalar yaradır. Hamiləlik, həb və susuzluq riski artırır. KT və ya MR venoqrafiya təsdiqləyir.
+
+### st-ica-dissection | stroke | 3 | 3
+Q: After a neck injury in sport, a young man has neck pain, a droopy left eyelid with a small left pupil, and then weakness of the right arm. What is the likely cause?
+QA: İdmanda boyun zədəsindən sonra gənc kişidə boyun ağrısı, sallaq sol göz qapağı və kiçik sol bəbək, sonra sağ qolda zəiflik yaranır. Ehtimal olunan səbəb?
++ Dissection of the left internal carotid artery || Sol daxili yuxu arteriyasının disseksiyası
+- Right vertebral artery dissection || Sağ vertebral arteriyanın disseksiyası
+- Left third nerve palsy || Sol üçüncü sinir iflici
+- Right parietal tumour || Sağ təpə şişi
+W: A tear in the carotid wall stretches the sympathetic fibres around the artery (same-side Horner syndrome) and can throw clots to the same-side hemisphere, weakening the opposite arm. Carotid dissection is a common cause of stroke in young people.
+WA: Yuxu arteriyasının divarındakı cırıq arteriya ətrafındakı simpatik lifləri dartır (eyni tərəfdə Horner sindromu) və eyni tərəfli yarımkürəyə laxta ata bilər, bu da qarşı qolu zəiflədir. Yuxu arteriyasının disseksiyası gənclərdə insultun tez-tez səbəbidir.
+
+### st-aica | stroke | 3 | 3
+Q: A stroke causes sudden deafness in the right ear, right facial weakness, vertigo and right-sided clumsiness. Which artery is most likely?
+QA: İnsult sağ qulaqda qəfil karlıq, sağ üz zəifliyi, başgicəllənmə və sağ tərəfdə yöndəmsizlik yaradır. Ən ehtimal olunan arteriya hansıdır?
++ Right anterior inferior cerebellar artery || Sağ ön aşağı beyincik arteriyası
+- Right posterior inferior cerebellar artery || Sağ arxa aşağı beyincik arteriyası
+- Left middle cerebral artery || Sol orta beyin arteriyası
+- Right anterior cerebral artery || Sağ ön beyin arteriyası
+W: AICA supplies the lateral lower pons, the middle cerebellar peduncle and, through the labyrinthine artery, the inner ear. Hearing loss and facial palsy distinguish it from the lateral medullary (PICA) syndrome.
+WA: AICA aşağı körpünün lateral hissəsini, orta beyincik ayaqcığını və labirint arteriyası vasitəsilə daxili qulağı qidalandırır. Eşitmə itkisi və üz iflici onu lateral medulla (PICA) sindromundan ayırır.
+
+### st-top-basilar | stroke | 3 | 3
+Q: A clot lodges at the top of the basilar artery. Which combination is typical?
+QA: Laxta bazilyar arteriyanın zirvəsinə ilişir. Hansı birləşmə tipikdir?
++ Drowsiness, vertical gaze problems and loss of vision in both visual fields || Yuxululuq, şaquli baxış problemləri və hər iki görmə sahəsində görmə itkisi
+- Pure weakness of one leg || Bir ayağın saf zəifliyi
+- Hoarseness and loss of pain on one side of the face || Xırıltılı səs və üzün bir tərəfində ağrı hissinin itməsi
+- Isolated numbness of one hand || Bir əlin təcrid olunmuş keyiməsi
+W: The basilar tip feeds the midbrain, thalami and, through both PCAs, the occipital lobes. Its occlusion gives altered consciousness, vertical gaze palsy and cortical visual loss.
+WA: Bazilyar zirvə orta beyni, talamusları və hər iki PCA vasitəsilə ənsə paylarını qidalandırır. Onun tıxanması şüur pozğunluğu, şaquli baxış iflici və qabıq mənşəli görmə itkisi verir.
+
+### st-af-embolic | stroke | 2 | 2
+Q: Which heart rhythm problem is the most common source of clots that travel to the brain?
+QA: Hansı ürək ritmi problemi beyinə gedən laxtaların ən çox rast gəlinən mənbəyidir?
++ Atrial fibrillation || Qulaqcıqların fibrilyasiyası
+- Sinus bradycardia || Sinus bradikardiyası
+- First-degree heart block || Birinci dərəcəli ürək blokadası
+- Sinus tachycardia during exercise || Məşq zamanı sinus taxikardiyası
+W: In atrial fibrillation the left atrium does not contract properly, blood pools in the appendage and clots form. Anticoagulation greatly cuts the stroke risk.
+WA: Qulaqcıqların fibrilyasiyasında sol qulaqcıq düzgün yığılmır, qan qulaqcıqcıqda durğunlaşır və laxtalar əmələ gəlir. Antikoaqulyasiya insult riskini xeyli azaldır.
+
+### st-fast | stroke | 1 | 1
+Q: In the FAST test for recognising a stroke, what do the letters stand for?
+QA: İnsultu tanımaq üçün FAST testində hərflər nəyi bildirir?
++ Face drooping, Arm weakness, Speech difficulty, Time to call emergency services || Üzün sallanması, qolun zəifliyi, nitq çətinliyi, təcili yardımı çağırmaq vaxtı
+- Fever, Anxiety, Sweating, Tremor || Qızdırma, narahatlıq, tərləmə, tremor
+- Fainting, Amnesia, Seizure, Tiredness || Huşunu itirmə, amneziya, tutma, yorğunluq
+- Foot pain, Ankle swelling, Skin rash, Thirst || Ayaq ağrısı, topuq şişməsi, dəri səpgisi, susuzluq
+W: FAST is a public tool to spot the commonest stroke signs quickly. Every minute of an untreated large stroke kills about two million neurons.
+WA: FAST ən çox rast gəlinən insult əlamətlərini tez tanımaq üçün ictimai vasitədir. Müalicə olunmayan böyük insultun hər dəqiqəsi təxminən iki milyon neyronu öldürür.
+
+### st-anterior-choroidal | stroke | 3 | 3
+Q: Which small artery, arising from the internal carotid, supplies part of the posterior limb of the internal capsule, the optic tract and the hippocampus?
+QA: Daxili yuxu arteriyasından başlayan hansı kiçik arteriya daxili kapsulun arxa ayağının bir hissəsini, görmə traktını və hipokampı qidalandırır?
++ Anterior choroidal artery || Ön damar kələfi arteriyası
+- Recurrent artery of Heubner || Hoybnerin qayıdan arteriyası
+- Posterior communicating artery || Arxa birləşdirici arteriya
+- Ophthalmic artery || Göz arteriyası
+W: Anterior choroidal artery strokes can give the triad of opposite-side weakness, sensory loss and a homonymous field defect.
+WA: Ön damar kələfi arteriyası insultları qarşı tərəfdə zəiflik, hissi itki və homonim görmə sahəsi defekti üçlüyünü verə bilər.
+
+### st-heubner | stroke | 3 | 3
+Q: The recurrent artery of Heubner, a branch of the anterior cerebral artery, supplies which deep structures?
+QA: Ön beyin arteriyasının şaxəsi olan Hoybnerin qayıdan arteriyası hansı dərin strukturları qidalandırır?
++ The head of the caudate and the anterior limb of the internal capsule || Quyruqlu nüvənin başı və daxili kapsulun ön ayağı
+- The thalamus and the hippocampus || Talamus və hipokamp
+- The pons and the medulla || Körpü və medulla
+- The occipital pole || Ənsə qütbü
+W: Heubner's artery supplies the anteromedial caudate, part of the putamen and the anterior limb of the internal capsule. It can be injured when ACA aneurysms are clipped.
+WA: Hoybner arteriyası quyruqlu nüvənin ön-medial hissəsini, putamenin bir hissəsini və daxili kapsulun ön ayağını qidalandırır. ACA anevrizmaları kliplənəndə zədələnə bilər.
+
+### cn-bell-vs-central | cranial-nerves | 1 | 2
+Q: A patient's whole right face is weak, including the forehead, and he cannot close his right eye. Is the lesion more likely central or peripheral?
+QA: Xəstənin bütün sağ üzü, o cümlədən alnı zəifdir və o, sağ gözünü yuma bilmir. Zədə mərkəzi, yoxsa periferikdir?
++ Peripheral: the right facial nerve or its nucleus (as in Bell's palsy) || Periferik: sağ üz siniri və ya onun nüvəsi (Bell iflicində olduğu kimi)
+- Central: the left motor cortex || Mərkəzi: sol motor qabıq
+- Central: the right motor cortex || Mərkəzi: sağ motor qabıq
+- The trigeminal nerve || Üçlü sinir
+W: The upper face gets cortical input from both hemispheres, so a stroke spares the forehead. Weakness of the whole half of the face, forehead included, means the facial nerve or nucleus itself.
+WA: Üzün yuxarı hissəsi hər iki yarımkürədən qabıq təsiri alır, ona görə insult alnı saxlayır. Alın da daxil olmaqla üzün bütün yarısının zəifliyi üz sinirinin və ya nüvəsinin özünün zədəsi deməkdir.
+
+### cn-central-facial | cranial-nerves | 1 | 2
+Q: After a left hemisphere stroke, which facial pattern is expected?
+QA: Sol yarımkürə insultundan sonra hansı üz mənzərəsi gözlənilir?
++ Weakness of the lower right face, with the forehead moving normally || Sağ üzün aşağı hissəsinin zəifliyi, alın isə normal hərəkət edir
+- Weakness of the whole left face || Bütün sol üzün zəifliyi
+- Weakness of the whole right face, forehead included || Alın da daxil olmaqla bütün sağ üzün zəifliyi
+- Weakness of the left forehead only || Yalnız sol alnın zəifliyi
+W: Corticobulbar fibres to the lower face come mainly from the opposite hemisphere, while the forehead gets both. A cortical stroke weakens only the opposite lower face.
+WA: Üzün aşağı hissəsinə gedən kortikobulbar liflər əsasən qarşı yarımkürədən gəlir, alın isə hər ikisindən alır. Qabıq insultu yalnız qarşı tərəfdə üzün aşağı hissəsini zəiflədir.
+
+### cn-corneal | cranial-nerves | 2 | 2
+Q: Touching the right cornea makes neither eye blink, but touching the left cornea makes both eyes blink. Which nerve is damaged?
+QA: Sağ buynuz qişaya toxunanda heç bir göz qırpılmır, sol buynuz qişaya toxunanda isə hər iki göz qırpılır. Hansı sinir zədələnib?
++ Right trigeminal nerve (ophthalmic branch) || Sağ üçlü sinir (göz şaxəsi)
+- Right facial nerve || Sağ üz siniri
+- Left facial nerve || Sol üz siniri
+- Left trigeminal nerve || Sol üçlü sinir
+W: The corneal reflex's sensory side is V1 and its motor side is VII on both sides. If touching one eye gives no blink anywhere, its sensory input is lost. If only one eye fails to blink whichever side is touched, that eye's facial nerve is weak.
+WA: Buynuz qişa refleksinin hissi qolu V1, hərəki qolu isə hər iki tərəfdə VII-dir. Bir gözə toxunanda heç yerdə qırpma yoxdursa, onun hissi girişi itib. Hansı tərəfə toxunulsa da yalnız bir göz qırpılmırsa, həmin gözün üz siniri zəifdir.
+
+### cn-rapd | cranial-nerves | 2 | 3
+Q: Swinging a light from the right eye to the left makes both pupils widen instead of narrowing. Where is the problem?
+QA: İşığı sağ gözdən sol gözə keçirəndə hər iki bəbək daralmaq əvəzinə genəlir. Problem haradadır?
++ Left optic nerve (relative afferent pupillary defect) || Sol görmə siniri (nisbi afferent bəbək defekti)
+- Right optic nerve || Sağ görmə siniri
+- Left oculomotor nerve || Sol gözün hərəki siniri
+- Right oculomotor nerve || Sağ gözün hərəki siniri
+W: Light in either eye normally constricts both pupils equally. If the left optic nerve carries less signal, both pupils relax when the light moves onto it. Optic neuritis is a common cause.
+WA: Hər iki gözə düşən işıq normalda hər iki bəbəyi bərabər daraldır. Sol görmə siniri daha az siqnal daşıyırsa, işıq ona keçəndə hər iki bəbək boşalır. Tez-tez səbəb görmə nevritidir.
+
+### cn-bitemporal | cranial-nerves | 1 | 2
+Q: A pituitary tumour pressing on the optic chiasm causes which visual field loss?
+QA: Görmə çarpazlaşmasına təzyiq edən hipofiz şişi hansı görmə sahəsi itkisinə səbəb olur?
++ Loss of the outer (temporal) half of the field in both eyes || Hər iki gözdə görmə sahəsinin xarici (gicgah) yarısının itməsi
+- Loss of the right half of the field in both eyes || Hər iki gözdə görmə sahəsinin sağ yarısının itməsi
+- Total blindness in one eye || Bir gözdə tam korluq
+- Loss of the upper half of the field in one eye || Bir gözdə görmə sahəsinin yuxarı yarısının itməsi
+W: At the chiasm the fibres from each nasal retina cross. They carry the temporal visual fields, so compressing the chiasm from below gives a bitemporal hemianopia.
+WA: Çarpazlaşmada hər bir burun tor qişasından gələn liflər keçir. Onlar gicgah görmə sahələrini daşıyır, ona görə çarpazlaşmanın aşağıdan sıxılması bitemporal hemianopiya verir.
+
+### cn-meyer-loop | cranial-nerves | 2 | 3
+Q: After surgery on the left temporal lobe, a patient loses the upper right quarter of the visual field in both eyes. Which fibres were cut?
+QA: Sol gicgah payında əməliyyatdan sonra xəstə hər iki gözdə görmə sahəsinin sağ yuxarı dörddəbirini itirir. Hansı liflər kəsilib?
++ Meyer's loop of the left optic radiation || Sol görmə şüalanmasının Meyer ilgəyi
+- Left parietal optic radiation || Sol təpə görmə şüalanması
+- Right optic nerve || Sağ görmə siniri
+- Optic chiasm || Görmə çarpazlaşması
+W: Fibres for the upper visual field loop forward through the temporal lobe (Meyer's loop); a left temporal lesion gives a right upper quadrantanopia, "pie in the sky". Parietal lesions affect the lower quadrant.
+WA: Yuxarı görmə sahəsi üçün liflər gicgah payından irəli ilgək edir (Meyer ilgəyi); sol gicgah zədəsi sağ yuxarı kvadrant itkisi verir, "göydə piroq". Təpə zədələri aşağı kvadrantı tutur.
+
+### cn-cn6-false | cranial-nerves | 3 | 3
+Q: A patient with raised intracranial pressure has double vision because one eye cannot look outward. Why is this not useful for locating a lesion?
+QA: Kəllədaxili təzyiqi artmış xəstədə bir göz xaricə baxa bilmədiyi üçün ikigörmə var. Niyə bu, zədənin yerini təyin etmək üçün faydalı deyil?
++ The long abducens nerve gets stretched by raised pressure wherever the mass is || Uzun uzaqlaşdırıcı sinir kütlə harada olursa olsun, artmış təzyiqlə dartılır
+- The abducens nerve crosses to the other side || Uzaqlaşdırıcı sinir qarşı tərəfə keçir
+- The abducens nucleus is in the cortex || Uzaqlaşdırıcı nüvə qabıqdadır
+- Double vision always means a muscle disease || İkigörmə həmişə əzələ xəstəliyi deməkdir
+W: The sixth nerve has a long course over the petrous ridge and is easily stretched when pressure rises, so a sixth nerve palsy can be a "false localising sign".
+WA: Altıncı sinir piramida tilinin üzərindən uzun yol keçir və təzyiq artanda asanlıqla dartılır, ona görə altıncı sinir iflici "yalançı lokalizasiya əlaməti" ola bilər.
+
+### cn-cn4-head-tilt | cranial-nerves | 2 | 3
+Q: A boy tilts his head to the left to avoid double vision and has trouble walking down stairs. Which nerve is most likely weak?
+QA: Oğlan ikigörmədən qaçmaq üçün başını sola əyir və pilləkəndən enməkdə çətinlik çəkir. Ən çox hansı sinir zəifdir?
++ Right trochlear nerve || Sağ blok siniri
+- Left trochlear nerve || Sol blok siniri
+- Right abducens nerve || Sağ uzaqlaşdırıcı sinir
+- Left oculomotor nerve || Sol gözün hərəki siniri
+W: The superior oblique depresses the eye when it looks inward and intorts it. With a right trochlear palsy the right eye drifts up, worst when looking down and left, and patients tilt the head away from the weak side to compensate.
+WA: Yuxarı çəp əzələ göz içəri baxanda onu aşağı salır və içəri burur. Sağ blok siniri iflicində sağ göz yuxarı sürüşür, ən çox aşağı və sola baxanda, xəstələr isə kompensasiya üçün başı zəif tərəfdən uzağa əyir.
+
+### cn-hearing-weber | cranial-nerves | 2 | 3
+Q: A tuning fork on the forehead sounds louder in the left ear, and in the left ear air conduction is still better than bone conduction. What type of hearing loss is this?
+QA: Alına qoyulan kamerton sol qulaqda daha yüksək eşidilir, sol qulaqda hava keçiriciliyi hələ də sümük keçiriciliyindən yaxşıdır. Bu, hansı növ eşitmə itkisidir?
++ Sensorineural loss in the right ear || Sağ qulaqda sensonevral itki
+- Conductive loss in the right ear || Sağ qulaqda keçirici itki
+- Conductive loss in the left ear || Sol qulaqda keçirici itki
+- Sensorineural loss in the left ear || Sol qulaqda sensonevral itki
+W: In Weber's test sound goes toward an ear with conductive loss or away from an ear with sensorineural loss. Rinne is normal in the left ear, so the left ear is not conductively blocked: the right ear has a sensorineural loss.
+WA: Veber testində səs keçirici itkisi olan qulağa doğru və ya sensonevral itkisi olan qulaqdan uzağa gedir. Sol qulaqda Rinne normaldır, ona görə sol qulaq keçirici olaraq bağlı deyil: sağ qulaqda sensonevral itki var.
+
+### cn-acoustic-neuroma | cranial-nerves | 2 | 2
+Q: A slowly growing tumour at the cerebellopontine angle usually first causes what?
+QA: Beyincik-körpü bucağında yavaş böyüyən şiş adətən ilk olaraq nəyə səbəb olur?
++ Gradual hearing loss and ringing in one ear || Bir qulaqda tədricən eşitmə itkisi və küy
+- Sudden weakness of both legs || Hər iki ayağın qəfil zəifliyi
+- Loss of smell || İy itkisi
+- Bitemporal visual field loss || Bitemporal görmə sahəsi itkisi
+W: A vestibular schwannoma grows on the eighth nerve. One-sided hearing loss and tinnitus come first; larger tumours can affect the trigeminal (lost corneal reflex) and facial nerves and the cerebellum.
+WA: Vestibulyar şvannoma səkkizinci sinirdə böyüyür. Əvvəlcə birtərəfli eşitmə itkisi və qulaq küyü olur; daha böyük şişlər üçlü (buynuz qişa refleksinin itməsi) və üz sinirlərinə, beyinciyə təsir edə bilər.
+
+### cn-trigeminal-neuralgia | cranial-nerves | 2 | 2
+Q: A 60-year-old has electric-shock pains in the right cheek lasting seconds, set off by chewing or touching the face. What is this?
+QA: 60 yaşlı xəstədə çeynəmə və ya üzə toxunma ilə başlayan, saniyələr davam edən sağ yanaqda elektrik cərəyanı kimi ağrılar var. Bu nədir?
++ Trigeminal neuralgia || Üçlü sinir nevralgiyası
+- Bell's palsy || Bell iflici
+- Cluster headache || Dəstəvari baş ağrısı
+- Migraine with aura || Auralı miqren
+W: Trigeminal neuralgia usually affects V2 or V3 with brief triggered stabbing pain. It is often caused by a blood vessel pressing on the nerve root; carbamazepine is first-line treatment.
+WA: Üçlü sinir nevralgiyası adətən V2 və ya V3-ü tutur, qısa, qıcıqla başlayan sancılı ağrı verir. Çox vaxt sinir kökünə təzyiq edən qan damarından yaranır; ilk sıra müalicə karbamazepindir.
+
+### cn-jugular-foramen | cranial-nerves | 3 | 3
+Q: A tumour in the jugular foramen would damage which cranial nerves?
+QA: Vidaci dəlikdəki şiş hansı kəllə sinirlərini zədələyər?
++ IX, X and XI || IX, X və XI
+- III, IV and VI || III, IV və VI
+- V and VII || V və VII
+- I and II || I və II
+W: The glossopharyngeal, vagus and accessory nerves leave the skull together through the jugular foramen. A lesion there gives swallowing and voice problems plus weak shoulder shrug and head turning (Vernet syndrome).
+WA: Dil-udlaq, azan və əlavə sinirlər kəlləni vidaci dəlikdən birlikdə tərk edir. Oradakı zədə udqunma və səs problemləri, həmçinin çiyin qaldırma və başı çevirmənin zəifliyi verir (Verne sindromu).
+
+### cn-cavernous | cranial-nerves | 3 | 3
+Q: Which nerves pass through the cavernous sinus and can be damaged together there?
+QA: Hansı sinirlər kavernoz sinusdan keçir və orada birlikdə zədələnə bilər?
++ III, IV, V1, V2 and VI || III, IV, V1, V2 və VI
+- VII and VIII || VII və VIII
+- IX, X and XI || IX, X və XI
+- I and II || I və II
+W: The oculomotor, trochlear, ophthalmic and maxillary trigeminal branches and the abducens nerve run through the cavernous sinus with the internal carotid. Thrombosis or a mass there can paralyse all eye movements and numb the upper face.
+WA: Gözün hərəki, blok, üçlü sinirin göz və yuxarı çənə şaxələri və uzaqlaşdırıcı sinir daxili yuxu arteriyası ilə birlikdə kavernoz sinusdan keçir. Oradakı tromboz və ya kütlə bütün göz hərəkətlərini iflic edə və üzün yuxarı hissəsini keyidə bilər.
+
+### cn-anosmia | cranial-nerves | 2 | 2
+Q: After a fall on the back of the head, a man notices food has lost its flavour. Which nerve is most likely injured?
+QA: Başın arxası üstə yıxıldıqdan sonra kişi yeməyin dadını itirdiyini görür. Ən çox hansı sinir zədələnib?
++ Olfactory nerve fibres, sheared at the cribriform plate || Ələkvari lövhədə qopmuş iy siniri lifləri
+- Facial nerve || Üz siniri
+- Hypoglossal nerve || Dilaltı sinir
+- Glossopharyngeal nerve || Dil-udlaq siniri
+W: Much of what we call flavour is smell. Head injuries, especially a blow to the back of the head that jolts the frontal lobes, can tear the fine olfactory fibres where they cross the cribriform plate.
+WA: Dad adlandırdığımız şeyin çoxu iydir. Baş zədələri, xüsusən alın paylarını sarsıdan başın arxasına zərbə, nazik iy liflərini ələkvari lövhədən keçdikləri yerdə qopara bilər.

@@ -1,0 +1,281 @@
+### x-narcolepsy | neuro-disease | 3 | 3
+Q: A teenager falls asleep suddenly during the day, and his knees buckle when he laughs. Which brain chemical is usually lost?
+QA: Yeniyetmə gündüz qəfil yuxuya gedir, gülərkən dizləri bükülür. Adətən hansı beyin kimyəvi maddəsi itir?
++ Orexin (hypocretin) from the hypothalamus || Hipotalamusdan oreksin (hipokretin)
+- Dopamine from the substantia nigra || Qara maddədən dopamin
+- Serotonin from the gut || Bağırsaqdan serotonin
+- Acetylcholine from the motor neurons || Motor neyronlardan asetilxolin
+W: Narcolepsy type 1 comes from loss of orexin neurons in the lateral hypothalamus. Cataplexy is REM sleep paralysis breaking into waking, triggered by emotion.
+WA: 1-ci tip narkolepsiya lateral hipotalamusda oreksin neyronlarının itməsindən yaranır. Katapleksiya emosiya ilə başlayan, oyaqlığa daxil olan REM yuxu iflicidir.
+
+### x-rbd | neuro-disease | 3 | 3
+Q: A 60-year-old man punches and kicks in his sleep while acting out violent dreams. This sleep disorder can come years before which diseases?
+QA: 60 yaşlı kişi yuxuda zorakı yuxuları yaşayarkən yumruq və təpik atır. Bu yuxu pozğunluğu hansı xəstəliklərdən illər əvvəl ola bilər?
++ Parkinson's disease and dementia with Lewy bodies || Parkinson xəstəliyi və Levi cisimcikləri ilə demensiya
+- Multiple sclerosis || Dağınıq skleroz
+- Migraine || Miqren
+- Guillain-Barré syndrome || Guillain-Barré sindromu
+W: In REM sleep behaviour disorder, the normal muscle paralysis of REM sleep is lost. Most people with it eventually develop a synuclein disease.
+WA: REM yuxu davranış pozğunluğunda REM yuxusunun normal əzələ iflici itir. Onu olan insanların çoxunda sonda sinuklein xəstəliyi inkişaf edir.
+
+### x-sleep-apnoea | neuro-disease | 2 | 2
+Q: An overweight man snores loudly, stops breathing in his sleep and is very sleepy in the day. What is the most likely diagnosis?
+QA: Artıq çəkili kişi yüksək səslə xoruldayır, yuxuda tənəffüsü dayanır və gündüz çox yuxuludur. Ən ehtimal olunan diaqnoz?
++ Obstructive sleep apnoea || Obstruktiv yuxu apnoesi
+- Narcolepsy || Narkolepsiya
+- Insomnia || Yuxusuzluq
+- Restless legs syndrome || Narahat ayaqlar sindromu
+W: The upper airway collapses during sleep, oxygen falls and the person briefly wakes many times. It raises the risk of high blood pressure, stroke and road accidents. CPAP keeps the airway open.
+WA: Yuxu zamanı yuxarı tənəffüs yolu çökür, oksigen azalır və insan dəfələrlə qısa oyanır. Yüksək qan təzyiqi, insult və yol qəzaları riskini artırır. CPAP tənəffüs yolunu açıq saxlayır.
+
+### x-rls | neuro-disease | 2 | 3
+Q: A woman feels an urge to move her legs in the evening when resting, relieved by walking. Which blood test should be checked?
+QA: Qadın axşam istirahət edərkən ayaqlarını hərəkət etdirmək istəyi hiss edir, gəzəndə keçir. Hansı qan testi yoxlanılmalıdır?
++ Iron stores (ferritin) || Dəmir ehtiyatları (ferritin)
+- Vitamin C || C vitamini
+- Cholesterol || Xolesterin
+- Thyroid antibodies only || Yalnız tiroid antitelləri
+W: Restless legs syndrome is linked to low brain iron; correcting low ferritin often helps. Dopamine agonists and gabapentinoids are also used.
+WA: Narahat ayaqlar sindromu beyində aşağı dəmirlə bağlıdır; aşağı ferritinin düzəldilməsi çox vaxt kömək edir. Dopamin aqonistləri və qabapentinoidlər də istifadə olunur.
+
+### x-autonomic-orthostatic | neuro-disease | 3 | 3
+Q: A man with Parkinson-like symptoms faints when he stands up because his blood pressure falls sharply, and he has bladder problems. Which disease fits best?
+QA: Parkinsona bənzər simptomları olan kişi ayağa qalxanda qan təzyiqi kəskin düşdüyü üçün huşunu itirir və sidik kisəsi problemləri var. Hansı xəstəlik daha uyğundur?
++ Multiple system atrophy || Çoxsistemli atrofiya
+- Essential tremor || Essensial tremor
+- Huntington's disease || Hantinqton xəstəliyi
+- Myasthenia gravis || Miasteniya qravis
+W: MSA combines parkinsonism or cerebellar ataxia with early, severe autonomic failure. It responds poorly to levodopa.
+WA: ÇSA parkinsonizmi və ya beyincik ataksiyasını erkən, ağır vegetativ çatışmazlıqla birləşdirir. Levodopaya zəif cavab verir.
+
+### x-psp | neuro-disease | 3 | 3
+Q: An older man with parkinsonism falls backward early and cannot look down. Which disease is most likely?
+QA: Parkinsonizmi olan yaşlı kişi erkən geriyə yıxılır və aşağı baxa bilmir. Hansı xəstəlik daha ehtimallıdır?
++ Progressive supranuclear palsy || Mütərəqqi supranuklear iflic
+- Parkinson's disease || Parkinson xəstəliyi
+- Essential tremor || Essensial tremor
+- Wilson's disease || Vilson xəstəliyi
+W: PSP is a tau disease of the midbrain and basal ganglia. Early falls, a stiff upright posture and vertical gaze palsy (downgaze first) are typical; the midbrain shrinks ("hummingbird sign" on MRI).
+WA: MSİ orta beyin və bazal qanqliyaların tau xəstəliyidir. Erkən yıxılmalar, sərt düz duruş və şaquli baxış iflici (əvvəlcə aşağı baxış) tipikdir; orta beyin kiçilir (MRT-də "kolibri əlaməti").
+
+### x-dystonia | neuro-disease | 2 | 3
+Q: A man's neck twists his head to one side with a sustained muscle pull he cannot stop. Which treatment is used most?
+QA: Kişinin boynu dayandıra bilmədiyi davamlı əzələ dartılması ilə başını bir tərəfə burur. Ən çox hansı müalicə istifadə olunur?
++ Botulinum toxin injections into the overactive muscles || Artıq aktiv əzələlərə botulinum toksini inyeksiyaları
+- Antibiotics || Antibiotiklər
+- Thrombolysis || Tromboliz
+- Steroids || Steroidlər
+W: Cervical dystonia is the most common focal dystonia. Botulinum toxin weakens the overactive muscles for a few months at a time.
+WA: Boyun distoniyası ən çox rast gəlinən fokal distoniyadır. Botulinum toksini artıq aktiv əzələləri hər dəfə bir neçə ay zəiflədir.
+
+### x-tardive | neuro-disease | 3 | 3
+Q: After years on antipsychotic drugs, a woman develops repeated chewing and lip-smacking movements. What is this?
+QA: İllərlə antipsixotik dərmanlardan sonra qadında təkrarlanan çeynəmə və dodaq şapıldatma hərəkətləri yaranır. Bu nədir?
++ Tardive dyskinesia || Gecikmiş diskineziya
+- Parkinson's disease || Parkinson xəstəliyi
+- Absence seizures || Absans tutmalar
+- Bell's palsy || Bell iflici
+W: Long-term dopamine blockade can cause abnormal movements of the mouth and face that may persist after stopping the drug.
+WA: Uzunmüddətli dopamin blokadası ağız və üzün anormal hərəkətlərinə səbəb ola bilər və bu hərəkətlər dərman dayandırıldıqdan sonra da qala bilər.
+
+### x-nms | neuro-disease | 3 | 3
+Q: Days after starting an antipsychotic, a patient has high fever, severe muscle rigidity, confusion and a very high creatine kinase. What is this emergency?
+QA: Antipsixotik başlayandan günlər sonra xəstədə yüksək qızdırma, ağır əzələ rigidliyi, çaşqınlıq və çox yüksək kreatin kinaza var. Bu, hansı təcili haldır?
++ Neuroleptic malignant syndrome || Neyroleptik bədxassəli sindrom
+- Serotonin syndrome || Serotonin sindromu
+- Meningitis only || Yalnız meningit
+- Heat stroke from exercise || Məşqdən istilik vurması
+W: Dopamine blockade causes "lead pipe" rigidity, fever and autonomic instability. The drug is stopped and supportive care given. Serotonin syndrome instead has clonus and tremor and develops within hours.
+WA: Dopamin blokadası "qurğuşun boru" rigidliyi, qızdırma və vegetativ qeyri-sabitlik yaradır. Dərman dayandırılır və dəstəkləyici müalicə verilir. Serotonin sindromunda isə klonus və tremor olur və saatlar ərzində inkişaf edir.
+
+### x-serotonin | neuro-disease | 3 | 3
+Q: A patient on an antidepressant is given tramadol and within hours becomes agitated, sweaty, with jerking reflexes and clonus at the ankles. What is happening?
+QA: Antidepressant qəbul edən xəstəyə tramadol verilir və saatlar ərzində o, həyəcanlı, tərli olur, reflekslər səyriyir və topuqlarda klonus yaranır. Nə baş verir?
++ Serotonin syndrome || Serotonin sindromu
+- Neuroleptic malignant syndrome || Neyroleptik bədxassəli sindrom
+- A stroke || İnsult
+- Myasthenic crisis || Miastenik kriz
+W: Too much serotonin activity, often from combining serotonergic drugs, causes agitation, autonomic overactivity and neuromuscular excitability with clonus.
+WA: Çox vaxt serotonergik dərmanların birləşməsindən yaranan həddən artıq serotonin fəallığı həyəcan, vegetativ hiperaktivlik və klonusla sinir-əzələ oyanıqlığı yaradır.
+S: sinaps-lab.html | Try it in the synapse lab → | Sinaps laboratoriyasında yoxla →
+
+### x-opioid | neuro-disease | 2 | 2
+Q: A young man is found unresponsive, breathing very slowly, with pinpoint pupils. What should be given?
+QA: Gənc kişi cavab vermir, çox yavaş nəfəs alır və bəbəkləri nöqtə kimidir. Nə verilməlidir?
++ Naloxone || Nalokson
+- Atropine || Atropin
+- Glucose only || Yalnız qlükoza
+- Aspirin || Aspirin
+W: Opioid overdose suppresses breathing and constricts pupils. Naloxone blocks opioid receptors and works within minutes, but may wear off before long-acting opioids.
+WA: Opioid zəhərlənməsi tənəffüsü zəiflədir və bəbəkləri daraldır. Nalokson opioid reseptorlarını bloklayır və dəqiqələr ərzində təsir edir, amma uzun təsirli opioidlərdən tez bitə bilər.
+
+### x-anticholinergic | neuro-disease | 3 | 3
+Q: An elderly patient on several drugs becomes confused, with hot dry skin, large pupils, a fast heart rate and urinary retention. Which drug effect is to blame?
+QA: Bir neçə dərman qəbul edən yaşlı xəstə çaşqın olur, dərisi isti və quru, bəbəkləri böyük, ürəyi tez döyünür və sidiyi saxlanılır. Hansı dərman təsiri günahkardır?
++ Anticholinergic (antimuscarinic) toxicity || Antixolinergik (antimuskarinik) toksiklik
+- Opioid overdose || Opioid zəhərlənməsi
+- Low sodium || Aşağı natrium
+- Too much insulin || Həddən artıq insulin
+W: "Hot as a hare, dry as a bone, red as a beet, blind as a bat, mad as a hatter." Many common drugs add up an anticholinergic load in older people.
+WA: "Dovşan kimi isti, sümük kimi quru, çuğundur kimi qırmızı, yarasa kimi kor, şlyapaçı kimi dəli." Bir çox adi dərman yaşlılarda antixolinergik yükü toplayır.
+
+### x-ach-myasthenia-drug | neuro-disease | 3 | 3
+Q: Why does pyridostigmine improve strength in myasthenia gravis?
+QA: Niyə piridostiqmin miasteniya qravisdə gücü artırır?
++ It blocks the enzyme that breaks down acetylcholine, so more acetylcholine stays in the synapse || Asetilxolini parçalayan fermenti bloklayır, ona görə sinapsda daha çox asetilxolin qalır
+- It creates new acetylcholine receptors || Yeni asetilxolin reseptorları yaradır
+- It removes the thymus || Timusu çıxarır
+- It blocks calcium channels || Kalsium kanallarını bloklayır
+W: An acetylcholinesterase inhibitor raises the chance that acetylcholine finds one of the remaining receptors. Immunotherapy and thymectomy treat the cause.
+WA: Asetilxolinesteraza inhibitoru asetilxolinin qalan reseptorlardan birini tapma şansını artırır. İmmunoterapiya və timektomiya səbəbi müalicə edir.
+
+### x-myasthenic-crisis | neuro-disease | 3 | 3
+Q: In a patient with myasthenia gravis and a chest infection, what is the most dangerous complication to watch for?
+QA: Miasteniya qravis və döş qəfəsi infeksiyası olan xəstədə izlənilməli ən təhlükəli ağırlaşma hansıdır?
++ Weakness of the breathing muscles (myasthenic crisis) || Tənəffüs əzələlərinin zəifliyi (miastenik kriz)
+- Loss of vision in one eye || Bir gözdə görmə itkisi
+- Hearing loss || Eşitmə itkisi
+- Hair loss || Saç tökülməsi
+W: Infection, surgery and some drugs (like certain antibiotics) can trigger crisis. Breathing capacity is monitored, as oxygen levels fall late.
+WA: İnfeksiya, əməliyyat və bəzi dərmanlar (məsələn müəyyən antibiotiklər) krizə səbəb ola bilər. Tənəffüs tutumu izlənilir, çünki oksigen səviyyəsi gec düşür.
+
+### x-reflex-grading | localization | 1 | 2
+Q: A patient has very brisk reflexes in one arm and one leg on the same side, with normal reflexes on the other side. What does that usually point to?
+QA: Xəstədə eyni tərəfdə bir qol və bir ayaqda çox canlı reflekslər, digər tərəfdə isə normal reflekslər var. Bu, adətən nəyə işarə edir?
++ An upper motor neuron lesion affecting that side || Həmin tərəfə təsir edən yuxarı motor neyron zədəsi
+- A peripheral nerve lesion || Periferik sinir zədəsi
+- A muscle disease || Əzələ xəstəliyi
+- Normal variation in everyone || Hər kəsdə normal variasiya
+W: One-sided brisk reflexes, especially with an up-going toe, mean loss of descending control on that side: from the opposite hemisphere, the brainstem or the same side of the cord.
+WA: Birtərəfli canlı reflekslər, xüsusən yuxarı dönən baş barmaqla, həmin tərəfdə enən nəzarətin itməsi deməkdir: qarşı yarımkürədən, beyin gövdəsindən və ya onurğa beyninin eyni tərəfindən.
+
+### x-pronator-drift | localization | 2 | 2
+Q: With arms held out, palms up and eyes closed, the right arm slowly turns over and drifts down. What does this suggest?
+QA: Qollar irəli uzadılıb, ovuclar yuxarı, gözlər yumulu olanda sağ qol yavaş-yavaş çevrilir və aşağı sürüşür. Bu nəyə işarə edir?
++ A subtle right upper motor neuron weakness || Sağda zəif yuxarı motor neyron zəifliyi
+- A right cerebellar lesion only || Yalnız sağ beyincik zədəsi
+- Normal fatigue || Normal yorğunluq
+- A left peripheral nerve lesion || Sol periferik sinir zədəsi
+W: Pronator drift is a sensitive sign of mild upper motor neuron weakness, because the pronators and flexors overpower the weakened supinators and extensors.
+WA: Pronator sürüşmə yüngül yuxarı motor neyron zəifliyinin həssas əlamətidir, çünki pronatorlar və bükücülər zəifləmiş supinator və açıcıları üstələyir.
+
+### x-heel-shin | localization | 1 | 2
+Q: The heel-to-shin test mainly checks which system?
+QA: Daban-baldır testi əsasən hansı sistemi yoxlayır?
++ Cerebellar coordination of the leg || Ayağın beyincik koordinasiyası
+- Pain sensation in the leg || Ayaqda ağrı hissi
+- The knee reflex || Diz refleksi
+- Blood supply to the foot || Ayağın qan təchizatı
+W: Running one heel smoothly down the other shin needs cerebellar coordination (and intact position sense). A wobbly, overshooting movement points to the same-side cerebellum.
+WA: Bir dabanı digər baldır boyunca hamar endirmək beyincik koordinasiyası (və salamat mövqe hissi) tələb edir. Titrək, hədəfi aşan hərəkət eyni tərəfli beyinciyə işarə edir.
+
+### x-dysarthria-types | localization | 3 | 3
+Q: A patient's speech is slurred and broken into separate syllables with uneven loudness ("scanning speech"). Where is the lesion?
+QA: Xəstənin nitqi dizartrik, ayrı hecalara bölünmüş və qeyri-bərabər səs gücündədir ("skandirovka nitqi"). Zədə haradadır?
++ Cerebellum || Beyincik
+- Broca's area || Broka sahəsi
+- Hypoglossal nerve only || Yalnız dilaltı sinir
+- Occipital lobe || Ənsə payı
+W: Ataxic dysarthria from cerebellar damage makes speech irregular in timing and force. It is a motor speech problem; language itself is intact.
+WA: Beyincik zədəsindən ataksik dizartriya nitqi vaxt və güc baxımından nizamsız edir. Bu, hərəki nitq problemidir; dilin özü salamatdır.
+
+### x-nystagmus-cerebellar | localization | 3 | 3
+Q: Which eye finding is typical of a cerebellar hemisphere lesion?
+QA: Hansı göz tapıntısı beyincik yarımkürəsi zədəsi üçün tipikdir?
++ Nystagmus that beats toward the side of the lesion when looking that way || O tərəfə baxanda zədə tərəfinə doğru vuran nistaqm
+- A fixed dilated pupil || Sabit genəlmiş bəbək
+- A droopy eyelid with a small pupil || Kiçik bəbəklə sallaq göz qapağı
+- Total loss of vision in one eye || Bir gözdə tam görmə itkisi
+W: Gaze-evoked nystagmus, coarsest when looking toward the lesion, is a cerebellar sign because the eyes cannot hold an off-centre position.
+WA: Baxışla yaranan, zədəyə doğru baxanda ən kobud olan nistaqm beyincik əlamətidir, çünki gözlər mərkəzdən kənar mövqeyi saxlaya bilmir.
+
+### x-gait-types | localization | 2 | 3
+Q: Which gait is typical of a stroke affecting one hemisphere?
+QA: Bir yarımkürəni tutan insult üçün hansı yeriş tipikdir?
++ The stiff leg swings out in a semicircle with the arm held bent || Sərt ayaq yarımdairə şəklində xaricə atılır, qol isə bükülü saxlanılır
+- Small shuffling steps with reduced arm swing on both sides || Hər iki tərəfdə qol yellənməsinin azalması ilə kiçik sürüşən addımlar
+- Feet slapping down while watching the floor || Yerə baxaraq ayaqların yerə çırpılması
+- A wide-based, staggering walk like being drunk || Sərxoş kimi geniş əsaslı, səndələyən yeriş
+W: Hemiplegic gait shows circumduction of the spastic leg. Shuffling suggests Parkinson's, slapping suggests sensory ataxia or foot drop, and a wide drunken gait suggests the cerebellum.
+WA: Hemipleqik yerişdə spastik ayaq yarımdairə çəkir. Sürüşmə Parkinsona, çırpma hissi ataksiyaya və ya pəncə sallanmasına, geniş sərxoş yerişi isə beyinciyə işarə edir.
+
+### x-waddling | peripheral | 3 | 3
+Q: A boy waddles when he walks and climbs up his own legs with his hands to stand up from the floor. What does this suggest?
+QA: Oğlan yeriyəndə ördək kimi yırğalanır və yerdən qalxmaq üçün əlləri ilə öz ayaqlarına dırmaşır. Bu nəyə işarə edir?
++ Weak hip muscles from a muscular dystrophy such as Duchenne || Düşen kimi əzələ distrofiyasından zəif omba əzələləri
+- A cerebellar tumour || Beyincik şişi
+- Spina bifida with lost sensation || Hissiyyat itkisi ilə onurğa yarığı
+- A stroke in childhood || Uşaqlıqda insult
+W: Gowers' sign shows proximal weakness. Duchenne muscular dystrophy is X-linked, affects boys and comes from absent dystrophin; calves often look enlarged.
+WA: Qauers əlaməti proksimal zəifliyi göstərir. Düşen əzələ distrofiyası X ilə ilişikdir, oğlanlarda olur və distrofinin yoxluğundan yaranır; baldırlar çox vaxt böyümüş görünür.
+
+### x-spina-bifida | neuro-disease | 2 | 2
+Q: Which vitamin, taken before and early in pregnancy, lowers the risk of spina bifida?
+QA: Hamiləlikdən əvvəl və erkən dövrdə qəbul edilən hansı vitamin onurğa yarığı riskini azaldır?
++ Folic acid || Fol turşusu
+- Vitamin A || A vitamini
+- Vitamin K || K vitamini
+- Vitamin E || E vitamini
+W: The neural tube closes in the first month, often before a woman knows she is pregnant, so folic acid is advised before conception.
+WA: Sinir borusu ilk ayda, çox vaxt qadın hamilə olduğunu bilməzdən əvvəl bağlanır, ona görə fol turşusu hamiləlikdən əvvəl tövsiyə olunur.
+
+### x-chiari | neuro-disease | 3 | 3
+Q: An MRI shows the cerebellar tonsils pushed down through the foramen magnum, with a fluid cavity in the cervical cord. What is the likely diagnosis?
+QA: MRT beyincik badamcıqlarının böyük dəlikdən aşağı itələndiyini və boyun onurğa beynində maye boşluğunu göstərir. Ehtimal olunan diaqnoz?
++ Chiari malformation with syringomyelia || Siringomiyeliya ilə Kiari malformasiyası
+- Multiple sclerosis || Dağınıq skleroz
+- Glioblastoma || Qlioblastoma
+- Normal anatomy || Normal anatomiya
+W: Chiari I malformation disturbs CSF flow at the foramen magnum and often comes with a syrinx. Headache worse on coughing is typical.
+WA: Kiari I malformasiyası böyük dəlikdə BOS axınını pozur və çox vaxt siringomiyeliya ilə birlikdə olur. Öskürəndə pisləşən baş ağrısı tipikdir.
+
+### x-shaken-baby | neuro-imaging | 3 | 3
+Q: An infant has subdural blood of different ages and retinal haemorrhages without a clear accident. What must be considered?
+QA: Körpədə aydın qəza olmadan müxtəlif yaşlı subdural qan və tor qişa qansızmaları var. Nə nəzərə alınmalıdır?
++ Abusive head trauma, with child protection involved || Uşaq müdafiəsinin cəlb olunması ilə zorakı baş travması
+- Normal birth changes in all babies || Bütün körpələrdə normal doğuş dəyişiklikləri
+- Migraine || Miqren
+- Vitamin C excess || C vitamini artıqlığı
+W: Subdural haemorrhages of different ages with retinal bleeds in an infant are a key pattern of abusive head trauma. Doctors must act to protect the child while other causes are ruled out.
+WA: Körpədə tor qişa qansızmaları ilə müxtəlif yaşlı subdural qansızmalar zorakı baş travmasının əsas mənzərəsidir. Digər səbəblər istisna edilərkən həkimlər uşağı qorumaq üçün tədbir görməlidir.
+
+### x-febrile-seizure | neuro-disease | 2 | 2
+Q: A 2-year-old has a short generalised seizure during a high fever and is back to normal within an hour. What is the most likely explanation?
+QA: 2 yaşlı uşaqda yüksək qızdırma zamanı qısa ümumiləşmiş tutma olur və bir saat ərzində normala qayıdır. Ən ehtimal olunan izah nədir?
++ A simple febrile seizure || Sadə febril tutma
+- Epilepsy that needs lifelong treatment || Ömürlük müalicə tələb edən epilepsiya
+- A brain tumour || Beyin şişi
+- A stroke || İnsult
+W: Simple febrile seizures are common between about 6 months and 5 years and usually harmless. Meningitis must still be considered if the child does not recover quickly.
+WA: Sadə febril tutmalar təxminən 6 ay ilə 5 yaş arasında tez-tez olur və adətən zərərsizdir. Uşaq tez bərpa olunmursa, meningit yenə də nəzərə alınmalıdır.
+
+### x-concussion | neuro-disease | 2 | 2
+Q: After a sports head injury with no loss of consciousness, a player has headache, slowed thinking and feels foggy. CT is normal. What is the advice?
+QA: Huşunu itirmədən idman baş zədəsindən sonra oyunçuda baş ağrısı, yavaşlamış düşüncə və dumanlı hiss var. KT normaldır. Tövsiyə nədir?
++ Remove from play, rest and return in gradual steps only when symptom-free || Oyundan çıxarmaq, dincəlmək və yalnız simptomlar keçəndə tədricən qayıtmaq
+- Return to the same match if he feels able || Bacardığını hiss edərsə eyni oyuna qayıtmaq
+- Surgery to remove the bruise || Qançırı çıxarmaq üçün əməliyyat
+- No change to activity; concussion is harmless || Fəaliyyətdə dəyişiklik yoxdur; sarsıntı zərərsizdir
+W: Concussion is a functional brain injury that standard scans miss. A second hit before recovery can be dangerous, so "if in doubt, sit them out".
+WA: Beyin sarsıntısı standart skanların görmədiyi funksional beyin zədəsidir. Bərpadan əvvəl ikinci zərbə təhlükəli ola bilər, ona görə "şübhə varsa, oyundan çıxar".
+
+### x-hyponatraemia | neuro-disease | 3 | 3
+Q: A very low sodium was corrected too quickly and days later the patient developed weakness of all limbs and trouble speaking and swallowing. Which brain region was damaged?
+QA: Çox aşağı natrium həddən artıq tez düzəldildi və günlər sonra xəstədə bütün ətraflarda zəiflik, danışma və udqunma çətinliyi yarandı. Hansı beyin nahiyəsi zədələnib?
++ The central pons (osmotic demyelination) || Körpünün mərkəzi (osmotik demiyelinizasiya)
+- The occipital cortex || Ənsə qabığı
+- The cerebellar vermis || Beyincik soxulcanı
+- The hippocampus || Hipokamp
+W: Raising sodium too fast pulls water out of brain cells and destroys myelin, especially in the central pons. Chronic low sodium must be corrected slowly.
+WA: Natriumun çox tez artırılması beyin hüceyrələrindən suyu çəkir və mielini, xüsusən körpünün mərkəzində məhv edir. Xroniki aşağı natrium yavaş düzəldilməlidir.
+
+### x-b12-neuro | neuro-disease | 2 | 3
+Q: Why can giving folic acid alone to a patient with B12 deficiency be harmful?
+QA: Niyə B12 çatışmazlığı olan xəstəyə təkcə fol turşusu vermək zərərli ola bilər?
++ It corrects the anaemia but lets nerve and spinal cord damage continue || Anemiyanı düzəldir, amma sinir və onurğa beyni zədəsinin davam etməsinə imkan verir
+- It causes immediate bleeding || Dərhal qanaxmaya səbəb olur
+- It blocks vitamin B12 absorption forever || B12 vitamininin sorulmasını əbədi bloklayır
+- It causes a stroke || İnsulta səbəb olur
+W: Folate can fix the blood picture and hide the deficiency while subacute combined degeneration of the cord progresses. B12 should be replaced first.
+WA: Fol turşusu qan mənzərəsini düzəldib çatışmazlığı gizlədə bilər, bu zaman onurğa beyninin yarımkəskin kombinə degenerasiyası irəliləyir. Əvvəlcə B12 əvəz edilməlidir.
+S: cord-syndromes/ | Open spinal cord syndromes → | Onurğa beyni sindromlarını aç →

@@ -81,7 +81,8 @@ for (const c of CN.CN_CASES) add("case", bi(c.a), "/cn-drill/?mode=cq", bi(c.s))
 const H = load("brain-bee-histology-data.js").AXON_HISTO;
 for (const s of H.slides) add("histo", bi(s.name), "/brain-bee-histology.html", bi(s.where));
 const CT = load("ct/data.js").AXON_CT;
-for (const [id, c] of Object.entries(CT.cases)) add("ct", bi(c.t), "/ct/#case=" + id, bi(c.sum), [CT.types[{ 99: "normal", 434: "edh", 379: "sdh", 378: "sah", 273: "iph", 80: "ivh" }[id]].en]);
+const CTI = load("ct/img.js").AXON_CT_IMG;
+for (const im of CTI) { const c = CT.cases[im.id]; if (c) add("ct", bi(c.t), "/ct/#case=" + im.id, bi(c.sum), [CT.types[im.type].en, CT.types[im.type].az]); }
 
 /* Order: pages first, then the rest */
 const ORDER = ["page", "lesson", "ct", "case", "artery", "mri", "section", "3d", "specimen", "histo"];

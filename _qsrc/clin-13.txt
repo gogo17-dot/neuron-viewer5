@@ -1,0 +1,622 @@
+### im3-ct-bone-window | neuro-imaging | 2 | 2
+Q: A head CT after an injury looks normal on the brain window. Which window should you also check for a skull fracture?
+QA: Zədədən sonra baş KT-si beyin pəncərəsində normal görünür. Kəllə sınığı üçün hansı pəncərəni də yoxlamalısınız?
++ Bone window || Sümük pəncərəsi
+- Lung window || Ağciyər pəncərəsi
+- Liver window || Qaraciyər pəncərəsi
+- No other window is needed || Başqa pəncərə lazım deyil
+W: Bone windows use a very wide range so fine fracture lines show. Air bubbles in the skull (pneumocephalus) also suggest a fracture.
+WA: Sümük pəncərələri çox geniş diapazondan istifadə edir ki, incə sınıq xətləri görünsün. Kəllədə hava qabarcıqları (pnevmosefaliya) da sınığa işarə edir.
+S: ct/ | Try windowing in the CT room → | KT otağında pəncərələməni yoxla →
+
+### im3-subdural-window | neuro-imaging | 3 | 3
+Q: Why use a "subdural window" (wider than the brain window) when looking for a thin subdural haematoma?
+QA: Niyə nazik subdural hematoma axtararkən "subdural pəncərə" (beyin pəncərəsindən geniş) istifadə olunur?
++ It separates thin bright blood from the bright skull next to it || Nazik parlaq qanı yanındakı parlaq kəllədən ayırır
+- It makes the brain look darker for fun || Əyləncə üçün beyni daha tünd göstərir
+- It shows the lungs || Ağciyərləri göstərir
+- It removes all bone from the image || Təsvirdən bütün sümüyü silir
+W: On a narrow brain window both blood and bone look white, so a thin rim of blood against the skull can hide. A wider window keeps them distinct.
+WA: Dar beyin pəncərəsində həm qan, həm də sümük ağ görünür, ona görə kəlləyə qarşı nazik qan zolağı gizlənə bilər. Daha geniş pəncərə onları fərqli saxlayır.
+S: ct/ | Try windowing in the CT room → | KT otağında pəncərələməni yoxla →
+
+### im3-hydro-signs | neuro-imaging | 3 | 3
+Q: Which CT sign suggests hydrocephalus rather than brain shrinkage (atrophy)?
+QA: Hansı KT əlaməti beyin kiçilməsinə (atrofiyaya) yox, hidrosefaliyaya işarə edir?
++ Enlarged temporal horns with small or effaced sulci || Kiçik və ya silinmiş şırımlarla böyümüş gicgah buynuzları
+- Wide sulci everywhere || Hər yerdə geniş şırımlar
+- A small fourth ventricle with large sulci || Böyük şırımlarla kiçik dördüncü mədəcik
+- Calcified pineal gland || Kalsifikasiya olunmuş epifiz
+W: In atrophy everything enlarges in proportion, including sulci. In hydrocephalus the ventricles balloon out of proportion and press the sulci flat; rounded frontal horns and enlarged temporal horns are early clues.
+WA: Atrofiyada şırımlar daxil olmaqla hər şey mütənasib böyüyür. Hidrosefaliyada mədəciklər qeyri-mütənasib şişir və şırımları düzləşdirir; yuvarlaq ön buynuzlar və böyümüş gicgah buynuzları erkən ipuclarıdır.
+
+### im3-transependymal | neuro-imaging | 3 | 3
+Q: In acute hydrocephalus, a dark rim appears on CT around the frontal horns. What does it show?
+QA: Kəskin hidrosefaliyada KT-də ön buynuzlar ətrafında tünd halqa görünür. Bu nəyi göstərir?
++ CSF being pushed into the surrounding white matter by high pressure || Yüksək təzyiqlə BOS-un ətrafdakı ağ maddəyə sıxılması
+- Old infarcts || Köhnə infarktlar
+- Fat deposits || Yağ yığıntıları
+- Normal ageing || Normal qocalma
+W: Transependymal flow marks hydrocephalus under pressure and usually needs urgent drainage.
+WA: Transependimal axın təzyiq altında hidrosefaliyanı göstərir və adətən təcili drenaj tələb edir.
+
+### im3-tonsillar | neuro-imaging | 3 | 3
+Q: On a sagittal MRI, the cerebellar tonsils sit 8 mm below the foramen magnum. What is this?
+QA: Sagittal MRT-də beyincik badamcıqları böyük dəlikdən 8 mm aşağıda yerləşir. Bu nədir?
++ Chiari I malformation || Kiari I malformasiyası
+- Normal position || Normal mövqe
+- Pituitary tumour || Hipofiz şişi
+- Hydrocephalus from aqueduct stenosis only || Yalnız su kəməri stenozundan hidrosefaliya
+W: More than 5 mm below the foramen magnum is usually called Chiari I. It can cause cough headache and syrinx. Low CSF pressure can make the tonsils sag and look similar.
+WA: Böyük dəlikdən 5 mm-dən çox aşağı adətən Kiari I adlanır. Öskürək baş ağrısına və siringomieliyaya səbəb ola bilər. Aşağı BOS təzyiqi badamcıqların sallanmasına və oxşar görünməsinə səbəb ola bilər.
+
+### im3-low-pressure | neuro-imaging | 3 | 3
+Q: A patient has headache that comes on when standing and eases lying down. MRI shows thick enhancing meninges and a sagging brain. Diagnosis?
+QA: Xəstədə ayağa qalxanda başlayan və uzananda yüngülləşən baş ağrısı var. MRT qalın kontrast toplayan qişaları və sallanmış beyni göstərir. Diaqnoz?
++ Spontaneous intracranial hypotension from a CSF leak || BOS sızmasından spontan intrakranial hipotenziya
+- Migraine || Miqren
+- Meningioma || Meningioma
+- Normal pressure hydrocephalus || Normal təzyiqli hidrosefaliya
+W: The same headache follows lumbar puncture. Leaks are often in the spine; an epidural blood patch can seal them.
+WA: Eyni baş ağrısı bel ponksiyasından sonra olur. Sızmalar çox vaxt onurğadadır; epidural qan yaması onları bağlaya bilər.
+
+### im3-pituitary-apoplexy | neuro-imaging | 3 | 3
+Q: A man has a sudden severe headache, double vision and drowsiness. MRI shows bleeding into a pituitary tumour. What is urgent?
+QA: Kişidə qəfil şiddətli baş ağrısı, ikigörmə və yuxululuq var. MRT hipofiz şişinə qanaxmanı göstərir. Təcili nə lazımdır?
++ Steroid (hydrocortisone) replacement and neurosurgical review || Steroid (hidrokortizon) əvəzlənməsi və neyrocərrahi baxış
+- Thrombolysis || Tromboliz
+- Discharge with painkillers || Ağrıkəsicilərlə evə buraxılma
+- Antibiotics only || Yalnız antibiotiklər
+W: Pituitary apoplexy can cause sudden adrenal failure, which kills without steroids. Pressure on the chiasm and cavernous sinus causes visual loss and eye muscle palsies.
+WA: Hipofiz apopleksiyası qəfil böyrəküstü vəz çatışmazlığına səbəb ola bilər, steroidsiz öldürür. Çarpazlaşmaya və kavernoz sinusa təzyiq görmə itkisi və göz əzələ iflicləri yaradır.
+
+### im3-cpa | neuro-imaging | 3 | 3
+Q: A mass at the cerebellopontine angle that extends into and widens the internal acoustic canal is most likely what?
+QA: Körpü-beyincik bucağında daxili eşitmə kanalına uzanan və onu genişləndirən kütlə ən çox nədir?
++ Vestibular schwannoma || Vestibulyar şvannoma
+- Meningioma || Meningioma
+- Glioblastoma || Qlioblastoma
+- Lacunar infarct || Lakunar infarkt
+W: Schwannomas grow from the nerve and fill the canal ("ice cream cone"). Meningiomas usually sit on the bone with a broad base and a dural tail.
+WA: Şvannomalar sinirdən böyüyür və kanalı doldurur ("dondurma qıfı"). Meningiomalar adətən geniş əsas və dural quyruqla sümük üzərində oturur.
+
+### im3-dural-tail | neuro-imaging | 2 | 3
+Q: A smooth, strongly enhancing mass attached to the dura with a thin enhancing "tail" along it is most likely what?
+QA: Sərt qişaya bağlı, onun boyunca nazik kontrast toplayan "quyruğu" olan hamar, güclü kontrast toplayan kütlə ən çox nədir?
++ Meningioma || Meningioma
+- Metastasis || Metastaz
+- Abscess || Abses
+- MS plaque || DS lövhəsi
+W: Meningiomas are usually benign and grow outside the brain, pushing it aside. They often contain calcium and thicken nearby bone.
+WA: Meningiomalar adətən xoşxassəlidir və beyindən kənarda böyüyərək onu kənara itələyir. Tez-tez kalsium saxlayır və yaxınlıqdakı sümüyü qalınlaşdırır.
+
+### im3-butterfly | neuro-imaging | 3 | 3
+Q: A mass with a dead (necrotic) centre crosses the corpus callosum into both hemispheres. Which tumour is most likely?
+QA: Nekrotik mərkəzi olan kütlə döyənəkdən keçərək hər iki yarımkürəyə yayılır. Hansı şiş ən ehtimallıdır?
++ Glioblastoma ("butterfly glioma") || Qlioblastoma ("kəpənək qlioması")
+- Meningioma || Meningioma
+- Pituitary adenoma || Hipofiz adenoması
+- Vestibular schwannoma || Vestibulyar şvannoma
+W: Primary CNS lymphoma can also cross the corpus callosum but is usually solid and bright on DWI without a necrotic centre in people with normal immunity.
+WA: İlkin MSS limfoması da döyənəkdən keçə bilər, amma normal immuniteti olan insanlarda adətən nekrotik mərkəzi olmadan bərk və DWI-da parlaqdır.
+
+### im3-lymphoma-steroids | neuro-imaging | 3 | 3
+Q: Why is giving steroids before biopsy avoided when primary CNS lymphoma is suspected?
+QA: İlkin MSS limfomasından şübhələnəndə niyə biopsiyadan əvvəl steroid verməkdən qaçılır?
++ Steroids can shrink the tumour fast and make the biopsy non-diagnostic || Steroidlər şişi tez kiçildə və biopsiyanı diaqnostik olmayan edə bilər
+- Steroids make lymphoma spread to the lungs || Steroidlər limfomanı ağciyərlərə yayır
+- Steroids cause the tumour to bleed || Steroidlər şişin qanamasına səbəb olur
+- Steroids have no effect on lymphoma || Steroidlərin limfomaya təsiri yoxdur
+W: Lymphoma cells die quickly with steroids. If swelling is life-threatening, steroids are still given.
+WA: Limfoma hüceyrələri steroidlərlə tez ölür. Şişkinlik həyat üçün təhlükəlidirsə, steroidlər yenə də verilir.
+
+### im3-vasogenic | neuro-imaging | 3 | 3
+Q: Swelling around a brain tumour spreads through white matter in finger-like shapes and improves with dexamethasone. What type of oedema is this?
+QA: Beyin şişi ətrafında şişkinlik ağ maddədə barmaqvari formalarda yayılır və deksametazonla yaxşılaşır. Bu hansı növ ödemdir?
++ Vasogenic oedema from a leaky blood-brain barrier || Sızan qan-beyin baryerindən vazogen ödem
+- Cytotoxic oedema from cell death || Hüceyrə ölümündən sitotoksik ödem
+- Interstitial oedema from hydrocephalus || Hidrosefaliyadan interstisial ödem
+- Normal ageing changes || Normal qocalma dəyişiklikləri
+W: Vasogenic oedema spares the cortex and responds to steroids. Cytotoxic oedema in early stroke affects grey and white matter together and is bright on DWI.
+WA: Vazogen ödem qabığı saxlayır və steroidlərə cavab verir. Erkən insultda sitotoksik ödem boz və ağ maddəni birlikdə tutur və DWI-da parlaqdır.
+
+### im3-cytotoxic | neuro-imaging | 3 | 3
+Q: Why does an acute infarct look bright on diffusion-weighted MRI within minutes?
+QA: Niyə kəskin infarkt dəqiqələr ərzində diffuziya ölçülmüş MRT-də parlaq görünür?
++ Failing ion pumps let water enter cells, restricting water movement || Uğursuz ion nasosları suyun hüceyrələrə girməsinə imkan verir və su hərəkətini məhdudlaşdırır
+- Blood leaks out of vessels || Qan damarlardan sızır
+- Calcium builds up in the cortex || Qabıqda kalsium toplanır
+- Fat replaces brain tissue || Yağ beyin toxumasını əvəz edir
+W: The bright DWI signal is confirmed by a dark ADC map. Over about 1 to 2 weeks the restriction fades.
+WA: Parlaq DWI siqnalı tünd ADC xəritəsi ilə təsdiqlənir. Təxminən 1-2 həftə ərzində məhdudiyyət azalır.
+
+### im3-t2-shine | neuro-imaging | 3 | 3
+Q: A lesion is bright on DWI but also bright on the ADC map. What does this mean?
+QA: Zədə DWI-da parlaqdır, amma ADC xəritəsində də parlaqdır. Bu nə deməkdir?
++ "T2 shine-through", not true restricted diffusion || "T2 parlama", əsl məhdud diffuziya deyil
+- A brand new infarct || Tamamilə yeni infarkt
+- An abscess for certain || Mütləq abses
+- A calcification || Kalsifikasiya
+W: DWI images also carry T2 signal. True restriction is bright on DWI and dark on ADC; bright on both comes from a lesion that is simply bright on T2.
+WA: DWI təsvirləri T2 siqnalını da daşıyır. Əsl məhdudiyyət DWI-da parlaq, ADC-də tünddür; hər ikisində parlaqlıq sadəcə T2-də parlaq olan zədədən gəlir.
+
+### im3-swi | neuro-imaging | 3 | 3
+Q: Which MRI sequence is most sensitive for tiny old bleeds (microbleeds)?
+QA: Hansı MRT ardıcıllığı kiçik köhnə qanaxmalara (mikroqanaxmalara) ən həssasdır?
++ Susceptibility-weighted imaging (SWI) or gradient echo || Həssaslıq ölçülmüş görüntüləmə (SWI) və ya qradiyent exo
+- DWI || DWI
+- T1 without contrast || Kontrastsız T1
+- MR angiography || MR angioqrafiya
+W: Iron in old blood distorts the magnetic field and shows as dark dots. Deep microbleeds suggest hypertension; lobar ones suggest amyloid angiopathy.
+WA: Köhnə qandakı dəmir maqnit sahəsini təhrif edir və tünd nöqtələr kimi görünür. Dərin mikroqanaxmalar hipertoniyaya, paylı olanlar isə amiloid angiopatiyaya işarə edir.
+
+### im3-gadolinium | neuro-imaging | 2 | 3
+Q: On MRI, why does a lesion "enhance" after gadolinium contrast?
+QA: MRT-də zədə niyə qadolinium kontrastından sonra "kontrast toplayır"?
++ The blood-brain barrier there is broken, so contrast leaks into the tissue || Oradakı qan-beyin baryeri pozulub, ona görə kontrast toxumaya sızır
+- The lesion makes its own contrast || Zədə öz kontrastını yaradır
+- Contrast is absorbed by all normal brain || Kontrast bütün normal beyin tərəfindən udulur
+- Bone always enhances || Sümük həmişə kontrast toplayır
+W: Enhancement points to active inflammation, tumour, infection or a subacute infarct. Areas without a barrier, like the pituitary and choroid plexus, enhance normally.
+WA: Kontrast toplama aktiv iltihaba, şişə, infeksiyaya və ya yarımkəskin infarkta işarə edir. Hipofiz və damar kələfi kimi baryeri olmayan sahələr normal olaraq kontrast toplayır.
+
+### im3-ms-enhance | neuro-imaging | 3 | 3
+Q: An MRI in MS shows some lesions that enhance with contrast and some that do not. What does this tell you?
+QA: DS-də MRT kontrast toplayan və toplamayan zədələri göstərir. Bu sizə nə deyir?
++ Lesions of different ages, which helps show dissemination in time || Müxtəlif yaşlı zədələr, bu da zamanda yayılmanı göstərməyə kömək edir
+- All lesions are the same age || Bütün zədələr eyni yaşdadır
+- The patient does not have MS || Xəstədə DS yoxdur
+- The contrast was not given properly || Kontrast düzgün verilməyib
+W: Active lesions enhance for a few weeks. Showing both on one scan meets the "dissemination in time" requirement of the McDonald criteria.
+WA: Aktiv zədələr bir neçə həftə kontrast toplayır. Bir taramada hər ikisini göstərmək McDonald meyarlarının "zamanda yayılma" tələbinə cavab verir.
+
+### im3-hummingbird | neuro-imaging | 3 | 3
+Q: On sagittal MRI, a shrunken midbrain with a preserved pons looks like a hummingbird. Which disease does this suggest?
+QA: Sagittal MRT-də salamat körpü ilə kiçilmiş orta beyin kolibri quşuna bənzəyir. Bu hansı xəstəliyə işarə edir?
++ Progressive supranuclear palsy || Proqressiv supranüvə iflici
+- Multiple system atrophy || Çoxsistemli atrofiya
+- Alzheimer's disease || Alzheimer xəstəliyi
+- Huntington's disease || Hantinqton xəstəliyi
+W: PSP causes early falls and limited vertical gaze. MSA instead shrinks the pons and shows the "hot cross bun" sign.
+WA: PSP erkən yıxılmalara və məhdud şaquli baxışa səbəb olur. ÇSA isə körpünü kiçildir və "isti xaç bulka" əlamətini göstərir.
+
+### im3-caudate-atrophy | neuro-imaging | 3 | 3
+Q: On MRI, the frontal horns of the lateral ventricles look box-shaped because the caudate heads have shrunk. Which disease?
+QA: MRT-də quyruqlu nüvə başları kiçildiyi üçün yan mədəciklərin ön buynuzları qutu formasında görünür. Hansı xəstəlik?
++ Huntington's disease || Hantinqton xəstəliyi
+- Parkinson's disease || Parkinson xəstəliyi
+- Multiple sclerosis || Dağınıq skleroz
+- Wilson disease || Vilson xəstəliyi
+W: The caudate normally bulges into the side of the frontal horn. Its loss flattens that wall.
+WA: Quyruqlu nüvə normalda ön buynuzun yan divarına qabarır. Onun itməsi bu divarı düzləşdirir.
+
+### im3-hippocampal-atrophy | neuro-imaging | 2 | 3
+Q: Which MRI finding supports Alzheimer's disease in a patient with memory loss?
+QA: Yaddaş itkisi olan xəstədə hansı MRT tapıntısı Alzheimer xəstəliyini dəstəkləyir?
++ Shrinkage of the hippocampus and medial temporal lobe || Hipokampın və medial gicgah payının kiçilməsi
+- Enlarged cerebellum || Böyümüş beyincik
+- Thickened skull || Qalınlaşmış kəllə
+- Bright basal ganglia on T1 || T1-də parlaq bazal qanqliyalar
+W: Visual rating scales grade medial temporal atrophy. PET and CSF or blood tests for amyloid and tau add more specific evidence.
+WA: Vizual qiymətləndirmə şkalaları medial gicgah atrofiyasını dərəcələndirir. Amiloid və tau üçün PET və BOS və ya qan testləri daha spesifik sübut əlavə edir.
+
+### im3-frontotemporal | neuro-imaging | 3 | 3
+Q: A 55-year-old with behaviour change has MRI showing marked shrinkage of the frontal and front temporal lobes ("knife-edge" gyri). Likely?
+QA: Davranış dəyişikliyi olan 55 yaşlı şəxsin MRT-si alın və ön gicgah paylarının nəzərəçarpacaq kiçilməsini ("bıçaq ağzı" qırışları) göstərir. Ehtimal olunan?
++ Frontotemporal dementia || Frontotemporal demensiya
+- Alzheimer's disease || Alzheimer xəstəliyi
+- Normal pressure hydrocephalus || Normal təzyiqli hidrosefaliya
+- Multiple sclerosis || Dağınıq skleroz
+W: Focal frontal and anterior temporal atrophy fits FTD, which often starts before 65 with behaviour or language problems.
+WA: Fokal alın və ön gicgah atrofiyası FTD-yə uyğundur; o, çox vaxt 65 yaşdan əvvəl davranış və ya dil problemləri ilə başlayır.
+
+### im3-dat | neuro-imaging | 3 | 3
+Q: Which scan shows loss of dopamine nerve terminals in the striatum, helping tell Parkinson's from essential tremor?
+QA: Hansı tarama striatumda dopamin sinir uclarının itməsini göstərir və Parkinsonu essensial tremordan ayırmağa kömək edir?
++ DaT scan (dopamine transporter SPECT) || DaT tarama (dopamin daşıyıcı SPECT)
+- Plain CT || Adi KT
+- Chest X-ray || Döş qəfəsi rentgeni
+- Standard MRI || Standart MRT
+W: In Parkinson's the uptake drops first in the putamen, giving a "full stop" rather than "comma" shape. It is normal in essential tremor and drug-induced parkinsonism.
+WA: Parkinsonda udulma əvvəlcə putamendə düşür və "vergül" yox, "nöqtə" forması verir. Essensial tremorda və dərmanın yaratdığı parkinsonizmdə normaldır.
+
+### im3-fdg-pet | neuro-imaging | 3 | 3
+Q: An FDG-PET scan between seizures shows reduced activity in one temporal lobe. What does this suggest?
+QA: Tutmalar arasında FDG-PET taraması bir gicgah payında azalmış fəaliyyət göstərir. Bu nəyə işarə edir?
++ That temporal lobe is likely the seizure focus || Həmin gicgah payı ehtimalən tutma ocağıdır
+- A brain tumour for certain || Mütləq beyin şişi
+- Normal brain || Normal beyin
+- A stroke in the cerebellum || Beyincikdə insult
+W: FDG measures glucose use. Between seizures the focus uses less; during a seizure it uses more. This helps plan epilepsy surgery.
+WA: FDG qlükoza istifadəsini ölçür. Tutmalar arasında ocaq daha az istifadə edir; tutma zamanı daha çox. Bu, epilepsiya əməliyyatını planlaşdırmağa kömək edir.
+
+### im3-eeg | neuro-imaging | 2 | 2
+Q: What does an EEG record?
+QA: EEQ nəyi qeyd edir?
++ Electrical activity of the cortex through the scalp || Baş dərisi vasitəsilə qabığın elektrik fəaliyyətini
+- Blood flow in the carotid arteries || Yuxu arteriyalarında qan axınını
+- The structure of the brain in 3D || Beynin 3D quruluşunu
+- Muscle strength || Əzələ gücünü
+W: EEG mostly picks up synchronized currents in cortical pyramidal cells. A normal EEG between seizures does not rule out epilepsy.
+WA: EEQ əsasən qabıq piramidal hüceyrələrindəki sinxron cərəyanları qeyd edir. Tutmalar arasında normal EEQ epilepsiyanı istisna etmir.
+
+### im3-alpha | neuro-imaging | 2 | 3
+Q: In a relaxed adult with eyes closed, which EEG rhythm appears over the back of the head and fades when the eyes open?
+QA: Gözləri bağlı rahat yetkində başın arxası üzərində hansı EEQ ritmi görünür və gözlər açılanda azalır?
++ Alpha rhythm (8 to 13 Hz) || Alfa ritmi (8-13 Hs)
+- Delta rhythm (below 4 Hz) || Delta ritmi (4 Hs-dən aşağı)
+- Gamma rhythm (above 30 Hz) || Qamma ritmi (30 Hs-dən yuxarı)
+- Spike-and-wave at 3 Hz || 3 Hs-lik pik-dalğa
+W: Delta waves are normal in deep sleep but abnormal in an awake adult. 3 Hz spike-and-wave is the pattern of absence epilepsy.
+WA: Delta dalğaları dərin yuxuda normaldır, amma oyaq yetkində anormaldır. 3 Hs pik-dalğa absans epilepsiyasının mənzərəsidir.
+
+### im3-sleep-stages | neuro-imaging | 3 | 3
+Q: During which sleep stage does the EEG look awake-like while the body's muscles are almost paralysed?
+QA: Hansı yuxu mərhələsində EEQ oyaqlığa bənzəyir, bədən əzələləri isə demək olar ki, iflic olur?
++ REM sleep || REM yuxusu
+- Stage N3 (deep sleep) || N3 mərhələsi (dərin yuxu)
+- Stage N1 || N1 mərhələsi
+- Stage N2 with spindles || İyciklərlə N2 mərhələsi
+W: REM has fast, low-voltage EEG, rapid eye movements, dreaming and muscle atonia. Loss of atonia causes REM sleep behaviour disorder.
+WA: REM-də sürətli, aşağı gərginlikli EEQ, sürətli göz hərəkətləri, yuxu görmə və əzələ atoniyası olur. Atoniyanın itməsi REM yuxu davranış pozğunluğuna səbəb olur.
+
+### im3-lp-position | neuro-imaging | 2 | 2
+Q: In adults, between which vertebrae is a lumbar puncture usually done, and why there?
+QA: Yetkinlərdə bel ponksiyası adətən hansı fəqərələr arasında edilir və niyə orada?
++ L3-L4 or L4-L5, below the end of the spinal cord || L3-L4 və ya L4-L5, onurğa beyninin sonundan aşağıda
+- C1-C2, to reach the brain directly || C1-C2, birbaşa beyinə çatmaq üçün
+- T6-T7, where the cord is widest || T6-T7, onurğa beyninin ən geniş olduğu yerdə
+- S5, below the sacrum || S5, oma sümüyündən aşağıda
+W: The cord ends around L1-L2 in adults, so lower levels reach CSF among the floating cauda equina roots. A line between the tops of the hip bones crosses about L4.
+WA: Yetkinlərdə onurğa beyni təxminən L1-L2-də bitir, ona görə aşağı səviyyələr üzən cauda equina kökləri arasında BOS-a çatır. Omba sümüklərinin zirvələri arasındakı xətt təxminən L4-dən keçir.
+
+### im3-lp-before-ct | neuro-imaging | 3 | 3
+Q: Before a lumbar puncture, when is a CT scan needed first?
+QA: Bel ponksiyasından əvvəl nə vaxt əvvəlcə KT lazımdır?
++ When there is reduced consciousness, papilloedema, focal signs or a new seizure || Şüurun enməsi, papilödem, fokal əlamətlər və ya yeni tutma olanda
+- Always, in every patient || Həmişə, hər xəstədə
+- Never || Heç vaxt
+- Only in children || Yalnız uşaqlarda
+W: A mass with high pressure can herniate when CSF is removed below it. Antibiotics for suspected meningitis should not wait for the CT.
+WA: Yüksək təzyiqli kütlə ondan aşağıda BOS götürüləndə yırtığa səbəb ola bilər. Şübhəli meningit üçün antibiotiklər KT-ni gözləməməlidir.
+
+### im3-xanthochromia | neuro-imaging | 3 | 3
+Q: Twelve hours after a thunderclap headache, the CSF is yellow after spinning. What does this mean?
+QA: İldırımvari baş ağrısından on iki saat sonra fırladıldıqdan sonra BOS sarıdır. Bu nə deməkdir?
++ Xanthochromia from broken-down blood, supporting subarachnoid haemorrhage || Parçalanmış qandan ksantoxromiya, subaraxnoidal qanaxmanı dəstəkləyir
+- A traumatic tap with fresh blood only || Yalnız təzə qanla travmatik ponksiya
+- Bacterial meningitis || Bakterial meningit
+- Normal CSF || Normal BOS
+W: Red cells release haemoglobin that turns to bilirubin over hours. A needle-induced bleed is fresh and does not cause yellowing.
+WA: Qırmızı hüceyrələr saatlar ərzində bilirubinə çevrilən hemoqlobin buraxır. İynənin yaratdığı qanaxma təzədir və saralma yaratmır.
+
+### im3-angio-aneurysm | neuro-imaging | 3 | 3
+Q: Which test is the gold standard to show small brain aneurysms and plan their treatment?
+QA: Kiçik beyin anevrizmalarını göstərmək və müalicəni planlaşdırmaq üçün hansı test qızıl standartdır?
++ Catheter digital subtraction angiography || Kateter rəqəmsal çıxarma angioqrafiyası
+- Plain skull X-ray || Adi kəllə rentgeni
+- Ultrasound of the neck only || Yalnız boyun ultrasəsi
+- EEG || EEQ
+W: CT angiography is fast and usually first, but catheter angiography shows the finest detail and allows coiling in the same session.
+WA: KT angioqrafiya sürətlidir və adətən birincidir, amma kateter angioqrafiya ən incə detalları göstərir və eyni seansda spiralla doldurmaya imkan verir.
+
+### im3-carotid-doppler | neuro-imaging | 2 | 2
+Q: After a TIA affecting the right arm, which quick test checks for narrowing of the left carotid artery?
+QA: Sağ qola təsir edən TİH-dən sonra sol yuxu arteriyasının daralmasını hansı sürətli test yoxlayır?
++ Carotid Doppler ultrasound || Yuxu arteriyası Doppler ultrasəsi
+- Echocardiogram only || Yalnız exokardioqram
+- EEG || EEQ
+- Lumbar puncture || Bel ponksiyası
+W: Right-sided symptoms point to the left hemisphere and so to the left carotid. Significant symptomatic stenosis (about 50 to 99 percent) is treated with endarterectomy, ideally within two weeks.
+WA: Sağ tərəfli simptomlar sol yarımkürəyə, deməli sol yuxu arteriyasına işarə edir. Əhəmiyyətli simptomatik stenoz (təxminən 50-99 faiz) ideal olaraq iki həftə ərzində endarterektomiya ilə müalicə olunur.
+
+### im3-perfusion | neuro-imaging | 3 | 3
+Q: On CT perfusion in acute stroke, what does a large area of slow blood flow with only a small core of dead tissue mean?
+QA: Kəskin insultda KT perfuziyasında yalnız kiçik ölü toxuma nüvəsi ilə yavaş qan axınının böyük sahəsi nə deməkdir?
++ A large penumbra that can be saved by restoring blood flow || Qan axınını bərpa etməklə xilas edilə bilən böyük penumbra
+- The whole area is already dead || Bütün sahə artıq ölüb
+- There is no stroke || İnsult yoxdur
+- A brain tumour || Beyin şişi
+W: This "mismatch" selects patients for thrombectomy or thrombolysis beyond the usual time windows.
+WA: Bu "uyğunsuzluq" adi vaxt pəncərələrindən sonra trombektomiya və ya tromboliz üçün xəstələri seçir.
+
+### im3-aspects | neuro-imaging | 3 | 3
+Q: What does a low ASPECTS score on the first CT in an MCA stroke mean?
+QA: MCA insultunda ilk KT-də aşağı ASPECTS balı nə deməkdir?
++ Many regions already show early infarct changes, so the infarct is large || Bir çox nahiyədə artıq erkən infarkt dəyişiklikləri var, yəni infarkt böyükdür
+- The stroke is very small || İnsult çox kiçikdir
+- There is no stroke on CT || KT-də insult yoxdur
+- The patient has a bleed || Xəstədə qanaxma var
+W: ASPECTS starts at 10 and loses a point for each of 10 MCA regions with early change. Lower scores mean more damage and higher bleeding risk with treatment.
+WA: ASPECTS 10-dan başlayır və erkən dəyişikliyi olan 10 MCA nahiyəsinin hər biri üçün bir bal itirir. Aşağı ballar daha çox zədə və müalicə ilə daha yüksək qanaxma riski deməkdir.
+
+### im3-spot-sign | neuro-imaging | 3 | 3
+Q: On CT angiography of a brain haemorrhage, a small bright dot of contrast inside the clot is seen. What does this "spot sign" predict?
+QA: Beyin qanaxmasının KT angioqrafiyasında laxtanın içində kiçik parlaq kontrast nöqtəsi görünür. Bu "nöqtə əlaməti" nəyi proqnozlaşdırır?
++ Ongoing bleeding and haematoma growth || Davam edən qanaxma və hematomanın böyüməsi
+- The bleed has stopped || Qanaxma dayanıb
+- A calcified tumour || Kalsifikasiya olunmuş şiş
+- An old infarct || Köhnə infarkt
+W: Active leakage of contrast shows the vessel is still bleeding. Haematoma growth predicts worse outcomes.
+WA: Kontrastın aktiv sızması damarın hələ qanadığını göstərir. Hematomanın böyüməsi daha pis nəticələri proqnozlaşdırır.
+
+### im3-swirl | neuro-imaging | 3 | 3
+Q: On CT, an extradural haematoma has dark swirls mixed into the bright blood. What does this suggest?
+QA: KT-də epidural hematomada parlaq qana qarışmış tünd burulğanlar var. Bu nəyə işarə edir?
++ Active bleeding with unclotted fresh blood || Laxtalanmamış təzə qanla aktiv qanaxma
+- Old blood weeks after injury || Zədədən həftələr sonra köhnə qan
+- Air in the skull only || Yalnız kəllədə hava
+- Normal finding || Normal tapıntı
+W: The "swirl sign" means fresh liquid blood is still entering the clot. It calls for urgent surgery.
+WA: "Burulğan əlaməti" təzə maye qanın hələ laxtaya daxil olduğunu bildirir. Təcili əməliyyat tələb edir.
+S: ct/ | Open the CT reading room → | KT oxuma otağını aç →
+
+### im3-mri-safety | neuro-imaging | 2 | 2
+Q: Why must metal fragments in the eye be ruled out before MRI in a metal worker?
+QA: Metal işçisində MRT-dən əvvəl gözdə metal qırıntıları niyə istisna edilməlidir?
++ The magnet can move the fragment and damage the eye || Maqnit qırıntını hərəkət etdirə və gözü zədələyə bilər
+- Metal makes the scan faster || Metal taramanı sürətləndirir
+- MRI uses X-rays that react with metal || MRT metalla reaksiyaya girən rentgen şüalarından istifadə edir
+- Fragments improve image quality || Qırıntılar təsvir keyfiyyətini yaxşılaşdırır
+W: A plain X-ray of the orbits screens for fragments. The MRI magnet is always on, even when no scan is running.
+WA: Göz yuvalarının adi rentgeni qırıntıları skrininq edir. MRT maqniti tarama getmədikdə belə həmişə açıqdır.
+
+### im3-ct-radiation | neuro-imaging | 2 | 2
+Q: Why is MRI often preferred over CT for repeated brain scans in children when time allows?
+QA: Niyə vaxt imkan verəndə uşaqlarda təkrar beyin taramaları üçün çox vaxt KT-yə nisbətən MRT üstün tutulur?
++ MRI uses no ionising radiation || MRT ionlaşdırıcı şüalanmadan istifadə etmir
+- MRI is always faster || MRT həmişə daha sürətlidir
+- CT cannot show the brain || KT beyni göstərə bilmir
+- MRI is cheaper everywhere || MRT hər yerdə daha ucuzdur
+W: Children are more sensitive to radiation. CT is still first for trauma and emergencies because it is fast and widely available.
+WA: Uşaqlar şüalanmaya daha həssasdır. KT travma və təcili hallar üçün sürətli və geniş əlçatan olduğu üçün hələ də birincidir.
+
+### l3-wernicke-loc | localization | 2 | 2
+Q: A patient speaks fluently but makes no sense and cannot understand commands. Which artery division is most likely blocked?
+QA: Xəstə səlis danışır, amma mənasızdır və əmrləri başa düşə bilmir. Hansı arteriya şaxəsi ən ehtimal tıxanıb?
++ Inferior division of the left middle cerebral artery || Sol orta beyin arteriyasının aşağı şaxəsi
+- Superior division of the right MCA || Sağ MCA-nın yuxarı şaxəsi
+- Left anterior cerebral artery || Sol ön beyin arteriyası
+- Basilar artery || Əsas arteriya
+W: The inferior division supplies the posterior superior temporal gyrus (Wernicke's area). Superior division blocks cause Broca's aphasia with arm and face weakness.
+WA: Aşağı şaxə arxa yuxarı gicgah qırışını (Vernike sahəsi) təmin edir. Yuxarı şaxənin tıxanması qol və üz zəifliyi ilə Broka afaziyasına səbəb olur.
+
+### l3-global-aphasia | localization | 2 | 3
+Q: A patient can neither speak nor understand, and has right-sided weakness. Where is the damage?
+QA: Xəstə nə danışa, nə də başa düşə bilir və sağ tərəfli zəifliyi var. Zədə haradadır?
++ A large left MCA territory stroke covering Broca's and Wernicke's areas || Broka və Vernike sahələrini əhatə edən böyük sol MCA ərazi insultu
+- A small right cerebellar stroke || Kiçik sağ beyincik insultu
+- The left occipital lobe only || Yalnız sol ənsə payı
+- The spinal cord || Onurğa beyni
+W: Global aphasia usually means a proximal left MCA occlusion, a candidate for urgent thrombectomy.
+WA: Qlobal afaziya adətən proksimal sol MCA tıxanması deməkdir; təcili trombektomiya üçün namizəddir.
+
+### l3-transcortical | localization | 3 | 3
+Q: A patient speaks little and haltingly but can repeat long sentences perfectly. Which aphasia is this?
+QA: Xəstə az və tutula-tutula danışır, amma uzun cümlələri mükəmməl təkrarlaya bilir. Bu hansı afaziyadır?
++ Transcortical motor aphasia || Transkortikal motor afaziya
+- Conduction aphasia || Keçirici afaziya
+- Global aphasia || Qlobal afaziya
+- Wernicke aphasia || Vernike afaziyası
+W: Repetition is kept because the perisylvian loop (Broca, arcuate fasciculus, Wernicke) is intact; the lesion is around it, often in the ACA-MCA watershed.
+WA: Təkrarlama qalır, çünki perisilvi ilgək (Broka, qövsvari dəstə, Vernike) salamatdır; zədə onun ətrafında, çox vaxt ACA-MCA sərhəd zonasındadır.
+
+### l3-alexia-agraphia | localization | 3 | 3
+Q: A patient suddenly can't read or write, but speaks and understands speech normally. Where is the lesion likely?
+QA: Xəstə qəfil oxuya və yaza bilmir, amma normal danışır və nitqi başa düşür. Zədə harada ola bilər?
++ Left angular gyrus || Sol bucaq qırışı
+- Right frontal lobe || Sağ alın payı
+- Cerebellum || Beyincik
+- Left precentral gyrus || Sol mərkəzönü qırış
+W: The angular gyrus links visual words with language. Alexia without agraphia, in contrast, comes from a left occipital lesion plus the splenium of the corpus callosum.
+WA: Bucaq qırışı vizual sözləri dillə əlaqələndirir. Aqrafiyasız aleksiya isə sol ənsə zədəsi və döyənəyin splenium hissəsinin zədəsindən yaranır.
+
+### l3-astereognosis | localization | 2 | 3
+Q: With eyes closed, a patient cannot recognise a key placed in his left hand, though he can feel it. Where is the lesion?
+QA: Gözləri bağlı xəstə sol əlinə qoyulan açarı hiss etsə də tanıya bilmir. Zədə haradadır?
++ Right parietal lobe || Sağ təpə payı
+- Left parietal lobe || Sol təpə payı
+- Right cerebellum || Sağ beyincik
+- Left occipital lobe || Sol ənsə payı
+W: Astereognosis with intact basic sensation is a cortical sign from the opposite parietal lobe. Two-point discrimination and graphaesthesia test the same area.
+WA: Əsas hissiyyat salamat olduqda astereoqnoziya qarşı təpə payından gələn qabıq əlamətidir. İki nöqtəli ayırma və qrafesteziya eyni sahəni yoxlayır.
+
+### l3-extinction | localization | 3 | 3
+Q: A patient feels a touch on either hand alone, but when both hands are touched together she only reports the right. What is this and where is the lesion?
+QA: Xəstə hər bir əlində tək toxunmanı hiss edir, amma hər iki əl birlikdə toxunulanda yalnız sağı bildirir. Bu nədir və zədə haradadır?
++ Sensory extinction from a right parietal lesion || Sağ təpə zədəsindən hissi sönmə
+- Normal finding || Normal tapıntı
+- Left cerebellar lesion || Sol beyincik zədəsi
+- Spinal cord compression || Onurğa beyninin sıxılması
+W: Extinction is a mild form of neglect. It is also tested with visual stimuli in both fields at once.
+WA: Sönmə neqlektin yüngül formasıdır. Həmçinin hər iki sahədə eyni vaxtda vizual stimullarla yoxlanılır.
+
+### l3-frontal-release | localization | 3 | 3
+Q: Stroking a patient's palm makes his hand close around your fingers and he cannot let go. What does this grasp reflex suggest in an adult?
+QA: Xəstənin ovcunu sığallamaq onun əlinin barmaqlarınızın ətrafında bağlanmasına səbəb olur və o buraxa bilmir. Yetkində bu tutma refleksi nəyə işarə edir?
++ Frontal lobe damage on the opposite side || Qarşı tərəfdə alın payı zədəsi
+- Healthy adult reflex || Sağlam yetkin refleksi
+- Cerebellar damage || Beyincik zədəsi
+- Peripheral nerve damage || Periferik sinir zədəsi
+W: Primitive reflexes present in babies are suppressed by the frontal lobes. They return with frontal damage or advanced dementia.
+WA: Körpələrdə olan primitiv reflekslər alın payları tərəfindən basdırılır. Alın zədəsi və ya irəliləmiş demensiya ilə qayıdır.
+
+### l3-alien-hand | localization | 3 | 3
+Q: A patient's left hand undoes buttons that the right hand has just done up, against her will. Which structure is often damaged?
+QA: Xəstənin sol əli sağ əlin indi bağladığı düymələri onun iradəsinə zidd olaraq açır. Hansı struktur tez-tez zədələnir?
++ Corpus callosum or medial frontal cortex || Döyənək və ya medial alın qabığı
+- Optic chiasm || Görmə çarpazlaşması
+- Cerebellar vermis || Beyincik soxulcanı
+- Spinal cord || Onurğa beyni
+W: Alien hand syndrome appears after callosal damage, medial frontal (SMA) strokes and in corticobasal degeneration.
+WA: Yad əl sindromu döyənək zədəsindən, medial alın (SMA) insultlarından sonra və kortikobazal degenerasiyada yaranır.
+
+### l3-thalamic-aphasia | localization | 3 | 3
+Q: Why can a stroke in the left thalamus cause language problems?
+QA: Niyə sol talamusda insult dil problemlərinə səbəb ola bilər?
++ The thalamus is linked with cortical language areas and supports word retrieval || Talamus qabıq dil sahələri ilə əlaqəlidir və söz tapmanı dəstəkləyir
+- The thalamus moves the tongue directly || Talamus dili birbaşa hərəkət etdirir
+- The thalamus controls hearing only || Talamus yalnız eşitməni idarə edir
+- It cannot, aphasia is only cortical || Edə bilməz, afaziya yalnız qabıqdır
+W: Thalamic aphasia often has fluent speech with word-finding errors and preserved repetition.
+WA: Talamik afaziyada çox vaxt söz tapma səhvləri və salamat təkrarlama ilə səlis nitq olur.
+
+### l3-memory-types | localization | 2 | 2
+Q: Which kind of memory is mainly kept in a patient with severe hippocampal damage?
+QA: Ağır hipokamp zədəsi olan xəstədə əsasən hansı yaddaş növü qalır?
++ Learning new motor skills, such as mirror drawing || Güzgü rəsmi kimi yeni hərəki bacarıqların öyrənilməsi
+- Remembering new facts and events || Yeni faktları və hadisələri yadda saxlamaq
+- Remembering yesterday's conversation || Dünənki söhbəti xatırlamaq
+- Learning new names || Yeni adları öyrənmək
+W: Patient H.M. could not form new conscious memories but improved at mirror drawing over days. Procedural memory depends on the basal ganglia and cerebellum.
+WA: H.M. xəstəsi yeni şüurlu xatirələr yarada bilmirdi, amma günlər ərzində güzgü rəsmində yaxşılaşdı. Prosedural yaddaş bazal qanqliyalardan və beyincikdən asılıdır.
+
+### l3-retrograde | localization | 2 | 2
+Q: After a head injury, a man cannot remember the hour before the accident. What is this called?
+QA: Baş zədəsindən sonra kişi qəzadan əvvəlki saatı xatırlaya bilmir. Bu necə adlanır?
++ Retrograde amnesia || Retroqrad amneziya
+- Anterograde amnesia || Anteroqrad amneziya
+- Aphasia || Afaziya
+- Agnosia || Aqnoziya
+W: Retrograde means losing memories from before the injury; anterograde means being unable to form new ones after it. The length of post-traumatic amnesia predicts injury severity.
+WA: Retroqrad zədədən əvvəlki xatirələrin itməsi; anteroqrad isə ondan sonra yenilərini yarada bilməmək deməkdir. Posttravmatik amneziyanın uzunluğu zədənin ağırlığını proqnozlaşdırır.
+
+### l3-capgras | localization | 3 | 3
+Q: After a right hemisphere stroke, a man insists his wife has been replaced by an identical impostor. What is this?
+QA: Sağ yarımkürə insultundan sonra kişi həyat yoldaşının eyni görünüşlü fırıldaqçı ilə əvəz edildiyini israr edir. Bu nədir?
++ Capgras delusion || Kapqra sayıqlaması
+- Prosopagnosia || Prozopaqnoziya
+- Anosognosia || Anozoqnoziya
+- Wernicke aphasia || Vernike afaziyası
+W: The face is recognised but the emotional sense of familiarity is lost, a disconnection between face areas and the limbic system. It also occurs in dementia and psychosis.
+WA: Üz tanınır, amma tanışlığın emosional hissi itir; bu, üz sahələri ilə limbik sistem arasında əlaqənin kəsilməsidir. Demensiyada və psixozda da olur.
+
+### l3-akinetopsia | localization | 3 | 3
+Q: After damage to visual area V5, a woman sees moving cars as a series of still frames. What is this?
+QA: V5 görmə sahəsinin zədəsindən sonra qadın hərəkət edən avtomobilləri bir sıra hərəkətsiz kadrlar kimi görür. Bu nədir?
++ Akinetopsia, loss of motion perception || Akinetopsiya, hərəkət qavrayışının itməsi
+- Achromatopsia, loss of colour vision || Axromatopsiya, rəng görməsinin itməsi
+- Hemianopia || Hemianopiya
+- Diplopia || Diplopiya
+W: V5 (MT) at the junction of the temporal and occipital lobes handles motion. V4 damage causes loss of colour vision (cerebral achromatopsia).
+WA: Gicgah və ənsə paylarının qovşağında yerləşən V5 (MT) hərəkəti emal edir. V4 zədəsi rəng görməsinin itməsinə (serebral axromatopsiya) səbəb olur.
+
+### pn3-bell-steroid | peripheral | 2 | 2
+Q: Which treatment, started within 72 hours, improves recovery in Bell's palsy?
+QA: 72 saat ərzində başlanan hansı müalicə Bell iflicində sağalmanı yaxşılaşdırır?
++ Oral steroids (prednisolone) || Ağızdan steroidlər (prednizolon)
+- Antibiotics || Antibiotiklər
+- Surgery on the facial nerve || Üz sinirində əməliyyat
+- Levodopa || Levodopa
+W: Steroids raise full recovery rates. Protecting the eye with drops and taping at night prevents corneal damage while it cannot close.
+WA: Steroidlər tam sağalma nisbətini artırır. Göz bağlana bilmədiyi müddətdə damcılar və gecə bantlama ilə qorunması buynuz qişa zədəsinin qarşısını alır.
+
+### pn3-brachial-plexus | peripheral | 2 | 3
+Q: In which order do the parts of the brachial plexus run from the spine to the arm?
+QA: Bazu kələfinin hissələri onurğadan qola hansı ardıcıllıqla gedir?
++ Roots, trunks, divisions, cords, branches || Köklər, kötüklər, bölmələr, dəstələr, şaxələr
+- Branches, cords, roots, trunks || Şaxələr, dəstələr, köklər, kötüklər
+- Cords, roots, divisions, trunks || Dəstələr, köklər, bölmələr, kötüklər
+- Trunks, branches, roots, cords || Kötüklər, şaxələr, köklər, dəstələr
+W: Roots C5 to T1, upper, middle and lower trunks, anterior and posterior divisions, lateral, posterior and medial cords, then the five terminal nerves.
+WA: C5-T1 kökləri, yuxarı, orta və aşağı kötüklər, ön və arxa bölmələr, lateral, arxa və medial dəstələr, sonra beş son sinir.
+
+### pn3-klumpke | peripheral | 3 | 3
+Q: A baby pulled out by the arm during birth has a claw hand and a droopy eyelid on the same side. Which injury?
+QA: Doğuş zamanı qolundan çəkilən körpədə eyni tərəfdə pəncəvari əl və sallaq göz qapağı var. Hansı zədə?
++ Lower brachial plexus injury (Klumpke palsy) with Horner syndrome from T1 || T1-dən Horner sindromu ilə aşağı bazu kələfi zədəsi (Klumpke iflici)
+- Upper plexus injury (Erb palsy) || Yuxarı kələf zədəsi (Erb iflici)
+- Radial nerve palsy || Mil sinir iflici
+- Facial nerve palsy || Üz siniri iflici
+W: C8 and T1 supply the small hand muscles, and T1 carries the sympathetic fibres to the eye. Erb palsy (C5-C6) instead causes the "waiter's tip" arm.
+WA: C8 və T1 əlin kiçik əzələlərini təmin edir, T1 isə gözə simpatik lifləri daşıyır. Erb iflici (C5-C6) isə "ofisiant bəxşişi" qolu yaradır.
+
+### pn3-anterior-interosseous | peripheral | 3 | 3
+Q: A patient cannot make an "OK" sign: the tips of the thumb and index finger stay straight, forming a flat pinch. Sensation is normal. Which nerve?
+QA: Xəstə "OK" işarəsi edə bilmir: baş və şəhadət barmağının ucları düz qalır və yastı sıxma əmələ gətirir. Hissiyyat normaldır. Hansı sinir?
++ Anterior interosseous nerve, a motor branch of the median || Median sinirin hərəki şaxəsi olan ön sümüklərarası sinir
+- Ulnar nerve || Dirsək siniri
+- Superficial radial nerve || Səthi mil siniri
+- Axillary nerve || Qoltuq siniri
+W: It supplies flexor pollicis longus, the index part of flexor digitorum profundus and pronator quadratus, with no skin branch.
+WA: O, uzun baş barmaq bükücüsünü, dərin barmaq bükücüsünün şəhadət hissəsini və kvadrat pronatoru təmin edir, dəri şaxəsi yoxdur.
+
+### pn3-scapular-winging | peripheral | 2 | 3
+Q: A patient pushes against a wall and the inner edge of the shoulder blade sticks out. Which muscle is weak?
+QA: Xəstə divara itələyir və kürəyin daxili kənarı çıxır. Hansı əzələ zəifdir?
++ Serratus anterior || Ön dişli əzələ
+- Deltoid || Deltaəzələ
+- Biceps || Biseps
+- Trapezius only || Yalnız trapesiya
+W: Serratus anterior, supplied by the long thoracic nerve, holds the scapula against the chest. Trapezius weakness (accessory nerve) causes a different, lateral winging.
+WA: Uzun döş siniri ilə təmin olunan ön dişli əzələ kürəyi döş qəfəsinə qarşı saxlayır. Trapesiya zəifliyi (əlavə sinir) fərqli, lateral qanadlanma yaradır.
+
+### pn3-wallerian | peripheral | 3 | 3
+Q: After a nerve is cut, what happens to the part of the axon beyond the cut?
+QA: Sinir kəsildikdən sonra aksonun kəsikdən o tərəfdəki hissəsi ilə nə baş verir?
++ It degenerates over days (Wallerian degeneration) || Günlər ərzində degenerasiyaya uğrayır (Vallerian degenerasiyası)
+- It keeps working normally for years || İllərlə normal işləməyə davam edir
+- It grows back toward the spinal cord || Onurğa beyninə doğru geri böyüyür
+- It turns into muscle || Əzələyə çevrilir
+W: Schwann cells and macrophages clear the debris and form tubes that guide regrowth from the cut end at roughly 1 mm a day.
+WA: Şvann hüceyrələri və makrofaqlar qalıqları təmizləyir və kəsilmiş ucdan gündə təxminən 1 mm sürətlə yenidən böyüməni istiqamətləndirən borular yaradır.
+
+### pn3-cns-regrowth | peripheral | 3 | 3
+Q: Why do peripheral nerves regrow after injury far better than spinal cord axons?
+QA: Niyə periferik sinirlər zədədən sonra onurğa beyni aksonlarından daha yaxşı bərpa olunur?
++ Schwann cells support regrowth, while CNS glia and scar tissue block it || Şvann hüceyrələri bərpanı dəstəkləyir, MSS qliyası və çapıq toxuması isə onu bloklayır
+- Peripheral nerves have no myelin || Periferik sinirlərin mielini yoxdur
+- The spinal cord has no neurons || Onurğa beynində neyron yoxdur
+- Peripheral nerves are always shorter || Periferik sinirlər həmişə daha qısadır
+W: Oligodendrocyte myelin proteins (such as Nogo) and the astrocyte glial scar inhibit CNS axon growth. This is a major target of spinal cord injury research.
+WA: Oliqodendrosit mielin zülalları (məsələn, Nogo) və astrositlərin qlial çapığı MSS akson böyüməsini tormozlayır. Bu, onurğa beyni zədəsi tədqiqatlarının əsas hədəfidir.
+
+### pn3-autonomic-sweat | peripheral | 3 | 3
+Q: Sweat glands are supplied by sympathetic nerves. Which neurotransmitter do these nerves unusually release onto the glands?
+QA: Tər vəzləri simpatik sinirlərlə təmin olunur. Bu sinirlər vəzlərə qeyri-adi olaraq hansı neyrotransmitteri buraxır?
++ Acetylcholine || Asetilxolin
+- Noradrenaline || Noradrenalin
+- Dopamine || Dopamin
+- Serotonin || Serotonin
+W: Most sympathetic endings release noradrenaline, but those to sweat glands release acetylcholine onto muscarinic receptors. That is why anticholinergic drugs cause dry, hot skin.
+WA: Simpatik ucların çoxu noradrenalin buraxır, amma tər vəzlərinə gedənlər muskarinik reseptorlara asetilxolin buraxır. Ona görə antixolinerjik dərmanlar quru, isti dəriyə səbəb olur.
+
+### pn3-neuromuscular-junction | peripheral | 2 | 2
+Q: Which ion entering the nerve terminal triggers acetylcholine release at the neuromuscular junction?
+QA: Sinir ucuna daxil olan hansı ion sinir-əzələ qovşağında asetilxolin ifrazını tətikləyir?
++ Calcium || Kalsium
+- Chloride || Xlorid
+- Potassium || Kalium
+- Iron || Dəmir
+W: Voltage-gated calcium channels open when the action potential arrives. Lambert-Eaton antibodies attack these channels; botulinum toxin blocks the release machinery.
+WA: Fəaliyyət potensialı gələndə potensiala həssas kalsium kanalları açılır. Lambert-Eaton anticisimləri bu kanallara hücum edir; botulinum toksini ifraz mexanizmini bloklayır.
+
+### pn3-morton | peripheral | 2 | 3
+Q: A runner has burning pain between the third and fourth toes, worse in tight shoes. Most likely?
+QA: Qaçışçıda üçüncü və dördüncü ayaq barmaqları arasında sıx ayaqqabıda pisləşən yandırıcı ağrı var. Ən ehtimal olunan?
++ Morton's neuroma, a thickened digital nerve || Morton nevroması, qalınlaşmış barmaq siniri
+- Gout || Podaqra
+- Tarsal tunnel syndrome || Tarsal tunel sindromu
+- Sciatica || İşias
+W: Repeated pressure thickens the nerve between the metatarsal heads. Wider shoes and pads help most patients.
+WA: Təkrar təzyiq daraq sümüyü başları arasındakı siniri qalınlaşdırır. Daha geniş ayaqqabılar və yastıqlar xəstələrin çoxuna kömək edir.
+
+### sp3-babinski-infant | spinal-cord | 1 | 2
+Q: Why is an upgoing big toe (Babinski response) normal in a baby but abnormal in an adult?
+QA: Niyə yuxarı dönən baş barmaq (Babinski reaksiyası) körpədə normal, yetkində isə anormaldır?
++ The corticospinal tract is not yet fully myelinated in infants || Körpələrdə kortikospinal yol hələ tam mielinləşməyib
+- Babies have no spinal cord reflexes || Körpələrin onurğa beyni refleksləri yoxdur
+- Adults have extra toes || Yetkinlərin əlavə barmaqları var
+- It is always abnormal at any age || İstənilən yaşda həmişə anormaldır
+W: As the tract matures in the first year or two, the toes turn down. In adults an upgoing toe means corticospinal tract damage.
+WA: Yol ilk bir-iki ildə yetişdikcə barmaqlar aşağı dönür. Yetkinlərdə yuxarı dönən barmaq kortikospinal yol zədəsi deməkdir.
+
+### sp3-dermatome-middle | spinal-cord | 1 | 2
+Q: Numbness of the middle finger points to which root?
+QA: Orta barmağın keyiməsi hansı kökə işarə edir?
++ C7 || C7
+- C5 || C5
+- T1 || T1
+- L5 || L5
+W: Thumb C6, middle finger C7, little finger C8. The inner arm is T1.
+WA: Baş barmaq C6, orta barmaq C7, çeçələ barmaq C8. Qolun daxili səthi T1-dir.

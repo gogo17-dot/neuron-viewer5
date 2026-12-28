@@ -466,8 +466,8 @@
 
   T.ct = [
     { t: ["Real patients, real bleeds", "Real xəstələr, real qansızmalar"],
-      x: ["Six real head CTs. Start with case 1, the normal brain, then open the bleeds one by one.",
-          "Altı real baş KT-si. Normal beyin olan hal 1-dən başla, sonra qansızmaları bir-bir aç."] },
+      x: ["Fourteen real head CTs. Start with case 1, the normal brain, then open the bleeds one by one.",
+          "On dörd real baş KT-si. Normal beyin olan hal 1-dən başla, sonra qansızmaları bir-bir aç."] },
     { el: "#ct-wrap",
       t: ["Scroll and look", "Vərəqlə və bax"],
       x: ["Drag up and down to move through the head. The red outline is the blood, the green arrow points at it. The patient's left is on your right.",

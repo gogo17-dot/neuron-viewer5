@@ -69,6 +69,16 @@
       .batches { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 10px; }
       .batches a { padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px; color: inherit; text-decoration: none; font-size: .9rem; }
       .batches a.on { border-color: var(--accent); color: var(--accent); font-weight: 700; }
+      .src { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 12px; font-size: .9rem; }
+      .src h3 { font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; font-weight: 600; }
+      .src p { margin: 4px 0 0; }
+      .tag { display: inline-block; font-size: .72rem; font-weight: 700; border-radius: 99px; padding: 1px 8px; margin-left: 6px; vertical-align: 1px; }
+      .tag.same { background: rgba(0,255,140,.14); color: var(--accent); }
+      .tag.diff { background: rgba(255,184,77,.16); color: var(--warn); }
+      .refs { margin-top: 20px; font-size: .88rem; color: var(--muted); }
+      .refs h2 { font-size: 1.05rem; color: var(--text); margin: 0 0 8px; }
+      .refs ol { margin: 0; padding-left: 20px; } .refs li { margin-bottom: 8px; }
+      .refs a { color: var(--accent); }
       @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
     </style>
   </head>
@@ -95,6 +105,8 @@
 
       <ul class="list" id="list"></ul>
 
+      <section class="refs" id="refs"></section>
+
       <section class="send">
         <h2>Rəyi göndərin</h2>
         <label class="f">Adınız və soyadınız<input type="text" id="name" autocomplete="name" /></label>
@@ -112,10 +124,12 @@
     <script src="/publish-config.js"></script>
     <script src="/lugat-review-data.js?v=2"></script>
     <script src="/lugat-review-data-2.js?v=2"></script>
+    <script src="/lugat-review-data-3.js?v=1"></script>
+    <script src="/lugat-sources.js?v=1"></script>
     <script>
     {
       /* Each weekly batch is its own data file and keeps its own saved progress (key uses its version). */
-      const BATCHES = [window.LUGAT_REVIEW, window.LUGAT_REVIEW_2].filter(Boolean);
+      const BATCHES = [window.LUGAT_REVIEW, window.LUGAT_REVIEW_2, window.LUGAT_REVIEW_3].filter(Boolean);
       const want = parseInt(new URLSearchParams(location.search).get("p"), 10);
       const BI = want >= 1 && want <= BATCHES.length ? want - 1 : BATCHES.length - 1;
       const D = BATCHES[BI];
@@ -132,6 +146,21 @@
       const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
       const $ = id => document.getElementById(id);
       let filter = "all", cur = null;
+      const LS = window.LUGAT_SOURCES || { books: {}, terms: {} };
+      const srcOf = t => t.src || LS.terms[t.id] || [];
+      function srcHtml(t) {
+        const L = srcOf(t);
+        const rows = L.map(x => { const b = LS.books[x.b] || { short: x.b };
+          return "<p>" + esc(b.short) + ": <b>" + esc(x.form) + "</b>" + (x.p && x.p.length ? ", s. " + esc(x.p.join(", ")) : "") +
+            '<span class="tag ' + (x.same ? "same" : "diff") + '">' + (x.same ? "eyni termin" : "fərqli termin") + "</span></p>"; }).join("");
+        return '<div class="src"><h3>Mənbə</h3>' + (rows || "<p>Bu termin üçün mənbə hələ əlavə edilməyib. Bildiyiniz mənbəni aşağıda yazın.</p>") + "</div>";
+      }
+      (function refs() {
+        const B = Object.values(LS.books);
+        if (!B.length) return;
+        $("refs").innerHTML = "<h2>İstinadlar</h2><p style=\"margin:0 0 8px\">Hər terminin pəncərəsində tərcümənin hansı mənbədə necə verildiyi göstərilir. \"Fərqli termin\" o deməkdir ki, mənbədə başqa söz işlənib: hansının daha düzgün olduğunu siz qərar verin.</p><ol>" +
+          B.map(b => "<li>" + esc(b.cite) + (b.note ? " " + esc(b.note) : "") + (b.url ? ' <a href="' + esc(b.url) + '" target="_blank" rel="noopener">Mənbəyə keçid</a>' : "") + "</li>").join("") + "</ol>";
+      })();
 
       $("name").value = S.name || ""; $("general").value = S.general || "";
       $("name").oninput = e => { S.name = e.target.value; save(); };
@@ -170,6 +199,8 @@
           (t.site && t.site !== t.az ? "<dt>Saytda indi</dt><dd>" + esc(t.site) + "</dd>" : "") + "</dl>" +
           '<div class="def">' + esc(t.def) + "</div>" +
           (t.note ? '<div class="note">' + esc(t.note) + "</div>" : "") +
+          srcHtml(t) +
+          '<label class="f" style="margin-bottom:12px">Mənbə əlavə edin (istəyə görə: kitab, səhifə)<input type="text" id="e_src" value="' + esc(a.src || "") + '" /></label>' +
           '<div class="acts"><button class="btn primary" id="ok" type="button">✓ Düzgündür</button><button class="btn warn" id="ed" type="button">✎ Düzəliş</button></div>' +
           '<div class="edit' + (a.s === "ed" ? " open" : "") + '" id="box">' +
           '<label class="f">Azərbaycan adı<input type="text" id="e_az" value="' + esc(a.az != null ? a.az : t.az) + '" /></label>' +
@@ -179,9 +210,10 @@
           '<div class="nextbar"><button class="linkbtn" id="pv" type="button">← Əvvəlki</button><button class="linkbtn" id="nx" type="button">Növbəti yoxlanılmamış →</button></div>';
         $("ov").classList.add("open");
         $("cl").onclick = close;
-        $("ok").onclick = () => { S.a[id] = { s: "ok" }; save(); next(); };
+        const srcVal = () => $("e_src").value.trim();
+        $("ok").onclick = () => { S.a[id] = { s: "ok" }; if (srcVal()) S.a[id].src = srcVal(); save(); next(); };
         $("ed").onclick = () => { $("box").classList.add("open"); $("e_az").focus(); };
-        $("sv").onclick = () => { S.a[id] = { s: "ed", az: $("e_az").value.trim(), def: $("e_def").value.trim(), c: $("e_c").value.trim() }; save(); next(); };
+        $("sv").onclick = () => { S.a[id] = { s: "ed", az: $("e_az").value.trim(), def: $("e_def").value.trim(), c: $("e_c").value.trim() }; if (srcVal()) S.a[id].src = srcVal(); save(); next(); };
         $("nx").onclick = next;
         $("pv").onclick = () => { const i = T.indexOf(t); open(T[(i - 1 + T.length) % T.length].id); };
         list();
@@ -204,8 +236,11 @@
           if (a.az && a.az !== t.az) L.push("   ad: " + a.az);
           if (a.def && a.def !== t.def) L.push("   tərif: " + a.def);
           if (a.c) L.push("   şərh: " + a.c);
+          if (a.src) L.push("   mənbə: " + a.src);
         });
         L.push("", "DÜZGÜN (" + oks.length + "): " + oks.map(t => "#" + t.id).join(", "));
+        const srcs = oks.filter(t => S.a[t.id].src);
+        if (srcs.length) { L.push("", "RƏYÇİNİN MƏNBƏLƏRİ (" + srcs.length + ")"); srcs.forEach(t => L.push("#" + t.id + " " + t.az + ": " + S.a[t.id].src)); }
         if (S.general) L.push("", "ÜMUMİ ŞƏRH", S.general);
         return L.join("\n");
       }

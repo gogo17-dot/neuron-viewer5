@@ -1,0 +1,499 @@
+### dz3-als-split | neuro-disease | 2 | 3
+Q: Which drug modestly slows ALS and was the first approved for it?
+QA: Hansı dərman AYS-i bir qədər ləngidir və onun üçün təsdiqlənmiş ilk dərmandır?
++ Riluzole || Riluzol
+- Levodopa || Levodopa
+- Donepezil || Donepezil
+- Interferon beta || İnterferon beta
+W: Riluzole reduces glutamate release and extends survival by a few months. Non-invasive ventilation and feeding support often matter more for quality of life.
+WA: Riluzol qlutamat ifrazını azaldır və sağ qalmanı bir neçə ay uzadır. Qeyri-invaziv ventilyasiya və qidalanma dəstəyi həyat keyfiyyəti üçün çox vaxt daha vacibdir.
+
+### dz3-c9 | neuro-disease | 3 | 3
+Q: Which gene change is the most common genetic cause of both ALS and frontotemporal dementia?
+QA: Hansı gen dəyişikliyi həm AYS-in, həm də frontotemporal demensiyanın ən yayılmış genetik səbəbidir?
++ Repeat expansion in C9orf72 || C9orf72-də təkrar genişlənməsi
+- APOE e4 || APOE e4
+- HTT CAG repeat || HTT CAG təkrarı
+- SMN1 deletion || SMN1 delesiyası
+W: C9orf72 links the two diseases, which can appear in the same family or the same patient. HTT causes Huntington's and SMN1 spinal muscular atrophy.
+WA: C9orf72 iki xəstəliyi birləşdirir; onlar eyni ailədə və ya eyni xəstədə ola bilər. HTT Hantinqtona, SMN1 isə spinal əzələ atrofiyasına səbəb olur.
+
+### dz3-sma | neuro-disease | 3 | 3
+Q: A floppy baby has weak muscles, tongue twitching and no reflexes but alert eyes. Which disease of the anterior horn cells is likely?
+QA: Boş bədənli körpədə zəif əzələlər, dil seğirməsi və reflekssizlik var, amma gözləri diqqətlidir. Ön buynuz hüceyrələrinin hansı xəstəliyi ehtimal olunur?
++ Spinal muscular atrophy || Spinal əzələ atrofiyası
+- Duchenne muscular dystrophy || Düşenn əzələ distrofiyası
+- Cerebral palsy || Uşaq serebral iflici
+- Myasthenia gravis || Miasteniya qravis
+W: SMA is caused by loss of SMN1. Gene therapy and drugs that boost SMN protein now change its course, especially when started before symptoms.
+WA: SMA SMN1-in itməsindən yaranır. Gen terapiyası və SMN zülalını artıran dərmanlar indi onun gedişini dəyişir, xüsusən simptomlardan əvvəl başlananda.
+
+### dz3-duchenne | neuro-disease | 2 | 3
+Q: A 5-year-old boy uses his hands to climb up his legs to stand and has large calves. What is the sign and likely disease?
+QA: 5 yaşlı oğlan ayağa qalxmaq üçün əlləri ilə ayaqlarına dırmaşır və baldırları böyükdür. Bu hansı əlamət və ehtimal olunan xəstəlikdir?
++ Gowers sign, Duchenne muscular dystrophy || Qauers əlaməti, Düşenn əzələ distrofiyası
+- Babinski sign, cerebral palsy || Babinski əlaməti, uşaq serebral iflici
+- Romberg sign, Friedreich ataxia || Romberq əlaməti, Fridreyx ataksiyası
+- Tinel sign, carpal tunnel || Tinel əlaməti, karpal tunel
+W: Duchenne is X-linked, so it affects boys. Missing dystrophin makes muscles break down; creatine kinase is very high.
+WA: Düşenn X-ə bağlıdır, ona görə oğlanlarda olur. Distrofinin olmaması əzələlərin parçalanmasına səbəb olur; kreatin kinaza çox yüksəkdir.
+
+### dz3-myotonic | neuro-disease | 3 | 3
+Q: An adult cannot let go after a handshake and has drooping eyelids, early cataracts and frontal balding. Most likely?
+QA: Yetkin şəxs əl sıxdıqdan sonra əlini buraxa bilmir, göz qapaqları sallaqdır, erkən katarakta və alın keçəlliyi var. Ən ehtimal olunan?
++ Myotonic dystrophy || Miotonik distrofiya
+- Myasthenia gravis || Miasteniya qravis
+- Polymyositis || Polimiozit
+- ALS || AYS
+W: Myotonic dystrophy type 1 is a CTG repeat disease affecting muscle, heart conduction, eyes and hormones. Heart checks matter because of sudden arrhythmia risk.
+WA: 1-ci tip miotonik distrofiya əzələni, ürək keçiriciliyini, gözləri və hormonları tutan CTG təkrar xəstəliyidir. Qəfil aritmiya riskinə görə ürək yoxlamaları vacibdir.
+
+### dz3-friedreich | neuro-disease | 3 | 3
+Q: A teenager has worsening clumsiness, lost ankle reflexes, upgoing toes, high foot arches and heart thickening. Likely diagnosis?
+QA: Yeniyetmədə artan yöndəmsizlik, itmiş topuq refleksləri, yuxarı dönən barmaqlar, yüksək ayaq tağları və ürək qalınlaşması var. Ehtimal olunan diaqnoz?
++ Friedreich ataxia || Fridreyx ataksiyası
+- Multiple sclerosis || Dağınıq skleroz
+- Charcot-Marie-Tooth only || Yalnız Şarko-Mari-Tus
+- Wilson disease || Vilson xəstəliyi
+W: Friedreich ataxia is a recessive GAA repeat in the frataxin gene. It damages dorsal columns, spinocerebellar and corticospinal tracts and the heart; cardiomyopathy is a main cause of death.
+WA: Fridreyx ataksiyası frataksin genində resessiv GAA təkrarıdır. Arxa sütunları, spinoserebellyar və kortikospinal yolları və ürəyi zədələyir; kardiomiopatiya əsas ölüm səbəbidir.
+
+### dz3-cmt | neuro-disease | 2 | 3
+Q: Several family members have high foot arches, thin lower legs ("inverted champagne bottles") and foot drop. Likely?
+QA: Bir neçə ailə üzvündə yüksək ayaq tağları, nazik aşağı ayaqlar ("tərs şampan şüşəsi") və ayaq düşməsi var. Ehtimal olunan?
++ Charcot-Marie-Tooth disease, an inherited neuropathy || Şarko-Mari-Tus xəstəliyi, irsi neyropatiya
+- Polio || Poliomielit
+- Duchenne muscular dystrophy || Düşenn əzələ distrofiyası
+- Guillain-Barré syndrome || Guillain-Barré sindromu
+W: CMT is the most common inherited neuropathy. The longest nerves are hit first, so the feet and lower legs waste early.
+WA: ŞMT ən yayılmış irsi neyropatiyadır. Ən uzun sinirlər əvvəlcə zədələnir, ona görə ayaqlar və baldırlar erkən atrofiyaya uğrayır.
+
+### dz3-polymyositis | neuro-disease | 3 | 3
+Q: A woman has weakness of the shoulders and hips over weeks, a purple rash on her eyelids and raised creatine kinase. Most likely?
+QA: Qadında həftələr ərzində çiyin və omba zəifliyi, göz qapaqlarında bənövşəyi səpgi və yüksəlmiş kreatin kinaza var. Ən ehtimal olunan?
++ Dermatomyositis || Dermatomiozit
+- Myasthenia gravis || Miasteniya qravis
+- ALS || AYS
+- Peripheral neuropathy || Periferik neyropatiya
+W: Dermatomyositis is an inflammatory muscle disease with skin signs. In adults it is linked with hidden cancer, which should be looked for.
+WA: Dermatomiozit dəri əlamətləri olan iltihabi əzələ xəstəliyidir. Yetkinlərdə gizli xərçənglə əlaqəlidir və axtarılmalıdır.
+
+### dz3-statin-myopathy | neuro-disease | 2 | 2
+Q: A man starting a cholesterol drug develops muscle aches and weakness with high creatine kinase. Which drug group is the usual cause?
+QA: Xolesterin dərmanına başlayan kişidə əzələ ağrıları və zəiflik, yüksək kreatin kinaza yaranır. Adi səbəb hansı dərman qrupudur?
++ Statins || Statinlər
+- Antihistamines || Antihistaminlər
+- Proton pump inhibitors || Proton pompası inhibitorları
+- Paracetamol || Parasetamol
+W: Statin muscle symptoms are common; severe muscle breakdown (rhabdomyolysis) is rare. Stopping or switching the drug usually helps.
+WA: Statinlə bağlı əzələ simptomları yayılmışdır; ağır əzələ parçalanması (rabdomioliz) nadirdir. Dərmanı dayandırmaq və ya dəyişmək adətən kömək edir.
+
+### dz3-periodic-paralysis | neuro-disease | 3 | 3
+Q: A young man wakes after a carbohydrate-heavy meal unable to move his limbs, with low blood potassium. Which group of conditions fits?
+QA: Gənc kişi karbohidratlı yeməkdən sonra ətraflarını hərəkət etdirə bilmədən oyanır, qanda kalium aşağıdır. Hansı xəstəlik qrupu uyğundur?
++ Hypokalaemic periodic paralysis, including the form linked with thyrotoxicosis || Tirotoksikozla əlaqəli forma daxil olmaqla hipokaliemik periodik iflic
+- Guillain-Barré syndrome || Guillain-Barré sindromu
+- Stroke || İnsult
+- Myasthenia gravis || Miasteniya qravis
+W: Carbohydrates drive potassium into cells and trigger attacks. Thyroid function should always be checked, especially in young Asian men.
+WA: Karbohidratlar kaliumu hüceyrələrə ötürür və tutmaları tətikləyir. Tiroid funksiyası həmişə yoxlanılmalıdır, xüsusən gənc asiyalı kişilərdə.
+
+### dz3-tetanus | neuro-disease | 2 | 3
+Q: A farmer with a dirty wound gets jaw stiffness and painful whole-body spasms. Which toxin causes this?
+QA: Çirkli yarası olan fermerdə çənə sərtliyi və ağrılı bütün bədən spazmları yaranır. Bunu hansı toksin yaradır?
++ Tetanus toxin, which blocks inhibitory neurons || İnhibitor neyronları bloklayan tetanus toksini
+- Botulinum toxin, which blocks acetylcholine release || Asetilxolin ifrazını bloklayan botulinum toksini
+- Snake venom only || Yalnız ilan zəhəri
+- Lead || Qurğuşun
+W: Tetanus toxin travels up nerves and stops glycine and GABA release in the spinal cord, so muscles fire without a brake. Botulinum does the opposite and causes floppy paralysis.
+WA: Tetanus toksini sinirlərlə yuxarı gedir və onurğa beynində qlisin və GABA ifrazını dayandırır, ona görə əzələlər əyləcsiz yığılır. Botulinum əksini edir və boş iflic yaradır.
+
+### dz3-rabies | neuro-disease | 3 | 3
+Q: Weeks after a dog bite, a man becomes agitated and has painful throat spasms when he tries to drink. Most likely?
+QA: İt dişləməsindən həftələr sonra kişi həyəcanlı olur və içməyə çalışanda ağrılı boğaz spazmları keçirir. Ən ehtimal olunan?
++ Rabies || Quduzluq
+- Tetanus || Tetanus
+- Meningitis from bacteria || Bakterial meningit
+- Panic attack || Panik atak
+W: Once symptoms start rabies is almost always fatal. Prompt wound washing, vaccine and immune globulin after a bite prevent it.
+WA: Simptomlar başladıqdan sonra quduzluq demək olar ki, həmişə ölümcüldür. Dişləmədən sonra yaranın dərhal yuyulması, vaksin və immunoqlobulin onun qarşısını alır.
+
+### dz3-brain-abscess | neuro-disease | 3 | 3
+Q: A patient with a recent tooth infection has headache, a new seizure and a ring-enhancing lesion on MRI that is bright on DWI. Most likely?
+QA: Yaxın vaxtlarda diş infeksiyası olan xəstədə baş ağrısı, yeni tutma və MRT-də DWI-da parlaq olan halqavari kontrast toplayan zədə var. Ən ehtimal olunan?
++ Brain abscess || Beyin absesi
+- Glioblastoma || Qlioblastoma
+- Multiple sclerosis plaque || Dağınıq skleroz lövhəsi
+- Lacunar infarct || Lakunar infarkt
+W: Pus restricts diffusion, so the core is bright on DWI. A tumour's necrotic centre usually is not, which helps tell them apart.
+WA: İrin diffuziyanı məhdudlaşdırır, ona görə mərkəz DWI-da parlaqdır. Şişin nekrotik mərkəzi adətən elə deyil, bu da onları ayırmağa kömək edir.
+
+### dz3-toxo | neuro-disease | 3 | 3
+Q: A patient with advanced HIV has several ring-enhancing lesions in the basal ganglia. What is the most common cause?
+QA: İrəliləmiş HİV-li xəstədə bazal qanqliyalarda bir neçə halqavari kontrast toplayan zədə var. Ən yayılmış səbəb nədir?
++ Toxoplasmosis || Toksoplazmoz
+- Alzheimer's disease || Alzheimer xəstəliyi
+- Migraine || Miqren
+- Huntington's disease || Hantinqton xəstəliyi
+W: Toxoplasmosis is treated first; if lesions don't shrink in about two weeks, primary CNS lymphoma becomes more likely.
+WA: Əvvəlcə toksoplazmoz müalicə olunur; əgər zədələr təxminən iki həftədə kiçilməsə, ilkin MSS limfoması daha ehtimallı olur.
+
+### dz3-pml | neuro-disease | 3 | 3
+Q: A patient on strong immune-suppressing drugs develops worsening weakness and white matter lesions that do not enhance. Which virus is suspected?
+QA: Güclü immunsupressiv dərman qəbul edən xəstədə artan zəiflik və kontrast toplamayan ağ maddə zədələri yaranır. Hansı virusdan şübhələnilir?
++ JC virus, causing progressive multifocal leukoencephalopathy || Proqressiv multifokal leykoensefalopatiyaya səbəb olan JC virusu
+- Herpes simplex || Herpes simpleks
+- Rabies virus || Quduzluq virusu
+- Influenza || Qrip
+W: PML is a known risk with natalizumab for MS and in HIV. Restoring immune function is the main treatment.
+WA: PML DS üçün natalizumabla və HİV-də məlum riskdir. İmmun funksiyanın bərpası əsas müalicədir.
+
+### dz3-neurosyphilis | neuro-disease | 3 | 3
+Q: Which infection can cause dementia, pupils that react to near focus but not light, and loss of joint position sense?
+QA: Hansı infeksiya demensiyaya, yaxına fokuslanmaya reaksiya verən, amma işığa reaksiya verməyən bəbəklərə və oynaq mövqe hissinin itməsinə səbəb ola bilər?
++ Syphilis || Sifilis
+- Tuberculosis || Vərəm
+- Malaria || Malyariya
+- Lyme disease only || Yalnız Layma xəstəliyi
+W: Late neurosyphilis gives general paresis (dementia) and tabes dorsalis (dorsal column damage) with Argyll Robertson pupils. It is still checked for in new dementia.
+WA: Gec neyrosifilis Arqail Robertson bəbəkləri ilə ümumi parez (demensiya) və tabes dorsalis (arxa sütun zədəsi) verir. Yeni demensiyada hələ də yoxlanılır.
+
+### dz3-lyme | neuro-disease | 3 | 3
+Q: After a tick bite and an expanding red rash, a hiker develops facial palsy on both sides. Which infection fits?
+QA: Gənə dişləməsi və genişlənən qırmızı səpgidən sonra yürüyüşçüdə hər iki tərəfdə üz iflici yaranır. Hansı infeksiya uyğundur?
++ Lyme disease || Layma xəstəliyi
+- Tetanus || Tetanus
+- Rabies || Quduzluq
+- Polio || Poliomielit
+W: Lyme neuroborreliosis causes facial palsy (often both sides), meningitis and painful nerve root inflammation. Antibiotics treat it.
+WA: Layma neyroborreliozu üz iflici (çox vaxt hər iki tərəfdə), meningit və ağrılı sinir kökü iltihabı yaradır. Antibiotiklər onu müalicə edir.
+
+### dz3-tb-meningitis | neuro-disease | 3 | 3
+Q: Weeks of headache, fever and cranial nerve palsies, with CSF showing many lymphocytes, very low glucose and high protein. Most likely?
+QA: Həftələrlə baş ağrısı, qızdırma və kəllə sinirləri iflicləri, BOS-da çoxlu limfosit, çox aşağı qlükoza və yüksək zülal. Ən ehtimal olunan?
++ Tuberculous meningitis || Vərəm meningiti
+- Viral meningitis || Viral meningit
+- Migraine || Miqren
+- Normal pressure hydrocephalus || Normal təzyiqli hidrosefaliya
+W: TB meningitis affects the base of the brain, catching cranial nerves and causing hydrocephalus and strokes. Treatment is anti-TB drugs plus steroids.
+WA: Vərəm meningiti beynin əsasını tutur, kəllə sinirlərini cəlb edir və hidrosefaliya və insultlara səbəb olur. Müalicə vərəm əleyhinə dərmanlar və steroidlərdir.
+
+### dz3-crypto | neuro-disease | 3 | 3
+Q: A patient with HIV has a slowly worsening headache and very high CSF opening pressure. India ink or antigen testing is positive. Which organism?
+QA: HİV-li xəstədə yavaş artan baş ağrısı və çox yüksək BOS açılış təzyiqi var. Hindistan mürəkkəbi və ya antigen testi müsbətdir. Hansı törədici?
++ Cryptococcus || Kriptokokk
+- Streptococcus pneumoniae || Streptococcus pneumoniae
+- Herpes simplex || Herpes simpleks
+- Toxoplasma || Toksoplazma
+W: Cryptococcal meningitis often needs repeated lumbar punctures to lower pressure, along with antifungal drugs.
+WA: Kriptokokk meningiti antifunqal dərmanlarla yanaşı, təzyiqi azaltmaq üçün çox vaxt təkrar bel ponksiyaları tələb edir.
+
+### dz3-meningo-rash | neuro-disease | 2 | 2
+Q: A teenager with fever, headache and a purple rash that does not fade under pressure needs what first?
+QA: Qızdırması, baş ağrısı və təzyiqlə solmayan bənövşəyi səpgisi olan yeniyetməyə əvvəlcə nə lazımdır?
++ Immediate antibiotics, without waiting for tests || Testləri gözləmədən dərhal antibiotiklər
+- A CT scan before any treatment || Hər hansı müalicədən əvvəl KT
+- Painkillers and a follow-up next week || Ağrıkəsicilər və gələn həftə nəzarət
+- An allergy test || Allergiya testi
+W: A non-blanching rash with fever suggests meningococcal disease, which can kill within hours. Close contacts get preventive antibiotics.
+WA: Qızdırma ilə solmayan səpgi meninqokokk xəstəliyinə işarə edir və saatlar ərzində öldürə bilər. Yaxın təmasda olanlara profilaktik antibiotik verilir.
+
+### dz3-anti-nmda | neuro-disease | 3 | 3
+Q: A young woman develops psychiatric symptoms, then seizures, abnormal movements and unstable heart rate. An ovarian teratoma is found. Diagnosis?
+QA: Gənc qadında psixiatrik simptomlar, sonra tutmalar, anormal hərəkətlər və qeyri-sabit ürək ritmi yaranır. Yumurtalıq teratoması tapılır. Diaqnoz?
++ Anti-NMDA receptor encephalitis || Anti-NMDA reseptor ensefaliti
+- Schizophrenia || Şizofreniya
+- Huntington's disease || Hantinqton xəstəliyi
+- Migraine || Miqren
+W: Antibodies attack NMDA receptors. Removing the tumour plus immune therapy leads to good recovery in many patients, even after long ICU stays.
+WA: Anticisimlər NMDA reseptorlarına hücum edir. Şişin çıxarılması və immun terapiya, hətta uzun reanimasiyadan sonra belə, bir çox xəstədə yaxşı sağalmaya səbəb olur.
+
+### dz3-adem | neuro-disease | 3 | 3
+Q: A child becomes confused with weakness and widespread white matter lesions two weeks after a viral illness. Most likely?
+QA: Uşaq viral xəstəlikdən iki həftə sonra zəiflik və yayılmış ağ maddə zədələri ilə çaşqın olur. Ən ehtimal olunan?
++ Acute disseminated encephalomyelitis (ADEM) || Kəskin dissemine ensefalomielit (ADEM)
+- Alzheimer's disease || Alzheimer xəstəliyi
+- Parkinson's disease || Parkinson xəstəliyi
+- Duchenne muscular dystrophy || Düşenn əzələ distrofiyası
+W: ADEM is usually a single attack after infection or vaccination, with lesions of similar age. MS has relapses and lesions of different ages.
+WA: ADEM adətən infeksiya və ya peyvənddən sonra oxşar yaşlı zədələrlə tək hücumdur. DS-də residivlər və müxtəlif yaşlı zədələr olur.
+
+### dz3-ms-dmt | neuro-disease | 3 | 3
+Q: What do disease-modifying drugs in relapsing multiple sclerosis mainly do?
+QA: Residivləşən dağınıq sklerozda xəstəliyi modifikasiya edən dərmanlar əsasən nə edir?
++ Reduce relapses and new lesions by acting on the immune system || İmmun sistemə təsir edərək residivləri və yeni zədələri azaldır
+- Repair all old damage || Bütün köhnə zədələri bərpa edir
+- Cure the disease completely || Xəstəliyi tam sağaldır
+- Treat only bladder symptoms || Yalnız sidik kisəsi simptomlarını müalicə edir
+W: Options range from injections (interferons) to tablets and infusions (for example ocrelizumab, natalizumab). Starting early protects against long-term disability.
+WA: Seçimlər inyeksiyalardan (interferonlar) həblərə və infuziyalara (məsələn, okrelizumab, natalizumab) qədərdir. Erkən başlamaq uzunmüddətli əlillikdən qoruyur.
+
+### dz3-ms-relapse | neuro-disease | 2 | 3
+Q: What is the usual treatment for a disabling MS relapse?
+QA: Əlilliyə səbəb olan DS residivinin adi müalicəsi nədir?
++ A short course of high-dose steroids || Qısa kurs yüksək dozalı steroidlər
+- Long-term antibiotics || Uzunmüddətli antibiotiklər
+- Brain surgery || Beyin əməliyyatı
+- Levodopa || Levodopa
+W: Steroids speed recovery from a relapse but do not change long-term outcome. Infection, which can mimic a relapse, is ruled out first.
+WA: Steroidlər residivdən sağalmanı sürətləndirir, amma uzunmüddətli nəticəni dəyişmir. Əvvəlcə residivi təqlid edə bilən infeksiya istisna edilir.
+
+### dz3-dawson | neuro-disease | 3 | 3
+Q: On MRI, MS plaques often run at right angles to the lateral ventricles. What are these called?
+QA: MRT-də DS lövhələri çox vaxt yan mədəciklərə perpendikulyar yerləşir. Bunlar necə adlanır?
++ Dawson's fingers || Douson barmaqları
+- Lacunes || Lakunlar
+- Ring sign || Halqa əlaməti
+- Hummingbird sign || Kolibri əlaməti
+W: They follow small veins running out from the ventricles. A small vein seen in the centre of a lesion ("central vein sign") also favours MS.
+WA: Onlar mədəciklərdən çıxan kiçik venalar boyunca gedir. Zədənin mərkəzində görünən kiçik vena ("mərkəzi vena əlaməti") da DS lehinədir.
+
+### dz3-mci | neuro-disease | 2 | 2
+Q: A 70-year-old has new memory problems that tests confirm, but she still manages all daily activities. What is this called?
+QA: 70 yaşlı qadında testlərlə təsdiqlənən yeni yaddaş problemləri var, amma o hələ bütün gündəlik fəaliyyətlərin öhdəsindən gəlir. Bu necə adlanır?
++ Mild cognitive impairment || Yüngül kognitiv pozğunluq
+- Severe dementia || Ağır demensiya
+- Delirium || Delirium
+- Normal aging always || Həmişə normal qocalma
+W: Dementia means decline bad enough to affect independence. Some people with MCI progress to dementia each year, others stay stable or improve.
+WA: Demensiya müstəqilliyə təsir edəcək qədər ağır geriləmə deməkdir. MCI-li bəzi insanlar hər il demensiyaya keçir, digərləri sabit qalır və ya yaxşılaşır.
+
+### dz3-reversible-dementia | neuro-disease | 2 | 3
+Q: Which blood tests are routinely checked in someone with new memory loss because they find treatable causes?
+QA: Yeni yaddaş itkisi olan şəxsdə müalicə oluna bilən səbəbləri tapdığı üçün hansı qan testləri rutin yoxlanılır?
++ Thyroid function and vitamin B12 || Tiroid funksiyası və B12 vitamini
+- Blood group || Qan qrupu
+- Cholesterol only || Yalnız xolesterin
+- Allergy antibodies || Allergiya anticisimləri
+W: Also look for depression, medicines, sleep apnoea, hearing loss and normal pressure hydrocephalus. These are common and treatable.
+WA: Depressiya, dərmanlar, yuxu apnoesi, eşitmə itkisi və normal təzyiqli hidrosefaliyanı da axtarın. Bunlar yayılmış və müalicə olunandır.
+
+### dz3-amyloid-drugs | neuro-disease | 3 | 3
+Q: Newer antibody drugs for early Alzheimer's (such as lecanemab) remove amyloid. What is their main side effect seen on MRI?
+QA: Erkən Alzheimer üçün yeni anticisim dərmanları (məsələn, lekanemab) amiloidi təmizləyir. MRT-də görünən əsas yan təsirləri nədir?
++ Brain swelling or small bleeds (ARIA) || Beyin şişkinliyi və ya kiçik qanaxmalar (ARIA)
+- Bone fractures || Sümük sınıqları
+- Kidney stones || Böyrək daşları
+- Hair loss || Saç tökülməsi
+W: The drugs modestly slow decline in early disease. ARIA risk is higher in APOE e4 carriers, so MRI monitoring is required.
+WA: Dərmanlar erkən xəstəlikdə geriləməni bir qədər ləngidir. ARIA riski APOE e4 daşıyıcılarında daha yüksəkdir, ona görə MRT nəzarəti tələb olunur.
+
+### dz3-down-alz | neuro-disease | 3 | 3
+Q: Why do people with Down syndrome develop Alzheimer's disease earlier than others?
+QA: Niyə Daun sindromlu insanlarda Alzheimer xəstəliyi başqalarından daha erkən yaranır?
++ An extra chromosome 21 carries an extra copy of the amyloid precursor protein gene || Əlavə 21-ci xromosom amiloid prekursor zülal geninin əlavə nüsxəsini daşıyır
+- They lack the hippocampus || Onlarda hipokamp yoxdur
+- They have no acetylcholine || Onlarda asetilxolin yoxdur
+- Alzheimer's is caught from others || Alzheimer başqalarından yoluxur
+W: More APP means more amyloid from birth. Most adults with Down syndrome have Alzheimer's pathology by age 40.
+WA: Daha çox APP doğuşdan daha çox amiloid deməkdir. Daun sindromlu yetkinlərin çoxunda 40 yaşa qədər Alzheimer patologiyası olur.
+
+### dz3-dlb-neuroleptic | neuro-disease | 3 | 3
+Q: Why are traditional antipsychotics dangerous in dementia with Lewy bodies?
+QA: Niyə ənənəvi antipsixotiklər Levi cisimcikli demensiyada təhlükəlidir?
++ Patients can have severe, sometimes fatal reactions with stiffness and confusion || Xəstələrdə sərtlik və çaşqınlıqla ağır, bəzən ölümcül reaksiyalar ola bilər
+- They cure the hallucinations instantly || Halüsinasiyaları dərhal sağaldır
+- They cause hair loss only || Yalnız saç tökülməsinə səbəb olur
+- They have no effect on dopamine || Dopaminə təsir etmir
+W: Dopamine blockade worsens parkinsonism sharply in DLB. Cholinesterase inhibitors often help hallucinations instead.
+WA: Dopamin blokadası DLB-də parkinsonizmi kəskin pisləşdirir. Əvəzində xolinesteraza inhibitorları çox vaxt halüsinasiyalara kömək edir.
+
+### dz3-dbs | neuro-disease | 3 | 3
+Q: In advanced Parkinson's with big swings between good and bad periods on levodopa, which surgery is a common option?
+QA: Levodopada yaxşı və pis dövrlər arasında böyük dəyişikliklər olan irəliləmiş Parkinsonda hansı əməliyyat ümumi seçimdir?
++ Deep brain stimulation of the subthalamic nucleus or globus pallidus || Subtalamik nüvənin və ya solğun kürənin dərin beyin stimulyasiyası
+- Removing the substantia nigra || Qara maddənin çıxarılması
+- Cutting the corpus callosum || Döyənəyin kəsilməsi
+- Removing the cerebellum || Beyinciyin çıxarılması
+W: Electrodes deliver constant stimulation that smooths motor fluctuations and dyskinesia. It works best for symptoms that respond to levodopa.
+WA: Elektrodlar hərəki dəyişkənliyi və diskineziyanı hamarlaşdıran sabit stimulyasiya verir. Levodopaya cavab verən simptomlar üçün ən yaxşı işləyir.
+
+### dz3-dyskinesia | neuro-disease | 2 | 3
+Q: After years of levodopa, a Parkinson's patient has writhing movements when the dose peaks. What are these?
+QA: İllərlə levodopadan sonra Parkinson xəstəsində doza zirvəsində qıvrılan hərəkətlər var. Bunlar nədir?
++ Levodopa-induced dyskinesias || Levodopanın yaratdığı diskineziyalar
+- Essential tremor || Essensial tremor
+- Seizures || Tutmalar
+- Tardive dyskinesia from antipsychotics || Antipsixotiklərdən tardiv diskineziya
+W: Dyskinesias come from swings in dopamine levels on a damaged system. Smaller, more frequent doses, amantadine or DBS can help.
+WA: Diskineziyalar zədələnmiş sistemdə dopamin səviyyəsinin dəyişkənliyindən yaranır. Daha kiçik, daha tez-tez dozalar, amantadin və ya DBS kömək edə bilər.
+
+### dz3-msa | neuro-disease | 3 | 3
+Q: Parkinsonism with early severe fainting on standing, bladder failure and poor response to levodopa suggests what?
+QA: Ayağa qalxanda erkən ağır huşunu itirmə, sidik kisəsi çatışmazlığı və levodopaya zəif cavabla parkinsonizm nəyə işarə edir?
++ Multiple system atrophy || Çoxsistemli atrofiya
+- Idiopathic Parkinson's disease || İdiopatik Parkinson xəstəliyi
+- Essential tremor || Essensial tremor
+- Wilson disease || Vilson xəstəliyi
+W: MSA combines parkinsonism or cerebellar ataxia with early autonomic failure. MRI can show the "hot cross bun" sign in the pons.
+WA: ÇSA parkinsonizmi və ya beyincik ataksiyasını erkən vegetativ çatışmazlıqla birləşdirir. MRT körpüdə "isti xaç bulka" əlamətini göstərə bilər.
+
+### dz3-hd-genetics | neuro-disease | 3 | 3
+Q: Why does Huntington's disease often start earlier when inherited from the father?
+QA: Niyə Hantinqton xəstəliyi atadan keçəndə çox vaxt daha erkən başlayır?
++ The CAG repeat tends to grow longer when passed through sperm (anticipation) || CAG təkrarı spermatozoid vasitəsilə keçəndə uzanmağa meyllidir (antisipasiya)
+- Fathers have two copies of the gene || Ataların genin iki nüsxəsi var
+- The disease is X-linked || Xəstəlik X-ə bağlıdır
+- Mothers cannot pass it on || Analar onu ötürə bilmir
+W: Huntington's is autosomal dominant. Longer repeats mean earlier onset; 40 or more repeats always cause disease.
+WA: Hantinqton autosom dominantdır. Daha uzun təkrarlar daha erkən başlanğıc deməkdir; 40 və ya daha çox təkrar həmişə xəstəlik yaradır.
+
+### dz3-tourette | neuro-disease | 2 | 2
+Q: A 9-year-old has blinking, shoulder jerks and throat clearing for over a year that he can hold back briefly. Most likely?
+QA: 9 yaşlı uşaqda bir ildən çox göz qırpma, çiyin silkələmə və boğaz təmizləmə var və o, bunları qısa müddətə saxlaya bilir. Ən ehtimal olunan?
++ Tourette syndrome || Turett sindromu
+- Epilepsy || Epilepsiya
+- Huntington's disease || Hantinqton xəstəliyi
+- Wilson disease || Vilson xəstəliyi
+W: Tourette needs both motor and vocal tics for over a year starting in childhood. Tics come with an urge and can be briefly suppressed; ADHD and OCD often coexist.
+WA: Turett uşaqlıqda başlayan və bir ildən çox davam edən həm hərəki, həm də səsli tiklər tələb edir. Tiklər istəklə gəlir və qısa müddətə basdırıla bilir; DEHB və OKP tez-tez birgə olur.
+
+### dz3-medication-overuse | neuro-disease | 2 | 2
+Q: A woman with migraine takes painkillers on most days and now has a daily headache. Most likely added problem?
+QA: Miqreni olan qadın əksər günlərdə ağrıkəsici qəbul edir və indi gündəlik baş ağrısı var. Ən ehtimal olunan əlavə problem?
++ Medication overuse headache || Dərmanın həddindən artıq istifadəsi baş ağrısı
+- Brain tumour || Beyin şişi
+- Subarachnoid haemorrhage || Subaraxnoidal qanaxma
+- Cluster headache || Dəstə baş ağrısı
+W: Using simple painkillers on 15 or more days a month (or triptans or opioids on 10 or more) can make headaches daily. Withdrawal plus preventive treatment helps.
+WA: Sadə ağrıkəsicilərin ayda 15 və ya daha çox gün (və ya triptanların və opioidlərin 10 və ya daha çox gün) istifadəsi baş ağrısını gündəlik edə bilər. Dərmanın dayandırılması və profilaktik müalicə kömək edir.
+
+### dz3-migraine-prevent | neuro-disease | 3 | 3
+Q: Which newer migraine preventives target a pain-signalling peptide released by the trigeminal nerve?
+QA: Hansı yeni miqren profilaktik dərmanları üçlü sinirin ifraz etdiyi ağrı siqnal peptidini hədəf alır?
++ CGRP antibodies and blockers || CGRP anticisimləri və blokatorları
+- Dopamine agonists || Dopamin aqonistləri
+- Antibiotics || Antibiotiklər
+- Insulin || İnsulin
+W: CGRP dilates vessels and promotes pain in migraine. Older preventives include propranolol, topiramate and amitriptyline.
+WA: CGRP miqrendə damarları genişləndirir və ağrını təşviq edir. Köhnə profilaktik dərmanlara propranolol, topiramat və amitriptilin daxildir.
+
+### dz3-triptan-avoid | neuro-disease | 3 | 3
+Q: In which patients are triptans for migraine avoided?
+QA: Miqren üçün triptanlardan hansı xəstələrdə qaçılır?
++ Those with heart disease or previous stroke || Ürək xəstəliyi və ya əvvəlki insultu olanlarda
+- Those with short hair || Qısa saçlılarda
+- Those under 40 || 40 yaşdan kiçiklərdə
+- Those who exercise || İdmanla məşğul olanlarda
+W: Triptans narrow blood vessels through serotonin 5-HT1B receptors, a risk with coronary or cerebral artery disease.
+WA: Triptanlar serotonin 5-HT1B reseptorları vasitəsilə damarları daraldır; bu, koronar və ya beyin arteriya xəstəliyində riskdir.
+
+### dz3-sudep | neuro-disease | 3 | 3
+Q: What is the biggest risk factor for sudden unexpected death in epilepsy (SUDEP)?
+QA: Epilepsiyada qəfil gözlənilməz ölümün (SUDEP) ən böyük risk faktoru nədir?
++ Frequent uncontrolled generalised tonic-clonic seizures, especially at night || Tez-tez nəzarətsiz generalizə tonik-klonik tutmalar, xüsusən gecə
+- Taking medication regularly || Dərmanı müntəzəm qəbul etmək
+- Absence seizures only || Yalnız absans tutmalar
+- Having epilepsy for one week || Bir həftə epilepsiyanın olması
+W: Good seizure control is the best protection. SUDEP is why seizure freedom matters beyond quality of life.
+WA: Tutmalara yaxşı nəzarət ən yaxşı qorunmadır. SUDEP tutmasızlığın həyat keyfiyyətindən əlavə niyə vacib olduğunu göstərir.
+
+### dz3-epilepsy-surgery | neuro-disease | 3 | 3
+Q: A patient's focal seizures continue despite two well-chosen drugs. MRI shows a shrunken right hippocampus. What is a strong option?
+QA: Xəstənin fokal tutmaları iki yaxşı seçilmiş dərmana baxmayaraq davam edir. MRT kiçilmiş sağ hipokampı göstərir. Güclü seçim nədir?
++ Epilepsy surgery to remove the seizure focus || Tutma ocağını çıxarmaq üçün epilepsiya əməliyyatı
+- Adding a third and fourth drug forever || Həmişəlik üçüncü və dördüncü dərmanı əlavə etmək
+- Stopping all treatment || Bütün müalicəni dayandırmaq
+- Brain cooling at home || Evdə beyni soyutmaq
+W: After two failed drugs, further drugs rarely give seizure freedom. Temporal lobe surgery for hippocampal sclerosis stops seizures in many patients.
+WA: İki uğursuz dərmandan sonra əlavə dərmanlar nadir hallarda tutmasızlıq verir. Hipokamp sklerozu üçün gicgah payı əməliyyatı bir çox xəstədə tutmaları dayandırır.
+
+### dz3-keto | neuro-disease | 3 | 3
+Q: Which diet is used for children with drug-resistant epilepsy?
+QA: Dərmana davamlı epilepsiyası olan uşaqlar üçün hansı pəhriz istifadə olunur?
++ The ketogenic diet, very high in fat and low in carbohydrate || Ketogen pəhriz, yağı çox yüksək və karbohidratı aşağı
+- A high-sugar diet || Yüksək şəkərli pəhriz
+- A vegan diet only || Yalnız vegan pəhriz
+- A high-salt diet || Yüksək duzlu pəhriz
+W: Ketone bodies change brain metabolism and lower seizure frequency in many children. It needs dietitian supervision.
+WA: Keton cisimləri beyin metabolizmini dəyişir və bir çox uşaqda tutma tezliyini azaldır. Dietoloq nəzarəti tələb edir.
+
+### dz3-infantile-spasms | neuro-disease | 3 | 3
+Q: A 6-month-old has clusters of sudden flexing of the body, especially on waking, and development is slipping. EEG shows chaotic high-voltage waves. What is this?
+QA: 6 aylıq körpədə xüsusən oyananda bədənin qəfil bükülmə dəstələri var və inkişaf geriləyir. EEQ xaotik yüksək gərginlikli dalğalar göstərir. Bu nədir?
++ Infantile spasms (West syndrome) with hypsarrhythmia || Hipsaritmiya ilə infantil spazmlar (Vest sindromu)
+- Colic || Kolik
+- Febrile seizures || Febril tutmalar
+- Normal startle reflex || Normal diksinmə refleksi
+W: It is an emergency for development. Steroid hormones (ACTH or prednisolone) or vigabatrin are used, especially with tuberous sclerosis.
+WA: Bu, inkişaf üçün təcili haldır. Steroid hormonlar (AKTH və ya prednizolon) və ya viqabatrin istifadə olunur, xüsusən tuberoz sklerozla.
+
+### dz3-jme | neuro-disease | 3 | 3
+Q: A teenager has jerks of the arms in the morning, sometimes dropping her toothbrush, and a recent convulsion after a late night. Likely syndrome?
+QA: Yeniyetmənin səhərlər qollarında silkələnmələr var, bəzən diş fırçasını salır və gecə gec yatdıqdan sonra yaxın vaxtlarda qıcolma keçirib. Ehtimal olunan sindrom?
++ Juvenile myoclonic epilepsy || Yuvenil mioklonik epilepsiya
+- Absence epilepsy only || Yalnız absans epilepsiya
+- Temporal lobe epilepsy || Gicgah payı epilepsiyası
+- Essential tremor || Essensial tremor
+W: JME is a lifelong generalised epilepsy triggered by sleep loss and alcohol. Valproate works well but is avoided in women who may become pregnant; levetiracetam or lamotrigine are alternatives. Carbamazepine can worsen it.
+WA: YME yuxu çatışmazlığı və spirtlə tətiklənən ömürlük generalizə epilepsiyadır. Valproat yaxşı işləyir, amma hamilə qala biləcək qadınlarda qaçılır; levetirasetam və ya lamotrigin alternativdir. Karbamazepin onu pisləşdirə bilər.
+
+### dz3-pnes | neuro-disease | 3 | 3
+Q: A patient's attacks last 20 minutes with eyes tightly shut, side-to-side head movements and recall afterwards. Video EEG during an attack is normal. Most likely?
+QA: Xəstənin tutmaları gözlər bərk yumulu, başın yan-yana hərəkəti ilə 20 dəqiqə davam edir və sonra yada salınır. Tutma zamanı video EEQ normaldır. Ən ehtimal olunan?
++ Functional (dissociative) seizures || Funksional (dissosiativ) tutmalar
+- Status epilepticus || Status epileptikus
+- Absence seizures || Absans tutmalar
+- Syncope || Sinkopa
+W: Functional seizures are real and involuntary but not caused by abnormal electrical activity. Psychological therapy is the main treatment; antiseizure drugs don't help.
+WA: Funksional tutmalar real və iradəsizdir, amma anormal elektrik fəaliyyətindən yaranmır. Psixoloji terapiya əsas müalicədir; tutma əleyhinə dərmanlar kömək etmir.
+
+### dz3-fnd | neuro-disease | 3 | 3
+Q: A woman with a weak leg cannot push down with it when asked, but it pushes down strongly when she lifts the other leg. What does this positive sign suggest?
+QA: Zəif ayağı olan qadın xahiş ediləndə onunla aşağı itələyə bilmir, amma o biri ayağını qaldıranda ayaq güclü aşağı itələyir. Bu müsbət əlamət nəyə işarə edir?
++ Functional neurological disorder (Hoover sign) || Funksional nevroloji pozğunluq (Huver əlaməti)
+- Stroke in the internal capsule || Daxili kapsulda insult
+- Spinal cord compression || Onurğa beyninin sıxılması
+- Sciatica || İşias
+W: Hoover sign shows the strength is present when attention moves away. Functional disorders are common, diagnosed by positive signs, and treated with explanation and therapy.
+WA: Huver əlaməti diqqət yayınanda gücün mövcud olduğunu göstərir. Funksional pozğunluqlar yayılmışdır, müsbət əlamətlərlə diaqnoz qoyulur və izahat və terapiya ilə müalicə olunur.
+
+### dz3-tga | neuro-disease | 3 | 3
+Q: A 60-year-old suddenly can't form new memories for six hours, asks the same questions repeatedly, but knows who he is. He recovers fully. Most likely?
+QA: 60 yaşlı kişi qəfil altı saat yeni xatirələr yarada bilmir, eyni sualları dəfələrlə verir, amma kim olduğunu bilir. Tam sağalır. Ən ehtimal olunan?
++ Transient global amnesia || Keçici qlobal amneziya
+- Alzheimer's disease || Alzheimer xəstəliyi
+- Dissociative amnesia || Dissosiativ amneziya
+- Korsakoff syndrome || Korsakov sindromu
+W: TGA often follows exertion, cold water or emotional stress. Small DWI dots in the hippocampus can appear a day or two later; it rarely recurs.
+WA: KQA çox vaxt gərginlikdən, soyuq sudan və ya emosional stressdən sonra olur. Bir-iki gün sonra hipokampda kiçik DWI nöqtələri görünə bilər; nadir hallarda təkrarlanır.
+
+### dz3-carbon-monoxide | neuro-disease | 3 | 3
+Q: Which part of the brain is classically damaged by carbon monoxide poisoning?
+QA: Dəm qazı zəhərlənməsi beynin hansı hissəsini klassik olaraq zədələyir?
++ Globus pallidus on both sides || Hər iki tərəfdə solğun kürə
+- Optic chiasm || Görmə çarpazlaşması
+- Cerebellar vermis only || Yalnız beyincik soxulcanı
+- Olfactory bulb || İy soğanağı
+W: Delayed memory and movement problems can appear weeks after recovery. Faulty heaters and generators are common sources.
+WA: Gecikmiş yaddaş və hərəkət problemləri sağalmadan həftələr sonra yarana bilər. Nasaz qızdırıcılar və generatorlar ümumi mənbələrdir.
+
+### dz3-lead-neuropathy | neuro-disease | 3 | 3
+Q: Lead poisoning in adults classically causes which nerve problem?
+QA: Yetkinlərdə qurğuşun zəhərlənməsi klassik olaraq hansı sinir probleminə səbəb olur?
++ Wrist drop from motor neuropathy || Hərəki neyropatiyadan bilək düşməsi
+- Loss of smell || İy itkisi
+- Facial palsy only || Yalnız üz iflici
+- Double vision || İkigörmə
+W: Lead affects motor nerves, especially the radial nerve. In children it mainly harms the developing brain, lowering IQ.
+WA: Qurğuşun hərəki sinirlərə, xüsusən mil sinirinə təsir edir. Uşaqlarda əsasən inkişaf edən beyinə zərər verir və IQ-nu aşağı salır.
+
+### dz3-alcohol-withdrawal | neuro-disease | 2 | 3
+Q: Two days after admission, a heavy drinker becomes confused, shaky and sees insects on the walls, with a fast heart rate and fever. What is it and what is the main treatment?
+QA: Qəbuldan iki gün sonra çox içən xəstə çaşqın, titrəyən olur və divarlarda həşərat görür, ürək döyüntüsü sürətli və qızdırması var. Bu nədir və əsas müalicə nədir?
++ Delirium tremens, treated with benzodiazepines || Delirium tremens, benzodiazepinlərlə müalicə olunur
+- Wernicke encephalopathy, treated with sugar || Vernike ensefalopatiyası, şəkərlə müalicə olunur
+- Migraine, treated with triptans || Miqren, triptanlarla müalicə olunur
+- Schizophrenia, treated with lithium || Şizofreniya, litiumla müalicə olunur
+W: Alcohol withdrawal peaks 2 to 3 days after the last drink; untreated delirium tremens can be fatal. Thiamine is also given to prevent Wernicke's.
+WA: Spirt abstinensiyası sonuncu içkidən 2-3 gün sonra zirvəyə çatır; müalicə olunmamış delirium tremens ölümcül ola bilər. Vernikenin qarşısını almaq üçün tiamin də verilir.
+
+### dz3-hepatic | neuro-disease | 3 | 3
+Q: A man with liver cirrhosis becomes confused and his outstretched hands flap. What is the likely cause?
+QA: Qaraciyər sirrozu olan kişi çaşqın olur və uzadılmış əlləri çırpınır. Ehtimal olunan səbəb nədir?
++ Hepatic encephalopathy from ammonia build-up || Ammonyak yığılmasından hepatik ensefalopatiya
+- A cerebellar stroke || Beyincik insultu
+- Essential tremor || Essensial tremor
+- Myasthenia gravis || Miasteniya qravis
+W: The flap (asterixis) is a brief loss of muscle tone. Lactulose and rifaximin lower ammonia from the gut.
+WA: Çırpınma (asteriksis) əzələ tonusunun qısa itməsidir. Laktuloza və rifaksimin bağırsaqdan ammonyakı azaldır.

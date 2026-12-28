@@ -179,21 +179,25 @@ async function main() {
   const gapBank = loadVar("brain-bee-gap-questions.js", "BB_GAP_QUESTIONS");
   const { out: gapQuestions, problems: gapProblems } = portQuestions(gapBank);
 
+  const clinBank = loadVar("brain-bee-clinical-questions.js", "BB_CLIN_QUESTIONS");
+  const { out: clinQuestions, problems: clinProblems } = portQuestions(clinBank);
+
   const casesMod = await loadEsm("brain-bee-cases.js");
   const azMod = await loadEsm("brain-bee-az.js");
   const { questions: dxQuestions, diagnosisCases, problems: dxProblems } = portCases(casesMod.cases, azMod.caseAz);
 
-  const problems = [...mcqProblems, ...gapProblems, ...dxProblems];
+  const problems = [...mcqProblems, ...gapProblems, ...clinProblems, ...dxProblems];
   const allIds = new Set();
-  for (const q of [...mcqQuestions, ...gapQuestions, ...dxQuestions]) {
+  for (const q of [...mcqQuestions, ...gapQuestions, ...clinQuestions, ...dxQuestions]) {
     if (allIds.has(q.id)) problems.push(`duplicate id across banks: ${q.id}`);
     allIds.add(q.id);
   }
   console.log(`MCQs ported: ${mcqQuestions.length} (source: ${bank.length})`);
   console.log(`Gap-chapter MCQs ported: ${gapQuestions.length} (source: ${gapBank.length})`);
+  console.log(`Clinical MCQs ported: ${clinQuestions.length}`);
   console.log(`Diagnosis cases ported: ${diagnosisCases.length} (source: ${casesMod.cases.length})`);
   const byModule = new Map();
-  for (const q of [...mcqQuestions, ...gapQuestions, ...dxQuestions]) byModule.set(q.moduleId, (byModule.get(q.moduleId) || 0) + 1);
+  for (const q of [...mcqQuestions, ...gapQuestions, ...clinQuestions, ...dxQuestions]) byModule.set(q.moduleId, (byModule.get(q.moduleId) || 0) + 1);
   console.log("By module:", [...byModule.entries()].map(([k, v]) => `${k}:${v}`).join("  "));
 
   if (problems.length) {
@@ -206,7 +210,7 @@ async function main() {
 
   if (checkOnly) return;
 
-  const allQuestions = [...mcqQuestions, ...gapQuestions, ...dxQuestions];
+  const allQuestions = [...mcqQuestions, ...gapQuestions, ...clinQuestions, ...dxQuestions];
   const header =
     "/**\n" +
     " * GENERATED FILE — do not hand-edit. Ported from brain-bee-questions.js,\n" +

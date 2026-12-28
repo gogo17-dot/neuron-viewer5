@@ -1,0 +1,331 @@
+### s2-tia-def | stroke | 1 | 2
+Q: What defines a transient ischaemic attack (TIA)?
+QA: Tranzitor işemik ataka (TİA) nə ilə müəyyən olunur?
++ Stroke-like symptoms that resolve, with no infarct on imaging || Keçib gedən, görüntüləmədə infarkt olmayan insultabənzər simptomlar
+- Any headache lasting under an hour || Bir saatdan az davam edən istənilən baş ağrısı
+- A small bleed that heals in a day || Bir gündə sağalan kiçik qansızma
+- A seizure followed by weakness || Zəiflikdən sonra gələn tutma
+W: A TIA is a warning: the risk of a full stroke is highest in the next days. Urgent assessment and secondary prevention (antiplatelets, statins, treating AF or carotid stenosis) cut that risk.
+WA: TİA xəbərdarlıqdır: tam insult riski növbəti günlərdə ən yüksəkdir. Təcili müayinə və ikincili profilaktika (antiaqreqantlar, statinlər, QF və ya yuxu arteriyası stenozunun müalicəsi) bu riski azaldır.
+
+### s2-carotid-stenosis | stroke | 3 | 3
+Q: A man had a right-hemisphere TIA. Ultrasound shows 80% narrowing of the right internal carotid. What is usually offered?
+QA: Kişi sağ yarımkürə TİA-sı keçirib. USM sağ daxili yuxu arteriyasının 80% daralmasını göstərir. Adətən nə təklif olunur?
++ Carotid endarterectomy soon, with medical treatment || Tibbi müalicə ilə birlikdə tezliklə karotid endarterektomiya
+- No treatment, as the symptoms resolved || Simptomlar keçdiyi üçün müalicə yoxdur
+- Thrombolysis now || İndi tromboliz
+- Surgery on the left carotid || Sol yuxu arteriyasında əməliyyat
+W: Symptomatic stenosis of about 50-99% on the side that fits the symptoms benefits from removing the plaque, ideally within two weeks of the event.
+WA: Simptomlara uyğun tərəfdə təxminən 50-99% simptomatik stenoz lövhənin çıxarılmasından fayda görür, ideal olaraq hadisədən sonra iki həftə ərzində.
+
+### s2-thrombectomy | stroke | 2 | 3
+Q: Which patients benefit from mechanical thrombectomy?
+QA: Hansı xəstələr mexaniki trombektomiyadan fayda görür?
++ Those with a blocked large artery, like the internal carotid or proximal middle cerebral artery || Daxili yuxu arteriyası və ya orta beyin arteriyasının proksimal hissəsi kimi böyük arteriyası tıxanmış xəstələr
+- Those with a small lacunar stroke || Kiçik lakunar insultu olanlar
+- Those with an intracerebral haemorrhage || Beyindaxili qansızması olanlar
+- Those with a migraine aura || Miqren aurası olanlar
+W: A catheter pulls the clot out of a large artery. Selected patients benefit up to about 24 hours after onset if scans show brain that can still be saved.
+WA: Kateter laxtanı böyük arteriyadan çıxarır. Skanlar hələ xilas edilə bilən beyin göstərirsə, seçilmiş xəstələr başlanğıcdan təxminən 24 saata qədər fayda görür.
+
+### s2-bp-bleed | stroke | 3 | 3
+Q: Why is blood pressure lowered quickly in an acute intracerebral haemorrhage but allowed to stay high in most acute ischaemic strokes not getting thrombolysis?
+QA: Niyə kəskin beyindaxili qansızmada qan təzyiqi tez aşağı salınır, tromboliz almayan kəskin işemik insultların çoxunda isə yüksək qalmasına icazə verilir?
++ High pressure can enlarge a bleed, while in ischaemia it helps push blood to the at-risk brain || Yüksək təzyiq qansızmanı böyüdə bilər, işemiyada isə risk altındakı beyinə qan çatdırmağa kömək edir
+- Bleeds lower the pressure by themselves || Qansızmalar təzyiqi özləri aşağı salır
+- Ischaemic strokes never raise blood pressure || İşemik insultlar heç vaxt qan təzyiqini qaldırmır
+- There is no difference in treatment || Müalicədə fərq yoxdur
+W: In ischaemia the penumbra depends on perfusion pressure, so aggressive lowering can extend the infarct. Thrombolysis is an exception, needing pressure below a set limit.
+WA: İşemiyada penumbra perfuziya təzyiqindən asılıdır, ona görə aqressiv azaltma infarktı genişləndirə bilər. Tromboliz istisnadır, təzyiqin müəyyən həddən aşağı olmasını tələb edir.
+
+### s2-penumbra | stroke | 2 | 2
+Q: What is the ischaemic penumbra?
+QA: İşemik penumbra nədir?
++ Brain around the core that has stopped working but can still be saved if blood flow returns || Nüvənin ətrafında işləməyi dayandırmış, amma qan axını bərpa olunarsa hələ xilas edilə bilən beyin
+- The area of the brain that is already dead || Artıq ölmüş beyin sahəsi
+- A type of brain bleed || Beyin qansızmasının bir növü
+- The normal brain on the other side || Qarşı tərəfdəki normal beyin
+W: All acute stroke treatment aims to rescue the penumbra before it turns into infarct. Perfusion imaging can show how much is left.
+WA: Bütün kəskin insult müalicəsi penumbranı infarkta çevrilməzdən əvvəl xilas etməyə yönəlib. Perfuziya görüntüləməsi nə qədərinin qaldığını göstərə bilər.
+
+### s2-dysphagia-screen | stroke | 2 | 2
+Q: Why must a stroke patient pass a swallow screen before eating or drinking?
+QA: Niyə insult xəstəsi yemək və içməkdən əvvəl udqunma skrininqindən keçməlidir?
++ Weak swallowing can let food and drink into the lungs and cause pneumonia || Zəif udqunma qidanın və içkinin ağciyərlərə düşməsinə və pnevmoniyaya səbəb ola bilər
+- To check for a new bleed || Yeni qansızmanı yoxlamaq üçün
+- To measure blood sugar || Qan şəkərini ölçmək üçün
+- Swallowing tests replace the CT scan || Udqunma testləri KT skanını əvəz edir
+W: Dysphagia is common after stroke and aspiration pneumonia is a leading cause of death. Patients stay nil by mouth until swallowing is checked.
+WA: İnsultdan sonra disfagiya tez-tez olur və aspirasiya pnevmoniyası əsas ölüm səbəblərindən biridir. Xəstələr udqunma yoxlanılana qədər ağızdan heç nə qəbul etmir.
+
+### s2-mimics | stroke | 2 | 2
+Q: Before treating a sudden weakness as a stroke, which simple test must always be checked?
+QA: Qəfil zəifliyi insult kimi müalicə etməzdən əvvəl hansı sadə test həmişə yoxlanılmalıdır?
++ Blood glucose || Qan qlükozası
+- Cholesterol || Xolesterin
+- Thyroid hormones || Tiroid hormonları
+- Vitamin D || D vitamini
+W: Low blood sugar can cause one-sided weakness and confusion that mimics stroke and reverses fully with glucose.
+WA: Aşağı qan şəkəri insultu təqlid edən birtərəfli zəiflik və çaşqınlıq yarada bilər və qlükoza ilə tamamilə keçir.
+
+### s2-aca-abulia | stroke | 3 | 3
+Q: After strokes in both anterior cerebral arteries, a patient sits silent and motionless, showing no will to act, and is incontinent. Which area is damaged?
+QA: Hər iki ön beyin arteriyasında insultlardan sonra xəstə səssiz və hərəkətsiz oturur, hərəkət etmək istəyi göstərmir və sidiyini saxlaya bilmir. Hansı nahiyə zədələnib?
++ Medial frontal lobes, including the cingulate cortex || Qurşaq qabığı daxil olmaqla medial alın payları
+- Both occipital lobes || Hər iki ənsə payı
+- Both cerebellar hemispheres || Hər iki beyincik yarımkürəsi
+- The pons || Körpü
+W: The medial frontal lobes drive motivation and bladder control. Bilateral damage gives abulia or akinetic mutism and urinary incontinence.
+WA: Medial alın payları motivasiyanı və sidik kisəsi nəzarətini idarə edir. İkitərəfli zədə abuliya və ya akinetik mutizm və sidik saxlaya bilməmə verir.
+
+### s2-thalamic-amnesia | stroke | 3 | 3
+Q: A small stroke in the front of the thalamus on both sides causes which main problem?
+QA: Hər iki tərəfdə talamusun ön hissəsində kiçik insult hansı əsas problemə səbəb olur?
++ Severe memory loss || Ağır yaddaş itkisi
+- Deafness || Karlıq
+- Leg weakness only || Yalnız ayaq zəifliyi
+- Loss of smell || İy itkisi
+W: The anterior and medial thalamic nuclei are part of the memory circuit with the mammillary bodies and hippocampus. Bilateral damage, as with an artery of Percheron occlusion, can cause amnesia and drowsiness.
+WA: Talamusun ön və medial nüvələri məməyəbənzər cisimlər və hipokampla birlikdə yaddaş dövrəsinin bir hissəsidir. Perşeron arteriyasının tıxanmasında olduğu kimi ikitərəfli zədə amneziya və yuxululuq yarada bilər.
+
+### s2-sub-steal | stroke | 3 | 3
+Q: A man gets dizzy and his vision blurs when he works with his left arm. The left arm's blood pressure is much lower than the right. What is happening?
+QA: Kişi sol qolu ilə işləyəndə başı gicəllənir və görməsi bulanıqlaşır. Sol qolda qan təzyiqi sağdan xeyli aşağıdır. Nə baş verir?
++ Subclavian steal: blood flows backward down the left vertebral artery to the arm || Körpücükaltı oğurluq: qan sol vertebral arteriya ilə geriyə, qola axır
+- A left middle cerebral artery stroke || Sol orta beyin arteriyası insultu
+- Carpal tunnel syndrome || Karpal tunel sindromu
+- Migraine || Miqren
+W: A narrowing of the subclavian artery before the vertebral branch means the working arm draws blood backward from the vertebral artery, starving the brainstem and occipital lobes.
+WA: Körpücükaltı arteriyanın vertebral şaxədən əvvəl daralması işləyən qolun vertebral arteriyadan qanı geri çəkməsi deməkdir və beyin gövdəsi ilə ənsə payları qansız qalır.
+
+### s2-cadasil | stroke | 3 | 3
+Q: A 40-year-old with migraines and early strokes has a father who had dementia in his 50s. MRI shows white matter changes in the front of the temporal lobes. Which inherited disease fits?
+QA: Miqreni və erkən insultları olan 40 yaşlı xəstənin atasında 50 yaşlarında demensiya olub. MRT gicgah paylarının ön hissəsində ağ maddə dəyişiklikləri göstərir. Hansı irsi xəstəlik uyğundur?
++ CADASIL (NOTCH3 gene) || CADASIL (NOTCH3 geni)
+- Huntington's disease || Hantinqton xəstəliyi
+- Duchenne muscular dystrophy || Düşen əzələ distrofiyası
+- Wilson's disease || Vilson xəstəliyi
+W: CADASIL is an autosomal dominant small vessel disease from NOTCH3 mutations: migraine with aura, subcortical strokes and dementia. Anterior temporal white matter involvement is a strong clue.
+WA: CADASIL NOTCH3 mutasiyalarından autosom dominant kiçik damar xəstəliyidir: auralı miqren, qabıqaltı insultlar və demensiya. Ön gicgah ağ maddəsinin tutulması güclü ipucudur.
+
+### s2-moyamoya | stroke | 3 | 3
+Q: Angiography in a child with repeated strokes shows narrowed internal carotid ends with a cloud of tiny new vessels. What is this?
+QA: Təkrar insultları olan uşaqda angioqrafiya daxili yuxu arteriyalarının daralmış uclarını və kiçik yeni damarlardan ibarət buludu göstərir. Bu nədir?
++ Moyamoya disease || Moyamoya xəstəliyi
+- Berry aneurysm || Giləmeyvəvari anevrizma
+- Arteriovenous malformation || Arteriovenoz malformasiya
+- Venous sinus thrombosis || Venoz sinus trombozu
+W: Moyamoya ("puff of smoke" in Japanese) is a progressive narrowing of the terminal internal carotids with fragile collaterals. It causes ischaemic strokes in children and bleeds in adults.
+WA: Moyamoya (yaponca "tüstü buludu") son daxili yuxu arteriyalarının kövrək kollaterallarla mütərəqqi daralmasıdır. Uşaqlarda işemik insultlara, böyüklərdə qansızmalara səbəb olur.
+
+### s2-avm | stroke | 3 | 3
+Q: A 25-year-old has a brain bleed. Angiography shows a tangle of vessels where arteries connect straight to veins with no capillaries. What is it?
+QA: 25 yaşlı xəstədə beyin qansızması var. Angioqrafiya arteriyaların kapilyarsız birbaşa venalara birləşdiyi damar yumağını göstərir. Bu nədir?
++ Arteriovenous malformation || Arteriovenoz malformasiya
+- Cavernous haemangioma || Kavernoz hemangioma
+- Berry aneurysm || Giləmeyvəvari anevrizma
+- Lacunar infarct || Lakunar infarkt
+W: In an AVM high-pressure arterial blood goes straight into veins, which can rupture. AVMs are a leading cause of brain haemorrhage in young people and can also cause seizures.
+WA: AVM-də yüksək təzyiqli arterial qan birbaşa venalara keçir və onlar partlaya bilər. AVM-lər gənclərdə beyin qansızmasının əsas səbəblərindəndir və tutmalara da səbəb ola bilər.
+
+### s2-statin | stroke | 2 | 2
+Q: After an ischaemic stroke from atherosclerosis, which drugs are standard for preventing another one?
+QA: Aterosklerozdan işemik insultdan sonra başqasının qarşısını almaq üçün hansı dərmanlar standartdır?
++ An antiplatelet and a statin, plus blood pressure control || Antiaqreqant və statin, üstəlik qan təzyiqinə nəzarət
+- Antibiotics || Antibiotiklər
+- Thrombolysis every month || Hər ay tromboliz
+- Steroids || Steroidlər
+W: Aspirin or clopidogrel, a statin and good blood pressure control lower recurrence. Atrial fibrillation needs anticoagulation instead of an antiplatelet.
+WA: Aspirin və ya klopidoqrel, statin və yaxşı qan təzyiqi nəzarəti təkrarlanmanı azaldır. Qulaqcıqların fibrilyasiyasında antiaqreqant əvəzinə antikoaqulyasiya lazımdır.
+
+### s2-pfo | stroke | 3 | 3
+Q: A healthy 35-year-old has a stroke with no clear cause. An echo shows a small hole between the atria. How could this cause a stroke?
+QA: Sağlam 35 yaşlı xəstədə aydın səbəbi olmayan insult var. Exo qulaqcıqlar arasında kiçik dəlik göstərir. Bu, insulta necə səbəb ola bilər?
++ A clot from the veins can cross from the right to the left heart and reach the brain || Venalardan gələn laxta sağ ürəkdən sol ürəyə keçib beyinə çata bilər
+- The hole lets air into the brain directly || Dəlik havanın birbaşa beyinə keçməsinə imkan verir
+- It raises blood pressure in the brain || Beyində qan təzyiqini qaldırır
+- It blocks the coronary arteries || Koronar arteriyaları bağlayır
+W: A patent foramen ovale allows paradoxical embolism. In selected younger patients with no other cause, closing it reduces the risk of another stroke.
+WA: Açıq oval dəlik paradoksal emboliyaya imkan verir. Başqa səbəbi olmayan seçilmiş gənc xəstələrdə onun bağlanması təkrar insult riskini azaldır.
+
+### s2-spinal-epidural | stroke | 3 | 3
+Q: A patient on blood thinners has a lumbar puncture and hours later develops back pain and weak legs. What must be excluded urgently?
+QA: Qan durulaşdırıcı qəbul edən xəstəyə bel ponksiyası edilir və saatlar sonra bel ağrısı və zəif ayaqlar yaranır. Təcili nə istisna edilməlidir?
++ A spinal epidural haematoma compressing the cord or roots || Onurğa beynini və ya kökləri sıxan spinal epidural hematoma
+- Migraine || Miqren
+- Bell's palsy || Bell iflici
+- A cerebellar stroke || Beyincik insultu
+W: Bleeding around the cord after a procedure in an anticoagulated patient is a surgical emergency. Urgent MRI and decompression decide the outcome.
+WA: Antikoaqulyasiya olunmuş xəstədə prosedurdan sonra onurğa beyni ətrafında qansızma cərrahi təcili haldır. Təcili MRT və dekompressiya nəticəni müəyyən edir.
+
+### i2-contusion | neuro-imaging | 2 | 3
+Q: After a fall onto the back of the head, CT shows bruising (contusions) at the front of the frontal and temporal lobes. Why there?
+QA: Başın arxası üstə yıxıldıqdan sonra KT alın və gicgah paylarının ön hissəsində əzilmələr (kontuziyalar) göstərir. Niyə orada?
++ The brain moves inside the skull and hits the rough front of the skull base (contrecoup) || Beyin kəllənin içində hərəkət edir və kəllə əsasının kələ-kötür ön hissəsinə dəyir (kontrkup)
+- The frontal lobes have no blood supply || Alın paylarının qan təchizatı yoxdur
+- The fall damaged the eyes || Yıxılma gözləri zədələyib
+- Contusions only appear at the front of the brain || Kontuziyalar yalnız beynin ön hissəsində görünür
+W: Coup injury is under the impact; contrecoup injury is on the opposite side. The orbital frontal and anterior temporal poles are most often bruised because of the bony ridges there.
+WA: Kup zədəsi zərbənin altında, kontrkup zədəsi isə qarşı tərəfdədir. Oradakı sümük tillərinə görə orbital alın və ön gicgah qütbləri ən çox əzilir.
+
+### i2-dai | neuro-imaging | 3 | 3
+Q: After a high-speed car crash, a patient stays in a coma, but CT shows only a few tiny spots of blood. Which injury is likely?
+QA: Yüksək sürətli avtomobil qəzasından sonra xəstə komada qalır, amma KT yalnız bir neçə kiçik qan ləkəsi göstərir. Hansı zədə ehtimal olunur?
++ Diffuse axonal injury || Diffuz akson zədəsi
+- Epidural haematoma || Epidural hematoma
+- Chronic subdural haematoma || Xroniki subdural hematoma
+- Normal pressure hydrocephalus || Normal təzyiqli hidrosefaliya
+W: Rapid acceleration and rotation shear axons, especially at the grey-white junction, corpus callosum and brainstem. CT underestimates it; MRI shows far more.
+WA: Sürətli təcil və fırlanma aksonları, xüsusən boz-ağ sərhəddə, döyənəkdə və beyin gövdəsində qırır. KT onu az qiymətləndirir; MRT daha çoxunu göstərir.
+
+### i2-skull-base | neuro-imaging | 3 | 3
+Q: After a head injury, a patient has bruising behind the ear and clear fluid leaking from the nose. What fracture is suspected?
+QA: Baş zədəsindən sonra xəstədə qulağın arxasında qançır və burundan şəffaf maye axır. Hansı sınıqdan şübhələnilir?
++ Base of skull fracture || Kəllə əsası sınığı
+- Nasal bone fracture only || Yalnız burun sümüyü sınığı
+- Jaw fracture || Çənə sınığı
+- Cervical spine fracture || Boyun onurğası sınığı
+W: Battle's sign, "panda eyes" and CSF leaking from the nose or ear point to a basal skull fracture. There is a risk of meningitis.
+WA: Battl əlaməti, "panda gözləri" və burundan və ya qulaqdan BOS axıntısı kəllə əsası sınığına işarə edir. Meningit riski var.
+
+### i2-ct-vs-mri | neuro-imaging | 1 | 2
+Q: Which is a real advantage of CT over MRI in an emergency?
+QA: Təcili halda KT-nin MRT-dən real üstünlüyü hansıdır?
++ It is very fast and shows fresh blood and fractures well || Çox sürətlidir və təzə qanı və sınıqları yaxşı göstərir
+- It shows early ischaemic stroke better than MRI || Erkən işemik insultu MRT-dən yaxşı göstərir
+- It uses no radiation || Radiasiyadan istifadə etmir
+- It shows the posterior fossa better than MRI || Arxa kəllə çuxurunu MRT-dən yaxşı göstərir
+W: CT takes seconds, is widely available and is safe with metal implants. MRI is better for early ischaemia, the posterior fossa, demyelination and tumours.
+WA: KT saniyələr çəkir, geniş yayılıb və metal implantlarla təhlükəsizdir. MRT erkən işemiya, arxa kəllə çuxuru, demiyelinizasiya və şişlər üçün daha yaxşıdır.
+
+### i2-mri-pacemaker | neuro-imaging | 2 | 2
+Q: Why must every patient be screened for metal before an MRI?
+QA: Niyə hər xəstə MRT-dən əvvəl metal üçün yoxlanılmalıdır?
++ The strong magnet can move metal objects and affect some implants || Güclü maqnit metal əşyaları hərəkət etdirə və bəzi implantlara təsir edə bilər
+- MRI uses X-rays that metal blocks || MRT metalın saxladığı rentgen şüalarından istifadə edir
+- Metal makes the scan quieter || Metal skanı səssiz edir
+- There is no reason; metal is always safe || Səbəb yoxdur; metal həmişə təhlükəsizdir
+W: Older pacemakers, some aneurysm clips, cochlear implants and metal fragments in the eye can be dangerous. Many modern implants are MRI-conditional.
+WA: Köhnə kardiostimulyatorlar, bəzi anevrizma klipsləri, koxlear implantlar və gözdəki metal qırıntıları təhlükəli ola bilər. Bir çox müasir implant MRT-yə şərti uyğundur.
+
+### i2-hydrocephalus-types | neuro-imaging | 3 | 3
+Q: A cerebellar tumour blocks the fourth ventricle. Which ventricles enlarge?
+QA: Beyincik şişi dördüncü mədəciyi bağlayır. Hansı mədəciklər böyüyür?
++ Both lateral ventricles and the third ventricle || Hər iki yan mədəcik və üçüncü mədəcik
+- Only the fourth ventricle || Yalnız dördüncü mədəcik
+- None, because CSF is absorbed upstream || Heç biri, çünki BOS yuxarıda sorulur
+- Only the right lateral ventricle || Yalnız sağ yan mədəcik
+W: CSF is made mainly in the lateral ventricles and flows down. Everything above a block enlarges: obstructive (non-communicating) hydrocephalus.
+WA: BOS əsasən yan mədəciklərdə istehsal olunur və aşağı axır. Tıxanmadan yuxarıdakı hər şey böyüyür: obstruktiv (əlaqəsiz) hidrosefaliya.
+
+### i2-aqueduct | neuro-imaging | 3 | 3
+Q: A baby is born with a narrowed cerebral aqueduct. Which ventricles are large on the scan?
+QA: Körpə daralmış beyin su kəməri ilə doğulur. Skanda hansı mədəciklər böyükdür?
++ Lateral and third ventricles, with a normal fourth ventricle || Yan və üçüncü mədəciklər, dördüncü mədəcik isə normal
+- Only the fourth ventricle || Yalnız dördüncü mədəcik
+- All four ventricles equally || Hər dörd mədəcik bərabər
+- None of the ventricles || Heç bir mədəcik
+W: Aqueductal stenosis blocks flow between the third and fourth ventricles. A small fourth ventricle with large lateral and third ventricles localises the block.
+WA: Su kəmərinin stenozu üçüncü və dördüncü mədəciklər arasında axını bağlayır. Böyük yan və üçüncü mədəciklərlə kiçik dördüncü mədəcik tıxanmanın yerini göstərir.
+
+### i2-glioblastoma | neuro-imaging | 3 | 3
+Q: An older adult has a mass in one hemisphere that crosses the corpus callosum into the other side, with a ring of enhancement and a dead centre. Most likely?
+QA: Yaşlı xəstədə bir yarımkürədə döyənəkdən keçib digər tərəfə yayılan, halqavari kontrastlanan və mərkəzi nekrozlu kütlə var. Ən ehtimal olunan?
++ Glioblastoma || Qlioblastoma
+- Meningioma || Meningioma
+- Pituitary adenoma || Hipofiz adenoması
+- Vestibular schwannoma || Vestibulyar şvannoma
+W: A "butterfly" mass crossing the corpus callosum with necrosis is classic for glioblastoma, the most common and most aggressive primary brain tumour in adults. Lymphoma can also cross.
+WA: Döyənəkdən keçən nekrozlu "kəpənək" kütlə qlioblastoma üçün klassikdir; bu, böyüklərdə ən çox rast gəlinən və ən aqressiv ilkin beyin şişidir. Limfoma da keçə bilər.
+
+### i2-meningioma | neuro-imaging | 2 | 3
+Q: A smooth mass attached to the dura, pressing on but not invading the brain, enhancing evenly with a "dural tail". What is it most likely?
+QA: Sərt qişaya bərkimiş, beyinə təzyiq edən, amma ona daxil olmayan, bərabər kontrastlanan, "dural quyruqlu" hamar kütlə. Ən ehtimal olunan nədir?
++ Meningioma || Meningioma
+- Glioblastoma || Qlioblastoma
+- Brain abscess || Beyin absesi
+- Multiple sclerosis plaque || Dağınıq skleroz lövhəsi
+W: Meningiomas grow from arachnoid cap cells, are usually benign, sit outside the brain and are more common in women.
+WA: Meningiomalar hörümçək toru qişasının hüceyrələrindən böyüyür, adətən xoşxassəlidir, beyindən kənarda yerləşir və qadınlarda daha çox rast gəlinir.
+
+### i2-mets | neuro-imaging | 2 | 2
+Q: Several round enhancing lesions at the junction of grey and white matter in different lobes suggest what?
+QA: Müxtəlif paylarda boz və ağ maddənin sərhəddində bir neçə yumru kontrastlanan ocaq nəyə işarə edir?
++ Metastases from a cancer elsewhere || Başqa yerdəki xərçəngdən metastazlar
+- Multiple berry aneurysms || Çoxlu giləmeyvəvari anevrizma
+- Normal ageing || Normal qocalma
+- Several epidural haematomas || Bir neçə epidural hematoma
+W: Tumour cells travel in the blood and lodge where small vessels narrow at the grey-white junction. Lung, breast, melanoma and kidney cancers are common sources. Metastases are the most common brain tumours in adults.
+WA: Şiş hüceyrələri qanla daşınır və kiçik damarların daraldığı boz-ağ sərhəddə ilişir. Ağciyər, döş, melanoma və böyrək xərçəngləri tez-tez mənbələrdir. Metastazlar böyüklərdə ən çox rast gəlinən beyin şişləridir.
+
+### i2-calcification | neuro-imaging | 2 | 2
+Q: On a normal adult head CT, bright white dots in the middle of the brain and in the ventricles are usually what?
+QA: Normal böyük baş KT-sində beynin ortasında və mədəciklərdə parlaq ağ nöqtələr adətən nədir?
++ Normal calcification of the pineal gland and choroid plexus || Epifizin və damar kələfinin normal kalsifikasiyası
+- Fresh blood || Təzə qan
+- Metal fragments || Metal qırıntıları
+- Tumours || Şişlər
+W: Pineal and choroid plexus calcification is common in adults and harmless. It is much brighter than fresh blood, close to bone.
+WA: Epifiz və damar kələfi kalsifikasiyası böyüklərdə tez-tez olur və zərərsizdir. Təzə qandan çox parlaqdır, sümüyə yaxındır.
+S: ct/#case=99 | See the normal CT → | Normal KT-yə bax →
+
+### i2-ventricle-age | neuro-imaging | 2 | 2
+Q: On a head CT of a healthy 85-year-old, which finding is normal for age?
+QA: Sağlam 85 yaşlı insanın baş KT-sində hansı tapıntı yaşa görə normaldır?
++ Slightly larger ventricles and wider sulci than in a young adult || Gənc insanla müqayisədə bir az böyük mədəciklər və geniş şırımlar
+- A crescent of fresh blood over one hemisphere || Bir yarımkürənin üzərində təzə qan ayparası
+- Midline shift || Orta xəttin yerdəyişməsi
+- Blood in the basal cisterns || Bazal sisternalarda qan
+W: The brain shrinks gently with age, so CSF spaces grow. Asymmetry, shift or blood are never normal.
+WA: Beyin yaşla yavaş-yavaş kiçilir, ona görə BOS boşluqları böyüyür. Asimmetriya, yerdəyişmə və ya qan heç vaxt normal deyil.
+
+### i2-ct-angio | neuro-imaging | 2 | 2
+Q: A CT shows subarachnoid blood around the circle of Willis. Which scan comes next?
+QA: KT Villis dairəsi ətrafında subaraxnoidal qan göstərir. Növbəti hansı skandır?
++ CT angiography to look for an aneurysm || Anevrizmanı axtarmaq üçün KT angioqrafiya
+- Plain skull X-ray || Adi kəllə rentgeni
+- Ultrasound of the abdomen || Qarın boşluğunun USM-i
+- EEG || EEQ
+W: CT angiography (or catheter angiography) finds the aneurysm so it can be secured by coiling or clipping before it re-bleeds.
+WA: KT angioqrafiya (və ya kateter angioqrafiyası) anevrizmanı tapır ki, yenidən qanamazdan əvvəl koylinq və ya klipləmə ilə təmin edilsin.
+S: ct/#case=406 | Open the SAH case → | SAH halını aç →
+
+### i2-rebleed | neuro-imaging | 3 | 3
+Q: Why must a ruptured aneurysm be secured within a day or so?
+QA: Niyə partlamış anevrizma təxminən bir gün ərzində təmin edilməlidir?
++ Re-bleeding is most likely early and is often fatal || Təkrar qanaxma erkən dövrdə daha ehtimallıdır və çox vaxt ölümcüldür
+- The aneurysm will disappear after a day || Anevrizma bir gündən sonra yox olacaq
+- Vasospasm only happens in the first hour || Vazospazm yalnız ilk saatda olur
+- Coiling is only possible on day one || Koylinq yalnız ilk gün mümkündür
+W: The risk of re-rupture is highest in the first 24 hours. Early coiling or clipping greatly reduces it.
+WA: Təkrar partlama riski ilk 24 saatda ən yüksəkdir. Erkən koylinq və ya klipləmə onu xeyli azaldır.
+
+### i2-coma-ct | neuro-imaging | 3 | 3
+Q: An unconscious patient's CT is normal. Which cause stays high on the list?
+QA: Huşsuz xəstənin KT-si normaldır. Hansı səbəb siyahıda yüksək qalır?
++ A metabolic or toxic cause, such as low sugar, an overdose or liver failure || Aşağı şəkər, zəhərlənmə və ya qaraciyər çatışmazlığı kimi metabolik və ya toksik səbəb
+- An epidural haematoma || Epidural hematoma
+- A large hemispheric haemorrhage || Böyük yarımkürə qansızması
+- Obstructive hydrocephalus || Obstruktiv hidrosefaliya
+W: Structural causes large enough to cause coma usually show on CT. With a normal scan, think of drugs, glucose, sodium, liver, kidneys, infection, non-convulsive seizures and early basilar thrombosis.
+WA: Koma yaradacaq qədər böyük struktur səbəblər adətən KT-də görünür. Normal skanda dərmanlar, qlükoza, natrium, qaraciyər, böyrəklər, infeksiya, qeyri-konvulsiv tutmalar və erkən bazilyar tromboz düşünülməlidir.
+
+### i2-wernicke-mri | neuro-imaging | 3 | 3
+Q: In Wernicke's encephalopathy, MRI may show bright signal in which structures?
+QA: Vernike ensefalopatiyasında MRT hansı strukturlarda parlaq siqnal göstərə bilər?
++ Mammillary bodies, medial thalami and around the aqueduct || Məməyəbənzər cisimlər, medial talamuslar və su kəməri ətrafı
+- Occipital poles only || Yalnız ənsə qütbləri
+- Cerebellar hemispheres only || Yalnız beyincik yarımkürələri
+- Spinal cord only || Yalnız onurğa beyni
+W: Thiamine deficiency hits areas with high metabolic demand around the third ventricle and aqueduct. MRI can be normal, so treatment should never wait for it.
+WA: Tiamin çatışmazlığı üçüncü mədəcik və su kəməri ətrafındakı yüksək metabolik ehtiyacı olan sahələri vurur. MRT normal ola bilər, ona görə müalicə heç vaxt onu gözləməməlidir.
+
+### i2-pres | neuro-imaging | 3 | 3
+Q: A woman with very high blood pressure after delivery has headache, seizures and blurred vision. MRI shows swelling in the back of both hemispheres. What is it?
+QA: Doğuşdan sonra çox yüksək qan təzyiqi olan qadında baş ağrısı, tutmalar və bulanıq görmə var. MRT hər iki yarımkürənin arxa hissəsində ödem göstərir. Bu nədir?
++ Posterior reversible encephalopathy syndrome (PRES) || Arxa geri dönən ensefalopatiya sindromu (PRES)
+- Bilateral PCA strokes from emboli || Embollardan ikitərəfli PCA insultları
+- Multiple sclerosis || Dağınıq skleroz
+- Glioblastoma || Qlioblastoma
+W: Severe hypertension, eclampsia, kidney failure and some drugs can overwhelm autoregulation, mainly in the posterior circulation, causing vasogenic oedema. It usually reverses when the cause is treated.
+WA: Ağır hipertenziya, eklampsiya, böyrək çatışmazlığı və bəzi dərmanlar əsasən arxa dövranda autorequlyasiyanı pozaraq vazogen ödem yarada bilər. Səbəb müalicə olunanda adətən geri dönür.

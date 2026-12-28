@@ -1,0 +1,409 @@
+### st3-nihss | stroke | 2 | 2
+Q: What does the NIH Stroke Scale (NIHSS) measure?
+QA: NIH İnsult Şkalası (NIHSS) nəyi ölçür?
++ How severe the neurological deficit from a stroke is || İnsultdan yaranan nevroloji çatışmazlığın nə qədər ağır olduğunu
+- The size of the clot on CT || KT-də laxtanın ölçüsünü
+- Blood pressure response to treatment || Müalicəyə qan təzyiqinin cavabını
+- The risk of a future stroke || Gələcək insult riskini
+W: The NIHSS scores consciousness, gaze, fields, face, limbs, ataxia, sensation, language, speech and neglect, from 0 to 42. Higher scores mean worse strokes and help guide treatment.
+WA: NIHSS şüuru, baxışı, görmə sahələrini, üzü, ətrafları, ataksiyanı, hissiyyatı, dili, nitqi və neqlekti 0-dan 42-yə qədər qiymətləndirir. Yüksək bal daha ağır insult deməkdir və müalicəni istiqamətləndirir.
+
+### st3-alteplase-window | stroke | 2 | 2
+Q: Within about how long from symptom onset is clot-busting drug (IV thrombolysis) usually given for ischaemic stroke?
+QA: İşemik insultda laxta həlledici dərman (venadaxili tromboliz) adətən simptom başlanğıcından təxminən nə qədər müddət ərzində verilir?
++ 4.5 hours || 4,5 saat
+- 24 hours || 24 saat
+- 48 hours || 48 saat
+- 7 days || 7 gün
+W: Standard thrombolysis is within 4.5 hours of when the patient was last known well. Selected patients can be treated later using advanced imaging. Thrombectomy for large vessel blockage can go up to 24 hours in selected cases.
+WA: Standart tromboliz xəstənin sonuncu dəfə sağlam görüldüyü vaxtdan 4,5 saat ərzindədir. Seçilmiş xəstələr qabaqcıl görüntüləmə ilə daha gec müalicə oluna bilər. Böyük damar tıxanmasında trombektomiya seçilmiş hallarda 24 saata qədər edilə bilər.
+
+### st3-last-known-well | stroke | 2 | 2
+Q: A man wakes up with right-sided weakness. He went to bed well at 23:00 and was found at 07:00. When is his stroke onset time counted from?
+QA: Kişi sağ tərəfli zəifliklə oyanır. O, saat 23:00-da sağlam yatmışdı və 07:00-da aşkar edilib. Onun insult başlanğıcı hansı vaxtdan hesablanır?
++ 23:00, the last time he was known to be well || 23:00, sonuncu dəfə sağlam olduğu bilinən vaxt
+- 07:00, when he was found || 07:00, aşkar edildiyi vaxt
+- Midnight || Gecə yarısı
+- The time he reaches hospital || Xəstəxanaya çatdığı vaxt
+W: "Wake-up strokes" are timed from last known well. MRI showing a DWI lesion without matching FLAIR change can suggest the stroke is recent enough for treatment.
+WA: "Oyanma insultları" sonuncu dəfə sağlam bilinən vaxtdan hesablanır. DWI zədəsinin uyğun FLAIR dəyişikliyi olmadan görünməsi insultun müalicə üçün kifayət qədər təzə olduğunu göstərə bilər.
+
+### st3-glucose | stroke | 1 | 2
+Q: Before treating a suspected stroke, which simple bedside test must always be checked because its abnormality can mimic stroke?
+QA: Şübhəli insultu müalicə etməzdən əvvəl hansı sadə yataq başı testi həmişə yoxlanmalıdır, çünki onun pozulması insultu təqlid edə bilər?
++ Blood glucose || Qan qlükozası
+- Cholesterol || Xolesterin
+- Haemoglobin A1c || Hemoqlobin A1c
+- Vitamin D || D vitamini
+W: Low blood sugar can cause one-sided weakness and confusion and is fixed in minutes with glucose.
+WA: Aşağı qan şəkəri birtərəfli zəiflik və çaşqınlıq yarada bilər və qlükoza ilə dəqiqələr ərzində düzəldilir.
+
+### st3-bp-thrombolysis | stroke | 3 | 3
+Q: What is the usual blood pressure limit before giving thrombolysis for ischaemic stroke?
+QA: İşemik insultda tromboliz verməzdən əvvəl adi qan təzyiqi həddi nədir?
++ Below 185/110 mmHg || 185/110 mm c.s.-dan aşağı
+- Below 120/80 mmHg || 120/80 mm c.s.-dan aşağı
+- Below 220/140 mmHg || 220/140 mm c.s.-dan aşağı
+- There is no limit || Hədd yoxdur
+W: High pressure raises the risk of bleeding after the drug. It is lowered below 185/110 before and kept below 180/105 for 24 hours after.
+WA: Yüksək təzyiq dərmandan sonra qanaxma riskini artırır. Ondan əvvəl 185/110-dan aşağı salınır və sonra 24 saat 180/105-dən aşağı saxlanılır.
+
+### st3-ich-bp | stroke | 3 | 3
+Q: In a patient with a brain haemorrhage and systolic pressure of 200 mmHg, what is a common early target?
+QA: Beyin qanaxması və sistolik təzyiqi 200 mm c.s. olan xəstədə ümumi erkən hədəf nədir?
++ Lower the systolic pressure to about 140 mmHg || Sistolik təzyiqi təxminən 140 mm c.s.-a endirmək
+- Leave the pressure high to protect blood flow || Qan axınını qorumaq üçün təzyiqi yüksək saxlamaq
+- Lower it to 90 mmHg as fast as possible || Mümkün qədər tez 90 mm c.s.-a endirmək
+- Give thrombolysis || Tromboliz vermək
+W: Lowering systolic pressure to around 140 may limit haematoma growth. Very fast or very deep drops can harm the brain, so guidelines advise a controlled reduction.
+WA: Sistolik təzyiqin təxminən 140-a endirilməsi hematomanın böyüməsini məhdudlaşdıra bilər. Çox sürətli və ya çox dərin düşmə beyinə zərər verə bilər, ona görə tövsiyələr nəzarətli endirməni məsləhət görür.
+
+### st3-anticoag-reverse | stroke | 3 | 3
+Q: A patient on warfarin has a brain haemorrhage. What is given urgently?
+QA: Varfarin qəbul edən xəstədə beyin qanaxması var. Təcili nə verilir?
++ Prothrombin complex concentrate and vitamin K || Protrombin kompleks konsentratı və K vitamini
+- More warfarin || Daha çox varfarin
+- Aspirin || Aspirin
+- Alteplase || Alteplaza
+W: Warfarin effect is reversed quickly with prothrombin complex concentrate, and vitamin K keeps it reversed. Dabigatran has its own antidote (idarucizumab); factor Xa inhibitors have andexanet in some systems.
+WA: Varfarin təsiri protrombin kompleks konsentratı ilə tez aradan qaldırılır, K vitamini isə bu effekti saxlayır. Dabiqatranın öz antidotu var (idarusizumab); Xa faktor inhibitorları üçün bəzi sistemlərdə andeksanet var.
+
+### st3-chads | stroke | 2 | 3
+Q: In atrial fibrillation, which score estimates stroke risk to decide on anticoagulation?
+QA: Qulaqcıq fibrilyasiyasında antikoaqulyasiyaya qərar vermək üçün insult riskini hansı şkala qiymətləndirir?
++ CHA2DS2-VASc || CHA2DS2-VASc
+- Glasgow Coma Scale || Qlazqo Koma Şkalası
+- NIHSS || NIHSS
+- Hunt and Hess || Hant və Hess
+W: Points for heart failure, hypertension, age, diabetes, prior stroke, vascular disease and sex. Higher scores favour starting anticoagulation.
+WA: Ürək çatışmazlığı, hipertoniya, yaş, diabet, əvvəlki insult, damar xəstəliyi və cins üçün ballar. Yüksək bal antikoaqulyasiyaya başlamağın lehinədir.
+
+### st3-abcd | stroke | 3 | 3
+Q: Why is a TIA treated as an emergency even though symptoms have gone?
+QA: Niyə TİH simptomlar keçsə də təcili hal kimi müalicə olunur?
++ The risk of a full stroke is highest in the first days after a TIA || TİH-dən sonrakı ilk günlərdə tam insult riski ən yüksəkdir
+- TIA always causes permanent damage || TİH həmişə daimi zədə yaradır
+- TIA is a type of seizure || TİH tutmanın bir növüdür
+- TIA spreads to the other hemisphere || TİH digər yarımkürəyə yayılır
+W: Much of the stroke risk after TIA falls in the first 48 hours. Rapid assessment, antiplatelets, statins and finding the cause (carotid stenosis, AF) cut this risk sharply.
+WA: TİH-dən sonra insult riskinin böyük hissəsi ilk 48 saata düşür. Sürətli qiymətləndirmə, antitrombositar dərmanlar, statinlər və səbəbin tapılması (yuxu arteriyası stenozu, QF) bu riski kəskin azaldır.
+
+### st3-dapt | stroke | 3 | 3
+Q: After a minor ischaemic stroke or high-risk TIA, which short-term antiplatelet plan is often used?
+QA: Yüngül işemik insult və ya yüksək riskli TİH-dən sonra hansı qısamüddətli antitrombositar plan tez-tez istifadə olunur?
++ Aspirin plus clopidogrel for about 21 days, then one drug || Təxminən 21 gün aspirin və klopidoqrel, sonra bir dərman
+- Lifelong triple therapy || Ömürlük üçlü müalicə
+- No treatment || Müalicə yoxdur
+- Warfarin for everyone || Hamıya varfarin
+W: Short dual antiplatelet therapy lowers early recurrence; longer use raises bleeding without much extra benefit.
+WA: Qısa ikili antitrombositar müalicə erkən təkrarlanmanı azaldır; daha uzun istifadə çox əlavə fayda vermədən qanaxmanı artırır.
+
+### st3-malignant-mca | stroke | 3 | 3
+Q: Two days after a large MCA stroke, a young patient becomes drowsy as the brain swells. Which operation can save their life?
+QA: Böyük MCA insultundan iki gün sonra gənc xəstə beyin şişdikcə yuxululaşır. Hansı əməliyyat onun həyatını xilas edə bilər?
++ Decompressive hemicraniectomy, removing part of the skull || Dekompressiv hemikraniektomiya, kəllənin bir hissəsinin çıxarılması
+- Carotid endarterectomy || Yuxu arteriyası endarterektomiyası
+- Lumbar puncture || Bel ponksiyası
+- Cataract surgery || Katarakta əməliyyatı
+W: "Malignant" MCA infarction swells and herniates. Removing a skull flap lets the brain expand; it reduces death in selected patients but many survivors keep major disability.
+WA: "Bədxassəli" MCA infarktı şişir və yırtığa səbəb olur. Kəllə qapağının çıxarılması beyinə genişlənməyə imkan verir; seçilmiş xəstələrdə ölümü azaldır, amma sağ qalanların çoxunda ciddi əlillik qalır.
+
+### st3-cerebellar-swelling | stroke | 3 | 3
+Q: Why is a large cerebellar stroke watched closely in the first days?
+QA: Niyə böyük beyincik insultu ilk günlərdə diqqətlə izlənilir?
++ Swelling in the small posterior fossa can compress the brainstem and block the fourth ventricle || Kiçik arxa kəllə çuxurunda şişkinlik beyin gövdəsini sıxa və dördüncü mədəciyi tıxaya bilər
+- The cerebellum regrows quickly || Beyincik tez bərpa olunur
+- It always spreads to the frontal lobe || Həmişə alın payına yayılır
+- It causes blindness in both eyes || Hər iki gözdə korluğa səbəb olur
+W: Falling consciousness after a cerebellar infarct is a neurosurgical emergency: a drain for hydrocephalus or suboccipital decompression.
+WA: Beyincik infarktından sonra şüurun enməsi neyrocərrahi təcili haldır: hidrosefaliya üçün drenaj və ya ənsəaltı dekompressiya.
+
+### st3-hunt-hess | stroke | 3 | 3
+Q: Which scale grades subarachnoid haemorrhage by the patient's clinical state?
+QA: Hansı şkala subaraxnoidal qanaxmanı xəstənin klinik vəziyyətinə görə dərəcələndirir?
++ Hunt and Hess (or WFNS) || Hant və Hess (və ya WFNS)
+- CHA2DS2-VASc || CHA2DS2-VASc
+- Rankin scale for AF || QF üçün Rankin şkalası
+- Fisher scale for the heart || Ürək üçün Fişer şkalası
+W: Hunt and Hess runs from 1 (mild headache) to 5 (deep coma). The Fisher scale grades the amount of blood on CT and predicts vasospasm.
+WA: Hant və Hess 1-dən (yüngül baş ağrısı) 5-ə (dərin koma) qədərdir. Fişer şkalası KT-də qanın miqdarını qiymətləndirir və vazospazmı proqnozlaşdırır.
+
+### st3-nimodipine | stroke | 3 | 3
+Q: Which drug is given for 21 days after aneurysmal subarachnoid haemorrhage to improve outcome?
+QA: Anevrizmal subaraxnoidal qanaxmadan sonra nəticəni yaxşılaşdırmaq üçün 21 gün hansı dərman verilir?
++ Nimodipine || Nimodipin
+- Alteplase || Alteplaza
+- Warfarin || Varfarin
+- Levodopa || Levodopa
+W: Nimodipine, a calcium channel blocker, reduces delayed ischaemia linked to vasospasm.
+WA: Kalsium kanal blokatoru olan nimodipin vazospazmla əlaqəli gecikmiş işemiyanı azaldır.
+
+### st3-coil-clip | stroke | 2 | 3
+Q: What are the two main ways to secure a ruptured brain aneurysm?
+QA: Partlamış beyin anevrizmasını təhlükəsizləşdirməyin iki əsas yolu hansılardır?
++ Endovascular coiling or surgical clipping || Endovaskulyar spiralla doldurma və ya cərrahi klips
+- Antibiotics or steroids || Antibiotiklər və ya steroidlər
+- Thrombolysis or aspirin || Tromboliz və ya aspirin
+- Physiotherapy or rest || Fizioterapiya və ya istirahət
+W: Coils are placed through a catheter from the groin or wrist; clips are placed in open surgery. Securing it early prevents rebleeding.
+WA: Spirallar qasıqdan və ya biləkdən kateter vasitəsilə yerləşdirilir; klipslər açıq əməliyyatla qoyulur. Erkən təhlükəsizləşdirmə təkrar qanaxmanın qarşısını alır.
+
+### st3-sah-sodium | stroke | 3 | 3
+Q: A week after subarachnoid haemorrhage, sodium falls and the patient is dehydrated with high urine sodium. What is this?
+QA: Subaraxnoidal qanaxmadan bir həftə sonra natrium düşür, xəstə susuzlaşıb və sidikdə natrium yüksəkdir. Bu nədir?
++ Cerebral salt wasting || Serebral duz itkisi
+- Diabetes insipidus || Şəkərsiz diabet
+- Hyperkalaemia || Hiperkaliemiya
+- Normal recovery || Normal sağalma
+W: Salt wasting loses salt and water, so it is treated with fluid and salt. SIADH also causes low sodium but with normal or high volume, usually treated by fluid restriction. Restricting fluid after SAH can worsen vasospasm, so the difference matters.
+WA: Duz itkisi duz və su itirir, ona görə maye və duzla müalicə olunur. SIADH də aşağı natrium yaradır, amma normal və ya yüksək həcmlə, adətən maye məhdudiyyəti ilə müalicə olunur. SAQ-dan sonra mayeni məhdudlaşdırmaq vazospazmı pisləşdirə bilər, ona görə fərq vacibdir.
+
+### st3-thunderclap-ct-neg | stroke | 3 | 3
+Q: A thunderclap headache with a normal CT and normal lumbar puncture, plus several narrowed brain arteries on angiography that resolve over weeks, suggests what?
+QA: Normal KT və normal bel ponksiyası ilə ildırım vari baş ağrısı və angioqrafiyada həftələr ərzində keçən bir neçə daralmış beyin arteriyası nəyə işarə edir?
++ Reversible cerebral vasoconstriction syndrome (RCVS) || Geri dönən serebral vazokonstriksiya sindromu (RCVS)
+- Migraine without aura || Aurasız miqren
+- Brain abscess || Beyin absesi
+- Bell's palsy || Bell iflici
+W: RCVS often follows childbirth or drugs that tighten blood vessels (some decongestants, cannabis, SSRIs). Headaches often recur over days; complications include small bleeds and strokes.
+WA: RCVS çox vaxt doğuşdan və ya damarları daraldan dərmanlardan (bəzi burun tıxanması dərmanları, kannabis, SSRI-lar) sonra olur. Baş ağrıları günlərlə təkrarlanır; ağırlaşmalara kiçik qanaxmalar və insultlar daxildir.
+
+### st3-vertebral-dissection | stroke | 3 | 3
+Q: After a neck manipulation, a woman has neck and back-of-head pain followed by vertigo and slurred speech. Most likely?
+QA: Boyun manipulyasiyasından sonra qadında boyun və başın arxasında ağrı, ardınca başgicəllənmə və dil dolaşıqlığı var. Ən ehtimal olunan?
++ Vertebral artery dissection with posterior circulation stroke || Arxa dövran insultu ilə fəqərə arteriyasının disseksiyası
+- Tension headache || Gərginlik baş ağrısı
+- Migraine with aura only || Yalnız aurali miqren
+- Carpal tunnel syndrome || Karpal tunel sindromu
+W: A tear in the artery wall forms a clot that sends emboli to the brainstem and cerebellum. It is a key cause of stroke in young people.
+WA: Arteriya divarındakı yırtıq beyin gövdəsinə və beyinciyə emboliya göndərən laxta yaradır. Gənclərdə insultun əsas səbəblərindən biridir.
+
+### st3-young-stroke | stroke | 3 | 3
+Q: Which is a common cause of stroke in a 30-year-old without vascular risk factors?
+QA: Damar risk faktorları olmayan 30 yaşlı insanda insultun ümumi səbəbi hansıdır?
++ Arterial dissection || Arteriya disseksiyası
+- Amyloid angiopathy || Amiloid angiopatiya
+- Hypertensive lacunes || Hipertonik lakunlar
+- Age-related atherosclerosis || Yaşla bağlı ateroskleroz
+W: In young patients look for dissection, heart sources (including PFO), clotting disorders, drugs, vasculitis and genetic causes. Amyloid angiopathy is a disease of older people.
+WA: Gənc xəstələrdə disseksiya, ürək mənbələri (PFO daxil olmaqla), laxtalanma pozğunluqları, dərmanlar, vaskulit və genetik səbəbləri axtarın. Amiloid angiopatiya yaşlıların xəstəliyidir.
+
+### st3-antiphospholipid | stroke | 3 | 3
+Q: A young woman has had a stroke and two miscarriages. Which blood condition should be tested for?
+QA: Gənc qadın insult və iki düşük keçirib. Hansı qan xəstəliyi yoxlanılmalıdır?
++ Antiphospholipid syndrome || Antifosfolipid sindromu
+- Iron deficiency || Dəmir çatışmazlığı
+- Haemophilia || Hemofiliya
+- Vitamin C deficiency || C vitamini çatışmazlığı
+W: Antiphospholipid antibodies cause clots in arteries and veins and pregnancy loss. Long-term warfarin is usually used after an arterial event.
+WA: Antifosfolipid anticisimlər arteriyalarda və venalarda laxtaya və hamiləlik itkisinə səbəb olur. Arterial hadisədən sonra adətən uzunmüddətli varfarin istifadə olunur.
+
+### st3-sickle | stroke | 3 | 3
+Q: Which inherited blood disease is a major cause of stroke in children, prevented with regular blood transfusions in high-risk cases?
+QA: Hansı irsi qan xəstəliyi uşaqlarda insultun əsas səbəbidir və yüksək riskli hallarda müntəzəm qan köçürmə ilə qarşısı alınır?
++ Sickle cell disease || Oraqvari hüceyrəli anemiya
+- Haemophilia A || Hemofiliya A
+- Thalassaemia minor || Kiçik talassemiya
+- G6PD deficiency || G6PD çatışmazlığı
+W: Transcranial Doppler finds children with fast flow in brain arteries; transfusions lower their stroke risk sharply.
+WA: Transkranial Doppler beyin arteriyalarında sürətli axını olan uşaqları tapır; qan köçürmələri onların insult riskini kəskin azaldır.
+
+### st3-endocarditis | stroke | 3 | 3
+Q: A drug user with fever and a new heart murmur has a stroke. Why is thrombolysis avoided?
+QA: Qızdırması və yeni ürək küyü olan narkotik istifadəçisində insult var. Niyə tromboliz qadağandır?
++ Infected emboli from endocarditis carry a high bleeding risk with thrombolysis || Endokarditdən gələn infeksiyalı emboliyalar trombolizdə yüksək qanaxma riski daşıyır
+- Fever makes the drug inactive || Qızdırma dərmanı təsirsiz edir
+- Murmurs block the drug's path || Küylər dərmanın yolunu bağlayır
+- Thrombolysis cures endocarditis too fast || Tromboliz endokarditi çox tez sağaldır
+W: Septic emboli weaken artery walls (mycotic aneurysms) and bleed easily. Treatment is antibiotics and sometimes valve surgery.
+WA: Septik emboliyalar arteriya divarlarını zəiflədir (mikotik anevrizmalar) və asan qanayır. Müalicə antibiotiklər və bəzən qapaq əməliyyatıdır.
+
+### st3-crao-stroke | stroke | 3 | 3
+Q: Sudden painless loss of vision in one eye from a blocked retinal artery should be treated as what?
+QA: Tor qişa arteriyasının tıxanmasından bir gözdə qəfil ağrısız görmə itkisi nə kimi müalicə olunmalıdır?
++ A stroke, needing urgent stroke workup || İnsult kimi, təcili insult müayinəsi tələb edir
+- A routine eye check in a few months || Bir neçə aydan sonra adi göz müayinəsi
+- A migraine || Miqren
+- Dry eye || Quru göz
+W: The retina is brain tissue. Patients have a high risk of brain stroke soon after, so the cause (carotid disease, AF, giant cell arteritis) is sought urgently.
+WA: Tor qişa beyin toxumasıdır. Xəstələrdə tezliklə beyin insultu riski yüksəkdir, ona görə səbəb (yuxu arteriyası xəstəliyi, QF, nəhəng hüceyrəli arteriit) təcili axtarılır.
+
+### st3-rankin | stroke | 2 | 2
+Q: Which scale measures disability after a stroke, from 0 (no symptoms) to 6 (death)?
+QA: Hansı şkala insultdan sonra əlilliyi 0-dan (simptom yoxdur) 6-ya (ölüm) qədər ölçür?
++ Modified Rankin Scale || Modifikasiya olunmuş Rankin Şkalası
+- Glasgow Coma Scale || Qlazqo Koma Şkalası
+- Hunt and Hess || Hant və Hess
+- CHA2DS2-VASc || CHA2DS2-VASc
+W: Most stroke trials judge success by the share of patients reaching mRS 0 to 2, meaning independent living.
+WA: İnsult tədqiqatlarının çoxu uğuru mRS 0-2-yə, yəni müstəqil həyata çatan xəstələrin payı ilə qiymətləndirir.
+
+### st3-cimt | stroke | 3 | 3
+Q: In constraint-induced movement therapy after stroke, what is done?
+QA: İnsultdan sonra məhdudlaşdırıcı hərəkət terapiyasında nə edilir?
++ The good arm is restrained so the weak arm must be used for hours each day || Sağlam qol məhdudlaşdırılır ki, zəif qol hər gün saatlarla istifadə olunsun
+- Both arms are kept still in a cast || Hər iki qol gipsdə hərəkətsiz saxlanılır
+- The weak arm is rested completely || Zəif qol tam istirahət edir
+- Only electrical stimulation is used || Yalnız elektrik stimulyasiyası istifadə olunur
+W: Forced, intense use of the weak limb drives brain plasticity and overcomes "learned non-use". It suits patients who have some wrist and finger movement.
+WA: Zəif ətrafın məcburi, intensiv istifadəsi beyin plastikliyini hərəkətə gətirir və "öyrənilmiş istifadəsizliyi" aradan qaldırır. Bilək və barmaqlarda bir qədər hərəkəti olan xəstələrə uyğundur.
+
+### st3-stroke-unit | stroke | 1 | 2
+Q: Which single change in care reduces death and disability for all types of stroke?
+QA: Qayğıda hansı tək dəyişiklik bütün insult növlərində ölümü və əlilliyi azaldır?
++ Care in a dedicated stroke unit || Xüsusi insult şöbəsində qayğı
+- Bed rest for a month || Bir ay yataq rejimi
+- Routine antibiotics || Rutin antibiotiklər
+- Avoiding physiotherapy || Fizioterapiyadan qaçmaq
+W: Stroke units bring specialist nurses, early mobilisation, swallow checks and therapy together, helping every kind of stroke patient.
+WA: İnsult şöbələri ixtisaslı tibb bacılarını, erkən mobilizasiyanı, udqunma yoxlamalarını və terapiyanı birləşdirir və hər növ insult xəstəsinə kömək edir.
+
+### st3-dvt | stroke | 2 | 3
+Q: A stroke patient who cannot walk is at risk of clots in the leg veins. Which method prevents them without raising brain bleeding risk?
+QA: Yeriyə bilməyən insult xəstəsində ayaq venalarında laxta riski var. Hansı üsul beyin qanaxması riskini artırmadan onların qarşısını alır?
++ Intermittent pneumatic compression of the legs || Ayaqların fasiləli pnevmatik kompressiyası
+- Tight elastic stockings for everyone || Hamı üçün sıx elastik corablar
+- Lying still in bed || Yataqda hərəkətsiz uzanmaq
+- Massaging the calves hard || Baldırları güclü masaj etmək
+W: Pneumatic compression sleeves reduced DVT after stroke in a large trial; ordinary thigh-length stockings did not help and caused skin damage.
+WA: Pnevmatik kompressiya qolları böyük tədqiqatda insultdan sonra DVT-ni azaltdı; adi bud uzunluğunda corablar kömək etmədi və dəri zədəsinə səbəb oldu.
+
+### st3-post-stroke-dep | stroke | 2 | 2
+Q: About how common is depression after stroke?
+QA: İnsultdan sonra depressiya nə qədər yayılmışdır?
++ About one in three stroke survivors || İnsultdan sağ qalanların təxminən üçdə biri
+- Almost never || Demək olar ki, heç vaxt
+- Only in people with earlier depression || Yalnız əvvəllər depressiyası olanlarda
+- Every patient || Hər xəstədə
+W: Post-stroke depression slows recovery and is treatable, so it is screened for.
+WA: İnsultdan sonrakı depressiya sağalmanı ləngidir və müalicə olunur, ona görə skrininq edilir.
+
+### st3-shoulder | stroke | 2 | 2
+Q: A weak arm after stroke hangs and the shoulder becomes painful. What is a common cause?
+QA: İnsultdan sonra zəif qol sallanır və çiyin ağrılı olur. Ümumi səbəb nədir?
++ Shoulder subluxation from weak muscles and poor positioning || Zəif əzələlər və pis yerləşdirmədən çiyin yarımçıxığı
+- A new stroke in the other hemisphere || Digər yarımkürədə yeni insult
+- Gout || Podaqra
+- Heart attack || İnfarkt
+W: Supporting the arm and careful handling reduce hemiplegic shoulder pain.
+WA: Qolu dəstəkləmək və diqqətli davranmaq hemiplegik çiyin ağrısını azaldır.
+
+### st3-spasticity | stroke | 2 | 3
+Q: Months after a stroke, the arm is stiff and bent at the elbow and wrist. Which injected treatment relaxes the overactive muscles?
+QA: İnsultdan aylar sonra qol sərtdir və dirsəkdə və biləkdə bükülüdür. Hansı inyeksiya müalicəsi həddən artıq aktiv əzələləri boşaldır?
++ Botulinum toxin || Botulinum toksini
+- Insulin || İnsulin
+- Penicillin || Penisilin
+- Adrenaline || Adrenalin
+W: Botulinum toxin blocks acetylcholine release at the nerve terminal, weakening chosen muscles for about three months. It works best with stretching and therapy.
+WA: Botulinum toksini sinir ucunda asetilxolin ifrazını bloklayır və seçilmiş əzələləri təxminən üç ay zəiflədir. Uzanma və terapiya ilə birlikdə ən yaxşı işləyir.
+
+### st3-neglect-test | stroke | 2 | 2
+Q: A patient asked to cross out every line on a page crosses out only the lines on the right. Where is the lesion most likely?
+QA: Səhifədəki bütün xətləri pozmağı xahiş edilən xəstə yalnız sağdakı xətləri pozur. Zədə ən çox harada ola bilər?
++ Right parietal lobe || Sağ təpə payı
+- Left parietal lobe || Sol təpə payı
+- Cerebellum || Beyincik
+- Spinal cord || Onurğa beyni
+W: Left-sided neglect from right parietal damage is common and severe. Line cancellation and line bisection tests pick it up at the bedside.
+WA: Sağ təpə zədəsindən sol tərəfli neqlekt yayılmış və ağırdır. Xətt pozma və xəttin yarıya bölünməsi testləri onu yataq başında aşkar edir.
+
+### st3-pure-motor-ic | stroke | 2 | 3
+Q: A small infarct in the posterior limb of the internal capsule causes what?
+QA: Daxili kapsulun arxa ayağında kiçik infarkt nəyə səbəb olur?
++ Equal weakness of the face, arm and leg on the opposite side, without sensory loss || Qarşı tərəfdə hissiyyat itkisi olmadan üz, qol və ayağın bərabər zəifliyi
+- Loss of speech only || Yalnız nitq itkisi
+- Blindness in one eye || Bir gözdə korluq
+- Neglect of the left side || Sol tərəfin neqlekti
+W: The fibres are packed tightly there, so a tiny lacune affects face, arm and leg together. Cortical strokes usually spread the weakness unevenly and add cortical signs.
+WA: Liflər orada sıx yığılıb, ona görə kiçik lakun üzü, qolu və ayağı birlikdə tutur. Qabıq insultları adətən zəifliyi qeyri-bərabər yayır və qabıq əlamətləri əlavə edir.
+
+### st3-ataxic-hemiparesis | stroke | 3 | 3
+Q: A lacunar stroke causes weakness and clumsiness of the same leg and arm on one side. What is this syndrome called?
+QA: Lakunar insult bir tərəfdə eyni ayaq və qolda zəiflik və yöndəmsizlik yaradır. Bu sindrom necə adlanır?
++ Ataxic hemiparesis || Ataktik hemiparez
+- Locked-in syndrome || Qapalı adam sindromu
+- Gerstmann syndrome || Gerstman sindromu
+- Balint syndrome || Balint sindromu
+W: The five classic lacunar syndromes: pure motor, pure sensory, sensorimotor, ataxic hemiparesis, and dysarthria-clumsy hand.
+WA: Beş klassik lakunar sindrom: saf hərəki, saf hissi, hissi-hərəki, ataktik hemiparez və dizartriya-yöndəmsiz əl.
+
+### st3-balint | stroke | 3 | 3
+Q: After strokes in both parietal-occipital regions, a man can see single objects but cannot take in a whole scene, cannot reach accurately and cannot shift his gaze. What is this?
+QA: Hər iki təpə-ənsə nahiyəsində insultlardan sonra kişi tək obyektləri görə bilir, amma bütöv mənzərəni qavraya bilmir, dəqiq uzana bilmir və baxışını dəyişə bilmir. Bu nədir?
++ Balint syndrome || Balint sindromu
+- Anton syndrome || Anton sindromu
+- Wernicke aphasia || Vernike afaziyası
+- Horner syndrome || Horner sindromu
+W: Balint syndrome combines simultanagnosia, optic ataxia and oculomotor apraxia. Watershed strokes between the MCA and PCA are a classic cause.
+WA: Balint sindromu simultanaqnoziyanı, optik ataksiyanı və okulomotor apraksiyanı birləşdirir. MCA və PCA arasındakı sərhəd zonası insultları klassik səbəbdir.
+
+### st3-anton | stroke | 3 | 3
+Q: After strokes in both occipital lobes, a woman is blind but insists she can see and makes up descriptions. What is this?
+QA: Hər iki ənsə payında insultlardan sonra qadın kordur, amma görə bildiyini israr edir və təsvirlər uydurur. Bu nədir?
++ Anton syndrome || Anton sindromu
+- Balint syndrome || Balint sindromu
+- Charles Bonnet syndrome || Çarlz Bonne sindromu
+- Optic neuritis || Görmə nevriti
+W: Anton syndrome is cortical blindness with denial of blindness. Pupil reflexes stay normal because the pathway to the midbrain is intact.
+WA: Anton sindromu korluğun inkarı ilə qabıq korluğudur. Bəbək refleksləri normal qalır, çünki orta beyinə gedən yol salamatdır.
+
+### st3-dysarthria-clumsy | stroke | 3 | 3
+Q: A small pontine stroke causes slurred speech and a clumsy hand. Which artery's small branches are usually involved?
+QA: Kiçik körpü insultu dil dolaşıqlığı və yöndəmsiz əl yaradır. Adətən hansı arteriyanın kiçik şaxələri cəlb olunur?
++ Paramedian branches of the basilar artery || Əsas arteriyanın paramedian şaxələri
+- Anterior cerebral artery || Ön beyin arteriyası
+- Ophthalmic artery || Göz arteriyası
+- External carotid artery || Xarici yuxu arteriyası
+W: Lacunes in the base of the pons or the genu of the internal capsule can both cause dysarthria-clumsy hand syndrome.
+WA: Körpünün əsasında və ya daxili kapsulun dizində lakunlar dizartriya-yöndəmsiz əl sindromuna səbəb ola bilər.
+
+### st3-percheron | stroke | 3 | 3
+Q: A single artery supplies both medial thalami in some people. Its blockage causes sudden deep drowsiness and memory loss. Which artery is it?
+QA: Bəzi insanlarda tək arteriya hər iki medial talamusu təmin edir. Onun tıxanması qəfil dərin yuxululuq və yaddaş itkisi yaradır. Bu hansı arteriyadır?
++ Artery of Percheron || Perşeron arteriyası
+- Recurrent artery of Heubner || Heybnerin qayıdan arteriyası
+- Anterior choroidal artery || Ön damar kələfi arteriyası
+- Artery of Adamkiewicz || Adamkeviç arteriyası
+W: This variant branch arises from one posterior cerebral artery and splits to both thalami. Infarcts often show on MRI as matching paramedian thalamic lesions, sometimes with midbrain involvement.
+WA: Bu variant şaxə bir arxa beyin arteriyasından çıxır və hər iki talamusa bölünür. İnfarktlar MRT-də çox vaxt simmetrik paramedian talamik zədələr kimi, bəzən orta beyin cəlb olunmaqla görünür.
+
+### st3-adamkiewicz | stroke | 3 | 3
+Q: The artery of Adamkiewicz is the main blood supply to which region?
+QA: Adamkeviç arteriyası hansı nahiyənin əsas qan təchizatıdır?
++ The lower thoracic and lumbar spinal cord || Aşağı döş və bel onurğa beyni
+- The cerebellum || Beyincik
+- The optic nerve || Görmə siniri
+- The pituitary gland || Hipofiz vəzi
+W: It usually rises on the left between T9 and T12. Its damage during aortic surgery can cause anterior spinal artery syndrome with paraplegia.
+WA: Adətən solda T9 ilə T12 arasında çıxır. Aorta əməliyyatı zamanı zədəsi parapleqiya ilə ön onurğa arteriyası sindromuna səbəb ola bilər.
+
+### st3-hyperglycaemia | stroke | 3 | 3
+Q: Why is very high blood sugar treated in acute stroke?
+QA: Niyə kəskin insultda çox yüksək qan şəkəri müalicə olunur?
++ It is linked to larger infarcts and worse outcomes || Daha böyük infarktlar və daha pis nəticələrlə əlaqəlidir
+- It dissolves the clot || Laxtanı həll edir
+- It protects the penumbra || Penumbranı qoruyur
+- It lowers blood pressure || Qan təzyiqini aşağı salır
+W: Guidelines aim for glucose around 7.8 to 10 mmol/L (140 to 180 mg/dL), avoiding both very high values and hypoglycaemia.
+WA: Tövsiyələr qlükozanı təxminən 7,8-10 mmol/L (140-180 mq/dL) saxlamağı, həm çox yüksək dəyərlərdən, həm də hipoqlikemiyadan qaçmağı hədəfləyir.
+
+### st3-fisher | stroke | 3 | 3
+Q: On CT after subarachnoid haemorrhage, what does a higher modified Fisher grade predict?
+QA: Subaraxnoidal qanaxmadan sonra KT-də daha yüksək modifikasiya olunmuş Fişer dərəcəsi nəyi proqnozlaşdırır?
++ Higher risk of vasospasm || Vazospazmın daha yüksək riskini
+- Lower risk of hydrocephalus || Hidrosefaliyanın daha aşağı riskini
+- Faster recovery || Daha sürətli sağalmanı
+- No change in risk || Riskdə dəyişiklik olmamasını
+W: Thick blood in the cisterns and blood in the ventricles raise the chance of delayed vasospasm days 3 to 14.
+WA: Sisternalarda qalın qan və mədəciklərdə qan 3-14-cü günlərdə gecikmiş vazospazm ehtimalını artırır.
+
+### st3-sentinel | stroke | 3 | 3
+Q: Weeks before a major aneurysm rupture, some patients have a sudden but milder headache. What is it called?
+QA: Böyük anevrizma partlamasından həftələr əvvəl bəzi xəstələrdə qəfil, amma daha yüngül baş ağrısı olur. Bu necə adlanır?
++ A sentinel headache, from a small warning leak || Gözətçi baş ağrısı, kiçik xəbərdaredici sızmadan
+- A cluster headache || Dəstə baş ağrısı
+- A tension headache || Gərginlik baş ağrısı
+- A medication overuse headache || Dərman həddindən artıq istifadəsi baş ağrısı
+W: Recognising a sentinel bleed and securing the aneurysm can prevent a catastrophic rupture.
+WA: Gözətçi qanaxmanı tanımaq və anevrizmanı təhlükəsizləşdirmək fəlakətli partlamanın qarşısını ala bilər.

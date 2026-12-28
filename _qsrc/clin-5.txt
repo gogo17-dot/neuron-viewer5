@@ -1,0 +1,380 @@
+### l2-gcs | localization | 1 | 2
+Q: What three things does the Glasgow Coma Scale score?
+QA: Qlazqo Koma Şkalası hansı üç şeyi qiymətləndirir?
++ Eye opening, verbal response and motor response || Gözün açılması, nitq cavabı və hərəki cavab
+- Pupil size, heart rate and blood pressure || Bəbək ölçüsü, ürək ritmi və qan təzyiqi
+- Reflexes, sensation and strength || Reflekslər, hissiyyat və güc
+- Memory, attention and language || Yaddaş, diqqət və dil
+W: Eyes 1-4, verbal 1-5, motor 1-6: total 3 to 15. A score of 8 or less usually means the patient cannot protect their own airway.
+WA: Gözlər 1-4, nitq 1-5, hərəki 1-6: cəmi 3-dən 15-ə qədər. 8 və ya daha az bal adətən xəstənin öz tənəffüs yolunu qoruya bilmədiyi deməkdir.
+
+### l2-decorticate | localization | 3 | 3
+Q: A comatose patient flexes the arms and extends the legs to pain. Another extends both arms and legs. Which posture suggests the lower lesion?
+QA: Koma vəziyyətində bir xəstə ağrıya qollarını bükür, ayaqlarını açır. Digəri həm qolları, həm ayaqları açır. Hansı postur daha aşağı səviyyəli zədəyə işarə edir?
++ Extension of arms and legs (decerebrate), lesion below the red nucleus || Qolların və ayaqların açılması (deserebrasiya), qırmızı nüvədən aşağı zədə
+- Arm flexion (decorticate), lesion in the medulla || Qolların bükülməsi (dekortikasiya), medullada zədə
+- Both are equally low || Hər ikisi eyni dərəcədə aşağıdır
+- Neither tells you anything about level || Heç biri səviyyə haqqında heç nə demir
+W: Decorticate posturing means damage above the red nucleus; decerebrate posturing means damage between the red and vestibular nuclei, in the brainstem, and carries a worse outlook.
+WA: Dekortikasiya posturu qırmızı nüvədən yuxarı zədə deməkdir; deserebrasiya posturu beyin gövdəsində qırmızı və vestibulyar nüvələr arasında zədə deməkdir və proqnozu daha pisdir.
+
+### l2-brain-death | localization | 3 | 3
+Q: Which finding is NOT compatible with brain death?
+QA: Hansı tapıntı beyin ölümü ilə UYĞUN DEYİL?
++ A cough when the airway is suctioned || Tənəffüs yolu sorulanda öskürək
+- No pupil response to light || Bəbəyin işığa reaksiyasının olmaması
+- No corneal reflex || Buynuz qişa refleksinin olmaması
+- No breathing when carbon dioxide rises during an apnoea test || Apnoe testində karbon dioksid artanda tənəffüsün olmaması
+W: Brain death requires loss of all brainstem reflexes, including cough and gag, and no breathing drive. A cough means the medulla still works.
+WA: Beyin ölümü öskürək və qusma daxil olmaqla bütün beyin gövdəsi reflekslərinin və tənəffüs təkanının itməsini tələb edir. Öskürək medullanın hələ işlədiyini göstərir.
+
+### l2-dolls-eyes | localization | 3 | 3
+Q: In an unconscious patient, turning the head to the right makes both eyes move to the left. What does this tell you?
+QA: Huşsuz xəstədə başı sağa çevirəndə hər iki göz sola hərəkət edir. Bu, nəyi göstərir?
++ The brainstem pathways from the vestibular nuclei to the eye muscles are intact || Vestibulyar nüvələrdən göz əzələlərinə gedən beyin gövdəsi yolları salamatdır
+- The patient is brain dead || Xəstədə beyin ölümü var
+- Both oculomotor nerves are cut || Hər iki gözün hərəki siniri kəsilib
+- The cortex is fully awake || Qabıq tam oyaqdır
+W: The oculocephalic (doll's eye) reflex keeps the eyes on a target as the head turns. It needs the vestibular nuclei, MLF and nerves III and VI, so an intact response means the pons and midbrain are working.
+WA: Okulosefalik (kukla gözü) refleksi baş dönəndə gözləri hədəfdə saxlayır. Bunun üçün vestibulyar nüvələr, MLF və III, VI sinirlər lazımdır, ona görə salamat cavab körpü və orta beynin işlədiyini göstərir.
+
+### l2-cerebellar-peduncles | localization | 2 | 3
+Q: Which cerebellar peduncle carries the main output of the cerebellum to the thalamus and red nucleus?
+QA: Hansı beyincik ayaqcığı beyinciyin əsas çıxışını talamusa və qırmızı nüvəyə daşıyır?
++ Superior cerebellar peduncle || Yuxarı beyincik ayaqcığı
+- Middle cerebellar peduncle || Orta beyincik ayaqcığı
+- Inferior cerebellar peduncle || Aşağı beyincik ayaqcığı
+- Corpus callosum || Döyənək
+W: Output from the deep nuclei, mainly the dentate, leaves through the superior peduncle and crosses in the midbrain. The middle peduncle brings input from the pontine nuclei; the inferior brings spinal and vestibular input.
+WA: Dərin nüvələrdən, əsasən dişli nüvədən çıxış yuxarı ayaqcıqdan çıxır və orta beyində çarpazlaşır. Orta ayaqcıq körpü nüvələrindən giriş, aşağı ayaqcıq isə spinal və vestibulyar giriş gətirir.
+
+### l2-red-nucleus | localization | 3 | 3
+Q: A midbrain lesion causes a third nerve palsy on one side and a coarse tremor of the opposite arm. Which structure is involved besides the third nerve?
+QA: Orta beyin zədəsi bir tərəfdə üçüncü sinir iflici və qarşı qolda kobud tremor yaradır. Üçüncü sinirdən başqa hansı struktur zədələnib?
++ Red nucleus and cerebellar outflow (Benedikt syndrome) || Qırmızı nüvə və beyincik çıxışı (Benedikt sindromu)
+- Cerebral peduncle only || Yalnız beyin ayaqcığı
+- Substantia nigra only || Yalnız qara maddə
+- Medial lemniscus only || Yalnız medial ilgək
+W: Benedikt syndrome is a paramedian midbrain lesion affecting the oculomotor fascicles and the red nucleus with crossed cerebellar fibres, giving contralateral tremor and ataxia.
+WA: Benedikt sindromu gözün hərəki sinirinin liflərini və çarpazlaşmış beyincik lifləri ilə qırmızı nüvəni tutan paramedian orta beyin zədəsidir; qarşı tərəfdə tremor və ataksiya verir.
+
+### l2-facial-colliculus | localization | 3 | 3
+Q: A small lesion in the floor of the fourth ventricle at the facial colliculus damages the abducens nucleus and the facial nerve fibres looping around it. What is the result?
+QA: Dördüncü mədəciyin dibində üz təpəciyində kiçik zədə uzaqlaşdırıcı nüvəni və onun ətrafından ilgək edən üz siniri liflərini zədələyir. Nəticə nədir?
++ Same-side facial weakness and a same-side gaze palsy || Eyni tərəfdə üz zəifliyi və eyni tərəfə baxış iflici
+- Opposite-side hemiplegia only || Yalnız qarşı tərəfdə hemipleqiya
+- Deafness in both ears || Hər iki qulaqda karlıq
+- Loss of smell || İy itkisi
+W: The facial colliculus is the bump made by facial fibres arching over the abducens nucleus. A lesion of the nucleus (not just the nerve) causes a gaze palsy to that side, since the nucleus also drives the opposite medial rectus through the MLF.
+WA: Üz təpəciyi uzaqlaşdırıcı nüvənin üzərindən qövs edən üz liflərinin yaratdığı qabarıqdır. Nüvənin (yalnız sinirin yox) zədəsi həmin tərəfə baxış iflici yaradır, çünki nüvə MLF vasitəsilə qarşı medial düz əzələni də idarə edir.
+
+### l2-nucleus-ambiguus | localization | 2 | 3
+Q: The nucleus ambiguus supplies motor fibres to muscles for which actions?
+QA: İkili nüvə hansı hərəkətlər üçün əzələlərə hərəki liflər verir?
++ Swallowing and speaking (pharynx and larynx) || Udqunma və danışma (udlaq və qırtlaq)
+- Chewing || Çeynəmə
+- Moving the tongue || Dili hərəkət etdirmə
+- Closing the eyes || Gözləri yumma
+W: The nucleus ambiguus in the lateral medulla sends fibres through IX and X to the pharynx, larynx and soft palate. Damage causes dysphagia, hoarseness and a weak gag.
+WA: Lateral medulladakı ikili nüvə IX və X vasitəsilə udlağa, qırtlağa və yumşaq damağa liflər göndərir. Zədəsi disfagiya, xırıltılı səs və zəif qusma refleksi yaradır.
+
+### l2-solitarius | localization | 2 | 3
+Q: Which brainstem nucleus receives taste and information from the heart, lungs and gut?
+QA: Hansı beyin gövdəsi nüvəsi dad və ürək, ağciyər və bağırsaqdan məlumat alır?
++ Nucleus of the solitary tract || Tək yolun nüvəsi
+- Nucleus ambiguus || İkili nüvə
+- Hypoglossal nucleus || Dilaltı nüvə
+- Red nucleus || Qırmızı nüvə
+W: The solitary nucleus is the main visceral sensory nucleus: taste from VII, IX and X in its rostral part, baroreceptor and other visceral input in its caudal part.
+WA: Tək yolun nüvəsi əsas visseral hissi nüvədir: rostral hissəsində VII, IX və X-dən dad, kaudal hissəsində baroreseptor və digər visseral giriş.
+
+### l2-edinger | localization | 2 | 2
+Q: Which nucleus provides the parasympathetic fibres that constrict the pupil?
+QA: Bəbəyi daraldan parasimpatik lifləri hansı nüvə verir?
++ Edinger-Westphal nucleus in the midbrain || Orta beyində Edinger-Vestfal nüvəsi
+- Superior salivatory nucleus in the pons || Körpüdə yuxarı tüpürcək nüvəsi
+- Dorsal motor nucleus of the vagus || Azan sinirin dorsal hərəki nüvəsi
+- Lateral geniculate nucleus || Lateral dizvari nüvə
+W: Fibres from Edinger-Westphal travel with the oculomotor nerve to the ciliary ganglion, then to the sphincter pupillae and ciliary muscle.
+WA: Edinger-Vestfal nüvəsindən gələn liflər gözün hərəki siniri ilə kirpikli qanqliyaya, oradan bəbək sfinkterinə və kirpikli əzələyə gedir.
+
+### l2-light-reflex-path | cranial-nerves | 2 | 3
+Q: Shining a light into one eye constricts both pupils. Which pathway explains the response in the other eye?
+QA: Bir gözə işıq salanda hər iki bəbək daralır. Digər gözdəki cavabı hansı yol izah edir?
++ Each pretectal nucleus projects to both Edinger-Westphal nuclei || Hər pretektal nüvə hər iki Edinger-Vestfal nüvəsinə proyeksiya edir
+- The optic nerves fuse before the chiasm || Görmə sinirləri çarpazlaşmadan əvvəl birləşir
+- The light passes through the nose to the other eye || İşıq burundan digər gözə keçir
+- The facial nerve carries the response || Cavabı üz siniri daşıyır
+W: Optic tract fibres reach the pretectal area, which sends fibres to both Edinger-Westphal nuclei, so each eye's light input drives both pupils: the direct and consensual responses.
+WA: Görmə traktı lifləri pretektal sahəyə çatır, o da hər iki Edinger-Vestfal nüvəsinə liflər göndərir, ona görə hər gözə düşən işıq hər iki bəbəyi idarə edir: birbaşa və konsensual cavablar.
+
+### l2-argyll | cranial-nerves | 3 | 3
+Q: Small irregular pupils that constrict when focusing on a near object but not to light are classic for which disease?
+QA: Yaxın obyektə fokuslananda daralan, amma işığa daralmayan kiçik nizamsız bəbəklər hansı xəstəlik üçün klassikdir?
++ Neurosyphilis (Argyll Robertson pupils) || Neyrosifilis (Arqayl Robertson bəbəkləri)
+- Myasthenia gravis || Miasteniya qravis
+- Horner syndrome || Horner sindromu
+- Optic neuritis || Görmə nevriti
+W: Light-near dissociation with small irregular pupils points to a lesion near the pretectal area, sparing the separate near-response pathway. Diabetes can do the same.
+WA: Kiçik nizamsız bəbəklərlə işıq-yaxın dissosiasiyası ayrı yaxın cavab yolunu saxlayan pretektal sahəyə yaxın zədəyə işarə edir. Diabet də eyni şeyi edə bilər.
+
+### l2-adie | cranial-nerves | 3 | 3
+Q: A young woman notices one pupil is larger. It reacts very slowly to light and to near focus, and her knee reflexes are absent. What is this?
+QA: Gənc qadın bir bəbəyinin böyük olduğunu görür. O, işığa və yaxına fokusa çox yavaş reaksiya verir, diz refleksləri isə yoxdur. Bu nədir?
++ Holmes-Adie (tonic) pupil || Holms-Eydi (tonik) bəbəyi
+- Third nerve palsy from an aneurysm || Anevrizmadan üçüncü sinir iflici
+- Horner syndrome || Horner sindromu
+- Argyll Robertson pupil || Arqayl Robertson bəbəyi
+W: Damage to the ciliary ganglion makes the pupil large and slow. Lost reflexes complete Holmes-Adie syndrome. It is benign; eye movements and lids are normal, unlike a third nerve palsy.
+WA: Kirpikli qanqliyanın zədəsi bəbəyi böyük və yavaş edir. Reflekslərin itməsi Holms-Eydi sindromunu tamamlayır. Xoşxassəlidir; üçüncü sinir iflicindən fərqli olaraq göz hərəkətləri və qapaqlar normaldır.
+
+### l2-cn3-position | cranial-nerves | 1 | 2
+Q: With a complete right oculomotor nerve palsy, how does the right eye sit?
+QA: Tam sağ gözün hərəki siniri iflicində sağ göz necə yerləşir?
++ Down and out, with a droopy lid and a large pupil || Aşağı və xaricə, sallaq qapaq və böyük bəbəklə
+- Up and in, with a small pupil || Yuxarı və içəri, kiçik bəbəklə
+- Straight ahead, unable to look out || Düz irəli, xaricə baxa bilmir
+- Turned in toward the nose only || Yalnız buruna doğru içəri dönmüş
+W: Only the lateral rectus (VI) and superior oblique (IV) still work, pulling the eye out and down. Levator palpebrae and pupil fibres also run in III.
+WA: Yalnız lateral düz (VI) və yuxarı çəp (IV) əzələlər işləyir və gözü xaricə və aşağı çəkir. Yuxarı qapağı qaldıran əzələ və bəbək lifləri də III-də gedir.
+
+### l2-cn6 | cranial-nerves | 1 | 1
+Q: A patient's left eye cannot turn outward and he sees double, worse looking to the left. Which nerve?
+QA: Xəstənin sol gözü xaricə dönə bilmir və o, sola baxanda daha çox ikigörmə görür. Hansı sinir?
++ Left abducens nerve || Sol uzaqlaşdırıcı sinir
+- Left trochlear nerve || Sol blok siniri
+- Right abducens nerve || Sağ uzaqlaşdırıcı sinir
+- Left oculomotor nerve || Sol gözün hərəki siniri
+W: The abducens supplies the lateral rectus, which turns the eye outward. Horizontal double vision is worst when looking toward the weak muscle.
+WA: Uzaqlaşdırıcı sinir gözü xaricə döndərən lateral düz əzələni təmin edir. Üfüqi ikigörmə zəif əzələ tərəfə baxanda ən güclü olur.
+
+### l2-ramsay-hunt | cranial-nerves | 3 | 3
+Q: A man has a painful blistering rash in his ear canal, then right facial weakness and right ear hearing loss. Which virus is responsible?
+QA: Kişidə qulaq kanalında ağrılı qabarcıqlı səpgi, sonra sağ üz zəifliyi və sağ qulaqda eşitmə itkisi yaranır. Hansı virus səbəbdir?
++ Varicella-zoster virus (Ramsay Hunt syndrome) || Suçiçəyi-zoster virusu (Ramsay Hant sindromu)
+- Herpes simplex type 2 || Herpes simpleks 2-ci tip
+- HIV || İİV
+- Influenza || Qrip
+W: Reactivated zoster in the geniculate ganglion of the facial nerve causes facial palsy with ear vesicles, often with VIII involvement. It has a worse outlook than Bell's palsy; antivirals and steroids are given.
+WA: Üz sinirinin dizvari qanqliyasında yenidən aktivləşmiş zoster qulaqda qabarcıqlarla üz iflici, çox vaxt VIII sinirin tutulması ilə yaradır. Bell iflicindən pis proqnozludur; antiviral dərmanlar və steroidlər verilir.
+
+### l2-hyperacusis | cranial-nerves | 3 | 3
+Q: In Bell's palsy, why can normal sounds seem painfully loud on the affected side?
+QA: Bell iflicində niyə zədələnmiş tərəfdə normal səslər ağrılı dərəcədə yüksək görünə bilər?
++ The stapedius muscle, supplied by the facial nerve, no longer damps loud sounds || Üz siniri ilə təmin olunan üzəngi əzələsi artıq yüksək səsləri zəiflətmir
+- The cochlea is inflamed || İlbiz iltihablanıb
+- The trigeminal nerve controls hearing || Eşitməni üçlü sinir idarə edir
+- The ear canal is blocked || Qulaq kanalı bağlanıb
+W: The facial nerve gives a branch to stapedius, which stiffens the ossicles. Hyperacusis means the lesion is proximal to that branch, as is usual in Bell's palsy.
+WA: Üz siniri eşitmə sümükciklərini bərkidən üzəngi əzələsinə şaxə verir. Hiperakuziya zədənin bu şaxədən proksimal olduğunu göstərir, Bell iflicində olduğu kimi.
+
+### l2-taste | cranial-nerves | 2 | 2
+Q: Which nerve carries taste from the front two-thirds of the tongue?
+QA: Dilin ön üçdə iki hissəsindən dadı hansı sinir daşıyır?
++ Facial nerve, through the chorda tympani || Üz siniri, təbil simi vasitəsilə
+- Glossopharyngeal nerve || Dil-udlaq siniri
+- Hypoglossal nerve || Dilaltı sinir
+- Trigeminal nerve, mandibular branch || Üçlü sinirin alt çənə şaxəsi
+W: The chorda tympani (VII) carries taste from the anterior two-thirds, travelling with the lingual nerve (V3), which carries general sensation. IX carries taste from the back third.
+WA: Təbil simi (VII) ön üçdə ikidən dadı daşıyır və ümumi hissiyyatı daşıyan dil siniri (V3) ilə birlikdə gedir. IX arxa üçdə birdən dadı daşıyır.
+
+### l2-accessory | cranial-nerves | 2 | 2
+Q: After a lymph node biopsy in the side of the neck, a patient cannot shrug the left shoulder well. Which nerve was injured?
+QA: Boynun yan tərəfində limfa düyünü biopsiyasından sonra xəstə sol çiynini yaxşı qaldıra bilmir. Hansı sinir zədələnib?
++ Left accessory nerve (trapezius) || Sol əlavə sinir (trapesiyəvari əzələ)
+- Left long thoracic nerve || Sol uzun döş siniri
+- Left phrenic nerve || Sol diafraqma siniri
+- Left hypoglossal nerve || Sol dilaltı sinir
+W: The spinal accessory nerve crosses the posterior triangle of the neck superficially and is easily injured there, weakening trapezius.
+WA: Onurğa əlavə siniri boynun arxa üçbucağını səthdən keçir və orada asanlıqla zədələnir, trapesiyəvari əzələni zəiflədir.
+
+### l2-scm | cranial-nerves | 3 | 3
+Q: Weakness of the right sternocleidomastoid makes it hard to turn the head toward which side?
+QA: Sağ döş-körpücük-məməyəbənzər əzələnin zəifliyi başı hansı tərəfə çevirməyi çətinləşdirir?
++ To the left || Sola
+- To the right || Sağa
+- Upward only || Yalnız yuxarı
+- It does not affect head turning || Başı çevirməyə təsir etmir
+W: Each sternocleidomastoid turns the face toward the opposite side. A right accessory nerve lesion weakens turning to the left.
+WA: Hər döş-körpücük-məməyəbənzər əzələ üzü qarşı tərəfə çevirir. Sağ əlavə sinir zədəsi sola çevirməni zəiflədir.
+
+### l2-gag | cranial-nerves | 2 | 2
+Q: Which nerves carry the two limbs of the gag reflex?
+QA: Qusma refleksinin iki qolunu hansı sinirlər daşıyır?
++ Glossopharyngeal in, vagus out || Dil-udlaq giriş, azan çıxış
+- Trigeminal in, facial out || Üçlü giriş, üz çıxış
+- Vagus in, hypoglossal out || Azan giriş, dilaltı çıxış
+- Facial in, glossopharyngeal out || Üz giriş, dil-udlaq çıxış
+W: Touching the back of the throat is sensed by IX; the pharyngeal muscles contract through X.
+WA: Boğazın arxasına toxunmanı IX hiss edir; udlaq əzələləri X vasitəsilə yığılır.
+S: cn-drill/ | Try the reflex lab → | Refleks laboratoriyasını yoxla →
+
+### l2-jaw-jerk | cranial-nerves | 3 | 3
+Q: A brisk jaw jerk together with brisk limb reflexes suggests a lesion where?
+QA: Canlı ətraf refleksləri ilə birlikdə canlı çənə refleksi zədənin harada olduğunu göstərir?
++ Above the pons, affecting upper motor neurons on both sides || Körpüdən yuxarı, hər iki tərəfdə yuxarı motor neyronlarını tutan
+- In the cervical spinal cord only || Yalnız boyun onurğa beynində
+- In the peripheral nerves || Periferik sinirlərdə
+- In the muscles || Əzələlərdə
+W: The jaw jerk is a trigeminal reflex in the pons. Brisk arm and leg reflexes with a normal jaw jerk point to the cervical cord; a brisk jaw jerk places the upper motor neuron damage higher.
+WA: Çənə refleksi körpüdə üçlü sinir refleksidir. Normal çənə refleksi ilə canlı qol və ayaq refleksləri boyun onurğa beyninə işarə edir; canlı çənə refleksi yuxarı motor neyron zədəsini daha yuxarıda yerləşdirir.
+
+### l2-pseudobulbar | localization | 3 | 3
+Q: After strokes in both hemispheres, a patient has slurred speech, trouble swallowing and bursts of laughing or crying that don't match his mood. What is this?
+QA: Hər iki yarımkürədə insultlardan sonra xəstədə dizartriya, udqunma çətinliyi və əhvalına uyğun gəlməyən gülmə və ya ağlama tutmaları var. Bu nədir?
++ Pseudobulbar palsy from bilateral corticobulbar damage || Hər iki tərəfli kortikobulbar zədədən psevdobulbar iflic
+- Bulbar palsy from medullary motor neuron loss || Medullar motor neyron itkisindən bulbar iflic
+- Myasthenia gravis || Miasteniya qravis
+- Bell's palsy on both sides || Hər iki tərəfdə Bell iflici
+W: Pseudobulbar palsy is upper motor neuron: spastic tongue, brisk jaw jerk and emotional lability. True bulbar palsy is lower motor neuron, with a wasted fasciculating tongue.
+WA: Psevdobulbar iflic yuxarı motor neyron tiplidir: spastik dil, canlı çənə refleksi və emosional labillik. Əsl bulbar iflic aşağı motor neyron tiplidir, atrofik, fassikulyasiyalı dillə.
+
+### l2-thalamic-pain | localization | 3 | 3
+Q: Months after a thalamic stroke, a patient develops burning pain over the numb side of the body, set off by light touch. What is this?
+QA: Talamik insultdan aylar sonra xəstədə bədənin keyimiş tərəfində yüngül toxunma ilə başlayan yandırıcı ağrı yaranır. Bu nədir?
++ Central post-stroke pain (Dejerine-Roussy syndrome) || Mərkəzi insultdan sonrakı ağrı (Dejerin-Russi sindromu)
+- A new peripheral neuropathy || Yeni periferik neyropatiya
+- A new stroke in the cortex || Qabıqda yeni insult
+- Muscle cramps || Əzələ qıcolmaları
+W: Damage to the sensory thalamus can leave abnormal pain processing on the opposite side. Ordinary painkillers help little; drugs like amitriptyline or gabapentinoids are used.
+WA: Hissi talamusun zədəsi qarşı tərəfdə ağrının anormal emalına səbəb ola bilər. Adi ağrıkəsicilər az kömək edir; amitriptilin və ya qabapentinoidlər kimi dərmanlar istifadə olunur.
+
+### l2-anosognosia | localization | 3 | 3
+Q: After a right hemisphere stroke, a woman with a paralysed left arm insists her arm is fine. What is this called?
+QA: Sağ yarımkürə insultundan sonra sol qolu iflic olan qadın qolunun yaxşı olduğunu israr edir. Bu necə adlanır?
++ Anosognosia || Anozoqnoziya
+- Aphasia || Afaziya
+- Apraxia || Apraksiya
+- Agraphia || Aqrafiya
+W: Unawareness of one's own deficit is common after right parietal damage, often with neglect. It makes rehabilitation harder because the patient does not see the problem.
+WA: Öz qüsurundan xəbərsizlik sağ təpə zədəsindən sonra tez-tez olur, çox vaxt laqeydliklə. Xəstə problemi görmədiyi üçün reabilitasiyanı çətinləşdirir.
+
+### l2-apraxia | localization | 3 | 3
+Q: A patient with normal strength and understanding cannot show how to use a comb when asked, but combs his hair without thinking in the morning. Which deficit is this?
+QA: Gücü və anlaması normal olan xəstə soruşulanda daraqdan necə istifadə etməyi göstərə bilmir, amma səhər fikirləşmədən saçını darayır. Bu, hansı qüsurdur?
++ Ideomotor apraxia || İdeomotor apraksiya
+- Ataxia || Ataksiya
+- Aphasia || Afaziya
+- Neglect || Laqeydlik
+W: Apraxia is loss of learned skilled movements on command, without weakness or poor comprehension. It is usually caused by left parietal or frontal damage.
+WA: Apraksiya zəiflik və ya anlama pozğunluğu olmadan öyrənilmiş məharətli hərəkətlərin əmrlə icrasının itməsidir. Adətən sol təpə və ya alın zədəsindən yaranır.
+
+### l2-cortical-blindness | localization | 3 | 3
+Q: After strokes in both occipital lobes, a man is blind but his pupils react normally to light, and he denies being blind. What is this?
+QA: Hər iki ənsə payında insultlardan sonra kişi kordur, amma bəbəkləri işığa normal reaksiya verir və o, kor olduğunu inkar edir. Bu nədir?
++ Cortical blindness with Anton syndrome || Anton sindromu ilə qabıq korluğu
+- Bilateral optic neuritis || İkitərəfli görmə nevriti
+- Bitemporal hemianopia || Bitemporal hemianopiya
+- Bilateral third nerve palsy || İkitərəfli üçüncü sinir iflici
+W: The light reflex runs through the pretectum, not the visual cortex, so pupils still react. Denying the blindness is Anton syndrome, often after a top-of-basilar stroke affecting both PCAs.
+WA: İşıq refleksi görmə qabığından yox, pretektumdan keçir, ona görə bəbəklər hələ reaksiya verir. Korluğu inkar etmək Anton sindromudur, çox vaxt hər iki PCA-nı tutan bazilyar zirvə insultundan sonra.
+
+### l2-sma | localization | 3 | 3
+Q: A tumour on the medial frontal lobe near the top of the head causes weakness of which body part first?
+QA: Başın təpəsinə yaxın medial alın payındakı şiş əvvəlcə bədənin hansı hissəsinin zəifliyinə səbəb olur?
++ The opposite leg || Qarşı ayaq
+- The opposite hand || Qarşı əl
+- The face on the same side || Eyni tərəfdə üz
+- Both arms || Hər iki qol
+W: The leg area of the motor homunculus lies on the medial surface. A parasagittal meningioma can even weaken both legs and mimic a spinal cord problem.
+WA: Motor homunkulusun ayaq sahəsi medial səthdədir. Parasaqittal meningioma hətta hər iki ayağı zəiflədə və onurğa beyni problemini təqlid edə bilər.
+
+### l2-frontal-eye-field | localization | 3 | 3
+Q: In an acute large left frontal stroke, which way do the eyes usually look?
+QA: Kəskin böyük sol alın insultunda gözlər adətən hansı tərəfə baxır?
++ Toward the left, the side of the lesion || Sola, zədə tərəfinə
+- Toward the right, away from the lesion || Sağa, zədədən uzağa
+- Straight up || Düz yuxarı
+- Toward the nose on both sides || Hər iki tərəfdə buruna doğru
+W: Each frontal eye field drives gaze to the opposite side. If the left one is damaged, the right field pushes the eyes to the left: "the eyes look at the lesion". A seizure focus does the opposite.
+WA: Hər frontal göz sahəsi baxışı qarşı tərəfə yönəldir. Sol zədələnibsə, sağ sahə gözləri sola itələyir: "gözlər zədəyə baxır". Tutma ocağı isə əksini edir.
+
+### l2-pontine-gaze | localization | 3 | 3
+Q: In a large right pontine stroke, which way do the eyes deviate?
+QA: Böyük sağ körpü insultunda gözlər hansı tərəfə sapır?
++ To the left, away from the lesion || Sola, zədədən uzağa
+- To the right, toward the lesion || Sağa, zədəyə doğru
+- Downward || Aşağı
+- They stay in the middle and cannot move || Ortada qalır və hərəkət edə bilmir
+W: The pontine gaze centre (PPRF and abducens nucleus) drives gaze to its own side. When the right one is damaged, the eyes drift to the left, the opposite pattern to a frontal lesion.
+WA: Körpü baxış mərkəzi (PPRF və uzaqlaşdırıcı nüvə) baxışı öz tərəfinə yönəldir. Sağ zədələnəndə gözlər sola sürüşür; bu, alın zədəsinin əks mənzərəsidir.
+
+### l2-hearing-bilateral | localization | 3 | 3
+Q: Why does a stroke in one primary auditory cortex not cause deafness in one ear?
+QA: Niyə bir ilkin eşitmə qabığında insult bir qulaqda karlığa səbəb olmur?
++ Each ear's pathway projects to both sides from the brainstem upward || Hər qulağın yolu beyin gövdəsindən yuxarı hər iki tərəfə proyeksiya edir
+- The auditory cortex is in the cerebellum || Eşitmə qabığı beyincikdədir
+- Hearing does not use the cortex || Eşitmə qabıqdan istifadə etmir
+- Each ear connects only to its own side || Hər qulaq yalnız öz tərəfi ilə əlaqəlidir
+W: From the cochlear nuclei, fibres ascend on both sides through the superior olive and lateral lemniscus. One-sided deafness means a lesion of the cochlea, the eighth nerve or the cochlear nucleus.
+WA: İlbiz nüvələrindən liflər yuxarı zeytun və lateral ilgək vasitəsilə hər iki tərəfdə qalxır. Birtərəfli karlıq ilbizin, səkkizinci sinirin və ya ilbiz nüvəsinin zədəsi deməkdir.
+
+### l2-tinel | peripheral | 2 | 2
+Q: Tapping over the wrist sends tingling into the thumb, index and middle fingers. What does this support?
+QA: Biləyin üzərinə döyəcləmək baş, şəhadət və orta barmaqlara gizildəmə göndərir. Bu nəyi dəstəkləyir?
++ Median nerve compression at the carpal tunnel || Karpal tuneldə ortanc sinirin sıxılması
+- C8 radiculopathy || C8 radikulopatiyası
+- Ulnar nerve compression || Dirsək sinirinin sıxılması
+- A stroke in the motor cortex || Motor qabıqda insult
+W: Tinel's sign is tingling in a nerve's territory when it is tapped over a site of irritation or regrowth. Nerve conduction studies confirm carpal tunnel syndrome.
+WA: Tinel əlaməti sinirin qıcıqlandığı və ya bərpa olunduğu yerin üzərinə döyəcləyəndə onun ərazisində gizildəmədir. Sinir keçiriciliyi müayinələri karpal tunel sindromunu təsdiqləyir.
+
+### l2-sciatica | spinal-cord | 2 | 2
+Q: Pain shooting from the buttock down the back of the leg, worse with a straight leg raise, most often comes from which problem?
+QA: Ombadan ayağın arxası boyunca enən, düz ayaq qaldırma ilə pisləşən ağrı ən çox hansı problemdən olur?
++ A lumbar disc pressing on the L5 or S1 root || L5 və ya S1 kökünə təzyiq edən bel diski
+- A stroke in the motor cortex || Motor qabıqda insult
+- Carpal tunnel syndrome || Karpal tunel sindromu
+- A cerebellar tumour || Beyincik şişi
+W: L4-L5 discs usually press on L5 (weak big toe lifting, numb top of foot); L5-S1 discs press on S1 (lost ankle reflex, numb outer foot).
+WA: L4-L5 diskləri adətən L5-ə təzyiq edir (baş barmağı qaldırmanın zəifliyi, ayağın üstünün keyiməsi); L5-S1 diskləri S1-ə təzyiq edir (axil refleksinin itməsi, ayağın xarici kənarının keyiməsi).
+
+### l2-l4 | spinal-cord | 2 | 3
+Q: A disc compresses the L4 root. Which finding is most typical?
+QA: Disk L4 kökünü sıxır. Hansı tapıntı ən tipikdir?
++ Reduced knee reflex with weak knee extension || Diz refleksinin zəifləməsi və dizin açılmasının zəifliyi
+- Lost ankle reflex || Axil refleksinin itməsi
+- Weak hand grip || Əl sıxmasının zəifliyi
+- Lost biceps reflex || Biseps refleksinin itməsi
+W: L3 and L4 supply quadriceps and the knee reflex. L4 numbness affects the inner shin.
+WA: L3 və L4 dördbaşlı əzələni və diz refleksini təmin edir. L4 keyiməsi baldırın daxili hissəsini tutur.
+
+### l2-c7 | spinal-cord | 2 | 3
+Q: A neck disc presses on the C7 root. What is expected?
+QA: Boyun diski C7 kökünə təzyiq edir. Nə gözlənilir?
++ Reduced triceps reflex and numb middle finger || Triseps refleksinin zəifləməsi və orta barmağın keyiməsi
+- Reduced biceps reflex and numb thumb || Biseps refleksinin zəifləməsi və baş barmağın keyiməsi
+- Reduced knee reflex || Diz refleksinin zəifləməsi
+- Weak shoulder shrug || Çiyin qaldırmanın zəifliyi
+W: C7 supplies triceps and wrist extensors, the triceps reflex and the middle finger.
+WA: C7 trisepsi və bilək açıcılarını, triseps refleksini və orta barmağı təmin edir.
+
+### l2-c5 | spinal-cord | 2 | 3
+Q: Weakness lifting the arm out to the side with numbness over the outer shoulder points to which root?
+QA: Qolu yana qaldırmanın zəifliyi və çiyinin xarici səthinin keyiməsi hansı kökə işarə edir?
++ C5 || C5
+- C8 || C8
+- T1 || T1
+- L5 || L5
+W: C5 supplies deltoid and biceps and the skin over the deltoid ("regimental badge" area).
+WA: C5 deltaşəkilli əzələni, bisepsi və deltaşəkilli əzələ üzərindəki dərini təmin edir.
+
+### l2-c8-t1 | spinal-cord | 3 | 3
+Q: Wasting of the small muscles of the hand with numbness along the inner forearm suggests which roots?
+QA: Bazunun daxili səthi boyunca keyimə ilə əlin kiçik əzələlərinin atrofiyası hansı köklərə işarə edir?
++ C8 and T1 || C8 və T1
+- C5 and C6 || C5 və C6
+- L4 and L5 || L4 və L5
+- S1 and S2 || S1 və S2
+W: The intrinsic hand muscles are supplied mainly by T1 (with C8). A Pancoast tumour, a cervical rib or Klumpke's palsy can damage these roots.
+WA: Əlin daxili əzələləri əsasən T1 (C8 ilə) tərəfindən təmin olunur. Pankost şişi, boyun qabırğası və ya Klumpke iflici bu kökləri zədələyə bilər.
+
+### l2-erb | peripheral | 3 | 3
+Q: After a difficult birth with a pulled neck, a baby's arm hangs at the side, turned in, with the wrist bent ("waiter's tip"). Which roots were injured?
+QA: Boynun dartıldığı çətin doğuşdan sonra körpənin qolu yanda asılı qalır, içəri dönüb, biləyi bükülüb ("ofisiant bəxşişi"). Hansı köklər zədələnib?
++ C5 and C6 (Erb's palsy) || C5 və C6 (Erb iflici)
+- C8 and T1 (Klumpke's palsy) || C8 və T1 (Klumpke iflici)
+- L4 and L5 || L4 və L5
+- The radial nerve only || Yalnız mil siniri
+W: Stretching the upper brachial plexus paralyses shoulder abductors, external rotators and elbow flexors, leaving the arm adducted and internally rotated.
+WA: Yuxarı bazu kələfinin dartılması çiyni aparan, xaricə fırladan və dirsəyi bükən əzələləri iflic edir, qol yaxınlaşmış və içəri fırlanmış qalır.

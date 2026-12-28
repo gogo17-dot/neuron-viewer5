@@ -1,0 +1,449 @@
+### sc-brown-sequard-sides | spinal-cord | 2 | 2
+Q: A knife wound cuts the right half of the spinal cord at T8. Below the lesion, which pattern do you expect?
+QA: Bıçaq yarası onurğa beyninin sağ yarısını T8 səviyyəsində kəsir. Zədədən aşağıda hansı mənzərə gözlənilir?
++ Right leg weak with lost vibration; left side lost pain and temperature || Sağ ayaq zəif və vibrasiya itib; sol tərəfdə ağrı və temperatur itib
+- Right leg weak; right side lost pain and temperature || Sağ ayaq zəif; sağ tərəfdə ağrı və temperatur itib
+- Left leg weak with lost vibration; right side lost pain and temperature || Sol ayaq zəif və vibrasiya itib; sağ tərəfdə ağrı və temperatur itib
+- Both legs weak; vibration preserved on both sides || Hər iki ayaq zəif; vibrasiya hər iki tərəfdə qalıb
+W: Corticospinal and dorsal column fibres are already on their own side in the cord, so weakness and lost vibration are on the side of the cut. Spinothalamic fibres cross within one or two segments of entry, so pain and temperature are lost on the opposite side.
+WA: Kortikospinal və arxa sütun lifləri onurğa beynində artıq öz tərəfindədir, ona görə zəiflik və vibrasiya itkisi kəsik tərəfindədir. Spinotalamik liflər girişdən bir-iki seqment sonra çarpazlaşır, ona görə ağrı və temperatur qarşı tərəfdə itir.
+
+### sc-anterior-spinal | spinal-cord | 2 | 2
+Q: After aortic surgery, a patient cannot move his legs and cannot feel pinprick below T10, but can still feel a tuning fork on both feet. Which artery is most likely affected?
+QA: Aorta əməliyyatından sonra xəstə ayaqlarını hərəkət etdirə bilmir və T10-dan aşağı iynə batmasını hiss etmir, amma hər iki ayaqda kamertonu hiss edir. Ən çox hansı arteriya zədələnib?
++ Anterior spinal artery || Ön onurğa arteriyası
+- Posterior spinal arteries || Arxa onurğa arteriyaları
+- Posterior inferior cerebellar artery || Arxa aşağı beyincik arteriyası
+- Middle cerebral artery || Orta beyin arteriyası
+W: The anterior spinal artery supplies the front two-thirds of the cord: corticospinal tracts, spinothalamic tracts and anterior horns. The dorsal columns, supplied by the posterior spinal arteries, are spared, so vibration and position sense remain.
+WA: Ön onurğa arteriyası onurğa beyninin ön üçdə iki hissəsini qidalandırır: kortikospinal yollar, spinotalamik yollar və ön buynuzlar. Arxa onurğa arteriyalarının qidalandırdığı arxa sütunlar salamat qalır, ona görə vibrasiya və mövqe hissi qalır.
+
+### sc-central-cord-cape | spinal-cord | 2 | 2
+Q: A patient with a syrinx in the cervical cord loses pain and temperature sensation over both shoulders and arms, but touch is normal. Why?
+QA: Boyun onurğa beynində siringomiyeliyası olan xəstə hər iki çiyin və qolda ağrı və temperatur hissini itirir, amma toxunma normaldır. Niyə?
++ The cavity cuts the crossing spinothalamic fibres in the anterior white commissure || Boşluq ön ağ bitişmədə çarpazlaşan spinotalamik lifləri kəsir
+- The cavity destroys the dorsal columns first || Boşluq əvvəlcə arxa sütunları məhv edir
+- The cavity compresses the dorsal roots outside the cord || Boşluq onurğa beyninin xaricində arxa kökləri sıxır
+- The cavity blocks the corticospinal tract || Boşluq kortikospinal yolu bağlayır
+W: Pain and temperature fibres cross in front of the central canal. A central cavity cuts them at the affected levels only, on both sides, giving a cape-like loss. Dorsal columns do not cross there, so touch and vibration are spared.
+WA: Ağrı və temperatur lifləri mərkəzi kanalın önündən çarpazlaşır. Mərkəzi boşluq onları yalnız zədələnmiş səviyyələrdə, hər iki tərəfdə kəsir və pelerin şəkilli itki yaradır. Arxa sütunlar orada çarpazlaşmır, ona görə toxunma və vibrasiya qalır.
+
+### sc-b12 | spinal-cord | 2 | 2
+Q: A vegan with untreated vitamin B12 deficiency has lost vibration sense in the feet, has a positive Romberg test and brisk knee reflexes. Which cord regions are affected?
+QA: Müalicə olunmamış B12 vitamini çatışmazlığı olan veqanda ayaqlarda vibrasiya hissi itib, Romberq testi müsbətdir və diz refleksləri canlıdır. Onurğa beyninin hansı hissələri zədələnib?
++ Dorsal columns and lateral corticospinal tracts || Arxa sütunlar və lateral kortikospinal yollar
+- Anterior horns only || Yalnız ön buynuzlar
+- Spinothalamic tracts only || Yalnız spinotalamik yollar
+- Dorsal roots only || Yalnız arxa köklər
+W: Subacute combined degeneration damages the dorsal columns (lost vibration and position, sensory ataxia, positive Romberg) and the lateral corticospinal tracts (upper motor neuron signs).
+WA: Yarımkəskin kombinə degenerasiya arxa sütunları (vibrasiya və mövqe itkisi, hissi ataksiya, müsbət Romberq) və lateral kortikospinal yolları (yuxarı motor neyron əlamətləri) zədələyir.
+
+### sc-tabes | spinal-cord | 2 | 3
+Q: Which disease classically destroys the dorsal columns and dorsal roots, causing a stamping gait, lightning pains and lost reflexes?
+QA: Hansı xəstəlik klassik olaraq arxa sütunları və arxa kökləri məhv edir, döyəcləyən yeriş, ildırımvari ağrılar və reflekslərin itməsinə səbəb olur?
++ Tabes dorsalis (neurosyphilis) || Tabes dorsalis (neyrosifilis)
+- Amyotrophic lateral sclerosis || Amiotrofik lateral skleroz
+- Poliomyelitis || Poliomielit
+- Anterior spinal artery syndrome || Ön onurğa arteriyası sindromu
+W: Tertiary syphilis damages the dorsal roots and dorsal columns. Patients lose position sense, watch their feet and stamp them down, lose reflexes because the sensory arm of the reflex is cut, and get sharp shooting pains.
+WA: Üçüncü dövr sifilis arxa kökləri və arxa sütunları zədələyir. Xəstələr mövqe hissini itirir, ayaqlarına baxaraq onları yerə döyür, refleksin hissi qolu kəsildiyi üçün reflekslər itir və kəskin ildırımvari ağrılar olur.
+
+### sc-als | spinal-cord | 2 | 2
+Q: A patient has wasting and twitching in the hands together with brisk reflexes and up-going toes. Sensation is normal. What is the most likely disease?
+QA: Xəstədə əllərdə atrofiya və fassikulyasiyalar, eyni zamanda canlı reflekslər və yuxarı dönən ayaq barmaqları var. Hissiyyat normaldır. Ən ehtimal olunan xəstəlik hansıdır?
++ Amyotrophic lateral sclerosis || Amiotrofik lateral skleroz
+- Multiple sclerosis || Dağınıq skleroz
+- Guillain-Barré syndrome || Guillain-Barré sindromu
+- Myasthenia gravis || Miasteniya qravis
+W: ALS kills both upper motor neurons (brisk reflexes, Babinski sign) and lower motor neurons (wasting, fasciculations) while sparing sensation. A mix of upper and lower motor neuron signs with normal sensation is its signature.
+WA: ALS həm yuxarı motor neyronları (canlı reflekslər, Babinski əlaməti), həm də aşağı motor neyronları (atrofiya, fassikulyasiyalar) məhv edir, hissiyyatı isə toxunulmaz saxlayır. Normal hissiyyatla yuxarı və aşağı motor neyron əlamətlərinin qarışığı onun əsas əlamətidir.
+
+### sc-polio | spinal-cord | 1 | 2
+Q: Poliovirus destroys cells in one part of the spinal cord, leaving a floppy, wasted limb with normal sensation. Which part?
+QA: Poliovirus onurğa beyninin bir hissəsindəki hüceyrələri məhv edir və hissiyyatı normal olan sallaq, atrofik ətraf qalır. Hansı hissə?
++ Anterior horn || Ön buynuz
+- Dorsal horn || Arxa buynuz
+- Dorsal columns || Arxa sütunlar
+- Lateral horn || Yan buynuz
+W: The anterior horn holds the lower motor neurons. Losing them gives flaccid weakness, wasting, fasciculations and lost reflexes, with no sensory change.
+WA: Ön buynuzda aşağı motor neyronlar yerləşir. Onların itməsi sallaq zəiflik, atrofiya, fassikulyasiyalar və reflekslərin itməsini verir, hissiyyat dəyişmir.
+
+### sc-umn-vs-lmn | spinal-cord | 1 | 1
+Q: Which finding points to an upper motor neuron lesion rather than a lower motor neuron lesion?
+QA: Hansı tapıntı aşağı motor neyron zədəsinə yox, yuxarı motor neyron zədəsinə işarə edir?
++ Up-going big toe on stroking the sole || Ayaqaltını cızanda baş barmağın yuxarı dönməsi
+- Fasciculations || Fassikulyasiyalar
+- Severe early muscle wasting || Erkən güclü əzələ atrofiyası
+- Absent reflexes || Reflekslərin olmaması
+W: The Babinski sign, spasticity and brisk reflexes are upper motor neuron signs. Fasciculations, early wasting and absent reflexes come from damage to the lower motor neuron itself.
+WA: Babinski əlaməti, spastiklik və canlı reflekslər yuxarı motor neyron əlamətləridir. Fassikulyasiyalar, erkən atrofiya və reflekslərin olmaması aşağı motor neyronun özünün zədəsindən yaranır.
+
+### sc-cauda-equina | spinal-cord | 2 | 2
+Q: A large disc herniation at L4-L5 causes back pain, numbness around the anus and genitals, urinary retention and weak legs with absent ankle reflexes. What is this?
+QA: L4-L5 səviyyəsində böyük disk yırtığı bel ağrısı, anus və cinsiyyət orqanları ətrafında keyimə, sidik saxlanması və axil reflekslərinin itdiyi zəif ayaqlar yaradır. Bu nədir?
++ Cauda equina syndrome || At quyruğu (cauda equina) sindromu
+- Conus medullaris syndrome from a stroke || İnsultdan conus medullaris sindromu
+- Brown-Séquard syndrome || Braun-Sekar sindromu
+- Central cord syndrome || Mərkəzi onurğa beyni sindromu
+W: The cord ends around L1-L2; below that the canal holds nerve roots, the cauda equina. Compressing them gives lower motor neuron signs, saddle numbness and bladder failure. It is a surgical emergency.
+WA: Onurğa beyni təxminən L1-L2-də bitir; ondan aşağı kanalda sinir kökləri, yəni at quyruğu yerləşir. Onların sıxılması aşağı motor neyron əlamətləri, yəhər nahiyəsində keyimə və sidik kisəsi funksiyasının pozulması verir. Bu, cərrahi təcili haldır.
+
+### sc-cord-end | spinal-cord | 1 | 2
+Q: At about which vertebral level does the spinal cord end in adults, and why is a lumbar puncture done below it?
+QA: Böyüklərdə onurğa beyni təxminən hansı fəqərə səviyyəsində bitir və bel ponksiyası niyə ondan aşağı edilir?
++ About L1-L2; below it the needle passes between floating nerve roots, not cord || Təxminən L1-L2; ondan aşağı iynə onurğa beyninə yox, üzən sinir köklərinin arasından keçir
+- About T6; below it there is no cerebrospinal fluid || Təxminən T6; ondan aşağı beyin-onurğa beyni mayesi yoxdur
+- About S2; the needle must reach the cord to collect fluid || Təxminən S2; maye götürmək üçün iynə onurğa beyninə çatmalıdır
+- About C7; the cord is too thick below it || Təxminən C7; ondan aşağı onurğa beyni çox qalındır
+W: The cord stops growing before the spine does, so in adults its tip, the conus medullaris, sits around L1-L2. A needle at L3-L4 or L4-L5 enters the sac of CSF where the roots move aside.
+WA: Onurğa beyni onurğadan əvvəl böyüməyi dayandırır, ona görə böyüklərdə onun ucu, conus medullaris, təxminən L1-L2-də olur. L3-L4 və ya L4-L5-də iynə köklərin kənara çəkildiyi BOS kisəsinə daxil olur.
+
+### sc-level-umbilicus | spinal-cord | 2 | 2
+Q: A patient has lost pinprick sensation from the umbilicus down on both sides. Which dermatome marks the upper edge?
+QA: Xəstədə hər iki tərəfdə göbəkdən aşağı iynə batma hissi itib. Yuxarı sərhəd hansı dermatomdur?
++ T10 || T10
+- T4 || T4
+- L1 || L1
+- C8 || C8
+W: Useful landmarks: T4 at the nipples, T10 at the umbilicus, L1 at the groin. A sensory level at T10 means a cord lesion at or a little above T10.
+WA: Faydalı nişanlar: T4 məmələr, T10 göbək, L1 qasıq səviyyəsi. T10-da hissi səviyyə onurğa beynində T10 səviyyəsində və ya bir az yuxarıda zədə deməkdir.
+
+### sc-spinal-shock | spinal-cord | 2 | 3
+Q: Hours after a complete cord injury at T6, the legs are floppy with no reflexes. Weeks later they become stiff with brisk reflexes. What explains the early phase?
+QA: T6-da tam onurğa beyni zədəsindən saatlar sonra ayaqlar sallaqdır və refleks yoxdur. Həftələr sonra onlar sərtləşir və reflekslər canlanır. Erkən mərhələni nə izah edir?
++ Spinal shock: the cord below the lesion is temporarily silent after losing input from above || Spinal şok: yuxarıdan gələn təsiri itirən onurğa beyni zədədən aşağı müvəqqəti susur
+- The anterior horn cells below the lesion died and later regrew || Zədədən aşağıdakı ön buynuz hüceyrələri ölüb, sonra yenidən böyüyüb
+- The leg muscles were damaged directly in the injury || Ayaq əzələləri zədə zamanı birbaşa zədələnib
+- The dorsal roots were cut || Arxa köklər kəsilib
+W: Immediately after a cord transection, spinal reflexes below it shut down: spinal shock. Over days to weeks the isolated cord recovers its own activity and the expected upper motor neuron picture appears.
+WA: Onurğa beyni kəsildikdən dərhal sonra ondan aşağıdakı spinal reflekslər sönür: spinal şok. Günlər-həftələr ərzində təcrid olunmuş onurğa beyni öz fəaliyyətini bərpa edir və gözlənilən yuxarı motor neyron mənzərəsi yaranır.
+
+### sc-ms-lhermitte | spinal-cord | 2 | 3
+Q: A 28-year-old feels an electric shock running down her spine and into her limbs whenever she bends her neck forward. Where is the lesion most likely?
+QA: 28 yaşlı qadın boynunu irəli əyəndə onurğası boyunca ətraflarına doğru elektrik cərəyanı hiss edir. Zədə ən çox haradadır?
++ Dorsal columns of the cervical cord || Boyun onurğa beyninin arxa sütunları
+- Motor cortex || Motor qabıq
+- Cerebellar vermis || Beyincik soxulcanı
+- Lumbar nerve roots || Bel sinir kökləri
+W: Lhermitte's sign comes from demyelinated dorsal column fibres in the neck that fire when stretched by neck flexion. Multiple sclerosis is the classic cause.
+WA: Lhermitte əlaməti boyun nahiyəsində boynu əyəndə dartılan və boşalma verən demiyelinləşmiş arxa sütun liflərindən yaranır. Klassik səbəbi dağınıq sklerozdur.
+
+### sc-autonomic-dysreflexia | spinal-cord | 3 | 3
+Q: A man with a complete T4 cord injury suddenly develops a pounding headache and very high blood pressure while his bladder is overfull. What is happening?
+QA: Tam T4 onurğa beyni zədəsi olan kişidə sidik kisəsi həddən artıq dolu olanda qəfil döyüntülü baş ağrısı və çox yüksək qan təzyiqi yaranır. Nə baş verir?
++ Autonomic dysreflexia: an uncontrolled sympathetic reflex below the injury || Avtonom disrefleksiya: zədədən aşağı nəzarətsiz simpatik refleks
+- Spinal shock || Spinal şok
+- A new brainstem stroke || Yeni beyin gövdəsi insultu
+- Raised intracranial pressure from hydrocephalus || Hidrosefaliyadan kəllədaxili təzyiqin artması
+W: In injuries at or above T6, a strong stimulus below the lesion triggers a massive sympathetic reflex that the brain can no longer damp down. Treatment starts with removing the trigger, such as draining the bladder.
+WA: T6 və ondan yuxarı zədələrdə zədədən aşağı güclü qıcıq beynin artıq söndürə bilmədiyi böyük simpatik refleksə səbəb olur. Müalicə qıcığı aradan qaldırmaqla başlayır, məsələn sidik kisəsini boşaltmaqla.
+
+### sc-horner-t1 | spinal-cord | 3 | 3
+Q: A tumour at the top of the left lung invades the T1 root. Which eye sign would you expect on the left?
+QA: Sol ağciyərin zirvəsindəki şiş T1 kökünə yayılır. Solda hansı göz əlaməti gözlənilir?
++ Droopy eyelid and a small pupil || Sallaq göz qapağı və kiçik bəbək
+- A large pupil that does not react to light || İşığa reaksiya verməyən böyük bəbək
+- An eye turned down and out || Aşağı və xaricə dönmüş göz
+- Inability to close the eye || Gözü yuma bilməmə
+W: Sympathetic fibres to the eye leave the cord around T1 and climb the neck. Cutting them gives Horner syndrome: mild ptosis, a small pupil and reduced sweating on that side.
+WA: Gözə gedən simpatik liflər onurğa beynini təxminən T1-də tərk edib boyun boyunca qalxır. Onların kəsilməsi Horner sindromu verir: yüngül ptoz, kiçik bəbək və həmin tərəfdə tərləmənin azalması.
+
+### sc-c5-biceps | spinal-cord | 2 | 2
+Q: A neck disc compresses the C6 root. Which reflex is most likely reduced?
+QA: Boyun diski C6 kökünü sıxır. Ən çox hansı refleks zəifləyər?
++ Biceps and brachioradialis reflexes || Biseps və bazu-mil refleksləri
+- Triceps reflex || Triseps refleksi
+- Knee reflex || Diz refleksi
+- Ankle reflex || Axil refleksi
+W: Reflex roots to remember: biceps and brachioradialis C5-C6, triceps C7, knee L3-L4, ankle S1.
+WA: Yadda saxlanılacaq refleks kökləri: biseps və bazu-mil C5-C6, triseps C7, diz L3-L4, axil S1.
+
+### sc-s1-ankle | spinal-cord | 2 | 2
+Q: A disc presses on the S1 root. What is the typical finding?
+QA: Disk S1 kökünə təzyiq edir. Tipik tapıntı hansıdır?
++ Reduced ankle reflex and numbness along the outer edge of the foot || Axil refleksinin zəifləməsi və ayağın xarici kənarı boyunca keyimə
+- Reduced knee reflex and numb inner shin || Diz refleksinin zəifləməsi və baldırın daxili hissəsində keyimə
+- Weak hand grip || Əl sıxmasının zəifliyi
+- Loss of the biceps reflex || Biseps refleksinin itməsi
+W: S1 carries the ankle reflex, plantar flexion and sensation over the lateral foot and little toe.
+WA: S1 axil refleksini, pəncənin bükülməsini və ayağın xarici kənarı ilə kiçik barmağın hissiyyatını daşıyır.
+
+### sc-tract-crossing-dc | spinal-cord | 1 | 2
+Q: Where do the fibres carrying fine touch and vibration from the body cross to the other side?
+QA: Bədəndən incə toxunma və vibrasiya daşıyan liflər qarşı tərəfə harada keçir?
++ In the lower medulla, after synapsing in the gracile and cuneate nuclei || Aşağı medullada, zərif və pazvari nüvələrdə sinaps etdikdən sonra
+- In the spinal cord, one or two segments above entry || Onurğa beynində, girişdən bir-iki seqment yuxarı
+- In the thalamus || Talamusda
+- They never cross || Heç vaxt çarpazlaşmır
+W: Dorsal column fibres climb on the same side, synapse in the gracile and cuneate nuclei of the medulla, and the second neurons cross as the internal arcuate fibres to form the medial lemniscus.
+WA: Arxa sütun lifləri eyni tərəfdə qalxır, medullanın zərif və pazvari nüvələrində sinaps edir, ikinci neyronlar isə daxili qövsvari liflər kimi çarpazlaşıb medial ilgəyi əmələ gətirir.
+
+### sc-tract-crossing-cst | spinal-cord | 1 | 1
+Q: Where do most corticospinal fibres cross to the opposite side?
+QA: Kortikospinal liflərin çoxu qarşı tərəfə harada keçir?
++ At the pyramidal decussation in the lower medulla || Aşağı medullada piramidal çarpazlaşmada
+- In the internal capsule || Daxili kapsulda
+- In the pons || Körpüdə
+- At each spinal segment || Hər spinal seqmentdə
+W: About 85-90% of corticospinal fibres cross at the pyramidal decussation and descend as the lateral corticospinal tract. A lesion above it weakens the opposite side; below it, the same side.
+WA: Kortikospinal liflərin təxminən 85-90%-i piramidal çarpazlaşmada keçib lateral kortikospinal yol kimi enir. Ondan yuxarı zədə qarşı tərəfi, ondan aşağı zədə eyni tərəfi zəiflədir.
+
+### sc-hemisection-level | spinal-cord | 3 | 3
+Q: In a right cord hemisection, pain and temperature are lost on the left starting a little below the level of the injury, not exactly at it. Why?
+QA: Onurğa beyninin sağ yarım kəsilməsində solda ağrı və temperatur zədə səviyyəsindən dəqiq deyil, bir az aşağıdan itir. Niyə?
++ Spinothalamic fibres climb one or two segments before crossing || Spinotalamik liflər çarpazlaşmadan əvvəl bir-iki seqment qalxır
+- The dorsal columns cross below the injury || Arxa sütunlar zədədən aşağı çarpazlaşır
+- The anterior spinal artery supplies one segment lower || Ön onurğa arteriyası bir seqment aşağını qidalandırır
+- Spinal shock hides the top segments || Spinal şok yuxarı seqmentləri gizlədir
+W: Pain fibres enter, may ascend a segment or two in Lissauer's tract, then cross. Fibres from just below the cut have not crossed yet when they reach it, so the contralateral loss begins a little lower.
+WA: Ağrı lifləri daxil olur, Lissauer yolunda bir-iki seqment qalxa bilir, sonra çarpazlaşır. Kəsikdən bir az aşağıdan gələn liflər ona çatanda hələ çarpazlaşmayıb, ona görə qarşı tərəfdə itki bir az aşağıdan başlayır.
+
+### sc-romberg | spinal-cord | 1 | 2
+Q: A patient stands steady with eyes open but sways and nearly falls when he closes them. Which system is most likely damaged?
+QA: Xəstə gözləri açıq olanda sabit dayanır, gözlərini yumanda isə yırğalanır və az qala yıxılır. Ən çox hansı sistem zədələnib?
++ Position sense pathway: dorsal columns or large sensory nerves || Mövqe hissi yolu: arxa sütunlar və ya iri hissi sinirlər
+- Cerebellar vermis || Beyincik soxulcanı
+- Corticospinal tract || Kortikospinal yol
+- Basal ganglia || Bazal qanqliyalar
+W: A positive Romberg test means the patient relies on vision to replace lost position sense. Cerebellar patients are unsteady even with eyes open.
+WA: Müsbət Romberq testi xəstənin itmiş mövqe hissini görmə ilə əvəz etdiyini göstərir. Beyincik xəstələri gözləri açıq olanda da qeyri-sabitdir.
+
+### sc-guillain-barre | spinal-cord | 2 | 2
+Q: Two weeks after a stomach infection, a woman develops weakness climbing from her feet upward over days, with lost reflexes. What is the most likely diagnosis?
+QA: Mədə infeksiyasından iki həftə sonra qadında günlər ərzində ayaqlardan yuxarı qalxan zəiflik və reflekslərin itməsi yaranır. Ən ehtimal olunan diaqnoz hansıdır?
++ Guillain-Barré syndrome || Guillain-Barré sindromu
+- Amyotrophic lateral sclerosis || Amiotrofik lateral skleroz
+- Spinal cord stroke || Onurğa beyni insultu
+- Multiple sclerosis || Dağınıq skleroz
+W: Guillain-Barré is an immune attack on peripheral nerve myelin, often after Campylobacter or a viral infection. Ascending weakness with lost reflexes is typical; breathing muscles can fail, so patients are watched closely.
+WA: Guillain-Barré periferik sinirlərin mielininə immun hücumdur, çox vaxt Campylobacter və ya virus infeksiyasından sonra. Reflekslərin itməsi ilə yuxarı qalxan zəiflik tipikdir; tənəffüs əzələləri zəifləyə bilər, ona görə xəstələr yaxından izlənir.
+
+### sc-dermatome-thumb | spinal-cord | 1 | 2
+Q: Numbness of the thumb and index finger points to which nerve root?
+QA: Baş və şəhadət barmağının keyiməsi hansı sinir kökünə işarə edir?
++ C6 || C6
+- C8 || C8
+- T1 || T1
+- C4 || C4
+W: Hand dermatomes: thumb C6, middle finger C7, little finger C8.
+WA: Əl dermatomları: baş barmaq C6, orta barmaq C7, kiçik barmaq C8.
+
+### sc-cord-compression-sign | spinal-cord | 2 | 2
+Q: A patient with known breast cancer develops back pain, weak legs, a sensory level at T6 and new urinary retention. What must happen first?
+QA: Döş xərçəngi olan xəstədə bel ağrısı, zəif ayaqlar, T6-da hissi səviyyə və yeni sidik saxlanması yaranır. İlk nə edilməlidir?
++ Urgent MRI of the whole spine for metastatic cord compression || Metastatik onurğa beyni sıxılması üçün bütün onurğanın təcili MRT-si
+- Lumbar puncture || Bel ponksiyası
+- Brain CT only || Yalnız beyin KT-si
+- Nerve conduction studies next month || Gələn ay sinir keçiriciliyi müayinəsi
+W: Back pain plus a sensory level and new bladder problems in someone with cancer is metastatic spinal cord compression until proven otherwise. Function saved depends on how fast it is treated.
+WA: Xərçəngi olan insanda bel ağrısı, hissi səviyyə və yeni sidik kisəsi problemləri sübut olunana qədər metastatik onurğa beyni sıxılmasıdır. Qorunan funksiya müalicənin nə qədər tez başlamasından asılıdır.
+
+### sc-lateral-horn | spinal-cord | 2 | 3
+Q: Which part of the spinal cord grey matter holds the sympathetic preganglionic neurons, and at which levels?
+QA: Onurğa beyninin boz maddəsinin hansı hissəsində və hansı səviyyələrdə simpatik preqanglionar neyronlar yerləşir?
++ Lateral horn, T1 to L2 || Yan buynuz, T1-dən L2-yə qədər
+- Anterior horn, C1 to C8 || Ön buynuz, C1-dən C8-ə qədər
+- Dorsal horn, S2 to S4 || Arxa buynuz, S2-dən S4-ə qədər
+- Lateral horn, S2 to S4 || Yan buynuz, S2-dən S4-ə qədər
+W: The intermediolateral cell column forms the lateral horn from T1 to L2. Parasympathetic preganglionic cells for the bladder and bowel sit at S2-S4 but do not form a lateral horn.
+WA: Aralıq-lateral hüceyrə sütunu T1-dən L2-yə qədər yan buynuzu əmələ gətirir. Sidik kisəsi və bağırsaq üçün parasimpatik preqanglionar hüceyrələr S2-S4-dədir, amma yan buynuz yaratmır.
+
+### bs-wallenberg-pain | localization | 2 | 2
+Q: A man has sudden vertigo, hoarseness and trouble swallowing. Pain and temperature are lost on the left face and the right body. Where is the lesion?
+QA: Kişidə qəfil başgicəllənmə, xırıltılı səs və udqunma çətinliyi yaranır. Ağrı və temperatur solda üzdə və sağda bədəndə itib. Zədə haradadır?
++ Left lateral medulla || Sol lateral medulla
+- Right lateral medulla || Sağ lateral medulla
+- Left medial medulla || Sol medial medulla
+- Right internal capsule || Sağ daxili kapsul
+W: Crossed sensory loss means the brainstem. The spinal trigeminal nucleus (same-side face) and the already crossed spinothalamic tract (opposite body) lie together in the lateral medulla, with the nucleus ambiguus (hoarseness, dysphagia) and vestibular nuclei (vertigo). The face tells you the side: left.
+WA: Çarpaz hissi itki beyin gövdəsi deməkdir. Spinal üçlü nüvə (eyni tərəfdə üz) və artıq çarpazlaşmış spinotalamik yol (qarşı tərəfdə bədən) lateral medullada ikili nüvə (xırıltı, disfagiya) və vestibulyar nüvələrlə (başgicəllənmə) bir yerdədir. Üz tərəfi göstərir: sol.
+
+### bs-wallenberg-artery | stroke | 2 | 2
+Q: Lateral medullary (Wallenberg) syndrome is most often caused by blocking which vessel?
+QA: Lateral medulla (Vallenberq) sindromu ən çox hansı damarın tıxanmasından olur?
++ The vertebral artery or the posterior inferior cerebellar artery || Vertebral arteriya və ya arxa aşağı beyincik arteriyası
+- The anterior spinal artery || Ön onurğa arteriyası
+- The middle cerebral artery || Orta beyin arteriyası
+- The anterior inferior cerebellar artery || Ön aşağı beyincik arteriyası
+W: Although named after PICA, Wallenberg syndrome is in fact more often caused by occlusion of the vertebral artery, from which PICA arises.
+WA: PICA ilə adlandırılsa da, Vallenberq sindromu əslində daha çox PICA-nın başlandığı vertebral arteriyanın tıxanmasından olur.
+
+### bs-horner-wallenberg | localization | 2 | 3
+Q: Why do patients with a lateral medullary stroke often have a small pupil and droopy lid on the side of the lesion?
+QA: Lateral medulla insultu olan xəstələrdə niyə zədə tərəfində tez-tez kiçik bəbək və sallaq göz qapağı olur?
++ Descending sympathetic fibres from the hypothalamus run through the lateral brainstem || Hipotalamusdan enən simpatik liflər beyin gövdəsinin lateral hissəsindən keçir
+- The oculomotor nucleus lies in the medulla || Gözün hərəki nüvəsi medulladadır
+- The optic tract runs through the medulla || Görmə traktı medulladan keçir
+- The facial nerve is damaged || Üz siniri zədələnir
+W: Central sympathetic fibres descend through the lateral brainstem to the upper thoracic cord. Damage anywhere along this path gives a same-side Horner syndrome.
+WA: Mərkəzi simpatik liflər beyin gövdəsinin lateral hissəsindən yuxarı döş onurğa beyninə enir. Bu yolun istənilən yerində zədə eyni tərəfdə Horner sindromu verir.
+
+### bs-medial-medulla | localization | 2 | 3
+Q: A patient's tongue deviates to the left when stuck out, the right arm and leg are weak, and vibration is lost on the right. Where is the lesion?
+QA: Xəstənin dili çıxarılanda sola əyilir, sağ qol və ayaq zəifdir, sağda vibrasiya itib. Zədə haradadır?
++ Left medial medulla || Sol medial medulla
+- Right medial medulla || Sağ medial medulla
+- Left lateral medulla || Sol lateral medulla
+- Left internal capsule || Sol daxili kapsul
+W: Medial medullary syndrome: hypoglossal nerve (tongue points to the lesion side), pyramid (opposite-side weakness) and medial lemniscus (opposite-side loss of vibration and position). Tongue to the left means a left lesion.
+WA: Medial medulla sindromu: dilaltı sinir (dil zədə tərəfinə əyilir), piramida (qarşı tərəfdə zəiflik) və medial ilgək (qarşı tərəfdə vibrasiya və mövqe hissinin itməsi). Dilin sola əyilməsi sol tərəfli zədə deməkdir.
+
+### bs-weber | localization | 2 | 2
+Q: The right eye is turned down and out with a dilated pupil and droopy lid, and the left arm and leg are weak. Where is the lesion?
+QA: Sağ göz aşağı və xaricə dönüb, bəbək genəlib və göz qapağı sallanıb, sol qol və ayaq isə zəifdir. Zədə haradadır?
++ Right ventral midbrain (Weber syndrome) || Sağ ventral orta beyin (Veber sindromu)
+- Left ventral midbrain || Sol ventral orta beyin
+- Right pons || Sağ körpü
+- Right lateral medulla || Sağ lateral medulla
+W: Weber syndrome damages the oculomotor nerve fascicles and the cerebral peduncle together. The third-nerve palsy marks the side of the lesion; the weakness is on the opposite side because the motor fibres have not crossed yet.
+WA: Veber sindromu gözün hərəki sinirinin liflərini və beyin ayaqcığını birlikdə zədələyir. Üçüncü sinir iflici zədə tərəfini göstərir; zəiflik qarşı tərəfdədir, çünki hərəki liflər hələ çarpazlaşmayıb.
+
+### bs-crossed-rule | localization | 1 | 2
+Q: A cranial nerve palsy on one side with weakness of the opposite arm and leg most strongly suggests a lesion where?
+QA: Bir tərəfdə kəllə siniri iflici və qarşı tərəfdə qol və ayağın zəifliyi ən çox zədənin harada olduğunu göstərir?
++ In the brainstem, on the side of the cranial nerve palsy || Beyin gövdəsində, kəllə siniri iflici tərəfində
+- In the cortex, on the side of the weakness || Qabıqda, zəiflik tərəfində
+- In the spinal cord || Onurğa beynində
+- In a peripheral nerve || Periferik sinirdə
+W: Only in the brainstem do a cranial nerve nucleus or fascicle and the not-yet-crossed motor tract sit side by side. The cranial nerve tells you the level and the side.
+WA: Yalnız beyin gövdəsində kəllə siniri nüvəsi və ya lifləri hələ çarpazlaşmamış hərəki yolla yan-yana olur. Kəllə siniri səviyyəni və tərəfi göstərir.
+
+### bs-millard-gubler | localization | 3 | 3
+Q: A patient cannot close the left eye or raise the left side of the forehead, the left eye cannot look outward, and the right arm and leg are weak. Where is the lesion?
+QA: Xəstə sol gözünü yuma və alnının sol tərəfini qaldıra bilmir, sol göz xaricə baxa bilmir, sağ qol və ayaq zəifdir. Zədə haradadır?
++ Left ventral pons || Sol ventral körpü
+- Right ventral pons || Sağ ventral körpü
+- Left midbrain || Sol orta beyin
+- Right internal capsule || Sağ daxili kapsul
+W: Facial (VII) and abducens (VI) palsies on the left with right hemiparesis place the lesion in the lower left pons, where these fibres pass the corticospinal tract (Millard-Gubler syndrome).
+WA: Solda üz (VII) və uzaqlaşdırıcı (VI) sinir iflicləri və sağ hemiparez zədəni bu liflərin kortikospinal yolun yanından keçdiyi sol aşağı körpüyə yerləşdirir (Millard-Qübler sindromu).
+
+### bs-locked-in | stroke | 2 | 2
+Q: After a basilar artery occlusion, a patient is fully awake and aware but can move only his eyes up and down and blink. What is this?
+QA: Bazilyar arteriyanın tıxanmasından sonra xəstə tam oyaq və şüurludur, amma yalnız gözlərini yuxarı-aşağı hərəkət etdirə və qırpa bilir. Bu nədir?
++ Locked-in syndrome from bilateral ventral pons damage || Hər iki tərəfli ventral körpü zədəsindən qapalı insan sindromu
+- Vegetative state || Vegetativ vəziyyət
+- Brain death || Beyin ölümü
+- Coma from cortical damage || Qabıq zədəsindən koma
+W: The infarct cuts all motor tracts in the base of the pons but spares the reticular formation (awake) and the midbrain centres for vertical gaze and eyelids. Consciousness is intact, so communication by eye movement is possible.
+WA: İnfarkt körpünün əsasında bütün hərəki yolları kəsir, amma retikulyar formasiyanı (oyaqlıq) və şaquli baxış ilə göz qapaqlarının orta beyin mərkəzlərini saxlayır. Şüur salamatdır, ona görə göz hərəkətləri ilə ünsiyyət mümkündür.
+
+### bs-ino | localization | 2 | 3
+Q: When looking to the right, the left eye cannot move inward and the right eye shows nystagmus. Converging on a near object is normal. Where is the lesion?
+QA: Sağa baxanda sol göz içəri hərəkət edə bilmir, sağ gözdə nistaqm olur. Yaxın obyektə konvergensiya normaldır. Zədə haradadır?
++ Left medial longitudinal fasciculus || Sol medial uzununa dəstə
+- Right medial longitudinal fasciculus || Sağ medial uzununa dəstə
+- Left oculomotor nerve || Sol gözün hərəki siniri
+- Right abducens nucleus || Sağ uzaqlaşdırıcı nüvə
+W: Internuclear ophthalmoplegia: the MLF links the abducens nucleus to the opposite oculomotor nucleus. The eye that fails to adduct names the side. Normal convergence proves the third nerve itself works. In young adults, MS is the common cause.
+WA: Nüvələrarası oftalmopleqiya: MLF uzaqlaşdırıcı nüvəni qarşı tərəfin göz hərəki nüvəsi ilə birləşdirir. İçəri gedə bilməyən göz tərəfi göstərir. Normal konvergensiya üçüncü sinirin özünün işlədiyini sübut edir. Gənclərdə tez-tez səbəb dağınıq sklerozdur.
+
+### bs-one-and-half | localization | 3 | 3
+Q: A patient cannot look to the left with either eye, and when looking right only the right eye moves outward. Which structures on the left are damaged?
+QA: Xəstə heç bir gözlə sola baxa bilmir, sağa baxanda isə yalnız sağ göz xaricə hərəkət edir. Solda hansı strukturlar zədələnib?
++ Left abducens nucleus (or PPRF) and left MLF || Sol uzaqlaşdırıcı nüvə (və ya PPRF) və sol MLF
+- Left oculomotor nucleus only || Yalnız sol göz hərəki nüvəsi
+- Left frontal eye field only || Yalnız sol frontal göz sahəsi
+- Right MLF only || Yalnız sağ MLF
+W: One-and-a-half syndrome: a left gaze palsy (left abducens nucleus or PPRF) plus a left INO (left MLF). The only movement left is abduction of the right eye.
+WA: Bir yarım sindromu: sola baxış iflici (sol uzaqlaşdırıcı nüvə və ya PPRF) və sol INO (sol MLF). Qalan yeganə hərəkət sağ gözün xaricə aparılmasıdır.
+
+### bs-parinaud | localization | 3 | 3
+Q: A teenager with a pineal tumour cannot look upward and his pupils react poorly to light but constrict for near vision. Which area is compressed?
+QA: Epifiz şişi olan yeniyetmə yuxarı baxa bilmir, bəbəkləri işığa zəif reaksiya verir, yaxına baxanda isə daralır. Hansı nahiyə sıxılır?
++ Dorsal midbrain, at the level of the superior colliculi || Orta beynin dorsal hissəsi, yuxarı təpəciklər səviyyəsi
+- Ventral pons || Ventral körpü
+- Lateral medulla || Lateral medulla
+- Occipital cortex || Ənsə qabığı
+W: Parinaud (dorsal midbrain) syndrome: upgaze palsy, light-near dissociation of the pupils and convergence-retraction nystagmus. Pineal tumours and hydrocephalus are classic causes.
+WA: Parino (dorsal orta beyin) sindromu: yuxarı baxış iflici, bəbəklərin işıq-yaxın dissosiasiyası və konvergensiya-retraksiya nistaqmı. Epifiz şişləri və hidrosefaliya klassik səbəblərdir.
+
+### bs-uncal-herniation | localization | 2 | 2
+Q: A patient with a growing right temporal haematoma develops a dilated right pupil that stops reacting to light. What is happening?
+QA: Sağ gicgah hematoması böyüyən xəstədə sağ bəbək genəlir və işığa reaksiyanı dayandırır. Nə baş verir?
++ The right uncus is herniating and compressing the right oculomotor nerve || Sağ qarmaq yırtılıb sağ gözün hərəki sinirini sıxır
+- The optic nerve is compressed || Görmə siniri sıxılır
+- Horner syndrome from the haematoma || Hematomadan Horner sindromu
+- The pupil is reacting to raised blood pressure || Bəbək yüksək qan təzyiqinə reaksiya verir
+W: Uncal herniation pushes the medial temporal lobe over the tentorium onto the third nerve. Its outer parasympathetic fibres are hit first, so the pupil dilates before the eye movements fail. It is a neurosurgical emergency.
+WA: Qarmaq yırtığı medial gicgah payını çadırın üzərindən üçüncü sinirin üstünə itələyir. Əvvəlcə onun xarici parasimpatik lifləri zədələnir, ona görə bəbək göz hərəkətləri pozulmazdan əvvəl genəlir. Bu, neyrocərrahi təcili haldır.
+
+### bs-surgical-third | cranial-nerves | 2 | 3
+Q: Why does a third nerve palsy from a compressing aneurysm usually affect the pupil, while one from diabetes often spares it?
+QA: Niyə sıxan anevrizmadan yaranan üçüncü sinir iflici adətən bəbəyi tutur, diabetdən yaranan isə çox vaxt bəbəyi saxlayır?
++ Pupil fibres run on the outside of the nerve; compression hits them, while diabetic ischaemia damages the core || Bəbək lifləri sinirin xarici səthindədir; sıxılma onlara toxunur, diabetik işemiya isə mərkəzi zədələyir
+- Diabetes only affects the abducens nerve || Diabet yalnız uzaqlaşdırıcı sinirə təsir edir
+- Aneurysms damage the iris directly || Anevrizmalar qüzehli qişanı birbaşa zədələyir
+- The pupil is controlled by the sympathetic system only || Bəbək yalnız simpatik sistemlə idarə olunur
+W: Parasympathetic pupil fibres lie superficially on the oculomotor nerve. A posterior communicating artery aneurysm presses on the outside and dilates the pupil; microvascular ischaemia in diabetes affects the centre of the nerve.
+WA: Bəbəyin parasimpatik lifləri gözün hərəki sinirinin səthində yerləşir. Arxa birləşdirici arteriya anevrizması xaricdən sıxır və bəbəyi genəldir; diabetdə mikrodamar işemiyası sinirin mərkəzinə təsir edir.
+
+### bs-ptosis-pcom | stroke | 3 | 3
+Q: A woman has the worst headache of her life, a droopy left eyelid and a large left pupil. Which aneurysm should be suspected?
+QA: Qadında həyatının ən pis baş ağrısı, sallaq sol göz qapağı və böyük sol bəbək var. Hansı anevrizmadan şübhələnmək lazımdır?
++ Left posterior communicating artery aneurysm || Sol arxa birləşdirici arteriya anevrizması
+- Anterior communicating artery aneurysm || Ön birləşdirici arteriya anevrizması
+- Right middle cerebral artery aneurysm || Sağ orta beyin arteriyası anevrizması
+- Basilar tip aneurysm on the right || Sağda bazilyar zirvə anevrizması
+W: The oculomotor nerve runs right next to the posterior communicating artery. A sudden painful third-nerve palsy with a dilated pupil is a PComm aneurysm until proven otherwise.
+WA: Gözün hərəki siniri arxa birləşdirici arteriyanın lap yanından keçir. Bəbəyin genəldiyi qəfil ağrılı üçüncü sinir iflici sübut olunana qədər PComm anevrizmasıdır.
+
+### bs-coma-reticular | localization | 2 | 2
+Q: Damage to which structure most directly causes loss of consciousness?
+QA: Hansı strukturun zədəsi birbaşa şüurun itməsinə səbəb olur?
++ Reticular activating system in the upper brainstem, or both hemispheres || Yuxarı beyin gövdəsində retikulyar aktivləşdirici sistem və ya hər iki yarımkürə
+- One occipital lobe || Bir ənsə payı
+- The cerebellum alone || Təkcə beyincik
+- The spinal cord at C5 || C5-də onurğa beyni
+W: Wakefulness depends on the ascending reticular activating system in the upper pons and midbrain and on the cortex it drives. A small brainstem lesion there, or diffuse damage to both hemispheres, causes coma; one hemisphere alone does not.
+WA: Oyaqlıq yuxarı körpü və orta beyindəki yüksələn retikulyar aktivləşdirici sistemdən və onun işə saldığı qabıqdan asılıdır. Oradakı kiçik beyin gövdəsi zədəsi və ya hər iki yarımkürənin diffuz zədəsi koma yaradır; tək bir yarımkürə yaratmır.
+
+### bs-pinpoint-pons | localization | 3 | 3
+Q: A comatose patient with a large pontine haemorrhage has pinpoint pupils. Why are the pupils so small?
+QA: Böyük körpü qansızması olan koma vəziyyətindəki xəstədə bəbəklər nöqtə kimidir. Niyə bəbəklər bu qədər kiçikdir?
++ Descending sympathetic pathways are cut, leaving parasympathetic tone unopposed || Enən simpatik yollar kəsilib, parasimpatik tonus qarşısız qalıb
+- The oculomotor nerves are compressed || Gözün hərəki sinirləri sıxılıb
+- The optic nerves are damaged || Görmə sinirləri zədələnib
+- High blood pressure constricts the pupils || Yüksək qan təzyiqi bəbəkləri daraldır
+W: Pontine lesions interrupt the sympathetic fibres descending to the pupils while the midbrain parasympathetic outflow still works, so the pupils become pinpoint. Opioid overdose is the other classic cause.
+WA: Körpü zədələri bəbəklərə enən simpatik lifləri kəsir, orta beyindən parasimpatik çıxış isə hələ işləyir, ona görə bəbəklər nöqtə kimi olur. Digər klassik səbəb opioid zəhərlənməsidir.
+
+### bs-hiccup-cn10 | cranial-nerves | 2 | 2
+Q: When asked to say "aah", the soft palate rises only on the right and the uvula is pulled to the right. Which nerve is damaged?
+QA: "Aa" deyəndə yumşaq damaq yalnız sağda qalxır və dilçək sağa çəkilir. Hansı sinir zədələnib?
++ Left vagus nerve || Sol azan sinir
+- Right vagus nerve || Sağ azan sinir
+- Left hypoglossal nerve || Sol dilaltı sinir
+- Left facial nerve || Sol üz siniri
+W: The working right palate muscles pull the uvula toward the healthy side. So the uvula points away from a vagus lesion, the opposite of the tongue, which points toward a hypoglossal lesion.
+WA: İşləyən sağ damaq əzələləri dilçəyi sağlam tərəfə çəkir. Ona görə dilçək azan sinir zədəsindən uzağa əyilir; bu, dilaltı sinir zədəsinə doğru əyilən dilin əksidir.
+
+### bs-tongue-deviation | cranial-nerves | 1 | 1
+Q: A stuck-out tongue deviates to the right. Which hypoglossal nerve is weak?
+QA: Çıxarılmış dil sağa əyilir. Hansı dilaltı sinir zəifdir?
++ Right || Sağ
+- Left || Sol
+- Both equally || Hər ikisi bərabər
+- Neither; it is a vagus sign || Heç biri; bu, azan sinir əlamətidir
+W: Each genioglossus pushes the tongue forward and toward the other side. If the right one is weak, the left pushes unopposed and the tongue points to the right: toward the lesion.
+WA: Hər çənə-dil əzələsi dili irəli və qarşı tərəfə itələyir. Sağ zəifdirsə, sol qarşısız itələyir və dil sağa, yəni zədəyə doğru əyilir.
+
+### bs-jaw-deviation | cranial-nerves | 2 | 2
+Q: When opening the mouth, the jaw deviates to the left. Which nerve is weak?
+QA: Ağzı açanda çənə sola əyilir. Hansı sinir zəifdir?
++ Left trigeminal nerve, motor root || Sol üçlü sinir, hərəki kök
+- Right trigeminal nerve || Sağ üçlü sinir
+- Left facial nerve || Sol üz siniri
+- Left hypoglossal nerve || Sol dilaltı sinir
+W: The lateral pterygoids pull the jaw forward and toward the opposite side. If the left one is weak, the right pushes the jaw over to the left: toward the lesion.
+WA: Lateral qanadvari əzələlər çənəni irəli və qarşı tərəfə çəkir. Sol zəifdirsə, sağ çənəni sola, yəni zədəyə doğru itələyir.
+
+### bs-vertigo-central | localization | 3 | 3
+Q: Which feature of acute vertigo suggests a stroke in the brainstem or cerebellum rather than an inner ear problem?
+QA: Kəskin başgicəllənmənin hansı xüsusiyyəti daxili qulaq probleminə yox, beyin gövdəsi və ya beyincik insultuna işarə edir?
++ Nystagmus that changes direction with gaze, or a vertical nystagmus || Baxış istiqamətinə görə dəyişən və ya şaquli nistaqm
+- Nystagmus that always beats in one horizontal direction and fades when looking at a target || Həmişə bir üfüqi istiqamətdə vuran və hədəfə baxanda zəifləyən nistaqm
+- Hearing loss in one ear only with no other signs || Başqa əlamət olmadan yalnız bir qulaqda eşitmə itkisi
+- Vertigo only when turning in bed || Yalnız yataqda dönəndə başgicəllənmə
+W: Peripheral nystagmus is horizontal-torsional, beats one way and is suppressed by fixation. Direction-changing, purely vertical or purely torsional nystagmus, a normal head impulse test, or skew deviation point to a central cause (part of the HINTS exam).
+WA: Periferik nistaqm üfüqi-burulmalıdır, bir istiqamətdə vurur və fiksasiya ilə zəifləyir. İstiqamətini dəyişən, sırf şaquli və ya sırf burulmalı nistaqm, normal baş impuls testi və ya şaquli çəpgözlük mərkəzi səbəbə işarə edir (HINTS müayinəsinin bir hissəsi).

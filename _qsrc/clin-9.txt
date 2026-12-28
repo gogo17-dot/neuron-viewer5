@@ -1,0 +1,363 @@
+### c-cn-exit | cranial-nerves | 2 | 2
+Q: Which cranial nerve leaves the back of the brainstem?
+QA: Hansı kəllə siniri beyin gövdəsinin arxa səthindən çıxır?
++ Trochlear nerve (IV) || Blok siniri (IV)
+- Abducens nerve (VI) || Uzaqlaşdırıcı sinir (VI)
+- Oculomotor nerve (III) || Gözün hərəki siniri (III)
+- Hypoglossal nerve (XII) || Dilaltı sinir (XII)
+W: The trochlear is the only cranial nerve that exits dorsally and the only one whose fibres fully cross. It is also the thinnest, with the longest course inside the skull.
+WA: Blok siniri arxadan çıxan və lifləri tam çarpazlaşan yeganə kəllə siniridir. O, həm də ən nazik və kəllə içində ən uzun yolu olan sinirdir.
+
+### c-cn-levels | cranial-nerves | 1 | 2
+Q: Which cranial nerve nuclei are in the pons?
+QA: Hansı kəllə siniri nüvələri körpüdədir?
++ V, VI, VII and VIII || V, VI, VII və VIII
+- III and IV || III və IV
+- IX, X and XII || IX, X və XII
+- I and II || I və II
+W: Rough rule: midbrain III and IV, pons V to VIII, medulla IX to XII. Some nuclei (V, VIII) stretch across levels.
+WA: Təxmini qayda: orta beyin III və IV, körpü V-VIII, medulla IX-XII. Bəzi nüvələr (V, VIII) bir neçə səviyyəyə uzanır.
+S: brainstem-sections/ | See the sections → | Kəsiklərə bax →
+
+### c-foramina | cranial-nerves | 3 | 3
+Q: The three branches of the trigeminal nerve leave the skull through which openings?
+QA: Üçlü sinirin üç şaxəsi kəllədən hansı dəliklərlə çıxır?
++ V1 superior orbital fissure, V2 foramen rotundum, V3 foramen ovale || V1 yuxarı göz yuvası yarığı, V2 yumru dəlik, V3 oval dəlik
+- All three through the jugular foramen || Hər üçü vidaci dəlikdən
+- V1 foramen magnum, V2 and V3 internal acoustic meatus || V1 böyük dəlik, V2 və V3 daxili eşitmə keçəcəyi
+- All three through the optic canal || Hər üçü görmə kanalından
+W: "Standing room only": superior orbital fissure, rotundum, ovale.
+WA: Yadda saxlama üsulu: yuxarı göz yuvası yarığı, yumru, oval.
+
+### c-optic-canal | cranial-nerves | 2 | 3
+Q: What passes through the optic canal?
+QA: Görmə kanalından nə keçir?
++ The optic nerve and ophthalmic artery || Görmə siniri və göz arteriyası
+- The oculomotor and trochlear nerves || Gözün hərəki və blok sinirləri
+- The facial nerve || Üz siniri
+- The internal jugular vein || Daxili vidaci vena
+W: The optic canal carries II and the ophthalmic artery. III, IV, V1 and VI go through the superior orbital fissure.
+WA: Görmə kanalı II-ni və göz arteriyasını daşıyır. III, IV, V1 və VI yuxarı göz yuvası yarığından keçir.
+
+### c-iam | cranial-nerves | 3 | 3
+Q: Which two nerves enter the internal acoustic meatus together?
+QA: Hansı iki sinir birlikdə daxili eşitmə keçəcəyinə daxil olur?
++ Facial (VII) and vestibulocochlear (VIII) || Üz (VII) və dəhliz-ilbiz (VIII)
+- Glossopharyngeal (IX) and vagus (X) || Dil-udlaq (IX) və azan (X)
+- Trigeminal (V) and abducens (VI) || Üçlü (V) və uzaqlaşdırıcı (VI)
+- Hypoglossal (XII) and accessory (XI) || Dilaltı (XII) və əlavə (XI)
+W: This is why a vestibular schwannoma can eventually affect facial nerve function, and why surgery there risks facial weakness.
+WA: Ona görə vestibulyar şvannoma sonda üz sinirinin funksiyasına təsir edə bilər və orada əməliyyat üz zəifliyi riski daşıyır.
+
+### c-hypoglossal-canal | cranial-nerves | 3 | 3
+Q: The hypoglossal nerve leaves the skull through which opening?
+QA: Dilaltı sinir kəllədən hansı dəlikdən çıxır?
++ Hypoglossal canal || Dilaltı kanal
+- Jugular foramen || Vidaci dəlik
+- Foramen ovale || Oval dəlik
+- Stylomastoid foramen || Biz-məmə dəliyi
+W: XII has its own canal in the occipital bone, just above the occipital condyle. The facial nerve exits the stylomastoid foramen.
+WA: XII-nin ənsə sümüyündə, ənsə kondilinin lap üstündə öz kanalı var. Üz siniri biz-məmə dəliyindən çıxır.
+
+### c-stylomastoid | cranial-nerves | 3 | 3
+Q: A tumour of the parotid gland damages the facial nerve after it leaves the stylomastoid foramen. Which function is spared?
+QA: Qulaqətrafı vəzin şişi üz sinirini biz-məmə dəliyindən çıxdıqdan sonra zədələyir. Hansı funksiya qalır?
++ Taste and tear production || Dad və göz yaşı ifrazı
+- Closing the eye || Gözü yumma
+- Smiling || Gülümsəmə
+- Raising the eyebrow || Qaşı qaldırma
+W: Taste (chorda tympani), tears (greater petrosal) and stapedius branches leave inside the skull. Below the stylomastoid foramen only the branches to the facial muscles remain.
+WA: Dad (təbil simi), göz yaşı (böyük qayalı) və üzəngi şaxələri kəllə içində ayrılır. Biz-məmə dəliyindən aşağı yalnız üz əzələlərinə gedən şaxələr qalır.
+
+### c-tear | cranial-nerves | 3 | 3
+Q: Which nerve carries the parasympathetic fibres that make tears?
+QA: Göz yaşı yaradan parasimpatik lifləri hansı sinir daşıyır?
++ Facial nerve, through the greater petrosal nerve || Üz siniri, böyük qayalı sinir vasitəsilə
+- Glossopharyngeal nerve || Dil-udlaq siniri
+- Oculomotor nerve || Gözün hərəki siniri
+- Vagus nerve || Azan sinir
+W: From the superior salivatory nucleus, fibres travel in VII and the greater petrosal nerve to the pterygopalatine ganglion, then to the lacrimal gland.
+WA: Yuxarı tüpürcək nüvəsindən liflər VII və böyük qayalı sinir ilə qanadvari-damaq qanqliyasına, oradan göz yaşı vəzinə gedir.
+
+### c-parotid | cranial-nerves | 3 | 3
+Q: Which cranial nerve provides the parasympathetic supply to the parotid gland?
+QA: Qulaqətrafı vəzin parasimpatik təminatını hansı kəllə siniri verir?
++ Glossopharyngeal nerve (IX) || Dil-udlaq siniri (IX)
+- Facial nerve (VII) || Üz siniri (VII)
+- Trigeminal nerve (V) || Üçlü sinir (V)
+- Vagus nerve (X) || Azan sinir (X)
+W: IX sends fibres through the otic ganglion; they travel with the auriculotemporal nerve (V3) to the parotid. The facial nerve passes through the parotid but does not supply it.
+WA: IX qulaq qanqliyası vasitəsilə liflər göndərir; onlar qulaq-gicgah siniri (V3) ilə qulaqətrafı vəzə gedir. Üz siniri qulaqətrafı vəzdən keçir, amma onu təmin etmir.
+
+### c-submandibular | cranial-nerves | 3 | 3
+Q: Which nerve carries the parasympathetic fibres to the submandibular and sublingual glands?
+QA: Çənəaltı və dilaltı vəzlərə parasimpatik lifləri hansı sinir daşıyır?
++ Facial nerve, through the chorda tympani || Üz siniri, təbil simi vasitəsilə
+- Glossopharyngeal nerve || Dil-udlaq siniri
+- Hypoglossal nerve || Dilaltı sinir
+- Vagus nerve || Azan sinir
+W: Chorda tympani joins the lingual nerve and synapses in the submandibular ganglion.
+WA: Təbil simi dil sinirinə qoşulur və çənəaltı qanqliyada sinaps edir.
+
+### c-carotid-sinus | cranial-nerves | 3 | 3
+Q: The carotid sinus senses blood pressure. Which nerve carries its signal to the brainstem?
+QA: Yuxu arteriyası sinusu qan təzyiqini hiss edir. Onun siqnalını beyin gövdəsinə hansı sinir daşıyır?
++ Glossopharyngeal nerve (IX) || Dil-udlaq siniri (IX)
+- Vagus nerve (X) || Azan sinir (X)
+- Hypoglossal nerve (XII) || Dilaltı sinir (XII)
+- Facial nerve (VII) || Üz siniri (VII)
+W: IX carries the carotid sinus and body; X carries the aortic arch receptors. Both end in the nucleus of the solitary tract.
+WA: IX yuxu arteriyası sinusunu və cismini, X isə aorta qövsü reseptorlarını daşıyır. Hər ikisi tək yolun nüvəsində bitir.
+
+### c-recurrent-laryngeal | cranial-nerves | 2 | 2
+Q: After thyroid surgery, a patient's voice is hoarse. Which nerve was probably injured?
+QA: Qalxanabənzər vəz əməliyyatından sonra xəstənin səsi xırıltılıdır. Hansı sinir ehtimalən zədələnib?
++ Recurrent laryngeal nerve, a branch of the vagus || Qayıdan qırtlaq siniri, azan sinirin şaxəsi
+- Hypoglossal nerve || Dilaltı sinir
+- Facial nerve || Üz siniri
+- Accessory nerve || Əlavə sinir
+W: The recurrent laryngeal nerve runs next to the thyroid and supplies all intrinsic larynx muscles except cricothyroid. The left one loops under the aortic arch, so chest tumours can affect it too.
+WA: Qayıdan qırtlaq siniri qalxanabənzər vəzin yanından keçir və üzük-qalxanabənzər əzələdən başqa qırtlağın bütün daxili əzələlərini təmin edir. Sol sinir aorta qövsünün altından ilgək çəkir, ona görə döş qəfəsi şişləri də ona təsir edə bilər.
+
+### c-v-sensory-face | cranial-nerves | 1 | 2
+Q: Which area of the face is supplied by the maxillary branch (V2) of the trigeminal nerve?
+QA: Üzün hansı sahəsini üçlü sinirin yuxarı çənə şaxəsi (V2) təmin edir?
++ The cheek, upper lip and side of the nose || Yanaq, üst dodaq və burnun yan tərəfi
+- The forehead and upper eyelid || Alın və yuxarı göz qapağı
+- The lower lip and chin || Alt dodaq və çənə
+- The back of the head || Başın arxası
+W: V1 forehead, upper eyelid and tip of the nose; V2 cheek and upper lip; V3 lower lip, chin and jaw (but not the angle of the jaw, which is C2-C3).
+WA: V1 alın, yuxarı göz qapağı və burnun ucu; V2 yanaq və üst dodaq; V3 alt dodaq, çənə və alt çənə (amma C2-C3 olan çənə bucağı yox).
+
+### c-onion-skin | cranial-nerves | 3 | 3
+Q: A lesion of the spinal trigeminal nucleus in the upper cervical cord causes numbness first in which part of the face?
+QA: Yuxarı boyun onurğa beynində spinal üçlü nüvənin zədəsi üzün hansı hissəsində əvvəlcə keyimə yaradır?
++ The outer edges of the face, sparing the area around the mouth and nose || Ağız və burun ətrafını saxlayaraq üzün xarici kənarları
+- Only the tip of the nose || Yalnız burnun ucu
+- Only the chin || Yalnız çənə
+- Only one eyelid || Yalnız bir göz qapağı
+W: The spinal trigeminal nucleus maps the face in rings: the mouth and nose high in the medulla, the outer face lower down. This "onion-skin" pattern points to a central lesion, not a branch lesion.
+WA: Spinal üçlü nüvə üzü halqalar şəklində xəritələyir: ağız və burun medullada yuxarıda, üzün xarici hissəsi aşağıda. Bu "soğan qabığı" mənzərəsi şaxə zədəsinə yox, mərkəzi zədəyə işarə edir.
+
+### c-vision-optic-nerve | cranial-nerves | 1 | 1
+Q: A lesion of the right optic nerve, in front of the chiasm, causes what?
+QA: Çarpazlaşmadan önce sağ görmə sinirinin zədəsi nəyə səbəb olur?
++ Loss of vision in the right eye only || Yalnız sağ gözdə görmə itkisi
+- Loss of the left half of the field in both eyes || Hər iki gözdə görmə sahəsinin sol yarısının itməsi
+- Loss of the outer half of the field in both eyes || Hər iki gözdə görmə sahəsinin xarici yarısının itməsi
+- No change in vision || Görmədə dəyişiklik yoxdur
+W: Before the chiasm each optic nerve carries one eye. After the chiasm, each optic tract carries the opposite visual field from both eyes.
+WA: Çarpazlaşmadan əvvəl hər görmə siniri bir gözü daşıyır. Çarpazlaşmadan sonra hər görmə traktı hər iki gözdən qarşı görmə sahəsini daşıyır.
+S: visual-fields/ | Try the visual field lab → | Görmə sahəsi laboratoriyasını yoxla →
+
+### c-optic-tract | cranial-nerves | 2 | 2
+Q: A lesion of the left optic tract causes which field loss?
+QA: Sol görmə traktının zədəsi hansı görmə sahəsi itkisinə səbəb olur?
++ Right homonymous hemianopia || Sağ homonim hemianopiya
+- Left homonymous hemianopia || Sol homonim hemianopiya
+- Bitemporal hemianopia || Bitemporal hemianopiya
+- Blindness in the left eye || Sol gözdə korluq
+W: The left optic tract carries the right half of the visual world from both eyes, so it is lost on the right in both eyes.
+WA: Sol görmə traktı hər iki gözdən görmə aləminin sağ yarısını daşıyır, ona görə hər iki gözdə sağda itir.
+S: visual-fields/ | Try the visual field lab → | Görmə sahəsi laboratoriyasını yoxla →
+
+### c-parietal-radiation | cranial-nerves | 3 | 3
+Q: A tumour in the right parietal lobe cuts the upper fibres of the optic radiation. Which field is lost?
+QA: Sağ təpə payındakı şiş görmə şüalanmasının yuxarı liflərini kəsir. Hansı sahə itir?
++ The lower left quarter in both eyes || Hər iki gözdə sol aşağı dörddəbir
+- The upper left quarter in both eyes || Hər iki gözdə sol yuxarı dörddəbir
+- The lower right quarter in both eyes || Hər iki gözdə sağ aşağı dörddəbir
+- The whole right eye || Bütün sağ göz
+W: Parietal fibres carry the lower field ("pie on the floor"); temporal (Meyer's loop) fibres carry the upper field. The defect is on the side opposite the lesion.
+WA: Təpə lifləri aşağı sahəni ("yerdə piroq"), gicgah (Meyer ilgəyi) lifləri isə yuxarı sahəni daşıyır. Defekt zədənin əks tərəfindədir.
+S: visual-fields/ | Try the visual field lab → | Görmə sahəsi laboratoriyasını yoxla →
+
+### c-junctional | cranial-nerves | 3 | 3
+Q: A mass where the right optic nerve joins the chiasm causes blindness in the right eye and which defect in the left eye?
+QA: Sağ görmə sinirinin çarpazlaşmaya birləşdiyi yerdə kütlə sağ gözdə korluq və sol gözdə hansı defekt yaradır?
++ Loss of the upper outer quarter (junctional scotoma) || Yuxarı xarici dörddəbirin itməsi (birləşmə skotoması)
+- Complete blindness || Tam korluq
+- Loss of the lower inner quarter || Aşağı daxili dörddəbirin itməsi
+- No change || Dəyişiklik yoxdur
+W: Crossing fibres from the left inferior nasal retina loop briefly forward into the right optic nerve before continuing (Wilbrand's knee). Their existence is debated, but the junctional pattern is a classic exam point.
+WA: Sol aşağı burun tor qişasından çarpazlaşan liflər davam etməzdən əvvəl qısa müddətə sağ görmə sinirinə irəli ilgək edir (Vilbrand dizi). Onların varlığı mübahisəlidir, amma birləşmə mənzərəsi klassik imtahan məqamıdır.
+
+### c-macular-sparing | cranial-nerves | 3 | 3
+Q: Why does a stroke in one occipital lobe often spare the centre of vision?
+QA: Niyə bir ənsə payında insult çox vaxt görmənin mərkəzini saxlayır?
++ The occipital pole, where the macula is represented, also gets blood from the middle cerebral artery || Makulanın təmsil olunduğu ənsə qütbü orta beyin arteriyasından da qan alır
+- The macula is seen by both hemispheres equally || Makulanı hər iki yarımkürə bərabər görür
+- The retina repairs the damage || Tor qişa zədəni bərpa edir
+- Central vision does not use the cortex || Mərkəzi görmə qabıqdan istifadə etmir
+W: The occipital pole has a dual blood supply from PCA and MCA branches, so a PCA infarct often leaves macular vision intact.
+WA: Ənsə qütbünün PCA və MCA şaxələrindən ikili qan təchizatı var, ona görə PCA infarktı çox vaxt makula görməsini salamat saxlayır.
+
+### c-saccade-pursuit | cranial-nerves | 3 | 3
+Q: Fast voluntary eye movements to look at a new target (saccades) are started mainly by which cortical area?
+QA: Yeni hədəfə baxmaq üçün sürətli könüllü göz hərəkətləri (sakkadlar) əsasən hansı qabıq sahəsi tərəfindən başladılır?
++ Frontal eye field || Frontal göz sahəsi
+- Primary auditory cortex || İlkin eşitmə qabığı
+- Broca's area || Broka sahəsi
+- Postcentral gyrus || Mərkəzarxası qırış
+W: The frontal eye field drives saccades to the opposite side; parietal and occipital areas and the cerebellum help with smooth pursuit.
+WA: Frontal göz sahəsi qarşı tərəfə sakkadları idarə edir; təpə və ənsə sahələri və beyincik hamar izləməyə kömək edir.
+
+### c-convergence | cranial-nerves | 2 | 3
+Q: When focusing on a near object, which three things happen together?
+QA: Yaxın obyektə fokuslananda hansı üç şey birlikdə baş verir?
++ The eyes turn in, the lenses thicken and the pupils constrict || Gözlər içəri dönür, linzalar qalınlaşır və bəbəklər daralır
+- The eyes turn out, the pupils dilate and the lids close || Gözlər xaricə dönür, bəbəklər genəlir və qapaqlar bağlanır
+- Only the pupils dilate || Yalnız bəbəklər genəlir
+- The eyes look up || Gözlər yuxarı baxır
+W: The near triad (convergence, accommodation, miosis) uses the oculomotor nerve and is controlled from the midbrain.
+WA: Yaxın üçlük (konvergensiya, akkomodasiya, mioz) gözün hərəki sinirindən istifadə edir və orta beyindən idarə olunur.
+
+### c-diplopia-rule | cranial-nerves | 2 | 3
+Q: With double vision from a weak eye muscle, when is the separation between the two images greatest?
+QA: Zəif göz əzələsindən ikigörmədə iki təsvir arasındakı məsafə nə vaxt ən böyükdür?
++ When looking in the direction the weak muscle normally moves the eye || Zəif əzələnin gözü normalda hərəkət etdirdiyi istiqamətə baxanda
+- When looking straight ahead || Düz irəli baxanda
+- When the eyes are closed || Gözlər bağlı olanda
+- When looking in the opposite direction || Əks istiqamətə baxanda
+W: The weak eye lags most in its muscle's direction of action, so the images separate most there. Covering each eye shows which image belongs to the faulty eye: the outer one.
+WA: Zəif göz əzələsinin təsir istiqamətində ən çox geri qalır, ona görə təsvirlər orada ən çox ayrılır. Hər gözü bağlamaq hansı təsvirin qüsurlu gözə aid olduğunu göstərir: xarici təsvir.
+
+### c-hearing-path | cranial-nerves | 2 | 3
+Q: In which order does sound information travel up the auditory pathway?
+QA: Səs məlumatı eşitmə yolu ilə hansı ardıcıllıqla yuxarı gedir?
++ Cochlear nuclei, superior olive, inferior colliculus, medial geniculate, auditory cortex || İlbiz nüvələri, yuxarı zeytun, aşağı təpəcik, medial dizvari, eşitmə qabığı
+- Superior colliculus, lateral geniculate, visual cortex || Yuxarı təpəcik, lateral dizvari, görmə qabığı
+- Dorsal column nuclei, thalamus, motor cortex || Arxa sütun nüvələri, talamus, motor qabıq
+- Cerebellum, red nucleus, spinal cord || Beyincik, qırmızı nüvə, onurğa beyni
+W: The superior olive compares the two ears for sound location; the inferior colliculus is in the midbrain; the medial geniculate is the auditory thalamus.
+WA: Yuxarı zeytun səsin yerini müəyyən etmək üçün iki qulağı müqayisə edir; aşağı təpəcik orta beyindədir; medial dizvari eşitmə talamusudur.
+
+### c-bppv | cranial-nerves | 2 | 2
+Q: A woman gets 20 seconds of spinning vertigo whenever she rolls over in bed or looks up. Which manoeuvre often cures it?
+QA: Qadın yataqda çevriləndə və ya yuxarı baxanda 20 saniyəlik fırlanma başgicəllənməsi keçirir. Hansı manevr çox vaxt onu müalicə edir?
++ The Epley manoeuvre || Epli manevri
+- A lumbar puncture || Bel ponksiyası
+- Carotid massage || Yuxu arteriyası masajı
+- The Valsalva manoeuvre || Valsalva manevri
+W: Benign paroxysmal positional vertigo comes from loose otoconia in a semicircular canal, usually the posterior one. The Dix-Hallpike test provokes it; the Epley manoeuvre moves the crystals out of the canal.
+WA: Xoşxassəli paroksizmal mövqe başgicəllənməsi yarımdairəvi kanalda, adətən arxa kanalda sərbəst otokoniyalardan yaranır. Diks-Holpayk testi onu təhrik edir; Epli manevri kristalları kanaldan çıxarır.
+
+### c-vestibular-neuritis | cranial-nerves | 2 | 3
+Q: After a cold, a man has two days of constant severe vertigo and vomiting, with no hearing loss and an abnormal head impulse test to one side. Most likely?
+QA: Soyuqdəymədən sonra kişidə iki gün davamlı ağır başgicəllənmə və qusma var, eşitmə itkisi yoxdur, baş impuls testi bir tərəfə anormaldır. Ən ehtimal olunan?
++ Vestibular neuritis || Vestibulyar nevrit
+- BPPV || XPMB
+- Ménière's disease || Menyer xəstəliyi
+- Cerebellar stroke || Beyincik insultu
+W: Inflammation of the vestibular nerve causes continuous vertigo for days. An abnormal head impulse test supports a peripheral cause; a normal one in acute constant vertigo should raise concern for stroke.
+WA: Vestibulyar sinirin iltihabı günlərlə davamlı başgicəllənmə yaradır. Anormal baş impuls testi periferik səbəbi dəstəkləyir; kəskin davamlı başgicəllənmədə normal test insult şübhəsi doğurmalıdır.
+
+### c-meniere | cranial-nerves | 2 | 3
+Q: Attacks of vertigo lasting hours, with ringing, fullness and fluctuating hearing loss in one ear, suggest what?
+QA: Bir qulaqda küy, dolğunluq və dəyişkən eşitmə itkisi ilə saatlarla davam edən başgicəllənmə tutmaları nəyə işarə edir?
++ Ménière's disease || Menyer xəstəliyi
+- BPPV || XPMB
+- Vestibular neuritis || Vestibulyar nevrit
+- Migraine aura only || Yalnız miqren aurası
+W: Ménière's is thought to involve excess endolymph in the inner ear. Over years, low-frequency hearing loss may become permanent.
+WA: Menyer xəstəliyinin daxili qulaqda artıq endolimfa ilə bağlı olduğu düşünülür. İllər ərzində aşağı tezlikli eşitmə itkisi daimi ola bilər.
+
+### c-vestibular-canals | cranial-nerves | 2 | 3
+Q: The semicircular canals detect what?
+QA: Yarımdairəvi kanallar nəyi aşkar edir?
++ Rotation of the head (angular acceleration) || Başın fırlanması (bucaq təcili)
+- Straight-line movement and gravity || Düzxətli hərəkət və cazibə
+- Sound pitch || Səs tonu
+- Air pressure in the middle ear || Orta qulaqda hava təzyiqi
+W: Three canals at right angles sense rotation in any plane. The utricle and saccule (otolith organs) sense linear acceleration and head tilt.
+WA: Bir-birinə perpendikulyar üç kanal istənilən müstəvidə fırlanmanı hiss edir. Balaca kisə və kisəcik (otolit orqanları) xətti təcili və başın əyilməsini hiss edir.
+
+### c-hair-cells | cranial-nerves | 2 | 3
+Q: Loud noise and some antibiotics like gentamicin cause permanent hearing loss by damaging what?
+QA: Yüksək səs və gentamisin kimi bəzi antibiotiklər nəyi zədələyərək daimi eşitmə itkisinə səbəb olur?
++ Hair cells in the cochlea || İlbizdəki tük hüceyrələri
+- The eardrum only || Yalnız qulaq pərdəsi
+- The auditory cortex || Eşitmə qabığı
+- The ossicles || Eşitmə sümükcükləri
+W: Human cochlear hair cells do not regrow. Aminoglycosides can also damage vestibular hair cells, causing imbalance.
+WA: İnsanın ilbiz tük hüceyrələri bərpa olunmur. Aminoqlikozidlər vestibulyar tük hüceyrələrini də zədələyə bilər və tarazlığın pozulmasına səbəb olur.
+
+### c-olfaction-thalamus | cranial-nerves | 3 | 3
+Q: What is unusual about the smell pathway compared with other senses?
+QA: İy yolunun digər hisslərlə müqayisədə qeyri-adi xüsusiyyəti nədir?
++ It reaches the cortex without first relaying in the thalamus || Əvvəlcə talamusda ötürülmədən qabığa çatır
+- It crosses to the other side in the spinal cord || Onurğa beynində qarşı tərəfə keçir
+- It uses no neurons || Neyronlardan istifadə etmir
+- It ends in the occipital lobe || Ənsə payında bitir
+W: Olfactory bulb output goes straight to the piriform cortex, amygdala and entorhinal cortex, which may explain why smells trigger strong emotions and memories.
+WA: İy soğanağının çıxışı birbaşa armudvari qabığa, badamcığa və entorinal qabığa gedir; bu, iylərin niyə güclü emosiyalar və xatirələr oyatdığını izah edə bilər.
+
+### c-anosmia-parkinson | cranial-nerves | 3 | 3
+Q: Loss of smell can come years before the movement symptoms of which disease?
+QA: İy itkisi hansı xəstəliyin hərəki simptomlarından illər əvvəl ola bilər?
++ Parkinson's disease || Parkinson xəstəliyi
+- Multiple sclerosis || Dağınıq skleroz
+- Myasthenia gravis || Miasteniya qravis
+- Guillain-Barré syndrome || Guillain-Barré sindromu
+W: Alpha-synuclein pathology often starts in the olfactory bulb and lower brainstem before reaching the substantia nigra. Constipation and REM sleep behaviour disorder are other early signs.
+WA: Alfa-sinuklein patologiyası çox vaxt qara maddəyə çatmazdan əvvəl iy soğanağında və aşağı beyin gövdəsində başlayır. Qəbizlik və REM yuxu davranış pozğunluğu digər erkən əlamətlərdir.
+
+### c-foster-kennedy | cranial-nerves | 3 | 3
+Q: A frontal tumour causes optic atrophy in one eye (from direct pressure) and a swollen disc in the other (from raised pressure). What is this called?
+QA: Alın şişi bir gözdə görmə atrofiyası (birbaşa təzyiqdən) və digər gözdə şişmiş disk (artmış təzyiqdən) yaradır. Bu necə adlanır?
++ Foster Kennedy syndrome || Foster Kennedi sindromu
+- Horner syndrome || Horner sindromu
+- Parinaud syndrome || Parino sindromu
+- Weber syndrome || Veber sindromu
+W: Classically from an olfactory groove meningioma, often with loss of smell on the same side.
+WA: Klassik olaraq iy çuxuru meningiomasından, çox vaxt eyni tərəfdə iy itkisi ilə.
+
+### c-cn3-nucleus | cranial-nerves | 3 | 3
+Q: Why does a lesion of the oculomotor nucleus itself cause a droopy lid on both sides?
+QA: Niyə gözün hərəki nüvəsinin özünün zədəsi hər iki tərəfdə sallaq göz qapağı yaradır?
++ A single central subnucleus supplies both levator muscles || Tək mərkəzi alt nüvə hər iki qapaqqaldıran əzələni təmin edir
+- The lid is controlled by the facial nerve || Qapağı üz siniri idarə edir
+- The trochlear nerve lifts the lid || Qapağı blok siniri qaldırır
+- Both oculomotor nerves fuse || Hər iki göz hərəki siniri birləşir
+W: The oculomotor nucleus has subnuclei; the caudal central one serves both levators, and the superior rectus subnucleus serves the opposite eye. Nuclear lesions give patterns a nerve lesion cannot.
+WA: Gözün hərəki nüvəsinin alt nüvələri var; kaudal mərkəzi alt nüvə hər iki qapaqqaldırana, yuxarı düz əzələ alt nüvəsi isə qarşı gözə xidmət edir. Nüvə zədələri sinir zədəsinin verə bilməyəcəyi mənzərələr yaradır.
+
+### c-thyroid-eye | cranial-nerves | 2 | 3
+Q: A woman with an overactive thyroid has bulging eyes and double vision on looking up. What is the cause?
+QA: Qalxanabənzər vəzi artıq işləyən qadında gözlər qabarıqdır və yuxarı baxanda ikigörmə olur. Səbəb nədir?
++ Thyroid eye disease swelling the eye muscles || Göz əzələlərini şişirdən tiroid göz xəstəliyi
+- A third nerve palsy || Üçüncü sinir iflici
+- Myasthenia gravis only || Yalnız miasteniya qravis
+- A pituitary tumour || Hipofiz şişi
+W: Autoimmune inflammation enlarges the extraocular muscles (often the inferior rectus), which then cannot stretch, so upgaze is limited.
+WA: Autoimmun iltihab göz xarici əzələlərini (çox vaxt aşağı düz əzələni) böyüdür, onlar dartıla bilmir, ona görə yuxarı baxış məhdudlaşır.
+
+### c-papilloedema-vs-neuritis | cranial-nerves | 3 | 3
+Q: How does papilloedema usually differ from optic neuritis?
+QA: Papilödem adətən görmə nevritindən necə fərqlənir?
++ Papilloedema affects both discs and vision is usually normal early; optic neuritis affects one eye with early vision loss and pain || Papilödem hər iki diski tutur və erkən görmə adətən normaldır; görmə nevriti bir gözü erkən görmə itkisi və ağrı ilə tutur
+- They are always identical || Həmişə eynidir
+- Optic neuritis always affects both eyes without pain || Görmə nevriti həmişə ağrısız hər iki gözü tutur
+- Papilloedema causes sudden blindness in one eye || Papilödem bir gözdə qəfil korluq yaradır
+W: A swollen disc with poor vision in one painful eye suggests optic neuritis; swollen discs on both sides with good vision suggest raised pressure and need urgent imaging.
+WA: Bir ağrılı gözdə zəif görmə ilə şişmiş disk görmə nevritinə; yaxşı görmə ilə hər iki tərəfdə şişmiş disklər artmış təzyiqə işarə edir və təcili görüntüləmə tələb edir.
+
+### c-crao | cranial-nerves | 3 | 3
+Q: A 70-year-old suddenly loses all vision in one eye without pain. The retina is pale with a cherry-red spot at the centre. What happened?
+QA: 70 yaşlı xəstə qəfil ağrısız bir gözdə bütün görməsini itirir. Tor qişa solğundur, mərkəzdə albalı-qırmızı ləkə var. Nə baş verib?
++ Central retinal artery occlusion, an eye stroke || Mərkəzi tor qişa arteriyasının tıxanması, göz insultu
+- Retinal detachment || Tor qişanın qopması
+- Cataract || Katarakta
+- Optic neuritis || Görmə nevriti
+W: The retina swells and turns pale while the thin fovea shows the choroid's red underneath. It is treated as a stroke: urgent stroke workup for its cause, often carotid disease or giant cell arteritis.
+WA: Tor qişa şişir və solğunlaşır, nazik fovea isə altdakı damarlı qişanın qırmızısını göstərir. İnsult kimi müalicə olunur: səbəbi üçün təcili insult müayinəsi, çox vaxt yuxu arteriyası xəstəliyi və ya nəhəng hüceyrəli arteriit.
+
+### c-blindsight | cranial-nerves | 3 | 3
+Q: Some people blind from damage to the primary visual cortex can still point to objects they say they cannot see. What explains this "blindsight"?
+QA: İlkin görmə qabığının zədəsindən kor olan bəzi insanlar görmədiklərini dedikləri obyektlərə yenə də işarə edə bilir. Bu "kor görmə"ni nə izah edir?
++ Visual pathways that bypass V1, through the superior colliculus and pulvinar || V1-dən yan keçən, yuxarı təpəcik və yastıq vasitəsilə görmə yolları
+- They are not really blind || Onlar əslində kor deyil
+- Sound replaces vision || Səs görməni əvəz edir
+- The retina sends signals straight to the motor cortex || Tor qişa siqnalları birbaşa motor qabığa göndərir
+W: A small part of retinal output goes to the superior colliculus and on to the pulvinar and higher visual areas, supporting unconscious detection of movement and location.
+WA: Tor qişa çıxışının kiçik bir hissəsi yuxarı təpəciyə, oradan yastığa və yuxarı görmə sahələrinə gedir və hərəkətin və yerin şüursuz aşkarlanmasını dəstəkləyir.

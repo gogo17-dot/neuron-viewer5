@@ -1,0 +1,402 @@
+### a-ic-genu | localization | 2 | 3
+Q: Which fibres pass through the genu of the internal capsule?
+QA: Daxili kapsulun dizindən hansı liflər keçir?
++ Corticobulbar fibres to the cranial nerve motor nuclei || Kəllə sinirlərinin hərəki nüvələrinə gedən kortikobulbar liflər
+- Optic radiation || Görmə şüalanması
+- Auditory radiation only || Yalnız eşitmə şüalanması
+- Fibres from the cerebellum to the spinal cord || Beyincikdən onurğa beyninə gedən liflər
+W: Front to back: anterior limb (frontopontine and thalamocortical to prefrontal cortex), genu (corticobulbar), posterior limb (corticospinal and sensory radiation), and behind the lentiform nucleus the visual and auditory radiations.
+WA: Öndən arxaya: ön ayaq (frontopontin və prefrontal qabığa talamokortikal), diz (kortikobulbar), arxa ayaq (kortikospinal və hissi şüalanma), mərcimekvari nüvənin arxasında isə görmə və eşitmə şüalanmaları.
+
+### a-ic-posterior | localization | 2 | 2
+Q: Which structure lies between the thalamus and the lentiform nucleus on an axial section?
+QA: Aksial kəsikdə talamus ilə mərcimekvari nüvə arasında hansı struktur yerləşir?
++ Posterior limb of the internal capsule || Daxili kapsulun arxa ayağı
+- External capsule || Xarici kapsul
+- Corpus callosum || Döyənək
+- Fornix || Tağ
+W: The anterior limb separates the caudate head from the lentiform nucleus; the posterior limb separates the thalamus from the lentiform nucleus.
+WA: Ön ayaq quyruqlu nüvənin başını mərcimekvari nüvədən, arxa ayaq isə talamusu mərcimekvari nüvədən ayırır.
+S: mri/ | Find it on the MRI → | MRT-də tap →
+
+### a-lentiform | localization | 1 | 2
+Q: The lentiform nucleus is made of which two parts?
+QA: Mərcimekvari nüvə hansı iki hissədən ibarətdir?
++ Putamen and globus pallidus || Putamen və solğun kürə
+- Caudate and putamen || Quyruqlu nüvə və putamen
+- Thalamus and hypothalamus || Talamus və hipotalamus
+- Amygdala and hippocampus || Badamcıq və hipokamp
+W: Caudate plus putamen form the striatum; putamen plus globus pallidus form the lentiform nucleus, named for its lens shape.
+WA: Quyruqlu nüvə və putamen striatumu, putamen və solğun kürə isə linza formasına görə adlanan mərcimekvari nüvəni əmələ gətirir.
+
+### a-direct-pathway | localization | 3 | 3
+Q: In the basal ganglia, what does the direct pathway do to movement?
+QA: Bazal qanqliyalarda birbaşa yol hərəkətə nə edir?
++ Releases the thalamus from inhibition, making wanted movements easier || Talamusu tormozlanmadan azad edir və istənilən hərəkətləri asanlaşdırır
+- Inhibits all movement || Bütün hərəkətləri tormozlayır
+- Sends signals straight to the muscles || Siqnalları birbaşa əzələlərə göndərir
+- Controls only eye movements || Yalnız göz hərəkətlərini idarə edir
+W: Striatum inhibits the internal globus pallidus, which normally inhibits the thalamus. Inhibiting an inhibitor releases the thalamus. Dopamine through D1 receptors boosts this pathway.
+WA: Striatum daxili solğun kürəni tormozlayır, o isə normalda talamusu tormozlayır. Tormozlayıcının tormozlanması talamusu azad edir. Dopamin D1 reseptorları vasitəsilə bu yolu gücləndirir.
+
+### a-indirect-pathway | localization | 3 | 3
+Q: Which receptor does dopamine act on to dampen the indirect pathway of the basal ganglia?
+QA: Dopamin bazal qanqliyaların dolayı yolunu zəiflətmək üçün hansı reseptora təsir edir?
++ D2 || D2
+- D1 || D1
+- NMDA || NMDA
+- Nicotinic acetylcholine || Nikotinik asetilxolin
+W: The indirect pathway suppresses unwanted movement. Dopamine inhibits it through D2 receptors, so losing dopamine leaves the brake too strong, contributing to the slowness of Parkinson's.
+WA: Dolayı yol istənilməyən hərəkəti basdırır. Dopamin onu D2 reseptorları vasitəsilə tormozlayır, ona görə dopamin itəndə əyləc çox güclü qalır və bu, Parkinsondakı yavaşlığa töhfə verir.
+
+### a-papez | localization | 2 | 3
+Q: Which loop links the hippocampus, mammillary bodies, anterior thalamus and cingulate cortex?
+QA: Hansı dövrə hipokampı, məməyəbənzər cisimləri, ön talamusu və qurşaq qabığını birləşdirir?
++ The Papez circuit || Papes dövrəsi
+- The direct pathway of the basal ganglia || Bazal qanqliyaların birbaşa yolu
+- The dorsal column pathway || Arxa sütun yolu
+- The visual pathway || Görmə yolu
+W: Hippocampus to fornix to mammillary bodies, mammillothalamic tract to anterior thalamus, then cingulate cortex and back. Damage anywhere in it can impair memory.
+WA: Hipokampdan tağa, məməyəbənzər cisimlərə, məmə-talamus yolu ilə ön talamusa, sonra qurşaq qabığına və geri. Onun istənilən yerində zədə yaddaşı poza bilər.
+
+### a-fornix | localization | 2 | 2
+Q: The fornix carries output mainly from which structure?
+QA: Tağ əsasən hansı strukturdan çıxışı daşıyır?
++ Hippocampus || Hipokamp
+- Cerebellum || Beyincik
+- Amygdala only || Yalnız badamcıq
+- Optic nerve || Görmə siniri
+W: The fornix arches under the corpus callosum from the hippocampus to the mammillary bodies and septal area. Cutting both fornices can cause amnesia.
+WA: Tağ döyənəyin altından hipokampdan məməyəbənzər cisimlərə və septal sahəyə qövs çəkir. Hər iki tağın kəsilməsi amneziyaya səbəb ola bilər.
+
+### a-amygdala-fear | localization | 1 | 2
+Q: Which structure is most closely linked to detecting threats and learning fear?
+QA: Hansı struktur təhlükəni aşkar etmək və qorxunu öyrənmək ilə ən sıx bağlıdır?
++ Amygdala || Badamcıq
+- Cerebellum || Beyincik
+- Primary motor cortex || İlkin motor qabıq
+- Optic chiasm || Görmə çarpazlaşması
+W: The amygdala, deep in the medial temporal lobe, tags stimuli with emotional value and drives fear responses through the hypothalamus and brainstem.
+WA: Medial gicgah payının dərinliyindəki badamcıq stimullara emosional dəyər verir və hipotalamus və beyin gövdəsi vasitəsilə qorxu reaksiyalarını idarə edir.
+
+### a-suprachiasmatic | localization | 2 | 2
+Q: Which hypothalamic nucleus is the body's master clock?
+QA: Hansı hipotalamus nüvəsi orqanizmin əsas saatıdır?
++ Suprachiasmatic nucleus || Çarpazlaşmaüstü nüvə
+- Paraventricular nucleus || Paraventrikulyar nüvə
+- Arcuate nucleus || Qövsvari nüvə
+- Mammillary nucleus || Məmə nüvəsi
+W: The suprachiasmatic nucleus sits just above the optic chiasm and gets direct light input from the retina, setting circadian rhythms including melatonin release.
+WA: Çarpazlaşmaüstü nüvə görmə çarpazlaşmasının lap üstündə yerləşir və tor qişadan birbaşa işıq məlumatı alır, melatonin ifrazı daxil olmaqla sirkadian ritmləri tənzimləyir.
+
+### a-supraoptic | localization | 2 | 3
+Q: Oxytocin and antidiuretic hormone are made mainly in which hypothalamic nuclei?
+QA: Oksitosin və antidiuretik hormon əsasən hansı hipotalamus nüvələrində istehsal olunur?
++ Supraoptic and paraventricular nuclei || Görmə üstü və paraventrikulyar nüvələr
+- Suprachiasmatic and arcuate nuclei || Çarpazlaşmaüstü və qövsvari nüvələr
+- Mammillary nuclei || Məmə nüvələri
+- Lateral geniculate nucleus || Lateral dizvari nüvə
+W: Their axons run down the pituitary stalk to the posterior pituitary, where the hormones are released into the blood.
+WA: Onların aksonları hipofiz ayaqcığı ilə arxa hipofizə enir, hormonlar orada qana buraxılır.
+
+### a-lateral-hypothal | localization | 3 | 3
+Q: In animal studies, destroying the lateral hypothalamus causes which change?
+QA: Heyvan tədqiqatlarında lateral hipotalamusun məhv edilməsi hansı dəyişikliyə səbəb olur?
++ The animal stops eating || Heyvan yeməyi dayandırır
+- The animal overeats and becomes obese || Heyvan həddən artıq yeyir və kökəlir
+- The animal cannot see || Heyvan görə bilmir
+- The animal loses its sense of balance || Heyvan tarazlıq hissini itirir
+W: The lateral hypothalamus drives hunger (and holds orexin neurons); damage causes refusal to eat. Damage to the ventromedial hypothalamus causes overeating.
+WA: Lateral hipotalamus aclığı idarə edir (və oreksin neyronlarını saxlayır); zədəsi yeməkdən imtinaya səbəb olur. Ventromedial hipotalamusun zədəsi həddən artıq yeməyə səbəb olur.
+
+### a-pituitary-stalk | localization | 3 | 3
+Q: A tumour presses on the pituitary stalk. Which hormone often rises?
+QA: Şiş hipofiz ayaqcığına təzyiq edir. Hansı hormon tez-tez artır?
++ Prolactin || Prolaktin
+- Growth hormone || Böyümə hormonu
+- Cortisol || Kortizol
+- Thyroid hormone || Tiroid hormonu
+W: Dopamine from the hypothalamus travels down the stalk to keep prolactin release low. Stalk compression cuts that brake ("stalk effect"), so prolactin rises mildly.
+WA: Hipotalamusdan gələn dopamin prolaktin ifrazını aşağı saxlamaq üçün ayaqcıqla enir. Ayaqcığın sıxılması bu əyləci kəsir ("ayaqcıq effekti"), ona görə prolaktin bir qədər artır.
+
+### a-thalamus-vpm | localization | 2 | 2
+Q: Which thalamic nucleus relays touch and pain from the face?
+QA: Hansı talamus nüvəsi üzdən toxunma və ağrını ötürür?
++ Ventral posteromedial nucleus || Ventral arxa-medial nüvə
+- Ventral posterolateral nucleus || Ventral arxa-lateral nüvə
+- Lateral geniculate nucleus || Lateral dizvari nüvə
+- Anterior nucleus || Ön nüvə
+W: Trigeminal pathways end in VPM; body pathways (medial lemniscus and spinothalamic) end in VPL. Both project to the primary somatosensory cortex.
+WA: Üçlü sinir yolları VPM-də, bədən yolları (medial ilgək və spinotalamik) isə VPL-də bitir. Hər ikisi ilkin somatosensor qabığa proyeksiya edir.
+
+### a-thalamus-va-vl | localization | 3 | 3
+Q: The ventral lateral and ventral anterior thalamic nuclei relay signals from which systems to the motor cortex?
+QA: Ventral lateral və ventral ön talamus nüvələri hansı sistemlərdən motor qabığa siqnal ötürür?
++ Basal ganglia and cerebellum || Bazal qanqliyalar və beyincik
+- Retina and cochlea || Tor qişa və ilbiz
+- Hippocampus and amygdala || Hipokamp və badamcıq
+- Spinal cord dorsal columns || Onurğa beyninin arxa sütunları
+W: Cerebellar output reaches VL; pallidal output reaches VA and VL. Deep brain stimulation for tremor targets this motor thalamus.
+WA: Beyincik çıxışı VL-ə, solğun kürə çıxışı VA və VL-ə çatır. Tremor üçün dərin beyin stimulyasiyası bu hərəki talamusu hədəf alır.
+
+### a-pulvinar | localization | 3 | 3
+Q: Which thalamic region is involved in visual attention and connects to large areas of the parietal, temporal and occipital cortex?
+QA: Hansı talamus nahiyəsi görmə diqqətində iştirak edir və təpə, gicgah və ənsə qabığının böyük sahələri ilə əlaqəlidir?
++ Pulvinar || Yastıq (pulvinar)
+- Anterior nucleus || Ön nüvə
+- Ventral posterolateral nucleus || Ventral arxa-lateral nüvə
+- Subthalamic nucleus || Subtalamik nüvə
+W: The pulvinar is the largest thalamic nucleus, at the back, and helps select which visual information gets attention.
+WA: Yastıq talamusun arxada yerləşən ən böyük nüvəsidir və hansı görmə məlumatına diqqət ayrılacağını seçməyə kömək edir.
+
+### a-insula | localization | 3 | 3
+Q: Which cortex, hidden in the lateral sulcus, is linked to taste, internal body feelings and disgust?
+QA: Lateral şırımda gizlənmiş hansı qabıq dad, daxili bədən hissləri və iyrənmə ilə bağlıdır?
++ Insula || İnsula (adacıq)
+- Cuneus || Pazcıq
+- Precentral gyrus || Mərkəzönü qırış
+- Parahippocampal gyrus || Hipokampətrafı qırış
+W: The insula processes interoception (heartbeat, gut), taste and emotional awareness. It lies in the MCA territory, so it is often involved in large MCA strokes.
+WA: İnsula interosepsiyanı (ürək döyüntüsü, bağırsaq), dadı və emosional fərqindəliyi emal edir. MCA ərazisində yerləşir, ona görə böyük MCA insultlarında tez-tez zədələnir.
+
+### a-cingulate | localization | 3 | 3
+Q: The anterior cingulate cortex is most associated with which function?
+QA: Ön qurşaq qabığı ən çox hansı funksiya ilə əlaqələndirilir?
++ Detecting errors and conflict, and the unpleasantness of pain || Səhvləri və ziddiyyəti aşkar etmək və ağrının xoşagəlməzliyi
+- Primary vision || İlkin görmə
+- Balance || Tarazlıq
+- Hearing pitch || Səs tonunu eşitmək
+W: The anterior cingulate monitors performance, motivation and the emotional side of pain. Bilateral damage can cause apathy and akinetic mutism.
+WA: Ön qurşaq qabığı fəaliyyəti, motivasiyanı və ağrının emosional tərəfini izləyir. İkitərəfli zədəsi apatiya və akinetik mutizmə səbəb ola bilər.
+
+### a-brodmann | localization | 2 | 2
+Q: Brodmann area 17 is which cortex?
+QA: Brodmanın 17-ci sahəsi hansı qabıqdır?
++ Primary visual cortex || İlkin görmə qabığı
+- Primary motor cortex || İlkin motor qabıq
+- Broca's area || Broka sahəsi
+- Primary auditory cortex || İlkin eşitmə qabığı
+W: Common ones: 4 primary motor, 3-1-2 primary somatosensory, 17 primary visual, 41-42 primary auditory, 44-45 Broca, 22 (posterior) Wernicke.
+WA: Ən çox istifadə olunanlar: 4 ilkin motor, 3-1-2 ilkin somatosensor, 17 ilkin görmə, 41-42 ilkin eşitmə, 44-45 Broka, 22 (arxa) Vernike.
+
+### a-calcarine | localization | 2 | 2
+Q: The primary visual cortex lies along which sulcus?
+QA: İlkin görmə qabığı hansı şırım boyunca yerləşir?
++ Calcarine sulcus on the medial occipital lobe || Medial ənsə payında şpor şırımı
+- Central sulcus || Mərkəzi şırım
+- Lateral (Sylvian) sulcus || Lateral (Silvi) şırımı
+- Cingulate sulcus || Qurşaq şırımı
+W: The upper bank of the calcarine sulcus sees the lower visual field and the lower bank the upper field. The macula is represented at the occipital pole.
+WA: Şpor şırımının yuxarı kənarı aşağı görmə sahəsini, aşağı kənarı isə yuxarı sahəni görür. Makula ənsə qütbündə təmsil olunur.
+
+### a-central-sulcus | localization | 1 | 1
+Q: Which gyrus in front of the central sulcus holds the primary motor cortex?
+QA: Mərkəzi şırımın önündəki hansı qırışda ilkin motor qabıq yerləşir?
++ Precentral gyrus || Mərkəzönü qırış
+- Postcentral gyrus || Mərkəzarxası qırış
+- Superior temporal gyrus || Yuxarı gicgah qırışı
+- Cingulate gyrus || Qurşaq qırışı
+W: Precentral is motor, postcentral is somatosensory. Both are mapped as a homunculus with the leg medially and the face laterally.
+WA: Mərkəzönü hərəki, mərkəzarxası somatosensordur. Hər ikisi ayaq medialda, üz lateralda olmaqla homunkulus kimi xəritələnib.
+
+### a-hippocampus-ca1 | localization | 3 | 3
+Q: Which part of the hippocampus is most vulnerable to lack of oxygen?
+QA: Hipokampın hansı hissəsi oksigen çatışmazlığına ən həssasdır?
++ CA1 (Sommer's sector) || CA1 (Sommer sektoru)
+- Dentate gyrus || Dişli qırış
+- Subiculum || Subikulum
+- Fimbria || Saçaq
+W: CA1 pyramidal cells die early after cardiac arrest or hypoxia, which explains memory problems after resuscitation.
+WA: CA1 piramidal hüceyrələri ürək dayanmasından və ya hipoksiyadan sonra tez ölür, bu da reanimasiyadan sonra yaddaş problemlərini izah edir.
+
+### a-purkinje-output | localization | 2 | 3
+Q: Purkinje cells are the only output of the cerebellar cortex. What do they do to the deep cerebellar nuclei?
+QA: Purkinye hüceyrələri beyincik qabığının yeganə çıxışıdır. Onlar dərin beyincik nüvələrinə nə edir?
++ Inhibit them using GABA || GABA istifadə edərək onları tormozlayır
+- Excite them using glutamate || Qlutamat istifadə edərək onları oyadır
+- Release dopamine onto them || Onların üzərinə dopamin buraxır
+- Have no effect || Heç bir təsiri yoxdur
+W: All cerebellar cortex output is inhibitory. The deep nuclei (dentate, interposed, fastigial) and vestibular nuclei carry the excitatory output onward.
+WA: Bütün beyincik qabığı çıxışı tormozlayıcıdır. Dərin nüvələr (dişli, aralıq, çadır) və vestibulyar nüvələr oyadıcı çıxışı irəli ötürür.
+
+### a-climbing-fibre | localization | 3 | 3
+Q: Climbing fibres that wrap around Purkinje cells come from which nucleus?
+QA: Purkinye hüceyrələrini saran dırmaşan liflər hansı nüvədən gəlir?
++ Inferior olivary nucleus || Aşağı zeytun nüvəsi
+- Red nucleus || Qırmızı nüvə
+- Pontine nuclei || Körpü nüvələri
+- Dentate nucleus || Dişli nüvə
+W: Each Purkinje cell gets one climbing fibre from the opposite inferior olive, a powerful error signal for motor learning. Mossy fibres from the pons, spinal cord and vestibular nuclei bring the rest of the input.
+WA: Hər Purkinye hüceyrəsi qarşı tərəfin aşağı zeytunundan bir dırmaşan lif alır; bu, hərəki öyrənmə üçün güclü səhv siqnalıdır. Körpüdən, onurğa beynindən və vestibulyar nüvələrdən gələn mamırlı liflər qalan girişi gətirir.
+
+### a-flocculonodular | localization | 3 | 3
+Q: A child with a tumour in the flocculonodular lobe of the cerebellum mainly has trouble with what?
+QA: Beyinciyin topacıq-düyüncük payında şişi olan uşaqda əsasən nə ilə problem var?
++ Balance and eye movement control || Tarazlıq və göz hərəkətlərinin idarəsi
+- Hand coordination only || Yalnız əl koordinasiyası
+- Speech comprehension || Nitqi anlama
+- Smell || İy
+W: The flocculonodular lobe works with the vestibular nuclei. A medulloblastoma in the nodulus classically causes truncal ataxia and nystagmus in children.
+WA: Topacıq-düyüncük payı vestibulyar nüvələrlə işləyir. Düyüncükdə medulloblastoma uşaqlarda klassik olaraq gövdə ataksiyası və nistaqm yaradır.
+
+### a-cerebrocerebellum | localization | 3 | 3
+Q: Which deep cerebellar nucleus carries output from the lateral hemispheres for planning skilled limb movements?
+QA: Hansı dərin beyincik nüvəsi məharətli ətraf hərəkətlərinin planlaşdırılması üçün lateral yarımkürələrdən çıxışı daşıyır?
++ Dentate nucleus || Dişli nüvə
+- Fastigial nucleus || Çadır nüvəsi
+- Inferior olive || Aşağı zeytun
+- Vestibular nucleus || Vestibulyar nüvə
+W: Lateral hemisphere to dentate to thalamus (VL) to motor and premotor cortex. Fastigial serves the vermis and balance; interposed serves the intermediate zone.
+WA: Lateral yarımkürədən dişli nüvəyə, talamusa (VL), motor və premotor qabığa. Çadır nüvəsi soxulcana və tarazlığa, aralıq nüvə isə aralıq zonaya xidmət edir.
+
+### a-mlf-vestibular | localization | 3 | 3
+Q: Which pathway keeps the eyes steady on a target when the head moves?
+QA: Baş hərəkət edəndə gözləri hədəfdə sabit saxlayan hansı yoldur?
++ The vestibulo-ocular reflex through the vestibular nuclei and MLF || Vestibulyar nüvələr və MLF vasitəsilə vestibulo-okulyar refleks
+- The corticospinal tract || Kortikospinal yol
+- The spinothalamic tract || Spinotalamik yol
+- The optic radiation || Görmə şüalanması
+W: Head rotation is sensed by the semicircular canals; the vestibular nuclei drive the eye muscle nuclei through the MLF to move the eyes the opposite way.
+WA: Başın fırlanmasını yarımdairəvi kanallar hiss edir; vestibulyar nüvələr MLF vasitəsilə göz əzələ nüvələrini işə salır və gözləri əks istiqamətə hərəkət etdirir.
+
+### a-reticular-raphe | localization | 3 | 3
+Q: Most of the brain's serotonin comes from neurons in which structure?
+QA: Beynin serotoninin çoxu hansı strukturun neyronlarından gəlir?
++ Raphe nuclei of the brainstem || Beyin gövdəsinin tikiş nüvələri
+- Locus coeruleus || Mavi ləkə
+- Substantia nigra || Qara maddə
+- Nucleus basalis of Meynert || Meynertin bazal nüvəsi
+W: Raphe nuclei along the midline of the brainstem project widely for mood, sleep and pain control. Locus coeruleus makes noradrenaline, substantia nigra and VTA dopamine, nucleus basalis acetylcholine.
+WA: Beyin gövdəsinin orta xətti boyunca tikiş nüvələri əhval, yuxu və ağrı nəzarəti üçün geniş proyeksiya edir. Mavi ləkə noradrenalin, qara maddə və VTA dopamin, bazal nüvə isə asetilxolin istehsal edir.
+
+### a-locus | localization | 2 | 2
+Q: The locus coeruleus, in the pons, is the main source of which neurotransmitter?
+QA: Körpüdə yerləşən mavi ləkə hansı neyrotransmitterin əsas mənbəyidir?
++ Noradrenaline || Noradrenalin
+- Dopamine || Dopamin
+- Serotonin || Serotonin
+- Acetylcholine || Asetilxolin
+W: Locus coeruleus neurons fire with arousal and stress and project to almost the whole brain. It is one of the earliest areas affected in Alzheimer's and Parkinson's.
+WA: Mavi ləkə neyronları oyanıqlıq və stresslə boşalır və demək olar ki, bütün beyinə proyeksiya edir. Alzheimer və Parkinsonda ilk zədələnən sahələrdən biridir.
+
+### a-nucleus-basalis | localization | 3 | 3
+Q: Loss of which cholinergic nucleus is linked to Alzheimer's disease, explaining why drugs like donepezil are used?
+QA: Hansı xolinergik nüvənin itməsi Alzheimer xəstəliyi ilə bağlıdır və donepezil kimi dərmanların niyə istifadə olunduğunu izah edir?
++ Nucleus basalis of Meynert || Meynertin bazal nüvəsi
+- Edinger-Westphal nucleus || Edinger-Vestfal nüvəsi
+- Raphe nuclei || Tikiş nüvələri
+- Red nucleus || Qırmızı nüvə
+W: Basal forebrain cholinergic neurons project to the cortex and hippocampus. Cholinesterase inhibitors boost the remaining acetylcholine and give modest symptom benefit.
+WA: Bazal ön beyin xolinergik neyronları qabığa və hipokampa proyeksiya edir. Xolinesteraza inhibitorları qalan asetilxolini artırır və simptomlara orta dərəcədə fayda verir.
+
+### a-vta | localization | 2 | 3
+Q: Dopamine neurons in the ventral tegmental area project mainly to which target, forming the reward pathway?
+QA: Ventral tegmental sahədəki dopamin neyronları əsasən hansı hədəfə proyeksiya edərək mükafat yolunu yaradır?
++ Nucleus accumbens || Uzanan nüvə (nucleus accumbens)
+- Primary visual cortex || İlkin görmə qabığı
+- Cerebellar vermis || Beyincik soxulcanı
+- Spinal cord || Onurğa beyni
+W: The mesolimbic pathway (VTA to nucleus accumbens) signals reward and is hijacked by addictive drugs. The mesocortical pathway goes to the prefrontal cortex.
+WA: Mezolimbik yol (VTA-dan uzanan nüvəyə) mükafatı bildirir və asılılıq yaradan dərmanlar tərəfindən ələ keçirilir. Mezokortikal yol prefrontal qabığa gedir.
+
+### a-tuberoinfundibular | localization | 3 | 3
+Q: Why can antipsychotic drugs cause milk production and missed periods?
+QA: Niyə antipsixotik dərmanlar süd ifrazına və aybaşının gecikməsinə səbəb ola bilər?
++ They block dopamine in the tuberoinfundibular pathway, so prolactin rises || Tuberoinfundibulyar yolda dopamini bloklayır, ona görə prolaktin artır
+- They destroy the ovaries || Yumurtalıqları məhv edir
+- They raise oxytocin from the posterior pituitary || Arxa hipofizdən oksitosini artırır
+- They block the optic chiasm || Görmə çarpazlaşmasını bloklayır
+W: Hypothalamic dopamine normally inhibits prolactin release. D2 blockade removes that inhibition, causing hyperprolactinaemia.
+WA: Hipotalamik dopamin normalda prolaktin ifrazını tormozlayır. D2 blokadası bu tormozu aradan qaldırır və hiperprolaktinemiyaya səbəb olur.
+
+### a-blood-brain | localization | 2 | 2
+Q: Which structure forms the main seal of the blood-brain barrier?
+QA: Qan-beyin baryerinin əsas möhürünü hansı struktur yaradır?
++ Tight junctions between the endothelial cells of brain capillaries || Beyin kapilyarlarının endotel hüceyrələri arasındakı sıx birləşmələr
+- The skull || Kəllə
+- The dura mater || Sərt qişa
+- Myelin || Mielin
+W: Endothelial tight junctions, supported by pericytes and astrocyte endfeet, stop most substances leaving the blood. A few areas, like the area postrema, lack the barrier on purpose.
+WA: Perisitlər və astrosit ayaqcıqları ilə dəstəklənən endotel sıx birləşmələri əksər maddələrin qandan çıxmasının qarşısını alır. Son sahə kimi bir neçə sahədə baryer məqsədli olaraq yoxdur.
+
+### a-area-postrema | localization | 3 | 3
+Q: Why does the area postrema, a small spot in the floor of the fourth ventricle, trigger vomiting when the blood contains toxins?
+QA: Niyə dördüncü mədəciyin dibindəki kiçik nöqtə olan son sahə qanda toksin olanda qusmaya səbəb olur?
++ It lacks a blood-brain barrier, so it can sense chemicals in the blood directly || Orada qan-beyin baryeri yoxdur, ona görə qandakı kimyəvi maddələri birbaşa hiss edə bilir
+- It contains the stomach's nerves || Mədənin sinirlərini saxlayır
+- It controls the diaphragm only || Yalnız diafraqmanı idarə edir
+- It is part of the cerebellum || Beyinciyin bir hissəsidir
+W: The area postrema is the chemoreceptor trigger zone. Anti-sickness drugs like ondansetron block serotonin receptors there and in the gut.
+WA: Son sahə xemoreseptor tətik zonasıdır. Ondansetron kimi qusma əleyhinə dərmanlar orada və bağırsaqda serotonin reseptorlarını bloklayır.
+
+### a-csf-production | localization | 2 | 2
+Q: Where is most cerebrospinal fluid made, and where is it absorbed?
+QA: Beyin-onurğa beyni mayesinin çoxu harada istehsal olunur və harada sorulur?
++ Made by the choroid plexus, absorbed through arachnoid granulations into the venous sinuses || Damar kələfində istehsal olunur, hörümçək toru dənəvərləri vasitəsilə venoz sinuslara sorulur
+- Made by the liver, absorbed by the kidneys || Qaraciyərdə istehsal olunur, böyrəklərdə sorulur
+- Made by the cerebellum, absorbed by the lungs || Beyincikdə istehsal olunur, ağciyərlərdə sorulur
+- Made in the spinal cord, absorbed in the eye || Onurğa beynində istehsal olunur, gözdə sorulur
+W: About 500 ml is made each day; about 150 ml circulates at any time, so CSF is replaced several times a day.
+WA: Gündə təxminən 500 ml istehsal olunur; istənilən anda təxminən 150 ml dövr edir, ona görə BOS gündə bir neçə dəfə yenilənir.
+
+### a-csf-path | localization | 2 | 2
+Q: In which order does CSF flow through the ventricular system?
+QA: BOS mədəcik sistemi ilə hansı ardıcıllıqla axır?
++ Lateral ventricles, foramina of Monro, third ventricle, aqueduct, fourth ventricle, subarachnoid space || Yan mədəciklər, Monro dəlikləri, üçüncü mədəcik, su kəməri, dördüncü mədəcik, subaraxnoidal boşluq
+- Fourth ventricle, aqueduct, third ventricle, lateral ventricles || Dördüncü mədəcik, su kəməri, üçüncü mədəcik, yan mədəciklər
+- Subarachnoid space first, then the ventricles || Əvvəlcə subaraxnoidal boşluq, sonra mədəciklər
+- Directly from the lateral ventricles to the spinal cord || Birbaşa yan mədəciklərdən onurğa beyninə
+W: CSF leaves the fourth ventricle through the median (Magendie) and lateral (Luschka) apertures into the subarachnoid space.
+WA: BOS dördüncü mədəcikdən orta (Majandi) və yan (Luşka) dəliklər vasitəsilə subaraxnoidal boşluğa çıxır.
+S: ventricles/ | See the ventricles in 3D → | Mədəciklərə 3D-də bax →
+
+### a-meninges-order | localization | 1 | 1
+Q: From the skull inward, what is the order of the meninges?
+QA: Kəllədən içəri doğru beyin qişalarının ardıcıllığı necədir?
++ Dura mater, arachnoid mater, pia mater || Sərt qişa, hörümçək toru qişası, yumşaq qişa
+- Pia mater, arachnoid mater, dura mater || Yumşaq qişa, hörümçək toru qişası, sərt qişa
+- Arachnoid, dura, pia || Hörümçək toru, sərt, yumşaq
+- Dura, pia, arachnoid || Sərt, yumşaq, hörümçək toru
+W: Epidural space (potential, between skull and dura), subdural space (potential), subarachnoid space (real, with CSF and arteries).
+WA: Epidural boşluq (potensial, kəllə ilə sərt qişa arasında), subdural boşluq (potensial), subaraxnoidal boşluq (real, BOS və arteriyalarla).
+S: meninges/ | See the meninges in 3D → | Beyin qişalarına 3D-də bax →
+
+### a-dural-folds | localization | 2 | 2
+Q: Which fold of the dura separates the cerebrum from the cerebellum?
+QA: Sərt qişanın hansı qatı böyük beyni beyincikdən ayırır?
++ Tentorium cerebelli || Beyincik çadırı
+- Falx cerebri || Böyük beyin orağı
+- Diaphragma sellae || Türk yəhəri diafraqması
+- Falx cerebelli || Beyincik orağı
+W: The falx cerebri runs between the hemispheres; the tentorium forms a tent over the posterior fossa with a gap (tentorial notch) for the midbrain, the site of uncal herniation.
+WA: Böyük beyin orağı yarımkürələr arasında keçir; çadır arxa kəllə çuxurunun üzərində orta beyin üçün boşluqla (çadır kəsiyi) çadır yaradır, qarmaq yırtığı burada olur.
+
+### a-venous-sinus | localization | 3 | 3
+Q: Blood from the superior sagittal sinus usually drains mostly into which sinus, then into the internal jugular vein?
+QA: Yuxarı sagittal sinusdan qan adətən əsasən hansı sinusa, sonra daxili vidaci venaya axır?
++ Right transverse sinus, then the sigmoid sinus || Sağ eninə sinus, sonra siqmavari sinus
+- Cavernous sinus || Kavernoz sinus
+- Inferior petrosal sinus only || Yalnız aşağı qayalı sinus
+- Straight sinus into the heart directly || Düz sinus birbaşa ürəyə
+W: Sinuses meet at the confluence; flow passes through the transverse and sigmoid sinuses to the internal jugular. The right transverse sinus is often dominant.
+WA: Sinuslar birləşmə nöqtəsində görüşür; axın eninə və siqmavari sinuslardan daxili vidaci venaya keçir. Sağ eninə sinus çox vaxt dominantdır.
+
+### a-dermatome-nipple | spinal-cord | 1 | 1
+Q: Which dermatome is at the level of the nipples?
+QA: Hansı dermatom məmələr səviyyəsindədir?
++ T4 || T4
+- T10 || T10
+- C4 || C4
+- L1 || L1
+W: T4 nipples, T10 umbilicus, L1 groin: quick landmarks for a sensory level.
+WA: T4 məmələr, T10 göbək, L1 qasıq: hissi səviyyə üçün sürətli nişanlar.
+
+### a-phrenic | spinal-cord | 2 | 2
+Q: Why can a complete cord injury at C3 stop breathing, while one at C6 usually does not?
+QA: Niyə C3-də tam onurğa beyni zədəsi tənəffüsü dayandıra bilər, C6-da isə adətən dayandırmır?
++ The phrenic nerve to the diaphragm comes from C3, C4 and C5 || Diafraqmaya gedən diafraqma siniri C3, C4 və C5-dən gəlir
+- The lungs are supplied by C6 || Ağciyərləri C6 təmin edir
+- The heart stops at C3 || C3-də ürək dayanır
+- C6 controls all breathing muscles || C6 bütün tənəffüs əzələlərini idarə edir
+W: "C3, 4 and 5 keep the diaphragm alive." Injuries above C3 need a ventilator; at C6 the diaphragm works, though chest wall muscles are weak.
+WA: "C3, 4 və 5 diafraqmanı yaşadır." C3-dən yuxarı zədələrdə ventilyator lazımdır; C6-da diafraqma işləyir, amma döş qəfəsi əzələləri zəifdir.

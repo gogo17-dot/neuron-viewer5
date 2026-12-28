@@ -1,0 +1,388 @@
+### im-edh-shape | neuro-imaging | 1 | 1
+Q: On a head CT after a blow to the temple, a bright lens-shaped (biconvex) collection lies against the skull and stops at the suture lines. What is it?
+QA: Gicgaha zərbədən sonra baş KT-sində kəlləyə sıxılmış, tikiş xətlərində dayanan parlaq linza şəkilli (ikiqabarıq) toplantı var. Bu nədir?
++ Epidural haematoma || Epidural hematoma
+- Subdural haematoma || Subdural hematoma
+- Subarachnoid haemorrhage || Subaraxnoidal qansızma
+- Intraventricular haemorrhage || Mədəcikdaxili qansızma
+W: Epidural blood strips the dura off the skull but cannot pass the sutures, where the dura is firmly attached, so it bulges into a lens. The usual source is the middle meningeal artery.
+WA: Epidural qan sərt qişanı kəllədən ayırır, amma sərt qişanın möhkəm bərkidiyi tikişlərdən keçə bilmir, ona görə linza şəklində qabarır. Adi mənbə orta meningeal arteriyadır.
+S: ct/#case=434 | Open the epidural case → | Epidural halı aç →
+
+### im-sdh-shape | neuro-imaging | 1 | 1
+Q: A crescent-shaped collection follows the curve of the skull over a whole hemisphere, crossing the sutures but stopping at the midline. What is it?
+QA: Aypara şəkilli toplantı bütün yarımkürə boyunca kəllənin əyriliyini izləyir, tikişləri keçir, amma orta xətdə dayanır. Bu nədir?
++ Subdural haematoma || Subdural hematoma
+- Epidural haematoma || Epidural hematoma
+- Subarachnoid haemorrhage || Subaraxnoidal qansızma
+- Brain abscess || Beyin absesi
+W: Subdural blood lies between the dura and arachnoid, so it can spread along the whole convexity and cross sutures, but the falx stops it at the midline. Torn bridging veins are the usual source.
+WA: Subdural qan sərt və hörümçək toru qişaları arasında olur, ona görə bütün qabarıq səth boyunca yayıla və tikişləri keçə bilir, amma oraq onu orta xətdə saxlayır. Adi mənbə cırılmış körpü venalardır.
+S: ct/#case=379 | Open the subdural case → | Subdural halı aç →
+
+### im-lucid-interval | neuro-imaging | 2 | 2
+Q: After being knocked out in a fight, a young man wakes, talks normally for an hour, then becomes drowsy with a dilating pupil. Which bleed is classic for this story?
+QA: Dalaşmada huşunu itirdikdən sonra gənc oyanır, bir saat normal danışır, sonra yuxululuq və genəlməkdə olan bəbək yaranır. Bu hekayə üçün hansı qansızma klassikdir?
++ Epidural haematoma from the middle meningeal artery || Orta meningeal arteriyadan epidural hematoma
+- Chronic subdural haematoma || Xroniki subdural hematoma
+- Lacunar infarct || Lakunar infarkt
+- Cerebral amyloid angiopathy || Beyin amiloid angiopatiyası
+W: The lucid interval happens because arterial blood takes time to build enough pressure. Not every epidural shows it, and not only epidurals do, but it is the classic exam pattern. Urgent surgery saves lives.
+WA: Aydın interval arterial qanın kifayət qədər təzyiq toplamasına vaxt lazım olduğu üçün olur. Hər epiduralda olmur və təkcə epiduralda olmur, amma bu, klassik imtahan mənzərəsidir. Təcili əməliyyat həyat xilas edir.
+
+### im-blood-ages | neuro-imaging | 2 | 2
+Q: How does blood in a subdural haematoma change on CT over time?
+QA: Subdural hematomadakı qan zamanla KT-də necə dəyişir?
++ Bright when fresh, similar to brain after one to three weeks, darker than brain after that || Təzə olanda parlaq, bir-üç həftədən sonra beyinə bənzər, sonra beyindən tünd
+- Dark when fresh and bright when old || Təzə olanda tünd, köhnə olanda parlaq
+- It always stays as bright as bone || Həmişə sümük qədər parlaq qalır
+- It disappears completely within one day || Bir gün ərzində tamamilə yox olur
+W: Fresh clotted blood is dense because of its protein-rich clot. As haemoglobin breaks down, density falls: an isodense subdural is easy to miss, and a chronic one looks like fluid.
+WA: Təzə laxtalanmış qan zülalla zəngin laxtaya görə sıxdır. Hemoqlobin parçalandıqca sıxlıq azalır: izodens subdural asanlıqla gözdən qaçır, xroniki isə maye kimi görünür.
+S: ct/#case=155 | Open the easy-to-miss subdural → | Gözdən qaçan subduralı aç →
+
+### im-isodense-clues | neuro-imaging | 3 | 3
+Q: A subdural that is the same grey as the brain can be hard to see. Which clue helps most?
+QA: Beyinlə eyni bozluqda olan subduralı görmək çətin ola bilər. Hansı ipucu ən çox kömək edir?
++ Sulci that disappear on one side, a squeezed ventricle and a shifted midline || Bir tərəfdə itən şırımlar, sıxılmış mədəcik və yerini dəyişmiş orta xətt
+- A bright star in front of the midbrain || Orta beynin önündə parlaq ulduz
+- Calcified pineal gland || Kalsifikasiya olunmuş epifiz
+- Air in the sinuses || Sinuslarda hava
+W: When density does not give a bleed away, its mass effect does. Compare both sides: lost sulci next to the skull, asymmetric ventricles and shift point to a hidden collection. A wider subdural window also helps.
+WA: Sıxlıq qansızmanı göstərmirsə, onun kütlə effekti göstərir. Hər iki tərəfi müqayisə et: kəllə yanında itmiş şırımlar, asimmetrik mədəciklər və yerdəyişmə gizli toplantıya işarə edir. Daha geniş subdural pəncərə də kömək edir.
+S: ct/#case=155 | Open the case → | Halı aç →
+
+### im-sah-where | neuro-imaging | 1 | 2
+Q: On CT, where does subarachnoid blood collect?
+QA: KT-də subaraxnoidal qan harada toplanır?
++ In the sulci, fissures and basal cisterns, where CSF normally is || Normalda BOS olan şırımlarda, yarıqlarda və bazal sisternalarda
+- Only inside the brain tissue || Yalnız beyin toxumasının içində
+- Between the skull and the dura || Kəllə ilə sərt qişa arasında
+- Inside the eye socket || Göz yuvasının içində
+W: The subarachnoid space holds CSF and the large arteries. Blood there makes normally dark sulci and cisterns grey or white, outlining their shape.
+WA: Subaraxnoidal boşluqda BOS və böyük arteriyalar yerləşir. Oradakı qan normalda tünd olan şırımları və sisternaları boz və ya ağ edir, onların formasını çəkir.
+S: ct/#case=406 | Open the SAH case → | SAH halını aç →
+
+### im-hu-values | neuro-imaging | 1 | 2
+Q: Which list is in the right order from darkest to brightest on CT?
+QA: Hansı siyahı KT-də ən tünddən ən parlağa doğru düzgün sıradadır?
++ Air, fat, CSF, brain, fresh blood, bone || Hava, yağ, BOS, beyin, təzə qan, sümük
+- Bone, fresh blood, brain, CSF, fat, air || Sümük, təzə qan, beyin, BOS, yağ, hava
+- Fat, air, brain, CSF, bone, fresh blood || Yağ, hava, beyin, BOS, sümük, təzə qan
+- CSF, air, fat, bone, brain, fresh blood || BOS, hava, yağ, sümük, beyin, təzə qan
+W: Approximate Hounsfield units: air -1000, fat -100, CSF 0, brain about 25-40, fresh blood 50-90, bone over 700. Denser tissue blocks more X-rays and looks brighter.
+WA: Təxmini Haunsfild vahidləri: hava -1000, yağ -100, BOS 0, beyin təxminən 25-40, təzə qan 50-90, sümük 700-dən çox. Daha sıx toxuma daha çox rentgen şüası saxlayır və daha parlaq görünür.
+
+### im-window | neuro-imaging | 2 | 2
+Q: Why do radiologists change the "window" when reading a head CT?
+QA: Radioloqlar baş KT-sini oxuyanda niyə "pəncərəni" dəyişirlər?
++ To spread a narrow range of densities over the whole grey scale, so small differences become visible || Dar sıxlıq aralığını bütün boz şkala üzərinə yaymaq üçün, kiçik fərqlər görünsün deyə
+- To change the X-ray dose afterwards || Sonradan rentgen dozasını dəyişmək üçün
+- To remove movement artefacts || Hərəkət artefaktlarını aradan qaldırmaq üçün
+- To convert the CT into an MRI || KT-ni MRT-yə çevirmək üçün
+W: A brain window (about W 80, L 40) shows grey-white matter and blood; a wider subdural window separates blood from skull; a bone window shows fractures. The data are the same, only the display changes.
+WA: Beyin pəncərəsi (təxminən W 80, L 40) boz-ağ maddəni və qanı göstərir; daha geniş subdural pəncərə qanı kəllədən ayırır; sümük pəncərəsi sınıqları göstərir. Məlumat eynidir, yalnız göstəriş dəyişir.
+S: ct/ | Try the windows → | Pəncərələri yoxla →
+
+### im-ivh-layer | neuro-imaging | 2 | 2
+Q: Why does blood in the ventricles often appear as a bright layer in the back (occipital) horns?
+QA: Mədəciklərdəki qan niyə çox vaxt arxa (ənsə) buynuzlarda parlaq qat kimi görünür?
++ The patient lies on their back in the scanner, so heavier blood settles there || Xəstə skanerdə arxası üstə uzanır, ona görə daha ağır qan orada çökür
+- The choroid plexus there makes blood || Oradakı damar kələfi qan istehsal edir
+- The occipital horns are always calcified || Ənsə buynuzları həmişə kalsifikasiya olunub
+- It is an artefact from the bone || Bu, sümükdən gələn artefaktdır
+W: Blood is denser than CSF and sinks to the lowest point. With the patient supine, that is the occipital horns, giving a fluid level.
+WA: Qan BOS-dan sıxdır və ən aşağı nöqtəyə çökür. Xəstə arxası üstə uzananda bu, ənsə buynuzlarıdır və maye səviyyəsi yaranır.
+S: ct/#case=80 | Open the case → | Halı aç →
+
+### im-midline-shift | neuro-imaging | 2 | 2
+Q: On an axial CT, which structure is most often used to measure midline shift?
+QA: Aksial KT-də orta xəttin yerdəyişməsini ölçmək üçün ən çox hansı struktur istifadə olunur?
++ The septum pellucidum between the lateral ventricles || Yan mədəciklər arasındakı şəffaf arakəsmə
+- The pineal gland only || Yalnız epifiz
+- The fourth ventricle || Dördüncü mədəcik
+- The orbit || Göz yuvası
+W: Shift is measured as the distance of the septum pellucidum from a line joining the front and back of the falx. Large shift means a large mass and risk of herniation.
+WA: Yerdəyişmə şəffaf arakəsmənin orağın ön və arxa nöqtələrini birləşdirən xəttdən məsafəsi kimi ölçülür. Böyük yerdəyişmə böyük kütlə və yırtıq riski deməkdir.
+
+### im-early-infarct | neuro-imaging | 3 | 3
+Q: Which is an early CT sign of an ischaemic stroke in the middle cerebral artery territory?
+QA: Orta beyin arteriyası ərazisində işemik insultun erkən KT əlaməti hansıdır?
++ Loss of the grey-white boundary at the insula (insular ribbon sign) || İnsulada boz-ağ sərhəddin itməsi (insulyar lent əlaməti)
+- A bright crescent along the skull || Kəllə boyunca parlaq aypara
+- A fluid level in the ventricles || Mədəciklərdə maye səviyyəsi
+- A bright star in front of the midbrain || Orta beynin önündə parlaq ulduz
+W: As cells swell in the first hours, grey matter loses its slightly higher density and blends with white matter. The insular cortex and the lentiform nucleus are often the first places this shows.
+WA: İlk saatlarda hüceyrələr şişdikcə boz maddə bir az yüksək sıxlığını itirir və ağ maddə ilə qarışır. İnsula qabığı və mərcimekvari nüvə çox vaxt bunun ilk göründüyü yerlərdir.
+
+### im-dwi | neuro-imaging | 2 | 3
+Q: Which MRI sequence shows an acute ischaemic stroke within minutes, when CT may still look normal?
+QA: Hansı MRT sekvensiyası KT hələ normal göründüyü halda kəskin işemik insultu dəqiqələr ərzində göstərir?
++ Diffusion-weighted imaging || Diffuziya ölçülü təsvir
+- T1 without contrast || Kontrastsız T1
+- Bone window CT || Sümük pəncərəli KT
+- Plain skull X-ray || Adi kəllə rentgeni
+W: When cells lose energy they swell and water movement becomes restricted; diffusion-weighted MRI shows that as a bright area very early.
+WA: Hüceyrələr enerjisini itirəndə şişir və suyun hərəkəti məhdudlaşır; diffuziya ölçülü MRT bunu çox erkən parlaq sahə kimi göstərir.
+
+### im-flair | neuro-imaging | 2 | 2
+Q: On FLAIR MRI, what happens to normal CSF and why is it useful?
+QA: FLAIR MRT-də normal BOS-la nə olur və bu niyə faydalıdır?
++ CSF is made dark, so bright lesions next to the ventricles, like MS plaques, stand out || BOS tünd edilir, ona görə mədəciklərin yanındakı parlaq ocaqlar, məsələn DS lövhələri, seçilir
+- CSF is made bright, so the ventricles look larger || BOS parlaq edilir, ona görə mədəciklər böyük görünür
+- Bone becomes invisible || Sümük görünməz olur
+- Blood vessels become bright || Qan damarları parlaq olur
+W: FLAIR is T2-weighted but suppresses free water. Abnormal tissue water (oedema, demyelination, gliosis) stays bright against dark CSF.
+WA: FLAIR T2 ölçülüdür, amma sərbəst suyu basdırır. Toxumadakı patoloji su (ödem, demiyelinizasiya, qlioz) tünd BOS fonunda parlaq qalır.
+S: mri/ | See T2 and FLAIR → | T2 və FLAIR-ə bax →
+
+### im-t1-t2 | neuro-imaging | 1 | 2
+Q: On a standard brain MRI, how does CSF look on T1 compared with T2?
+QA: Standart beyin MRT-sində BOS T1-də T2 ilə müqayisədə necə görünür?
++ Dark on T1 and bright on T2 || T1-də tünd, T2-də parlaq
+- Bright on T1 and dark on T2 || T1-də parlaq, T2-də tünd
+- Bright on both || Hər ikisində parlaq
+- Dark on both || Hər ikisində tünd
+W: Water is dark on T1 and bright on T2. On T1 white matter is brighter than grey matter, so T1 is good for anatomy; T2 makes fluid and most disease bright.
+WA: Su T1-də tünd, T2-də parlaqdır. T1-də ağ maddə boz maddədən parlaqdır, ona görə T1 anatomiya üçün yaxşıdır; T2 mayeni və əksər xəstəlikləri parlaq göstərir.
+S: mri/ | Compare T1 and T2 → | T1 və T2-ni müqayisə et →
+
+### im-ms-plaques | neuro-imaging | 2 | 2
+Q: Which MRI pattern is typical of multiple sclerosis?
+QA: Hansı MRT mənzərəsi dağınıq skleroz üçün tipikdir?
++ Oval white matter lesions next to the ventricles, pointing away from them || Mədəciklərin yanında onlardan uzağa yönələn oval ağ maddə ocaqları
+- A single crescent along the skull || Kəllə boyunca tək aypara
+- Blood in the basal cisterns || Bazal sisternalarda qan
+- Shrinking of the caudate heads only || Yalnız quyruqlu nüvə başlarının kiçilməsi
+W: MS plaques cluster around veins running out from the ventricles, giving ovoid periventricular lesions ("Dawson's fingers"), plus lesions in the corpus callosum, brainstem, cerebellum and cord.
+WA: DS lövhələri mədəciklərdən çıxan venaların ətrafında toplanır, oval periventrikulyar ocaqlar ("Dousonun barmaqları"), həmçinin döyənəkdə, beyin gövdəsində, beyincikdə və onurğa beynində ocaqlar verir.
+
+### im-nph | neuro-imaging | 3 | 3
+Q: An elderly man has a magnetic, shuffling gait, urinary incontinence and memory decline. CT shows large ventricles without matching brain shrinkage. What is the likely diagnosis?
+QA: Yaşlı kişidə maqnitik, sürüşən yeriş, sidik saxlaya bilməmə və yaddaşın zəifləməsi var. KT beyin kiçilməsinə uyğun gəlməyən böyük mədəciklər göstərir. Ehtimal olunan diaqnoz?
++ Normal pressure hydrocephalus || Normal təzyiqli hidrosefaliya
+- Alzheimer's disease alone || Təkcə Alzheimer xəstəliyi
+- Acute subdural haematoma || Kəskin subdural hematoma
+- Parkinson's disease alone || Təkcə Parkinson xəstəliyi
+W: The triad of gait disturbance, incontinence and cognitive decline with ventricles out of proportion to atrophy suggests NPH. Improvement after removing CSF supports a shunt, making it one of the treatable dementias.
+WA: Yeriş pozğunluğu, sidik saxlaya bilməmə və koqnitiv zəifləmə üçlüyü və atrofiyaya uyğun gəlməyən mədəciklər NTH-yə işarə edir. BOS götürüldükdən sonra yaxşılaşma şuntu dəstəkləyir; bu, müalicə olunan demensiyalardan biridir.
+
+### im-ring | neuro-imaging | 3 | 3
+Q: A patient with fever and a heart valve infection has a brain lesion with a thin bright ring after contrast and lots of swelling around it. What should be suspected first?
+QA: Qızdırması və ürək qapağı infeksiyası olan xəstədə kontrastdan sonra nazik parlaq halqası və ətrafında çoxlu ödem olan beyin ocağı var. İlk nədən şübhələnmək lazımdır?
++ Brain abscess || Beyin absesi
+- Lacunar infarct || Lakunar infarkt
+- Epidural haematoma || Epidural hematoma
+- Normal pressure hydrocephalus || Normal təzyiqli hidrosefaliya
+W: Ring-enhancing lesions include abscesses, metastases and high-grade gliomas. With fever and a likely source of infection, abscess comes first. Diffusion MRI helps: pus in an abscess restricts diffusion.
+WA: Halqa şəklində kontrastlanan ocaqlara abseslər, metastazlar və yüksək dərəcəli qliomalar aiddir. Qızdırma və ehtimal olunan infeksiya mənbəyi varsa, əvvəlcə abses düşünülür. Diffuziya MRT kömək edir: absesdəki irin diffuziyanı məhdudlaşdırır.
+
+### im-herniation-types | neuro-imaging | 2 | 3
+Q: Brain tissue is pushed down through the foramen magnum, compressing the medulla. Why is this so dangerous?
+QA: Beyin toxuması böyük dəlikdən aşağı itələnir və medullanı sıxır. Bu niyə bu qədər təhlükəlidir?
++ The medulla holds the centres that control breathing and heart rate || Medullada tənəffüsü və ürək ritmini idarə edən mərkəzlər var
+- It blocks the optic nerves || Görmə sinirlərini bağlayır
+- It cuts the olfactory tracts || İy traktlarını kəsir
+- It only causes a headache || Yalnız baş ağrısı yaradır
+W: Tonsillar herniation compresses the medulla's cardiorespiratory centres and can cause sudden respiratory arrest. Rising blood pressure with a slow heart rate and irregular breathing (Cushing's response) warns that pressure is critical.
+WA: Badamcıq yırtığı medullanın ürək-tənəffüs mərkəzlərini sıxır və qəfil tənəffüs dayanmasına səbəb ola bilər. Yavaş ürək ritmi və nizamsız tənəffüslə yüksələn qan təzyiqi (Kuşinq reaksiyası) təzyiqin kritik olduğunu xəbər verir.
+
+### im-cushing | neuro-imaging | 3 | 3
+Q: A patient with a large brain bleed develops high blood pressure, a slow pulse and irregular breathing. What does this triad mean?
+QA: Böyük beyin qansızması olan xəstədə yüksək qan təzyiqi, yavaş nəbz və nizamsız tənəffüs yaranır. Bu üçlük nə deməkdir?
++ Dangerously raised intracranial pressure (Cushing's triad) || Təhlükəli dərəcədə artmış kəllədaxili təzyiq (Kuşinq üçlüyü)
+- Recovery from the bleed || Qansızmadan sağalma
+- Dehydration || Susuzluq
+- A normal response to pain || Ağrıya normal reaksiya
+W: The body raises blood pressure to keep blood flowing into a brain under high pressure, the vagus slows the heart in response, and brainstem compression disturbs breathing. It is a late, pre-herniation sign.
+WA: Orqanizm yüksək təzyiq altındakı beyinə qan axınını saxlamaq üçün qan təzyiqini qaldırır, cavab olaraq azan sinir ürəyi yavaşladır, beyin gövdəsinin sıxılması isə tənəffüsü pozur. Bu, gec, yırtıqdan əvvəlki əlamətdir.
+
+### cx-broca-loc | localization | 1 | 1
+Q: A patient understands speech but speaks slowly in short, effortful phrases and is frustrated by it. Where is the lesion?
+QA: Xəstə nitqi anlayır, amma qısa, çətin ifadələrlə yavaş danışır və bundan əsəbiləşir. Zədə haradadır?
++ Left inferior frontal gyrus (Broca's area) || Sol aşağı alın qırışı (Broka sahəsi)
+- Left superior temporal gyrus (Wernicke's area) || Sol yuxarı gicgah qırışı (Vernike sahəsi)
+- Right occipital lobe || Sağ ənsə payı
+- Cerebellar vermis || Beyincik soxulcanı
+W: Broca's aphasia is non-fluent with relatively good comprehension, and patients are aware of their errors. The nearby motor cortex is often involved, so right face and arm weakness is common.
+WA: Broka afaziyası qeyri-səlisdir, anlama nisbətən yaxşıdır və xəstələr səhvlərinin fərqindədir. Yaxındakı motor qabıq çox vaxt zədələnir, ona görə sağ üz və qol zəifliyi tez-tez olur.
+
+### cx-conduction | localization | 3 | 3
+Q: A patient speaks fluently and understands well, but cannot repeat a sentence you say to him. Which structure is damaged?
+QA: Xəstə səlis danışır və yaxşı anlayır, amma dediyiniz cümləni təkrar edə bilmir. Hansı struktur zədələnib?
++ Arcuate fasciculus || Qövsvari dəstə
+- Broca's area || Broka sahəsi
+- Primary visual cortex || İlkin görmə qabığı
+- Corpus callosum genu || Döyənəyin dizi
+W: Conduction aphasia: the arcuate fasciculus links Wernicke's and Broca's areas. With it cut, speech and comprehension work, but heard words cannot be passed forward to be repeated.
+WA: Keçirici afaziya: qövsvari dəstə Vernike və Broka sahələrini birləşdirir. O kəsiləndə nitq və anlama işləyir, amma eşidilən sözlər təkrar üçün irəli ötürülə bilmir.
+
+### cx-gerstmann | localization | 3 | 3
+Q: A stroke leaves a patient unable to write or do simple sums, confused between left and right, and unable to name his own fingers. Where is the lesion?
+QA: İnsultdan sonra xəstə yaza, sadə hesablar apara bilmir, sağı-solu qarışdırır və öz barmaqlarını adlandıra bilmir. Zədə haradadır?
++ Left angular gyrus, in the dominant parietal lobe || Dominant təpə payında sol bucaq qırışı
+- Right frontal lobe || Sağ alın payı
+- Left occipital pole || Sol ənsə qütbü
+- Right cerebellum || Sağ beyincik
+W: Gerstmann syndrome (agraphia, acalculia, left-right confusion, finger agnosia) points to the dominant angular gyrus.
+WA: Gerstman sindromu (aqrafiya, akalkuliya, sağ-sol çaşqınlığı, barmaq aqnoziyası) dominant bucaq qırışına işarə edir.
+
+### cx-frontal | localization | 2 | 2
+Q: After a frontal lobe injury, a previously polite man becomes impulsive, rude and careless, but his memory and IQ tests are normal. Which region is most likely damaged?
+QA: Alın payı zədəsindən sonra əvvəllər nəzakətli kişi impulsiv, kobud və laqeyd olur, amma yaddaş və IQ testləri normaldır. Ən çox hansı nahiyə zədələnib?
++ Orbitofrontal (ventromedial prefrontal) cortex || Orbitofrontal (ventromedial prefrontal) qabıq
+- Primary visual cortex || İlkin görmə qabığı
+- Hippocampus || Hipokamp
+- Cerebellar hemisphere || Beyincik yarımkürəsi
+W: The orbitofrontal cortex controls social behaviour and impulse inhibition. Phineas Gage is the famous case: changed personality with preserved intellect.
+WA: Orbitofrontal qabıq sosial davranışı və impulsların saxlanmasını idarə edir. Məşhur hal Finias Geycdir: intellekt saxlanılıb, şəxsiyyət dəyişib.
+
+### cx-prosopagnosia | localization | 3 | 3
+Q: After a stroke, a woman cannot recognise her husband's face but knows him instantly by his voice. Which area is damaged?
+QA: İnsultdan sonra qadın ərinin üzünü tanıya bilmir, amma səsindən dərhal tanıyır. Hansı nahiyə zədələnib?
++ Fusiform gyrus in the inferior temporal-occipital cortex || Aşağı gicgah-ənsə qabığında iyəvari qırış
+- Primary auditory cortex || İlkin eşitmə qabığı
+- Broca's area || Broka sahəsi
+- Primary motor cortex || İlkin motor qabıq
+W: Prosopagnosia comes from damage to the fusiform face area, usually on the right or both sides, on the ventral ("what") visual stream.
+WA: Prosopaqnoziya adətən sağ və ya hər iki tərəfdə, ventral ("nə") görmə axınında iyəvari üz sahəsinin zədəsindən yaranır.
+
+### cx-cerebellar-side | localization | 2 | 2
+Q: A patient's left hand overshoots when touching his nose, and rapid alternating movements are clumsy on the left. Where is the lesion?
+QA: Xəstənin sol əli burnuna toxunanda hədəfi aşır, sürətli növbəli hərəkətlər solda yöndəmsizdir. Zədə haradadır?
++ Left cerebellar hemisphere || Sol beyincik yarımkürəsi
+- Right cerebellar hemisphere || Sağ beyincik yarımkürəsi
+- Right motor cortex || Sağ motor qabıq
+- Left dorsal column || Sol arxa sütun
+W: Cerebellar hemisphere lesions affect the same side of the body, because the cerebellar pathways cross twice. Dysmetria and dysdiadochokinesia are hemisphere signs.
+WA: Beyincik yarımkürəsi zədələri bədənin eyni tərəfinə təsir edir, çünki beyincik yolları iki dəfə çarpazlaşır. Dismetriya və disdiadoxokineziya yarımkürə əlamətləridir.
+
+### cx-vermis | localization | 2 | 2
+Q: A man with long-term heavy alcohol use walks with a wide, unsteady gait, but his hands are coordinated. Which part of the cerebellum is affected?
+QA: Uzun müddət çox spirtli içki içən kişi geniş, qeyri-sabit yerişlə gəzir, amma əlləri koordinasiyalıdır. Beyinciyin hansı hissəsi zədələnib?
++ Anterior vermis || Ön soxulcan
+- Lateral hemispheres || Lateral yarımkürələr
+- Flocculonodular lobe only || Yalnız topacıq-düyüncük payı
+- Dentate nucleus only || Yalnız dişli nüvə
+W: Alcohol preferentially damages the anterior superior vermis, which controls the trunk and legs. Truncal and gait ataxia with relatively normal arms is the pattern.
+WA: Alkoqol əsasən gövdəni və ayaqları idarə edən ön-yuxarı soxulcanı zədələyir. Qollar nisbətən normal olmaqla gövdə və yeriş ataksiyası tipikdir.
+
+### cx-intention-tremor | localization | 1 | 2
+Q: Which tremor gets worse as the hand gets closer to a target?
+QA: Hansı tremor əl hədəfə yaxınlaşdıqca güclənir?
++ Intention tremor from cerebellar disease || Beyincik xəstəliyindən niyyət tremoru
+- Resting tremor from Parkinson's disease || Parkinson xəstəliyindən sükunət tremoru
+- Physiological tremor from anxiety || Narahatlıqdan fizioloji tremor
+- Tremor from an overactive thyroid || Qalxanabənzər vəzin artıq funksiyasından tremor
+W: Cerebellar intention tremor increases toward the end of a movement. Parkinsonian tremor is present at rest and usually lessens with movement.
+WA: Beyincik niyyət tremoru hərəkətin sonuna doğru artır. Parkinson tremoru sükunətdə olur və adətən hərəkətlə azalır.
+
+### cx-parkinson-loc | localization | 1 | 1
+Q: Loss of which neurons causes the slowness, stiffness and resting tremor of Parkinson's disease?
+QA: Hansı neyronların itməsi Parkinson xəstəliyində yavaşlıq, sərtlik və sükunət tremoruna səbəb olur?
++ Dopamine neurons of the substantia nigra pars compacta || Qara maddənin kompakt hissəsinin dopamin neyronları
+- Acetylcholine neurons of the basal forebrain || Bazal ön beynin asetilxolin neyronları
+- Purkinje cells of the cerebellum || Beyinciyin Purkinye hüceyrələri
+- Motor neurons of the anterior horn || Ön buynuzun motor neyronları
+W: The nigrostriatal dopamine neurons project to the striatum. Symptoms appear when a large share of them has already been lost.
+WA: Nigrostriar dopamin neyronları striatuma proyeksiya edir. Simptomlar onların böyük hissəsi artıq itdikdən sonra görünür.
+
+### cx-hemiballism | localization | 3 | 3
+Q: An elderly diabetic woman suddenly develops wild flinging movements of her right arm. Where is the small stroke?
+QA: Diabetli yaşlı qadında qəfil sağ qolun vəhşi atma hərəkətləri yaranır. Kiçik insult haradadır?
++ Left subthalamic nucleus || Sol subtalamik nüvə
+- Right subthalamic nucleus || Sağ subtalamik nüvə
+- Left cerebellar hemisphere || Sol beyincik yarımkürəsi
+- Left occipital lobe || Sol ənsə payı
+W: The subthalamic nucleus brakes movement through the indirect pathway. Damage releases violent movements on the opposite side of the body: hemiballismus.
+WA: Subtalamik nüvə dolayı yol vasitəsilə hərəkəti əyləyir. Onun zədəsi bədənin qarşı tərəfində güclü hərəkətləri azad edir: hemiballizm.
+
+### cx-huntington | localization | 2 | 2
+Q: A 40-year-old with a family history develops jerky dance-like movements, mood change and memory decline. MRI shows shrunken caudate heads. Diagnosis?
+QA: Ailə tarixçəsi olan 40 yaşlı xəstədə rəqsvari səpələnmiş hərəkətlər, əhval dəyişikliyi və yaddaşın zəifləməsi yaranır. MRT quyruqlu nüvə başlarının kiçildiyini göstərir. Diaqnoz?
++ Huntington's disease || Hantinqton xəstəliyi
+- Parkinson's disease || Parkinson xəstəliyi
+- Wilson's disease || Vilson xəstəliyi
+- Multiple sclerosis || Dağınıq skleroz
+W: Huntington's is an autosomal dominant CAG repeat disease. Loss of striatal neurons, especially in the caudate, enlarges the frontal horns and causes chorea, psychiatric change and dementia.
+WA: Hantinqton autosom dominant CAG təkrarı xəstəliyidir. Striatum neyronlarının, xüsusən quyruqlu nüvədə itməsi ön buynuzları genişləndirir, xoreya, psixi dəyişiklik və demensiya yaradır.
+
+### cx-thalamus-relay | localization | 2 | 2
+Q: Which thalamic nucleus relays visual information to the occipital cortex?
+QA: Hansı talamus nüvəsi görmə məlumatını ənsə qabığına ötürür?
++ Lateral geniculate nucleus || Lateral dizvari nüvə
+- Medial geniculate nucleus || Medial dizvari nüvə
+- Ventral posterolateral nucleus || Ventral arxa-lateral nüvə
+- Anterior nucleus || Ön nüvə
+W: Lateral geniculate for vision (lateral = light), medial geniculate for hearing (medial = music), VPL for body sensation, VPM for the face and taste.
+WA: Lateral dizvari görmə üçün, medial dizvari eşitmə üçün, VPL bədən hissiyyatı üçün, VPM üz və dad üçün.
+
+### cx-korsakoff | localization | 2 | 2
+Q: A malnourished alcoholic patient is confused, has unsteady walking and eye movement problems. Without treatment he later develops severe memory loss and makes up stories. Which vitamin was missing?
+QA: Qidalanması pis olan alkoqolik xəstədə çaşqınlıq, qeyri-sabit yeriş və göz hərəkəti problemləri var. Müalicə olunmasa, sonra ağır yaddaş itkisi yaranır və hekayələr uydurur. Hansı vitamin çatışmırdı?
++ Thiamine (vitamin B1) || Tiamin (B1 vitamini)
+- Vitamin C || C vitamini
+- Vitamin D || D vitamini
+- Vitamin K || K vitamini
+W: Wernicke's encephalopathy (confusion, ataxia, ophthalmoplegia) from thiamine deficiency damages the mammillary bodies and medial thalamus. Untreated, it leads to Korsakoff syndrome. Thiamine must be given before glucose.
+WA: Tiamin çatışmazlığından Vernike ensefalopatiyası (çaşqınlıq, ataksiya, oftalmopleqiya) məməyəbənzər cisimləri və medial talamusu zədələyir. Müalicə olunmasa, Korsakov sindromuna gətirir. Tiamin qlükozadan əvvəl verilməlidir.
+
+### cx-hm-hippocampus | localization | 1 | 2
+Q: Patient H.M. lost both medial temporal lobes in surgery and could no longer form new long-term memories of facts and events, yet could still learn new motor skills. What does this show?
+QA: H.M. pasiyenti əməliyyatda hər iki medial gicgah payını itirdi və fakt və hadisələr haqqında yeni uzunmüddətli xatirələr yarada bilmədi, amma yeni hərəki bacarıqlar öyrənə bildi. Bu nəyi göstərir?
++ The hippocampus is needed for new declarative memories, but skill learning uses other systems || Yeni deklarativ xatirələr üçün hipokamp lazımdır, bacarıq öyrənmə isə başqa sistemlərdən istifadə edir
+- All memory is stored in the hippocampus forever || Bütün yaddaş əbədi olaraq hipokampda saxlanılır
+- The cerebellum stores facts || Beyincik faktları saxlayır
+- Memory does not depend on the brain || Yaddaş beyindən asılı deyil
+W: H.M. had anterograde amnesia for declarative memory but improved at mirror drawing without remembering practising. Procedural memory depends on the basal ganglia and cerebellum.
+WA: H.M.-də deklarativ yaddaş üçün anteroqrad amneziya var idi, amma o, məşq etdiyini xatırlamadan güzgü ilə rəsm çəkməkdə yaxşılaşdı. Prosedur yaddaş bazal qanqliyalardan və beyincikdən asılıdır.
+
+### cx-kluver-bucy | localization | 3 | 3
+Q: Damage to both amygdalae and nearby temporal lobes can cause loss of fear, putting objects in the mouth and inappropriate sexual behaviour. What is this called?
+QA: Hər iki badamcığın və yaxın gicgah paylarının zədəsi qorxunun itməsinə, əşyaları ağıza salmağa və yersiz cinsi davranışa səbəb ola bilər. Bu necə adlanır?
++ Klüver-Bucy syndrome || Klüver-Busi sindromu
+- Wernicke-Korsakoff syndrome || Vernike-Korsakov sindromu
+- Gerstmann syndrome || Gerstman sindromu
+- Parinaud syndrome || Parino sindromu
+W: Bilateral anterior temporal damage, including the amygdalae, removes the normal emotional tagging of stimuli. Herpes simplex encephalitis is a human cause.
+WA: Badamcıqlar daxil olmaqla hər iki tərəfli ön gicgah zədəsi stimulların normal emosional işarələnməsini aradan qaldırır. İnsanda səbəblərdən biri herpes simpleks ensefalitidir.
+
+### cx-hypothalamus-temp | localization | 2 | 2
+Q: Which structure is the body's main thermostat, setting body temperature, thirst and hunger?
+QA: Hansı struktur bədən temperaturunu, susuzluğu və aclığı tənzimləyən orqanizmin əsas termostatıdır?
++ Hypothalamus || Hipotalamus
+- Thalamus || Talamus
+- Pineal gland || Epifiz
+- Cerebellum || Beyincik
+W: Hypothalamic nuclei control temperature, osmolality and thirst (with ADH release), feeding and the pituitary. Fever is the hypothalamic set point being raised.
+WA: Hipotalamus nüvələri temperaturu, osmolyarlığı və susuzluğu (ADH ifrazı ilə), qidalanmanı və hipofizi idarə edir. Qızdırma hipotalamik nəzarət nöqtəsinin yüksəlməsidir.
+
+### cx-di | localization | 3 | 3
+Q: After pituitary surgery, a patient passes huge amounts of dilute urine and is constantly thirsty. Which hormone is missing?
+QA: Hipofiz əməliyyatından sonra xəstə çoxlu miqdarda duru sidik ifraz edir və daim susuzdur. Hansı hormon çatışmır?
++ Antidiuretic hormone (vasopressin) || Antidiuretik hormon (vazopressin)
+- Growth hormone || Böyümə hormonu
+- Prolactin || Prolaktin
+- Cortisol || Kortizol
+W: ADH is made in the hypothalamus and released from the posterior pituitary. Without it the kidneys cannot concentrate urine: central diabetes insipidus.
+WA: ADH hipotalamusda istehsal olunur və arxa hipofizdən ifraz edilir. O olmadan böyrəklər sidiyi qatılaşdıra bilmir: mərkəzi şəkərsiz diabet.
+
+### cx-split-brain | localization | 2 | 3
+Q: A split-brain patient sees a picture of a key in his left visual field only. What can he do?
+QA: Beyni bölünmüş xəstə açarın şəklini yalnız sol görmə sahəsində görür. Nə edə bilər?
++ Pick out the key with his left hand, but not say what it is || Açarı sol əli ilə seçə bilər, amma onun nə olduğunu deyə bilməz
+- Name it aloud but not pick it up || Adını ucadan deyə bilər, amma götürə bilməz
+- Do nothing, because he cannot see it at all || Heç nə, çünki onu ümumiyyətlə görmür
+- Pick it with his right hand and name it || Sağ əli ilə götürüb adını deyə bilər
+W: The left visual field goes to the right hemisphere, which controls the left hand. With the corpus callosum cut, the information cannot reach the left hemisphere's language areas.
+WA: Sol görmə sahəsi sol əli idarə edən sağ yarımkürəyə gedir. Döyənək kəsildiyi üçün məlumat sol yarımkürənin dil sahələrinə çata bilmir.
+
+### cx-myasthenia | localization | 2 | 2
+Q: A woman has droopy eyelids and double vision that get worse in the evening and improve after rest. Where is the problem?
+QA: Qadında axşam pisləşən və istirahətdən sonra yaxşılaşan sallaq göz qapaqları və ikigörmə var. Problem haradadır?
++ The neuromuscular junction (myasthenia gravis) || Sinir-əzələ birləşməsi (miasteniya qravis)
+- The oculomotor nucleus || Gözün hərəki nüvəsi
+- The occipital cortex || Ənsə qabığı
+- The cerebellum || Beyincik
+W: Antibodies against acetylcholine receptors make transmission fail with repeated use, so weakness is fatigable. Eye muscles are often first. Pupils are normal, unlike a third-nerve palsy.
+WA: Asetilxolin reseptorlarına qarşı antitellər təkrar istifadədə ötürülməni pozur, ona görə zəiflik yorulduqca artır. Göz əzələləri çox vaxt ilk tutulur. Üçüncü sinir iflicindən fərqli olaraq bəbəklər normaldır.

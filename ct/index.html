@@ -6,7 +6,7 @@
     <title>Head CT reading room: real brain bleeds, scroll and window like a radiologist — AXON</title>
     <meta
       name="description"
-      content="Scroll six real head CT scans: normal, epidural, subdural, subarachnoid, intraparenchymal and intraventricular bleeds. Change the window, measure, then name the bleed. Free, in English and Azerbaijani."
+      content="Scroll fourteen real head CT scans: normal, epidural, subdural, subarachnoid, intraparenchymal and intraventricular bleeds. Change the window, measure, then name the bleed. Free, in English and Azerbaijani."
     />
     <meta name="author" content="Omar Garagozov" />
     <meta property="og:site_name" content="AXON" />
@@ -14,7 +14,7 @@
     <meta property="og:title" content="Head CT reading room — AXON" />
     <meta
       property="og:description"
-      content="Six real head CTs with the classic brain bleeds. Scroll, change the window, name the bleed."
+      content="Fourteen real head CTs with the classic brain bleeds. Scroll, change the window, name the bleed."
     />
     <meta property="og:url" content="https://axon.az/ct/" />
     <meta property="og:image" content="https://axon.az/media/og-axon.jpg" />
@@ -39,7 +39,7 @@
       .ct-top { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin-bottom: .6rem; }
       .ct-mode.is-active, .ct-win.is-active, .ct-case.is-active, #ct-measure.is-active { border-color: var(--accent); color: var(--accent); }
       .ct-cases { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .6rem; } .ct-cases[hidden] { display: none; }
-      .ct-case { font-size: .84rem; padding: .35rem .6rem; }
+      .ct-sel-l { display: inline-flex; gap: .4rem; align-items: center; font-size: .84rem; color: var(--text-muted); flex: 1; min-width: 0; } .ct-sel-l select { flex: 1; min-width: 0; max-width: 100%; padding: .45rem .5rem; border-radius: 9px; border: 1px solid var(--border); background: var(--card-bg, #070d14); color: var(--text); font: 500 .88rem Inter, system-ui, sans-serif; } .ct-nav { padding: .4rem .7rem; } .ct-cases { align-items: center; flex-wrap: nowrap; }
       .ct-wrap { position: relative; width: 100%; max-width: 560px; aspect-ratio: 1; margin: 0 auto; background: #000; border-radius: 12px; overflow: hidden; touch-action: none; cursor: ns-resize; user-select: none; }
       .ct-wrap canvas, .ct-wrap svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
       .ct-ori { font: 700 14px Inter, system-ui, sans-serif; fill: #ffcf4d; opacity: .9; }
@@ -110,7 +110,7 @@
           <div class="hh-app__titles">
             <div class="tag" data-en="Atlas · CT" data-az="Atlas · KT">Atlas · CT</div>
             <h1 class="hh-app__title" data-en="Head CT reading room" data-az="Baş KT-si oxu otağı">Head CT reading room</h1>
-            <p class="hh-app__lead" data-en="Six real head CT scans from hospital patients: one normal brain and the five bleeds every doctor has to recognise. Scroll through each one like a radiologist, change the window, measure, and read what you are seeing. Then name the bleed on a scan you have not been told about." data-az="Xəstəxana pasiyentlərinin altı real baş KT skanı: bir normal beyin və hər həkimin tanımalı olduğu beş qansızma. Hər birini radioloq kimi vərəqlə, pəncərəni dəyiş, ölç və nə gördüyünü oxu. Sonra adı deyilməyən skanda qansızmanı adlandır.">Six real head CT scans from hospital patients: one normal brain and the five bleeds every doctor has to recognise. Scroll through each one like a radiologist, change the window, measure, and read what you are seeing. Then name the bleed on a scan you have not been told about.</p>
+            <p class="hh-app__lead" data-en="Fourteen real head CT scans from hospital patients: a normal brain and the five bleeds every doctor has to recognise, several of each, including the ones that are easy to miss. Scroll through each one like a radiologist, change the window, measure, and read what you are seeing. Then name the bleed on a scan you have not been told about." data-az="Xəstəxana pasiyentlərinin on dörd real baş KT skanı: normal beyin və hər həkimin tanımalı olduğu beş qansızma, hər birindən bir neçə, o cümlədən asanlıqla gözdən qaçanlar. Hər birini radioloq kimi vərəqlə, pəncərəni dəyiş, ölç və nə gördüyünü oxu. Sonra adı deyilməyən skanda qansızmanı adlandır.">Fourteen real head CT scans from hospital patients: a normal brain and the five bleeds every doctor has to recognise, several of each, including the ones that are easy to miss. Scroll through each one like a radiologist, change the window, measure, and read what you are seeing. Then name the bleed on a scan you have not been told about.</p>
             <p class="hh-related"><a href="../scans.html" data-en="All scans and real brains →" data-az="Bütün skanlar və real beyinlər →">All scans and real brains →</a> · <a href="../mri/" data-en="Labelled MRI →" data-az="Etiketli MRT →">Labelled MRI →</a> · <a href="../blood-supply/" data-en="Blood supply and stroke →" data-az="Qan təchizatı və insult →">Blood supply and stroke →</a></p>
           </div>
         </header>
@@ -187,10 +187,10 @@
 
     <script src="../site-shell.js?v=r1"></script>
     <script src="../particles-bg.js?v=r1"></script>
-    <script src="img.js?v=1"></script>
-    <script src="data.js?v=1"></script>
-    <script src="app.js?v=1"></script>
-    <script src="../tour.js?v=15" data-tour="ct"></script>
+    <script src="img.js?v=2"></script>
+    <script src="data.js?v=2"></script>
+    <script src="app.js?v=2"></script>
+    <script src="../tour.js?v=16" data-tour="ct"></script>
     <script src="../page-sources.js?v=r1" defer></script>
   </body>
 </html>
