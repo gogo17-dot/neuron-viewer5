@@ -58663,6 +58663,13062 @@ export const questions = [
     },
   },
   {
+    id: "img-spec-lateral-1",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: whole brain, lateral view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: bütöv beyin, yan görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the frontal lobe. Front of the brain on the left.",
+      az: "Ox frontal pay strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Frontal lobe",
+          az: "Frontal pay",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Occipital pole",
+          az: "Ənsə qütbü",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Lateral sulcus (Sylvian fissure)",
+          az: "Lateral şırım (Silvi yarığı)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Preoccipital notch",
+          az: "Ənsəönü kəsik",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-lateral-1.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-lateral-2",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: whole brain, lateral view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: bütöv beyin, yan görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the parietal lobe. Front of the brain on the left.",
+      az: "Ox parietal pay strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Parieto-occipital sulcus",
+          az: "Təpə-ənsə şırımı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Occipital pole",
+          az: "Ənsə qütbü",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Central sulcus",
+          az: "Mərkəzi şırım",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Parietal lobe",
+          az: "Parietal pay",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-lateral-2.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-lateral-3",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: whole brain, lateral view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: bütöv beyin, yan görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the temporal lobe. Front of the brain on the left.",
+      az: "Ox gicgah payı strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Frontal lobe",
+          az: "Frontal pay",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Temporal lobe",
+          az: "Gicgah payı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Parieto-occipital sulcus",
+          az: "Təpə-ənsə şırımı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Occipital pole",
+          az: "Ənsə qütbü",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-lateral-3.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-lateral-4",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: whole brain, lateral view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: bütöv beyin, yan görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the occipital lobe. Front of the brain on the left.",
+      az: "Ox ənsə payı strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Temporal lobe",
+          az: "Gicgah payı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Lateral sulcus (Sylvian fissure)",
+          az: "Lateral şırım (Silvi yarığı)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Occipital pole",
+          az: "Ənsə qütbü",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Occipital lobe",
+          az: "Ənsə payı",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-lateral-4.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-lateral-5",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: whole brain, lateral view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: bütöv beyin, yan görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the lateral sulcus (Sylvian fissure). Front of the brain on the left.",
+      az: "Ox lateral şırım (Silvi yarığı) strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Occipital pole",
+          az: "Ənsə qütbü",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Lateral sulcus (Sylvian fissure)",
+          az: "Lateral şırım (Silvi yarığı)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Occipital lobe",
+          az: "Ənsə payı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Central sulcus",
+          az: "Mərkəzi şırım",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-lateral-5.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-lateral-6",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: whole brain, lateral view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: bütöv beyin, yan görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the central sulcus. Front of the brain on the left.",
+      az: "Ox mərkəzi şırım strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Lateral sulcus (Sylvian fissure)",
+          az: "Lateral şırım (Silvi yarığı)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Temporal pole",
+          az: "Gicgah qütbü",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Parieto-occipital sulcus",
+          az: "Təpə-ənsə şırımı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Central sulcus",
+          az: "Mərkəzi şırım",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-lateral-6.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-lateral-7",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: whole brain, lateral view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: bütöv beyin, yan görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the parieto-occipital sulcus. Front of the brain on the left.",
+      az: "Ox təpə-ənsə şırımı strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Parietal lobe",
+          az: "Parietal pay",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Occipital lobe",
+          az: "Ənsə payı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Parieto-occipital sulcus",
+          az: "Təpə-ənsə şırımı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Frontal pole",
+          az: "Frontal qütb",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-lateral-7.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-lateral-8",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: whole brain, lateral view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: bütöv beyin, yan görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the preoccipital notch. Front of the brain on the left.",
+      az: "Ox ənsəönü kəsik strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Preoccipital notch",
+          az: "Ənsəönü kəsik",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Parietal lobe",
+          az: "Parietal pay",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Frontal pole",
+          az: "Frontal qütb",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Occipital lobe",
+          az: "Ənsə payı",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-lateral-8.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-lateral-9",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: whole brain, lateral view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: bütöv beyin, yan görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the frontal pole. Front of the brain on the left.",
+      az: "Ox frontal qütb strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Central sulcus",
+          az: "Mərkəzi şırım",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Frontal pole",
+          az: "Frontal qütb",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Temporal lobe",
+          az: "Gicgah payı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Frontal lobe",
+          az: "Frontal pay",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-lateral-9.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-lateral-10",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: whole brain, lateral view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: bütöv beyin, yan görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the occipital pole. Front of the brain on the left.",
+      az: "Ox ənsə qütbü strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Occipital pole",
+          az: "Ənsə qütbü",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Preoccipital notch",
+          az: "Ənsəönü kəsik",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Temporal lobe",
+          az: "Gicgah payı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Frontal pole",
+          az: "Frontal qütb",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-lateral-10.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-lateral-11",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: whole brain, lateral view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: bütöv beyin, yan görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the temporal pole. Front of the brain on the left.",
+      az: "Ox gicgah qütbü strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Lateral sulcus (Sylvian fissure)",
+          az: "Lateral şırım (Silvi yarığı)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Temporal lobe",
+          az: "Gicgah payı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Temporal pole",
+          az: "Gicgah qütbü",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Parieto-occipital sulcus",
+          az: "Təpə-ənsə şırımı",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-lateral-11.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-1",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the frontal pole. Front of the brain on the left.",
+      az: "Ox frontal qütb strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Middle frontal gyrus",
+          az: "Orta frontal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Occipital lobe",
+          az: "Ənsə payı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Occipital pole",
+          az: "Ənsə qütbü",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Frontal pole",
+          az: "Frontal qütb",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-1.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-2",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the occipital pole. Front of the brain on the left.",
+      az: "Ox ənsə qütbü strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Superior frontal sulcus",
+          az: "Yuxarı frontal şırım",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Inferior frontal gyrus",
+          az: "Aşağı frontal qırış",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Occipital pole",
+          az: "Ənsə qütbü",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Superior parietal lobule",
+          az: "Yuxarı parietal paycıq",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-2.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-3",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the longitudinal cerebral fissure. Front of the brain on the left.",
+      az: "Ox beynin uzununa yarığı strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Longitudinal cerebral fissure",
+          az: "Beynin uzununa yarığı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Superior parietal lobule",
+          az: "Yuxarı parietal paycıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Central sulcus",
+          az: "Mərkəzi şırım",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Occipital lobe",
+          az: "Ənsə payı",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-3.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-4",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the superior frontal gyrus. Front of the brain on the left.",
+      az: "Ox yuxarı frontal qırış strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Lateral sulcus (Sylvian fissure)",
+          az: "Lateral şırım (Silvi yarığı)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Precentral gyrus (primary motor cortex)",
+          az: "Ön mərkəzi qırış (birincili hərəki qabıq)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Superior frontal gyrus",
+          az: "Yuxarı frontal qırış",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Frontal pole",
+          az: "Frontal qütb",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-4.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-5",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the middle frontal gyrus. Front of the brain on the left.",
+      az: "Ox orta frontal qırış strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Postcentral sulcus",
+          az: "Mərkəzarxası şırım",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Middle frontal gyrus",
+          az: "Orta frontal qırış",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Occipital pole",
+          az: "Ənsə qütbü",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Inferior parietal lobule",
+          az: "Aşağı parietal paycıq",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-5.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-6",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the inferior frontal gyrus. Front of the brain on the left.",
+      az: "Ox aşağı frontal qırış strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Postcentral gyrus (primary somatosensory cortex)",
+          az: "Arxa mərkəzi qırış (birincili hissi qabıq)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Longitudinal cerebral fissure",
+          az: "Beynin uzununa yarığı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Inferior frontal gyrus",
+          az: "Aşağı frontal qırış",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Central sulcus",
+          az: "Mərkəzi şırım",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-6.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-7",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the superior frontal sulcus. Front of the brain on the left.",
+      az: "Ox yuxarı frontal şırım strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Intraparietal sulcus",
+          az: "Təpədaxili şırım",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Lateral sulcus (Sylvian fissure)",
+          az: "Lateral şırım (Silvi yarığı)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Precentral gyrus (primary motor cortex)",
+          az: "Ön mərkəzi qırış (birincili hərəki qabıq)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Superior frontal sulcus",
+          az: "Yuxarı frontal şırım",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-7.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-8",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the inferior frontal sulcus. Front of the brain on the left.",
+      az: "Ox aşağı frontal şırım strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Inferior frontal sulcus",
+          az: "Aşağı frontal şırım",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Intraparietal sulcus",
+          az: "Təpədaxili şırım",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Occipital lobe",
+          az: "Ənsə payı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Inferior parietal lobule",
+          az: "Aşağı parietal paycıq",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-8.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-9",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the precentral sulcus. Front of the brain on the left.",
+      az: "Ox mərkəzönü şırım strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Superior temporal gyrus",
+          az: "Yuxarı gicgah qırışı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Precentral sulcus",
+          az: "Mərkəzönü şırım",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Superior frontal gyrus",
+          az: "Yuxarı frontal qırış",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Intraparietal sulcus",
+          az: "Təpədaxili şırım",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-9.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-10",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the central sulcus. Front of the brain on the left.",
+      az: "Ox mərkəzi şırım strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Inferior frontal gyrus",
+          az: "Aşağı frontal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Inferior frontal sulcus",
+          az: "Aşağı frontal şırım",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Central sulcus",
+          az: "Mərkəzi şırım",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Inferior parietal lobule",
+          az: "Aşağı parietal paycıq",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-10.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-11",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the precentral gyrus (primary motor cortex). Front of the brain on the left.",
+      az: "Ox ön mərkəzi qırış (birincili hərəki qabıq) strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Precentral gyrus (primary motor cortex)",
+          az: "Ön mərkəzi qırış (birincili hərəki qabıq)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Inferior parietal lobule",
+          az: "Aşağı parietal paycıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Occipital pole",
+          az: "Ənsə qütbü",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Middle frontal gyrus",
+          az: "Orta frontal qırış",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-11.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-12",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the postcentral gyrus (primary somatosensory cortex). Front of the brain on the left.",
+      az: "Ox arxa mərkəzi qırış (birincili hissi qabıq) strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Inferior frontal gyrus",
+          az: "Aşağı frontal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Precentral sulcus",
+          az: "Mərkəzönü şırım",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Postcentral gyrus (primary somatosensory cortex)",
+          az: "Arxa mərkəzi qırış (birincili hissi qabıq)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Central sulcus",
+          az: "Mərkəzi şırım",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-12.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-13",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the postcentral sulcus. Front of the brain on the left.",
+      az: "Ox mərkəzarxası şırım strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Intraparietal sulcus",
+          az: "Təpədaxili şırım",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Postcentral sulcus",
+          az: "Mərkəzarxası şırım",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Inferior frontal sulcus",
+          az: "Aşağı frontal şırım",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Middle frontal gyrus",
+          az: "Orta frontal qırış",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-13.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-14",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the intraparietal sulcus. Front of the brain on the left.",
+      az: "Ox təpədaxili şırım strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Longitudinal cerebral fissure",
+          az: "Beynin uzununa yarığı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Postcentral gyrus (primary somatosensory cortex)",
+          az: "Arxa mərkəzi qırış (birincili hissi qabıq)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Intraparietal sulcus",
+          az: "Təpədaxili şırım",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Superior temporal gyrus",
+          az: "Yuxarı gicgah qırışı",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-14.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-15",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the superior parietal lobule. Front of the brain on the left.",
+      az: "Ox yuxarı parietal paycıq strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Superior frontal gyrus",
+          az: "Yuxarı frontal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Precentral sulcus",
+          az: "Mərkəzönü şırım",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Lateral sulcus (Sylvian fissure)",
+          az: "Lateral şırım (Silvi yarığı)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Superior parietal lobule",
+          az: "Yuxarı parietal paycıq",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-15.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-16",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the inferior parietal lobule. Front of the brain on the left.",
+      az: "Ox aşağı parietal paycıq strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Middle frontal gyrus",
+          az: "Orta frontal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Postcentral sulcus",
+          az: "Mərkəzarxası şırım",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Central sulcus",
+          az: "Mərkəzi şırım",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Inferior parietal lobule",
+          az: "Aşağı parietal paycıq",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-16.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-17",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the occipital lobe. Front of the brain on the left.",
+      az: "Ox ənsə payı strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Middle frontal gyrus",
+          az: "Orta frontal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Intraparietal sulcus",
+          az: "Təpədaxili şırım",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Occipital lobe",
+          az: "Ənsə payı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Superior temporal gyrus",
+          az: "Yuxarı gicgah qırışı",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-17.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-18",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the superior temporal gyrus. Front of the brain on the left.",
+      az: "Ox yuxarı gicgah qırışı strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Superior temporal gyrus",
+          az: "Yuxarı gicgah qırışı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Intraparietal sulcus",
+          az: "Təpədaxili şırım",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Frontal pole",
+          az: "Frontal qütb",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Postcentral gyrus (primary somatosensory cortex)",
+          az: "Arxa mərkəzi qırış (birincili hissi qabıq)",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-18.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-superior-lateral-19",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: both hemispheres from above and the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: hər iki yarımkürə, yuxarıdan və yandan. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the lateral sulcus (Sylvian fissure). Front of the brain on the left.",
+      az: "Ox lateral şırım (Silvi yarığı) strukturunu göstərir. Beynin önü soldadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Inferior frontal gyrus",
+          az: "Aşağı frontal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Superior frontal gyrus",
+          az: "Yuxarı frontal qırış",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Precentral gyrus (primary motor cortex)",
+          az: "Ön mərkəzi qırış (birincili hərəki qabıq)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Lateral sulcus (Sylvian fissure)",
+          az: "Lateral şırım (Silvi yarığı)",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-superior-lateral-19.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-medial-1",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: hemisphere, medial and inferior surface. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yarımkürə, medial və aşağı səth. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the frontal lobe. Front of the brain on the right.",
+      az: "Ox frontal pay strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Temporal lobe",
+          az: "Gicgah payı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Frontal lobe",
+          az: "Frontal pay",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Parietal lobe",
+          az: "Parietal pay",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cingulate gyrus",
+          az: "Kəmər qırışı",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-medial-1.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-medial-2",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: hemisphere, medial and inferior surface. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yarımkürə, medial və aşağı səth. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the parietal lobe. Front of the brain on the right.",
+      az: "Ox parietal pay strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Frontal lobe",
+          az: "Frontal pay",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Parietal lobe",
+          az: "Parietal pay",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Occipital lobe",
+          az: "Ənsə payı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Temporal lobe",
+          az: "Gicgah payı",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-medial-2.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-medial-3",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: hemisphere, medial and inferior surface. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yarımkürə, medial və aşağı səth. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the occipital lobe. Front of the brain on the right.",
+      az: "Ox ənsə payı strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cingulate gyrus",
+          az: "Kəmər qırışı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Temporal lobe",
+          az: "Gicgah payı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Occipital lobe",
+          az: "Ənsə payı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Parahippocampal gyrus",
+          az: "Parahipokampal qırış",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-medial-3.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-medial-4",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: hemisphere, medial and inferior surface. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yarımkürə, medial və aşağı səth. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the temporal lobe. Front of the brain on the right.",
+      az: "Ox gicgah payı strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Parietal lobe",
+          az: "Parietal pay",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Occipital lobe",
+          az: "Ənsə payı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Frontal lobe",
+          az: "Frontal pay",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Temporal lobe",
+          az: "Gicgah payı",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-medial-4.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-medial-5",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: hemisphere, medial and inferior surface. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yarımkürə, medial və aşağı səth. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the parahippocampal gyrus. Front of the brain on the right.",
+      az: "Ox parahipokampal qırış strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Occipital lobe",
+          az: "Ənsə payı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Parahippocampal gyrus",
+          az: "Parahipokampal qırış",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Temporal lobe",
+          az: "Gicgah payı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cingulate gyrus",
+          az: "Kəmər qırışı",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-medial-5.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-medial-6",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: hemisphere, medial and inferior surface. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yarımkürə, medial və aşağı səth. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the cingulate gyrus. Front of the brain on the right.",
+      az: "Ox kəmər qırışı strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Frontal lobe",
+          az: "Frontal pay",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Parietal lobe",
+          az: "Parietal pay",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Occipital lobe",
+          az: "Ənsə payı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cingulate gyrus",
+          az: "Kəmər qırışı",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-medial-6.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-inferior-1",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: base of the brain. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beynin əsası. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the frontal lobe (orbital surface). Front of the brain at the top.",
+      az: "Ox frontal pay (orbital səth) strukturunu göstərir. Beynin önü yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Temporal lobe",
+          az: "Gicgah payı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cerebellum",
+          az: "Beyincik",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Frontal lobe (orbital surface)",
+          az: "Frontal pay (orbital səth)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-inferior-1.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-inferior-2",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: base of the brain. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beynin əsası. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the temporal lobe. Front of the brain at the top.",
+      az: "Ox gicgah payı strukturunu göstərir. Beynin önü yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Temporal lobe",
+          az: "Gicgah payı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Frontal lobe (orbital surface)",
+          az: "Frontal pay (orbital səth)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cerebellum",
+          az: "Beyincik",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-inferior-2.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-inferior-3",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: base of the brain. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beynin əsası. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the midbrain. Front of the brain at the top.",
+      az: "Ox orta beyin strukturunu göstərir. Beynin önü yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cerebellum",
+          az: "Beyincik",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Temporal lobe",
+          az: "Gicgah payı",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-inferior-3.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-inferior-4",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: base of the brain. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beynin əsası. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the pons. Front of the brain at the top.",
+      az: "Ox körpü strukturunu göstərir. Beynin önü yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Frontal lobe (orbital surface)",
+          az: "Frontal pay (orbital səth)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-inferior-4.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-inferior-5",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: base of the brain. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beynin əsası. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the medulla oblongata. Front of the brain at the top.",
+      az: "Ox uzunsov beyin strukturunu göstərir. Beynin önü yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cerebellum",
+          az: "Beyincik",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Frontal lobe (orbital surface)",
+          az: "Frontal pay (orbital səth)",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-inferior-5.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-inferior-6",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: base of the brain. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beynin əsası. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the cerebellum. Front of the brain at the top.",
+      az: "Ox beyincik strukturunu göstərir. Beynin önü yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Frontal lobe (orbital surface)",
+          az: "Frontal pay (orbital səth)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cerebellum",
+          az: "Beyincik",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-inferior-6.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-1",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the optic nerve (CN II). Rostral (top of the brainstem) at the top.",
+      az: "Ox görmə siniri (II) strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Retro-olivary (postolivary) sulcus (exit of CN IX, X)",
+          az: "Zeytunarxası şırım (IX, X sinirlərin çıxışı)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Anterolateral (preolivary) sulcus (exit of CN XII)",
+          az: "Ön-yan (zeytunönü) şırım (XII sinirin çıxışı)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Pyramid",
+          az: "Piramida",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Optic nerve (CN II)",
+          az: "Görmə siniri (II)",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-1.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-2",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the optic chiasm. Rostral (top of the brainstem) at the top.",
+      az: "Ox görmə kəsişməsi (xiazma) strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Choroid plexus of the fourth ventricle",
+          az: "Dördüncü mədəciyin damar kələfi",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Olfactory tract",
+          az: "İy traktı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Inferior pontine sulcus (exit of CN VI, VII, VIII)",
+          az: "Aşağı körpü şırımı (VI, VII, VIII sinirlərin çıxışı)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Optic chiasm",
+          az: "Görmə kəsişməsi (xiazma)",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-2.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-3",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the optic tract. Rostral (top of the brainstem) at the top.",
+      az: "Ox görmə traktı strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Optic chiasm",
+          az: "Görmə kəsişməsi (xiazma)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Optic tract",
+          az: "Görmə traktı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Choroid plexus of the fourth ventricle",
+          az: "Dördüncü mədəciyin damar kələfi",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Interpeduncular fossa",
+          az: "Ayaqcıqlararası çuxur",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-3.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-4",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the infundibulum (pituitary stalk). Rostral (top of the brainstem) at the top.",
+      az: "Ox qıf (hipofiz ayaqcığı) strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Inferior pontine sulcus (exit of CN VI, VII, VIII)",
+          az: "Aşağı körpü şırımı (VI, VII, VIII sinirlərin çıxışı)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Mammillary bodies",
+          az: "Məməyəbənzər cisimlər",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Infundibulum (pituitary stalk)",
+          az: "Qıf (hipofiz ayaqcığı)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Optic chiasm",
+          az: "Görmə kəsişməsi (xiazma)",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-4.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-5",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the mammillary bodies. Rostral (top of the brainstem) at the top.",
+      az: "Ox məməyəbənzər cisimlər strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Basilar sulcus (groove for the basilar artery)",
+          az: "Bazilyar şırım (bazilyar arteriyanın yatağı)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Anterior median fissure",
+          az: "Ön median yarıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Mammillary bodies",
+          az: "Məməyəbənzər cisimlər",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Pyramid",
+          az: "Piramida",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-5.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-6",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the interpeduncular fossa. Rostral (top of the brainstem) at the top.",
+      az: "Ox ayaqcıqlararası çuxur strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Anterior perforated substance",
+          az: "Ön dəlikli maddə",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Optic nerve (CN II)",
+          az: "Görmə siniri (II)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Olfactory tract",
+          az: "İy traktı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Interpeduncular fossa",
+          az: "Ayaqcıqlararası çuxur",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-6.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-7",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the pons. Rostral (top of the brainstem) at the top.",
+      az: "Ox körpü strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Choroid plexus of the fourth ventricle",
+          az: "Dördüncü mədəciyin damar kələfi",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Mammillary bodies",
+          az: "Məməyəbənzər cisimlər",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Anterior median fissure",
+          az: "Ön median yarıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-7.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-8",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the basilar sulcus (groove for the basilar artery). Rostral (top of the brainstem) at the top.",
+      az: "Ox bazilyar şırım (bazilyar arteriyanın yatağı) strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Basilar sulcus (groove for the basilar artery)",
+          az: "Bazilyar şırım (bazilyar arteriyanın yatağı)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Choroid plexus of the fourth ventricle",
+          az: "Dördüncü mədəciyin damar kələfi",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Optic nerve (CN II)",
+          az: "Görmə siniri (II)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Inferior pontine sulcus (exit of CN VI, VII, VIII)",
+          az: "Aşağı körpü şırımı (VI, VII, VIII sinirlərin çıxışı)",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-8.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-9",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the inferior pontine sulcus (exit of CN VI, VII, VIII). Rostral (top of the brainstem) at the top.",
+      az: "Ox aşağı körpü şırımı (VI, VII, VIII sinirlərin çıxışı) strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Retro-olivary (postolivary) sulcus (exit of CN IX, X)",
+          az: "Zeytunarxası şırım (IX, X sinirlərin çıxışı)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Anterior perforated substance",
+          az: "Ön dəlikli maddə",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Inferior pontine sulcus (exit of CN VI, VII, VIII)",
+          az: "Aşağı körpü şırımı (VI, VII, VIII sinirlərin çıxışı)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Olive",
+          az: "Zeytun",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-9.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-10",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the pyramid. Rostral (top of the brainstem) at the top.",
+      az: "Ox piramida strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Choroid plexus of the fourth ventricle",
+          az: "Dördüncü mədəciyin damar kələfi",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Interpeduncular fossa",
+          az: "Ayaqcıqlararası çuxur",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Anterolateral (preolivary) sulcus (exit of CN XII)",
+          az: "Ön-yan (zeytunönü) şırım (XII sinirin çıxışı)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Pyramid",
+          az: "Piramida",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-10.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-11",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the anterior median fissure. Rostral (top of the brainstem) at the top.",
+      az: "Ox ön median yarıq strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Anterior median fissure",
+          az: "Ön median yarıq",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Pyramid",
+          az: "Piramida",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Optic nerve (CN II)",
+          az: "Görmə siniri (II)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Choroid plexus of the fourth ventricle",
+          az: "Dördüncü mədəciyin damar kələfi",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-11.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-12",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the anterolateral (preolivary) sulcus (exit of CN XII). Rostral (top of the brainstem) at the top.",
+      az: "Ox ön-yan (zeytunönü) şırım (XII sinirin çıxışı) strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Anterior perforated substance",
+          az: "Ön dəlikli maddə",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Interpeduncular fossa",
+          az: "Ayaqcıqlararası çuxur",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Anterolateral (preolivary) sulcus (exit of CN XII)",
+          az: "Ön-yan (zeytunönü) şırım (XII sinirin çıxışı)",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-12.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-13",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the olive. Rostral (top of the brainstem) at the top.",
+      az: "Ox zeytun strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Anterior perforated substance",
+          az: "Ön dəlikli maddə",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Olive",
+          az: "Zeytun",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Optic nerve (CN II)",
+          az: "Görmə siniri (II)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Basilar sulcus (groove for the basilar artery)",
+          az: "Bazilyar şırım (bazilyar arteriyanın yatağı)",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-13.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-14",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the retro-olivary (postolivary) sulcus (exit of CN IX, X). Rostral (top of the brainstem) at the top.",
+      az: "Ox zeytunarxası şırım (IX, X sinirlərin çıxışı) strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Choroid plexus of the fourth ventricle",
+          az: "Dördüncü mədəciyin damar kələfi",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Pyramid",
+          az: "Piramida",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Optic tract",
+          az: "Görmə traktı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Retro-olivary (postolivary) sulcus (exit of CN IX, X)",
+          az: "Zeytunarxası şırım (IX, X sinirlərin çıxışı)",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-14.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-15",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the choroid plexus of the fourth ventricle. Rostral (top of the brainstem) at the top.",
+      az: "Ox dördüncü mədəciyin damar kələfi strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Pyramidal decussation",
+          az: "Piramidaların çarpazlaşması",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Optic tract",
+          az: "Görmə traktı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Olfactory tract",
+          az: "İy traktı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Choroid plexus of the fourth ventricle",
+          az: "Dördüncü mədəciyin damar kələfi",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-15.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-16",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the pyramidal decussation. Rostral (top of the brainstem) at the top.",
+      az: "Ox piramidaların çarpazlaşması strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Mammillary bodies",
+          az: "Məməyəbənzər cisimlər",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Anterior perforated substance",
+          az: "Ön dəlikli maddə",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Pyramidal decussation",
+          az: "Piramidaların çarpazlaşması",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Olive",
+          az: "Zeytun",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-16.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-17",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the anterior perforated substance. Rostral (top of the brainstem) at the top.",
+      az: "Ox ön dəlikli maddə strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Anterior perforated substance",
+          az: "Ön dəlikli maddə",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Anterolateral (preolivary) sulcus (exit of CN XII)",
+          az: "Ön-yan (zeytunönü) şırım (XII sinirin çıxışı)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Basilar sulcus (groove for the basilar artery)",
+          az: "Bazilyar şırım (bazilyar arteriyanın yatağı)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Pyramidal decussation",
+          az: "Piramidaların çarpazlaşması",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-17.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-anterior-18",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem, anterior view. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsi, öndən görünüş. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the olfactory tract. Rostral (top of the brainstem) at the top.",
+      az: "Ox i̇y traktı strukturunu göstərir. Rostral (beyin gövdəsinin yuxarısı) yuxarıdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Optic nerve (CN II)",
+          az: "Görmə siniri (II)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Olfactory tract",
+          az: "İy traktı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Basilar sulcus (groove for the basilar artery)",
+          az: "Bazilyar şırım (bazilyar arteriyanın yatağı)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Inferior pontine sulcus (exit of CN VI, VII, VIII)",
+          az: "Aşağı körpü şırımı (VI, VII, VIII sinirlərin çıxışı)",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-anterior-18.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-lateral-1",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem exposed from the side (temporal lobe removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış beyin gövdəsi (gicgah payı çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the midbrain. Front of the brain on the right.",
+      az: "Ox orta beyin strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cerebrum",
+          az: "Böyük beyin",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cerebellum",
+          az: "Beyincik",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-lateral-1.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-lateral-2",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem exposed from the side (temporal lobe removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış beyin gövdəsi (gicgah payı çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the pons. Front of the brain on the right.",
+      az: "Ox körpü strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cerebrum",
+          az: "Böyük beyin",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-lateral-2.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-lateral-3",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem exposed from the side (temporal lobe removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış beyin gövdəsi (gicgah payı çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the medulla oblongata. Front of the brain on the right.",
+      az: "Ox uzunsov beyin strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cerebrum",
+          az: "Böyük beyin",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-lateral-3.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-lateral-4",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem exposed from the side (temporal lobe removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış beyin gövdəsi (gicgah payı çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the cerebellum. Front of the brain on the right.",
+      az: "Ox beyincik strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cerebellum",
+          az: "Beyincik",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cerebrum",
+          az: "Böyük beyin",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-lateral-4.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-brainstem-lateral-5",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: brainstem exposed from the side (temporal lobe removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış beyin gövdəsi (gicgah payı çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the cerebrum. Front of the brain on the right.",
+      az: "Ox böyük beyin strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cerebellum",
+          az: "Beyincik",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cerebrum",
+          az: "Böyük beyin",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-brainstem-lateral-5.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-coronal-1",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: coronal slice through the brainstem. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsindən keçən koronal kəsik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the cerebrum (white matter of the hemisphere). Seen from the front.",
+      az: "Ox böyük beyin (yarımkürənin ağ maddəsi) strukturunu göstərir. Öndən görünüş.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cerebrum (white matter of the hemisphere)",
+          az: "Böyük beyin (yarımkürənin ağ maddəsi)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Spinal cord",
+          az: "Onurğa beyni",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Thalamus",
+          az: "Talamus",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-coronal-1.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-coronal-2",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: coronal slice through the brainstem. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsindən keçən koronal kəsik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the thalamus. Seen from the front.",
+      az: "Ox talamus strukturunu göstərir. Öndən görünüş.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Spinal cord",
+          az: "Onurğa beyni",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Thalamus",
+          az: "Talamus",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-coronal-2.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-coronal-3",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: coronal slice through the brainstem. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsindən keçən koronal kəsik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the midbrain. Seen from the front.",
+      az: "Ox orta beyin strukturunu göstərir. Öndən görünüş.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Spinal cord",
+          az: "Onurğa beyni",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-coronal-3.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-coronal-4",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: coronal slice through the brainstem. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsindən keçən koronal kəsik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the pons. Seen from the front.",
+      az: "Ox körpü strukturunu göstərir. Öndən görünüş.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Spinal cord",
+          az: "Onurğa beyni",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-coronal-4.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-coronal-5",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: coronal slice through the brainstem. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsindən keçən koronal kəsik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the medulla oblongata. Seen from the front.",
+      az: "Ox uzunsov beyin strukturunu göstərir. Öndən görünüş.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cerebrum (white matter of the hemisphere)",
+          az: "Böyük beyin (yarımkürənin ağ maddəsi)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Thalamus",
+          az: "Talamus",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-coronal-5.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-coronal-6",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: coronal slice through the brainstem. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin gövdəsindən keçən koronal kəsik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the spinal cord. Seen from the front.",
+      az: "Ox onurğa beyni strukturunu göstərir. Öndən görünüş.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Spinal cord",
+          az: "Onurğa beyni",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Pons",
+          az: "Körpü",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cerebrum (white matter of the hemisphere)",
+          az: "Böyük beyin (yarımkürənin ağ maddəsi)",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-coronal-6.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-medial-1",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the midline. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the head of the caudate nucleus. Front of the brain on the right; fornix and septum removed.",
+      az: "Ox quyruqlu nüvənin başı strukturunu göstərir. Beynin önü sağdadır; tağ və arakəsmə çıxarılıb.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Hypothalamus (wall of the third ventricle)",
+          az: "Hipotalamus (üçüncü mədəciyin divarı)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Body (central part) of the lateral ventricle",
+          az: "Yan mədəciyin gövdəsi (mərkəzi hissəsi)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Anterior (frontal) horn of the lateral ventricle",
+          az: "Yan mədəciyin ön (frontal) buynuzu",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Head of the caudate nucleus",
+          az: "Quyruqlu nüvənin başı",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-medial-1.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-medial-2",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the midline. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the body of the caudate nucleus. Front of the brain on the right; fornix and septum removed.",
+      az: "Ox quyruqlu nüvənin gövdəsi strukturunu göstərir. Beynin önü sağdadır; tağ və arakəsmə çıxarılıb.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Body of the caudate nucleus",
+          az: "Quyruqlu nüvənin gövdəsi",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Thalamus",
+          az: "Talamus",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Body (central part) of the lateral ventricle",
+          az: "Yan mədəciyin gövdəsi (mərkəzi hissəsi)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Head of the caudate nucleus",
+          az: "Quyruqlu nüvənin başı",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-medial-2.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-medial-3",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the midline. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the anterior (frontal) horn of the lateral ventricle. Front of the brain on the right; fornix and septum removed.",
+      az: "Ox yan mədəciyin ön (frontal) buynuzu strukturunu göstərir. Beynin önü sağdadır; tağ və arakəsmə çıxarılıb.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Interthalamic adhesion (massa intermedia)",
+          az: "Talamuslararası bitişmə (massa intermedia)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Body of the caudate nucleus",
+          az: "Quyruqlu nüvənin gövdəsi",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Body (central part) of the lateral ventricle",
+          az: "Yan mədəciyin gövdəsi (mərkəzi hissəsi)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Anterior (frontal) horn of the lateral ventricle",
+          az: "Yan mədəciyin ön (frontal) buynuzu",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-medial-3.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-medial-4",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the midline. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the body (central part) of the lateral ventricle. Front of the brain on the right; fornix and septum removed.",
+      az: "Ox yan mədəciyin gövdəsi (mərkəzi hissəsi) strukturunu göstərir. Beynin önü sağdadır; tağ və arakəsmə çıxarılıb.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Thalamus",
+          az: "Talamus",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Body (central part) of the lateral ventricle",
+          az: "Yan mədəciyin gövdəsi (mərkəzi hissəsi)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Head of the caudate nucleus",
+          az: "Quyruqlu nüvənin başı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Interthalamic adhesion (massa intermedia)",
+          az: "Talamuslararası bitişmə (massa intermedia)",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-medial-4.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-medial-5",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the midline. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the thalamus. Front of the brain on the right; fornix and septum removed.",
+      az: "Ox talamus strukturunu göstərir. Beynin önü sağdadır; tağ və arakəsmə çıxarılıb.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Hypothalamus (wall of the third ventricle)",
+          az: "Hipotalamus (üçüncü mədəciyin divarı)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Anterior (frontal) horn of the lateral ventricle",
+          az: "Yan mədəciyin ön (frontal) buynuzu",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Thalamus",
+          az: "Talamus",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Head of the caudate nucleus",
+          az: "Quyruqlu nüvənin başı",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-medial-5.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-medial-6",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the midline. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the interthalamic adhesion (massa intermedia). Front of the brain on the right; fornix and septum removed.",
+      az: "Ox talamuslararası bitişmə (massa intermedia) strukturunu göstərir. Beynin önü sağdadır; tağ və arakəsmə çıxarılıb.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Interthalamic adhesion (massa intermedia)",
+          az: "Talamuslararası bitişmə (massa intermedia)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Thalamus",
+          az: "Talamus",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Anterior (frontal) horn of the lateral ventricle",
+          az: "Yan mədəciyin ön (frontal) buynuzu",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Head of the caudate nucleus",
+          az: "Quyruqlu nüvənin başı",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-medial-6.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-medial-7",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the midline. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the hypothalamus (wall of the third ventricle). Front of the brain on the right; fornix and septum removed.",
+      az: "Ox hipotalamus (üçüncü mədəciyin divarı) strukturunu göstərir. Beynin önü sağdadır; tağ və arakəsmə çıxarılıb.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Anterior (frontal) horn of the lateral ventricle",
+          az: "Yan mədəciyin ön (frontal) buynuzu",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Body (central part) of the lateral ventricle",
+          az: "Yan mədəciyin gövdəsi (mərkəzi hissəsi)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Interthalamic adhesion (massa intermedia)",
+          az: "Talamuslararası bitişmə (massa intermedia)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Hypothalamus (wall of the third ventricle)",
+          az: "Hipotalamus (üçüncü mədəciyin divarı)",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-medial-7.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-lateral-1",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the anterior (frontal) horn of the lateral ventricle. Front of the brain on the right.",
+      az: "Ox yan mədəciyin ön (frontal) buynuzu strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Hippocampus",
+          az: "Hipokamp",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Anterior (frontal) horn of the lateral ventricle",
+          az: "Yan mədəciyin ön (frontal) buynuzu",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Collateral trigone",
+          az: "Kollateral üçbucaq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Collateral eminence",
+          az: "Kollateral qabarıq",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-lateral-1.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-lateral-2",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the body (central part) of the lateral ventricle. Front of the brain on the right.",
+      az: "Ox yan mədəciyin gövdəsi (mərkəzi hissəsi) strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Body (central part) of the lateral ventricle",
+          az: "Yan mədəciyin gövdəsi (mərkəzi hissəsi)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Hippocampus",
+          az: "Hipokamp",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Anterior (frontal) horn of the lateral ventricle",
+          az: "Yan mədəciyin ön (frontal) buynuzu",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Collateral trigone",
+          az: "Kollateral üçbucaq",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-lateral-2.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-lateral-3",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the calcar avis. Front of the brain on the right.",
+      az: "Ox quş mahmızı (calcar avis) strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Hippocampus",
+          az: "Hipokamp",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Calcar avis",
+          az: "Quş mahmızı (calcar avis)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Collateral eminence",
+          az: "Kollateral qabarıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Posterior (occipital) horn of the lateral ventricle",
+          az: "Yan mədəciyin arxa (ənsə) buynuzu",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-lateral-3.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-lateral-4",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the posterior (occipital) horn of the lateral ventricle. Front of the brain on the right.",
+      az: "Ox yan mədəciyin arxa (ənsə) buynuzu strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Posterior (occipital) horn of the lateral ventricle",
+          az: "Yan mədəciyin arxa (ənsə) buynuzu",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Calcar avis",
+          az: "Quş mahmızı (calcar avis)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Collateral eminence",
+          az: "Kollateral qabarıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Anterior (frontal) horn of the lateral ventricle",
+          az: "Yan mədəciyin ön (frontal) buynuzu",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-lateral-4.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-lateral-5",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the collateral trigone. Front of the brain on the right.",
+      az: "Ox kollateral üçbucaq strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Collateral trigone",
+          az: "Kollateral üçbucaq",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Hippocampus",
+          az: "Hipokamp",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Body (central part) of the lateral ventricle",
+          az: "Yan mədəciyin gövdəsi (mərkəzi hissəsi)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Internal capsule",
+          az: "Daxili kapsul",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-lateral-5.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-lateral-6",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the collateral eminence. Front of the brain on the right.",
+      az: "Ox kollateral qabarıq strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Anterior (frontal) horn of the lateral ventricle",
+          az: "Yan mədəciyin ön (frontal) buynuzu",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Internal capsule",
+          az: "Daxili kapsul",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Hippocampus",
+          az: "Hipokamp",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Collateral eminence",
+          az: "Kollateral qabarıq",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-lateral-6.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-lateral-7",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the hippocampus. Front of the brain on the right.",
+      az: "Ox hipokamp strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Internal capsule",
+          az: "Daxili kapsul",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Hippocampus",
+          az: "Hipokamp",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Collateral eminence",
+          az: "Kollateral qabarıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Posterior (occipital) horn of the lateral ventricle",
+          az: "Yan mədəciyin arxa (ənsə) buynuzu",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-lateral-7.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-lateral-8",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the inferior (temporal) horn of the lateral ventricle. Front of the brain on the right.",
+      az: "Ox yan mədəciyin aşağı (gicgah) buynuzu strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Anterior (frontal) horn of the lateral ventricle",
+          az: "Yan mədəciyin ön (frontal) buynuzu",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Inferior (temporal) horn of the lateral ventricle",
+          az: "Yan mədəciyin aşağı (gicgah) buynuzu",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Internal capsule",
+          az: "Daxili kapsul",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Caudate nucleus",
+          az: "Quyruqlu nüvə",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-lateral-8.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-lateral-9",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the internal capsule. Front of the brain on the right.",
+      az: "Ox daxili kapsul strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Internal capsule",
+          az: "Daxili kapsul",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Body (central part) of the lateral ventricle",
+          az: "Yan mədəciyin gövdəsi (mərkəzi hissəsi)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Caudate nucleus",
+          az: "Quyruqlu nüvə",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Calcar avis",
+          az: "Quş mahmızı (calcar avis)",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-lateral-9.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-ventricle-lateral-10",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: lateral ventricle opened from the side. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yandan açılmış yan mədəcik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the caudate nucleus. Front of the brain on the right.",
+      az: "Ox quyruqlu nüvə strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Posterior (occipital) horn of the lateral ventricle",
+          az: "Yan mədəciyin arxa (ənsə) buynuzu",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Collateral eminence",
+          az: "Kollateral qabarıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Caudate nucleus",
+          az: "Quyruqlu nüvə",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Calcar avis",
+          az: "Quş mahmızı (calcar avis)",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-ventricle-lateral-10.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-midsagittal-1",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum cut in the midline (vermis). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən kəsilmiş beyincik (qurd). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the lingula (with the superior medullary velum). Front of the brain on the right.",
+      az: "Ox dilcik (yuxarı beyin yelkəni ilə) strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cerebellar tonsil",
+          az: "Beyincik badamcığı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Lingula (with the superior medullary velum)",
+          az: "Dilcik (yuxarı beyin yelkəni ilə)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Nodulus",
+          az: "Düyüncük (nodulus)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Pyramis of the vermis",
+          az: "Qurdun piramidası (pyramis)",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-midsagittal-1.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-midsagittal-2",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum cut in the midline (vermis). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən kəsilmiş beyincik (qurd). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the central lobule. Front of the brain on the right.",
+      az: "Ox mərkəzi paycıq strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Folium of the vermis",
+          az: "Qurdun yarpağı (folium)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Nodulus",
+          az: "Düyüncük (nodulus)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Central lobule",
+          az: "Mərkəzi paycıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Pyramis of the vermis",
+          az: "Qurdun piramidası (pyramis)",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-midsagittal-2.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-midsagittal-3",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum cut in the midline (vermis). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən kəsilmiş beyincik (qurd). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the culmen. Front of the brain on the right.",
+      az: "Ox zirvə (culmen) strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Lingula (with the superior medullary velum)",
+          az: "Dilcik (yuxarı beyin yelkəni ilə)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cerebellar tonsil",
+          az: "Beyincik badamcığı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Central lobule",
+          az: "Mərkəzi paycıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Culmen",
+          az: "Zirvə (culmen)",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-midsagittal-3.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-midsagittal-4",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum cut in the midline (vermis). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən kəsilmiş beyincik (qurd). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the primary fissure. Front of the brain on the right.",
+      az: "Ox birincili yarıq strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Uvula of the vermis",
+          az: "Qurdun dilçəyi (uvula)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Folium of the vermis",
+          az: "Qurdun yarpağı (folium)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Lingula (with the superior medullary velum)",
+          az: "Dilcik (yuxarı beyin yelkəni ilə)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Primary fissure",
+          az: "Birincili yarıq",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-midsagittal-4.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-midsagittal-5",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum cut in the midline (vermis). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən kəsilmiş beyincik (qurd). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the declive. Front of the brain on the right.",
+      az: "Ox yamac (declive) strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Uvula of the vermis",
+          az: "Qurdun dilçəyi (uvula)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Primary fissure",
+          az: "Birincili yarıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Folium of the vermis",
+          az: "Qurdun yarpağı (folium)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Declive",
+          az: "Yamac (declive)",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-midsagittal-5.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-midsagittal-6",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum cut in the midline (vermis). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən kəsilmiş beyincik (qurd). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the folium of the vermis. Front of the brain on the right.",
+      az: "Ox qurdun yarpağı (folium) strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Pyramis of the vermis",
+          az: "Qurdun piramidası (pyramis)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Folium of the vermis",
+          az: "Qurdun yarpağı (folium)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Central lobule",
+          az: "Mərkəzi paycıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Tuber of the vermis",
+          az: "Qurdun qabarı (tuber)",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-midsagittal-6.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-midsagittal-7",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum cut in the midline (vermis). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən kəsilmiş beyincik (qurd). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the tuber of the vermis. Front of the brain on the right.",
+      az: "Ox qurdun qabarı (tuber) strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Culmen",
+          az: "Zirvə (culmen)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Central lobule",
+          az: "Mərkəzi paycıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Tuber of the vermis",
+          az: "Qurdun qabarı (tuber)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Folium of the vermis",
+          az: "Qurdun yarpağı (folium)",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-midsagittal-7.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-midsagittal-8",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum cut in the midline (vermis). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən kəsilmiş beyincik (qurd). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the pyramis of the vermis. Front of the brain on the right.",
+      az: "Ox qurdun piramidası (pyramis) strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Pyramis of the vermis",
+          az: "Qurdun piramidası (pyramis)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Nodulus",
+          az: "Düyüncük (nodulus)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Tuber of the vermis",
+          az: "Qurdun qabarı (tuber)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Central lobule",
+          az: "Mərkəzi paycıq",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-midsagittal-8.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-midsagittal-9",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum cut in the midline (vermis). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən kəsilmiş beyincik (qurd). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the uvula of the vermis. Front of the brain on the right.",
+      az: "Ox qurdun dilçəyi (uvula) strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Uvula of the vermis",
+          az: "Qurdun dilçəyi (uvula)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Primary fissure",
+          az: "Birincili yarıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Declive",
+          az: "Yamac (declive)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cerebellar tonsil",
+          az: "Beyincik badamcığı",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-midsagittal-9.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-midsagittal-10",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum cut in the midline (vermis). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən kəsilmiş beyincik (qurd). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the nodulus. Front of the brain on the right.",
+      az: "Ox düyüncük (nodulus) strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Folium of the vermis",
+          az: "Qurdun yarpağı (folium)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Primary fissure",
+          az: "Birincili yarıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Nodulus",
+          az: "Düyüncük (nodulus)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Culmen",
+          az: "Zirvə (culmen)",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-midsagittal-10.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-midsagittal-11",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum cut in the midline (vermis). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: orta xətdən kəsilmiş beyincik (qurd). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the cerebellar tonsil. Front of the brain on the right.",
+      az: "Ox beyincik badamcığı strukturunu göstərir. Beynin önü sağdadır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Nodulus",
+          az: "Düyüncük (nodulus)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Tuber of the vermis",
+          az: "Qurdun qabarı (tuber)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Primary fissure",
+          az: "Birincili yarıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cerebellar tonsil",
+          az: "Beyincik badamcığı",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-midsagittal-11.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-superior-1",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from above and behind. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yuxarıdan və arxadan beyincik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the vermis. Vermis in the middle, hemispheres on each side.",
+      az: "Ox qurd (vermis) strukturunu göstərir. Qurd ortada, yarımkürələr hər tərəfdə.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Posterior lobe of the cerebellum",
+          az: "Beyinciyin arxa payı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Superior semilunar lobule",
+          az: "Yuxarı yarımaypara paycıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Vermis",
+          az: "Qurd (vermis)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Culmen",
+          az: "Zirvə (culmen)",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-superior-1.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-superior-2",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from above and behind. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yuxarıdan və arxadan beyincik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the cerebellar hemisphere. Vermis in the middle, hemispheres on each side.",
+      az: "Ox beyincik yarımkürəsi strukturunu göstərir. Qurd ortada, yarımkürələr hər tərəfdə.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Vermis",
+          az: "Qurd (vermis)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Culmen",
+          az: "Zirvə (culmen)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Anterior lobe of the cerebellum",
+          az: "Beyinciyin ön payı",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-superior-2.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-superior-3",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from above and behind. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yuxarıdan və arxadan beyincik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the anterior lobe of the cerebellum. Vermis in the middle, hemispheres on each side.",
+      az: "Ox beyinciyin ön payı strukturunu göstərir. Qurd ortada, yarımkürələr hər tərəfdə.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Anterior lobe of the cerebellum",
+          az: "Beyinciyin ön payı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Posterior lobe of the cerebellum",
+          az: "Beyinciyin arxa payı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Declive",
+          az: "Yamac (declive)",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-superior-3.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-superior-4",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from above and behind. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yuxarıdan və arxadan beyincik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the posterior lobe of the cerebellum. Vermis in the middle, hemispheres on each side.",
+      az: "Ox beyinciyin arxa payı strukturunu göstərir. Qurd ortada, yarımkürələr hər tərəfdə.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Culmen",
+          az: "Zirvə (culmen)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Anterior lobe of the cerebellum",
+          az: "Beyinciyin ön payı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Posterior lobe of the cerebellum",
+          az: "Beyinciyin arxa payı",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-superior-4.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-superior-5",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from above and behind. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yuxarıdan və arxadan beyincik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the primary fissure. Vermis in the middle, hemispheres on each side.",
+      az: "Ox birincili yarıq strukturunu göstərir. Qurd ortada, yarımkürələr hər tərəfdə.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Anterior lobe of the cerebellum",
+          az: "Beyinciyin ön payı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Superior semilunar lobule",
+          az: "Yuxarı yarımaypara paycıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Primary fissure",
+          az: "Birincili yarıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Posterior lobe of the cerebellum",
+          az: "Beyinciyin arxa payı",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-superior-5.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-superior-6",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from above and behind. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yuxarıdan və arxadan beyincik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the culmen. Vermis in the middle, hemispheres on each side.",
+      az: "Ox zirvə (culmen) strukturunu göstərir. Qurd ortada, yarımkürələr hər tərəfdə.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Culmen",
+          az: "Zirvə (culmen)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Declive",
+          az: "Yamac (declive)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Superior semilunar lobule",
+          az: "Yuxarı yarımaypara paycıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Vermis",
+          az: "Qurd (vermis)",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-superior-6.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-superior-7",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from above and behind. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yuxarıdan və arxadan beyincik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the declive. Vermis in the middle, hemispheres on each side.",
+      az: "Ox yamac (declive) strukturunu göstərir. Qurd ortada, yarımkürələr hər tərəfdə.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Anterior lobe of the cerebellum",
+          az: "Beyinciyin ön payı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Declive",
+          az: "Yamac (declive)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Superior semilunar lobule",
+          az: "Yuxarı yarımaypara paycıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-superior-7.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-superior-8",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from above and behind. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: yuxarıdan və arxadan beyincik. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the superior semilunar lobule. Vermis in the middle, hemispheres on each side.",
+      az: "Ox yuxarı yarımaypara paycıq strukturunu göstərir. Qurd ortada, yarımkürələr hər tərəfdə.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Declive",
+          az: "Yamac (declive)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Anterior lobe of the cerebellum",
+          az: "Beyinciyin ön payı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Posterior lobe of the cerebellum",
+          az: "Beyinciyin arxa payı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Superior semilunar lobule",
+          az: "Yuxarı yarımaypara paycıq",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-superior-8.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-anterior-1",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from the front (brainstem removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: öndən beyincik (beyin gövdəsi çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the central lobule. The surface that faced the brainstem.",
+      az: "Ox mərkəzi paycıq strukturunu göstərir. Beyin gövdəsinə baxan səth.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Central lobule",
+          az: "Mərkəzi paycıq",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Nodulus",
+          az: "Düyüncük (nodulus)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Flocculus",
+          az: "Topacıq (flocculus)",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-anterior-1.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-anterior-2",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from the front (brainstem removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: öndən beyincik (beyin gövdəsi çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the nodulus. The surface that faced the brainstem.",
+      az: "Ox düyüncük (nodulus) strukturunu göstərir. Beyin gövdəsinə baxan səth.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Flocculus",
+          az: "Topacıq (flocculus)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Nodulus",
+          az: "Düyüncük (nodulus)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Horizontal fissure",
+          az: "Üfüqi yarıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Central lobule",
+          az: "Mərkəzi paycıq",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-anterior-2.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-anterior-3",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from the front (brainstem removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: öndən beyincik (beyin gövdəsi çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the uvula of the vermis. The surface that faced the brainstem.",
+      az: "Ox qurdun dilçəyi (uvula) strukturunu göstərir. Beyin gövdəsinə baxan səth.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Uvula of the vermis",
+          az: "Qurdun dilçəyi (uvula)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Pyramis of the vermis",
+          az: "Qurdun piramidası (pyramis)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Horizontal fissure",
+          az: "Üfüqi yarıq",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-anterior-3.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-anterior-4",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from the front (brainstem removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: öndən beyincik (beyin gövdəsi çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the pyramis of the vermis. The surface that faced the brainstem.",
+      az: "Ox qurdun piramidası (pyramis) strukturunu göstərir. Beyin gövdəsinə baxan səth.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Flocculus",
+          az: "Topacıq (flocculus)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Pyramis of the vermis",
+          az: "Qurdun piramidası (pyramis)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Uvula of the vermis",
+          az: "Qurdun dilçəyi (uvula)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cerebellar tonsil",
+          az: "Beyincik badamcığı",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-anterior-4.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-anterior-5",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from the front (brainstem removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: öndən beyincik (beyin gövdəsi çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the cerebellar tonsil. The surface that faced the brainstem.",
+      az: "Ox beyincik badamcığı strukturunu göstərir. Beyin gövdəsinə baxan səth.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Nodulus",
+          az: "Düyüncük (nodulus)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cerebellar tonsil",
+          az: "Beyincik badamcığı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Central lobule",
+          az: "Mərkəzi paycıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-anterior-5.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-anterior-6",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from the front (brainstem removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: öndən beyincik (beyin gövdəsi çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the cerebellar hemisphere. The surface that faced the brainstem.",
+      az: "Ox beyincik yarımkürəsi strukturunu göstərir. Beyin gövdəsinə baxan səth.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Flocculus",
+          az: "Topacıq (flocculus)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Uvula of the vermis",
+          az: "Qurdun dilçəyi (uvula)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Pyramis of the vermis",
+          az: "Qurdun piramidası (pyramis)",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-anterior-6.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-anterior-7",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from the front (brainstem removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: öndən beyincik (beyin gövdəsi çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the cerebellar peduncles (cut). The surface that faced the brainstem.",
+      az: "Ox beyincik ayaqcıqları (kəsilmiş) strukturunu göstərir. Beyin gövdəsinə baxan səth.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Flocculus",
+          az: "Topacıq (flocculus)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cerebellar peduncles (cut)",
+          az: "Beyincik ayaqcıqları (kəsilmiş)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Uvula of the vermis",
+          az: "Qurdun dilçəyi (uvula)",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-anterior-7.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-anterior-8",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from the front (brainstem removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: öndən beyincik (beyin gövdəsi çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the flocculus. The surface that faced the brainstem.",
+      az: "Ox topacıq (flocculus) strukturunu göstərir. Beyin gövdəsinə baxan səth.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cerebellar peduncles (cut)",
+          az: "Beyincik ayaqcıqları (kəsilmiş)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Uvula of the vermis",
+          az: "Qurdun dilçəyi (uvula)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Flocculus",
+          az: "Topacıq (flocculus)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Horizontal fissure",
+          az: "Üfüqi yarıq",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-anterior-8.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-cerebellum-anterior-9",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: cerebellum from the front (brainstem removed). Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: öndən beyincik (beyin gövdəsi çıxarılıb). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the horizontal fissure. The surface that faced the brainstem.",
+      az: "Ox üfüqi yarıq strukturunu göstərir. Beyin gövdəsinə baxan səth.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Nodulus",
+          az: "Düyüncük (nodulus)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Horizontal fissure",
+          az: "Üfüqi yarıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Pyramis of the vermis",
+          az: "Qurdun piramidası (pyramis)",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-cerebellum-anterior-9.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-meninges-1",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: meninges: skull cap removed. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin qişaları: kəllə qapağı çıxarılıb. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the scalp (skin). Seen from above.",
+      az: "Ox baş dərisi strukturunu göstərir. Yuxarıdan görünüş.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Dura mater",
+          az: "Sərt qişa (dura mater)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Scalp (skin)",
+          az: "Baş dərisi",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Middle meningeal artery",
+          az: "Orta qişa arteriyası",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Superior sagittal sinus",
+          az: "Yuxarı sagittal sinus",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-meninges-1.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-meninges-2",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: meninges: skull cap removed. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin qişaları: kəllə qapağı çıxarılıb. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the bone of the skull. Seen from above.",
+      az: "Ox kəllə sümüyü strukturunu göstərir. Yuxarıdan görünüş.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Dura mater",
+          az: "Sərt qişa (dura mater)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Superior sagittal sinus",
+          az: "Yuxarı sagittal sinus",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Middle meningeal artery",
+          az: "Orta qişa arteriyası",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Bone of the skull",
+          az: "Kəllə sümüyü",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-meninges-2.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-meninges-3",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: meninges: skull cap removed. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin qişaları: kəllə qapağı çıxarılıb. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the dura mater. Seen from above.",
+      az: "Ox sərt qişa (dura mater) strukturunu göstərir. Yuxarıdan görünüş.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Dura mater",
+          az: "Sərt qişa (dura mater)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Bone of the skull",
+          az: "Kəllə sümüyü",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Superior sagittal sinus",
+          az: "Yuxarı sagittal sinus",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Middle meningeal artery",
+          az: "Orta qişa arteriyası",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-meninges-3.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-meninges-4",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: meninges: skull cap removed. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin qişaları: kəllə qapağı çıxarılıb. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the middle meningeal artery. Seen from above.",
+      az: "Ox orta qişa arteriyası strukturunu göstərir. Yuxarıdan görünüş.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Superior sagittal sinus",
+          az: "Yuxarı sagittal sinus",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Dura mater",
+          az: "Sərt qişa (dura mater)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Middle meningeal artery",
+          az: "Orta qişa arteriyası",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Bone of the skull",
+          az: "Kəllə sümüyü",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-meninges-4.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-spec-meninges-5",
+    moduleId: "img-specimen",
+    tier: 1,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-specimen",
+      "images",
+    ],
+    prompt: {
+      en: "Real human brain: meninges: skull cap removed. Which structure is the yellow arrow pointing to?",
+      az: "Real insan beyni: beyin qişaları: kəllə qapağı çıxarılıb. Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the superior sagittal sinus. Seen from above.",
+      az: "Ox yuxarı sagittal sinus strukturunu göstərir. Yuxarıdan görünüş.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Middle meningeal artery",
+          az: "Orta qişa arteriyası",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Bone of the skull",
+          az: "Kəllə sümüyü",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Scalp (skin)",
+          az: "Baş dərisi",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Superior sagittal sinus",
+          az: "Yuxarı sagittal sinus",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "specimens/",
+      en: "Study this specimen →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/spec-meninges-5.jpg",
+      credit: {
+        en: "Photo: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+        az: "Foto: John A. Beal, PhD, LSU Health Sciences Center Shreveport, CC BY 2.5",
+      },
+    },
+  },
+  {
+    id: "img-mri-amy",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right amygdala. Detects threat and attaches emotion to memories; sits in front of the hippocampus.",
+      az: "Ox sağ amigdala (badamvari cisim) strukturunu göstərir. Təhlükəni aşkar edir və xatirələrə emosiya qoşur; hipokampın önündə yerləşir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Parahippocampal gyrus",
+          az: "Parahipokampal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Amygdala",
+          az: "Amigdala (badamvari cisim)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cuneus",
+          az: "Pazcıq (cuneus)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Middle temporal gyrus",
+          az: "Orta gicgah qırışı",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-amy.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-ang",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right angular gyrus. Reading, writing and arithmetic; a left lesion causes Gerstmann syndrome.",
+      az: "Ox sağ bucaq qırışı strukturunu göstərir. Oxuma, yazma və hesab; sol tərəfdə zədə Gerstman sindromu yaradır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Corpus callosum",
+          az: "Döyənək (corpus callosum)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cuneus",
+          az: "Pazcıq (cuneus)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Angular gyrus",
+          az: "Bucaq qırışı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-ang.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-calc",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left calcarine cortex (primary visual cortex, V1). The first cortical area for vision, along the calcarine sulcus; a PCA stroke here causes hemianopia.",
+      az: "Ox sol şpor qabığı (birincili görmə qabığı, V1) strukturunu göstərir. Şpor şırımı boyunca görmə üçün ilk qabıq sahəsi; buradakı PCA insultu hemianopiya yaradır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Calcarine cortex (primary visual cortex, V1)",
+          az: "Şpor qabığı (birincili görmə qabığı, V1)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Lateral ventricle",
+          az: "Yan mədəcik",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cingulate gyrus",
+          az: "Kəmər qırışı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Superior frontal gyrus",
+          az: "Yuxarı frontal qırış",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-calc.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-caud",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right caudate nucleus. Part of the striatum, curving along the lateral ventricle; shrinks early in Huntington's disease.",
+      az: "Ox sağ quyruqlu nüvə strukturunu göstərir. Striatumun bir hissəsi, yan mədəcik boyunca əyilir; Hantinqton xəstəliyində erkən kiçilir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Postcentral gyrus (primary somatosensory cortex)",
+          az: "Arxa mərkəzi qırış (birincili hissi qabıq)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Caudate nucleus",
+          az: "Quyruqlu nüvə",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Precuneus",
+          az: "Önpaz (precuneus)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Inferior frontal gyrus",
+          az: "Aşağı frontal qırış",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-caud.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-cbl",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right cerebellar hemisphere. Coordinates movement of the limbs on the same side; damage causes ataxia and intention tremor.",
+      az: "Ox sağ beyincik yarımkürəsi strukturunu göstərir. Eyni tərəfin ətraflarının hərəkətini əlaqələndirir; zədəsi ataksiya və niyyət tremoru yaradır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Superior parietal lobule",
+          az: "Yuxarı parietal paycıq",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Corpus callosum",
+          az: "Döyənək (corpus callosum)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Corticospinal tract",
+          az: "Kortikospinal yol",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-cbl.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-cc",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the corpus callosum. The largest white matter bridge between the two hemispheres, about 200 million axons.",
+      az: "Ox döyənək (corpus callosum) strukturunu göstərir. İki yarımkürə arasındakı ən böyük ağ maddə körpüsü, təxminən 200 milyon akson.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Thalamus",
+          az: "Talamus",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Calcarine cortex (primary visual cortex, V1)",
+          az: "Şpor qabığı (birincili görmə qabığı, V1)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Lateral ventricle",
+          az: "Yan mədəcik",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Corpus callosum",
+          az: "Döyənək (corpus callosum)",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-cc.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-cing",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left cingulate gyrus. Wraps the corpus callosum; the front part handles conflict, pain and emotion, the back part self-related memory.",
+      az: "Ox sol kəmər qırışı strukturunu göstərir. Döyənəyi əhatə edir; ön hissəsi konflikt, ağrı və emosiya, arxa hissəsi özünə aid yaddaşla məşğuldur.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Fusiform gyrus",
+          az: "İyşəkilli qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cingulate gyrus",
+          az: "Kəmər qırışı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Middle temporal gyrus",
+          az: "Orta gicgah qırışı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Inferior temporal gyrus",
+          az: "Aşağı gicgah qırışı",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-cing.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-cst",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left corticospinal tract. Carries voluntary movement commands from the motor cortex through the internal capsule and brainstem to the spinal cord.",
+      az: "Ox sol kortikospinal yol strukturunu göstərir. Könüllü hərəkət əmrlərini hərəki qabıqdan daxili kapsul və beyin gövdəsi vasitəsilə onurğa beyninə daşıyır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Putamen",
+          az: "Putamen",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Temporal pole",
+          az: "Gicgah qütbü",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Thalamus",
+          az: "Talamus",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Corticospinal tract",
+          az: "Kortikospinal yol",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-cst.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-cun",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right cuneus. Above the calcarine sulcus; receives the lower half of the opposite visual field.",
+      az: "Ox sağ pazcıq (cuneus) strukturunu göstərir. Şpor şırımının üstündə; əks görmə sahəsinin aşağı yarısını qəbul edir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Insula",
+          az: "İnsula",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Fornix",
+          az: "Tağ (fornix)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cuneus",
+          az: "Pazcıq (cuneus)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Globus pallidus",
+          az: "Solğun kürə",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-cun.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-fornix",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the fornix. The main output bundle of the hippocampus, arching to the mammillary bodies; part of the Papez memory circuit.",
+      az: "Ox tağ (fornix) strukturunu göstərir. Hipokampın əsas çıxış dəstəsi, məməyəbənzər cisimlərə qövs kimi gedir; Papez yaddaş dövrəsinin hissəsidir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Fornix",
+          az: "Tağ (fornix)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cingulate gyrus",
+          az: "Kəmər qırışı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Hippocampus",
+          az: "Hipokamp",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-fornix.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-fpole",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right frontal pole. The front tip of the brain: juggling goals and thinking about future plans.",
+      az: "Ox sağ frontal qütb strukturunu göstərir. Beynin ön ucu: məqsədlər arasında keçid və gələcək planlar haqqında düşünmə.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Corpus callosum",
+          az: "Döyənək (corpus callosum)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Frontal pole",
+          az: "Frontal qütb",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Precentral gyrus (primary motor cortex)",
+          az: "Ön mərkəzi qırış (birincili hərəki qabıq)",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-fpole.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-fus",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right fusiform gyrus. On the underside of the brain; holds the fusiform face area. Damage causes prosopagnosia (face blindness).",
+      az: "Ox sağ i̇yşəkilli qırış strukturunu göstərir. Beynin alt səthində; üz tanıma sahəsini saxlayır. Zədəsi prosopaqnoziya (üz korluğu) yaradır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cerebellar vermis",
+          az: "Beyincik qurdu (vermis)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Fusiform gyrus",
+          az: "İyşəkilli qırış",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Calcarine cortex (primary visual cortex, V1)",
+          az: "Şpor qabığı (birincili görmə qabığı, V1)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Fourth ventricle",
+          az: "Dördüncü mədəcik",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-fus.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-gp",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left globus pallidus. The main output nucleus of the basal ganglia, sitting just inside the putamen.",
+      az: "Ox sol solğun kürə strukturunu göstərir. Bazal qanqliyaların əsas çıxış nüvəsi, putamenin içərisində yerləşir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Inferior temporal gyrus",
+          az: "Aşağı gicgah qırışı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Globus pallidus",
+          az: "Solğun kürə",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Precentral gyrus (primary motor cortex)",
+          az: "Ön mərkəzi qırış (birincili hərəki qabıq)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Hippocampus",
+          az: "Hipokamp",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-gp.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-heschl",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left heschl's gyrus (primary auditory cortex). The first cortical stop for sound, laid out by pitch.",
+      az: "Ox sol heşl qırışı (birincili eşitmə qabığı) strukturunu göstərir. Səsin qabıqdakı ilk dayanacağı, tonun yüksəkliyinə görə düzülüb.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Heschl's gyrus (primary auditory cortex)",
+          az: "Heşl qırışı (birincili eşitmə qabığı)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Superior temporal gyrus",
+          az: "Yuxarı gicgah qırışı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Inferior frontal gyrus",
+          az: "Aşağı frontal qırış",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-heschl.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-hip",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right hippocampus. Forms new long-term memories and maps space; one of the first areas to shrink in Alzheimer's disease.",
+      az: "Ox sağ hipokamp strukturunu göstərir. Yeni uzunmüddətli xatirələr yaradır və məkanın xəritəsini qurur; Alsheymer xəstəliyində ilk kiçilən sahələrdəndir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Calcarine cortex (primary visual cortex, V1)",
+          az: "Şpor qabığı (birincili görmə qabığı, V1)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Hippocampus",
+          az: "Hipokamp",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cuneus",
+          az: "Pazcıq (cuneus)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Lingual gyrus",
+          az: "Dilvari qırış",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-hip.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-ifg",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left inferior frontal gyrus. On the left its opercular and triangular parts form Broca's area for speech production.",
+      az: "Ox sol aşağı frontal qırış strukturunu göstərir. Solda onun operkulyar və üçbucaq hissələri nitqin yaranması üçün Broka sahəsini təşkil edir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Middle frontal gyrus",
+          az: "Orta frontal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Superior temporal gyrus",
+          az: "Yuxarı gicgah qırışı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Inferior temporal gyrus",
+          az: "Aşağı gicgah qırışı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Inferior frontal gyrus",
+          az: "Aşağı frontal qırış",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-ifg.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-ins",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left insula. Hidden inside the lateral sulcus: taste, body awareness, disgust and heartbeat sensing.",
+      az: "Ox sol i̇nsula strukturunu göstərir. Lateral şırımın içində gizlənib: dad, bədən qavrayışı, iyrənmə və ürək döyüntüsünün hiss edilməsi.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Corpus callosum",
+          az: "Döyənək (corpus callosum)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Insula",
+          az: "İnsula",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Middle frontal gyrus",
+          az: "Orta frontal qırış",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Fusiform gyrus",
+          az: "İyşəkilli qırış",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-ins.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-itg",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left inferior temporal gyrus. Recognises objects: the end of the 'what' visual stream.",
+      az: "Ox sol aşağı gicgah qırışı strukturunu göstərir. Əşyaları tanıyır: görmənin “nə” axınının sonu.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Temporal pole",
+          az: "Gicgah qütbü",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Lingual gyrus",
+          az: "Dilvari qırış",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cerebellar vermis",
+          az: "Beyincik qurdu (vermis)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Inferior temporal gyrus",
+          az: "Aşağı gicgah qırışı",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-itg.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-latv",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right lateral ventricle. Holds cerebrospinal fluid made by the choroid plexus; enlarged in hydrocephalus and with brain atrophy.",
+      az: "Ox sağ yan mədəcik strukturunu göstərir. Damar kələfinin hasil etdiyi beyin-onurğa beyni mayesini saxlayır; hidrosefaliyada və beyin atrofiyasında genişlənir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Corticospinal tract",
+          az: "Kortikospinal yol",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Lingual gyrus",
+          az: "Dilvari qırış",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Postcentral gyrus (primary somatosensory cortex)",
+          az: "Arxa mərkəzi qırış (birincili hissi qabıq)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Lateral ventricle",
+          az: "Yan mədəcik",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-latv.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-ling",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left lingual gyrus. Below the calcarine sulcus; receives the upper half of the opposite visual field and helps with colour.",
+      az: "Ox sol dilvari qırış strukturunu göstərir. Şpor şırımının altında; əks görmə sahəsinin yuxarı yarısını qəbul edir və rəngə kömək edir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Orbitofrontal cortex",
+          az: "Orbitofrontal qabıq",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cerebellar vermis",
+          az: "Beyincik qurdu (vermis)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Calcarine cortex (primary visual cortex, V1)",
+          az: "Şpor qabığı (birincili görmə qabığı, V1)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Lingual gyrus",
+          az: "Dilvari qırış",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-ling.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-locc",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left lateral occipital cortex. Higher visual areas for shapes and objects.",
+      az: "Ox sol lateral ənsə qabığı strukturunu göstərir. Forma və əşyalar üçün yüksək görmə sahələri.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Nucleus accumbens",
+          az: "Nucleus accumbens",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Lateral occipital cortex",
+          az: "Lateral ənsə qabığı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Fornix",
+          az: "Tağ (fornix)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Middle temporal gyrus",
+          az: "Orta gicgah qırışı",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-locc.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-med",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the medulla oblongata. Controls breathing, heart rate and blood pressure; the pyramids cross here.",
+      az: "Ox uzunsov beyin strukturunu göstərir. Nəfəs, ürək döyüntüsü və qan təzyiqini idarə edir; piramidalar burada çarpazlaşır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Fornix",
+          az: "Tağ (fornix)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Optic radiation",
+          az: "Görmə şüalanması",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Medulla oblongata",
+          az: "Uzunsov beyin",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Hippocampus",
+          az: "Hipokamp",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-med.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-mfg",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left middle frontal gyrus. Holds the dorsolateral prefrontal cortex: planning, working memory and the frontal eye field.",
+      az: "Ox sol orta frontal qırış strukturunu göstərir. Dorsolateral prefrontal qabığı saxlayır: planlaşdırma, işçi yaddaş və frontal göz sahəsi.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Middle frontal gyrus",
+          az: "Orta frontal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Orbitofrontal cortex",
+          az: "Orbitofrontal qabıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Optic radiation",
+          az: "Görmə şüalanması",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-mfg.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-mid",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the midbrain. Holds the nuclei for eye movements (III, IV), the substantia nigra and the colliculi.",
+      az: "Ox orta beyin strukturunu göstərir. Göz hərəkətlərinin nüvələrini (III, IV), qara maddəni və təpəcikləri saxlayır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Parahippocampal gyrus",
+          az: "Parahipokampal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Temporal pole",
+          az: "Gicgah qütbü",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Calcarine cortex (primary visual cortex, V1)",
+          az: "Şpor qabığı (birincili görmə qabığı, V1)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Midbrain",
+          az: "Orta beyin",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-mid.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-mtg",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left middle temporal gyrus. Word meaning and, at its back end, area V5 for seeing motion.",
+      az: "Ox sol orta gicgah qırışı strukturunu göstərir. Sözlərin mənası və arxa ucunda hərəkəti görmək üçün V5 sahəsi.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Globus pallidus",
+          az: "Solğun kürə",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Superior frontal gyrus",
+          az: "Yuxarı frontal qırış",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Pons",
+          az: "Körpü (pons)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Middle temporal gyrus",
+          az: "Orta gicgah qırışı",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-mtg.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-nacc",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left nucleus accumbens. The reward centre of the ventral striatum, a target of addictive drugs.",
+      az: "Ox sol nucleus accumbens strukturunu göstərir. Ventral striatumun mükafat mərkəzi, asılılıq yaradan maddələrin hədəfi.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Optic radiation",
+          az: "Görmə şüalanması",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Nucleus accumbens",
+          az: "Nucleus accumbens",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Superior parietal lobule",
+          az: "Yuxarı parietal paycıq",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Lateral ventricle",
+          az: "Yan mədəcik",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-nacc.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-optrad",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left optic radiation. Carries vision from the lateral geniculate nucleus to the visual cortex; its lower loop (Meyer's loop) runs through the temporal lobe.",
+      az: "Ox sol görmə şüalanması strukturunu göstərir. Görməni lateral dizvari nüvədən görmə qabığına aparır; aşağı ilgəyi (Meyer ilgəyi) gicgah payından keçir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Parahippocampal gyrus",
+          az: "Parahipokampal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Fornix",
+          az: "Tağ (fornix)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Optic radiation",
+          az: "Görmə şüalanması",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Fusiform gyrus",
+          az: "İyşəkilli qırış",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-optrad.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-orb",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left orbitofrontal cortex. Above the eyes: decision-making, reward value and social behaviour; damaged in Phineas Gage.",
+      az: "Ox sol orbitofrontal qabıq strukturunu göstərir. Gözlərin üstündə: qərarvermə, mükafatın dəyəri və sosial davranış; Finias Geycdə zədələnib.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Inferior frontal gyrus",
+          az: "Aşağı frontal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Orbitofrontal cortex",
+          az: "Orbitofrontal qabıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Middle frontal gyrus",
+          az: "Orta frontal qırış",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Corpus callosum",
+          az: "Döyənək (corpus callosum)",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-orb.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-pcu",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left precuneus. On the medial surface: imagery, self-reflection and recalling events.",
+      az: "Ox sol önpaz (precuneus) strukturunu göstərir. Medial səthdə: təsəvvür, özünü düşünmə və hadisələri xatırlama.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Frontal pole",
+          az: "Frontal qütb",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Pons",
+          az: "Körpü (pons)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Precuneus",
+          az: "Önpaz (precuneus)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Precentral gyrus (primary motor cortex)",
+          az: "Ön mərkəzi qırış (birincili hərəki qabıq)",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-pcu.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-phg",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right parahippocampal gyrus. Includes the entorhinal cortex, the main gateway into the hippocampus.",
+      az: "Ox sağ parahipokampal qırış strukturunu göstərir. Hipokampa əsas giriş qapısı olan entorinal qabığı daxil edir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Lateral occipital cortex",
+          az: "Lateral ənsə qabığı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Pons",
+          az: "Körpü (pons)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Amygdala",
+          az: "Amigdala (badamvari cisim)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Parahippocampal gyrus",
+          az: "Parahipokampal qırış",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-phg.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-pog",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left postcentral gyrus (primary somatosensory cortex). Receives touch, pain and position sense from the opposite side of the body.",
+      az: "Ox sol arxa mərkəzi qırış (birincili hissi qabıq) strukturunu göstərir. Bədənin əks tərəfindən toxunma, ağrı və vəziyyət hissini qəbul edir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Heschl's gyrus (primary auditory cortex)",
+          az: "Heşl qırışı (birincili eşitmə qabığı)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Pons",
+          az: "Körpü (pons)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Postcentral gyrus (primary somatosensory cortex)",
+          az: "Arxa mərkəzi qırış (birincili hissi qabıq)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Parahippocampal gyrus",
+          az: "Parahipokampal qırış",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-pog.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-pons",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the pons. Relays the cortex to the cerebellum and holds nuclei V–VIII; a basilar stroke here causes locked-in syndrome.",
+      az: "Ox körpü (pons) strukturunu göstərir. Qabığı beyinciklə əlaqələndirir və V–VIII nüvələri saxlayır; buradakı bazilyar insult qapalı insan sindromu yaradır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Lateral ventricle",
+          az: "Yan mədəcik",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Calcarine cortex (primary visual cortex, V1)",
+          az: "Şpor qabığı (birincili görmə qabığı, V1)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Pons",
+          az: "Körpü (pons)",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-pons.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-prg",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right precentral gyrus (primary motor cortex). Sends movement commands to the opposite side of the body, mapped as the motor homunculus.",
+      az: "Ox sağ ön mərkəzi qırış (birincili hərəki qabıq) strukturunu göstərir. Bədənin əks tərəfinə hərəkət əmrləri göndərir; hərəki homunkulus kimi xəritələnib.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Precuneus",
+          az: "Önpaz (precuneus)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Superior parietal lobule",
+          az: "Yuxarı parietal paycıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Supramarginal gyrus",
+          az: "Kənarüstü qırış",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Precentral gyrus (primary motor cortex)",
+          az: "Ön mərkəzi qırış (birincili hərəki qabıq)",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-prg.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-put",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left putamen. The motor part of the striatum; loses its dopamine input in Parkinson's disease. A common site of hypertensive bleeds.",
+      az: "Ox sol putamen strukturunu göstərir. Striatumun hərəki hissəsi; Parkinson xəstəliyində dopamin girişini itirir. Hipertonik qanaxmaların tez-tez rast gəlinən yeri.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Putamen",
+          az: "Putamen",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Precentral gyrus (primary motor cortex)",
+          az: "Ön mərkəzi qırış (birincili hərəki qabıq)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Middle frontal gyrus",
+          az: "Orta frontal qırış",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Inferior temporal gyrus",
+          az: "Aşağı gicgah qırışı",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-put.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-sfg",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right superior frontal gyrus. Working memory and self-awareness; its back part blends into the supplementary motor area.",
+      az: "Ox sağ yuxarı frontal qırış strukturunu göstərir. İşçi yaddaş və özünüdərk; arxa hissəsi əlavə hərəki sahəyə keçir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Superior frontal gyrus",
+          az: "Yuxarı frontal qırış",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Corpus callosum",
+          az: "Döyənək (corpus callosum)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cerebellar vermis",
+          az: "Beyincik qurdu (vermis)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Lateral ventricle",
+          az: "Yan mədəcik",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-sfg.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-sma",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left supplementary motor area. Plans sequences of movement before they happen.",
+      az: "Ox sol əlavə hərəki sahə strukturunu göstərir. Hərəkət ardıcıllıqlarını baş verməzdən əvvəl planlaşdırır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Precuneus",
+          az: "Önpaz (precuneus)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Superior parietal lobule",
+          az: "Yuxarı parietal paycıq",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Supplementary motor area",
+          az: "Əlavə hərəki sahə",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Middle frontal gyrus",
+          az: "Orta frontal qırış",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-sma.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-smg",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right supramarginal gyrus. Part of the inferior parietal lobule: phonology and using tools.",
+      az: "Ox sağ kənarüstü qırış strukturunu göstərir. Aşağı parietal paycığın hissəsi: fonologiya və alətlərdən istifadə.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cerebellar vermis",
+          az: "Beyincik qurdu (vermis)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Inferior temporal gyrus",
+          az: "Aşağı gicgah qırışı",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Corpus callosum",
+          az: "Döyənək (corpus callosum)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Supramarginal gyrus",
+          az: "Kənarüstü qırış",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-smg.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-spl",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left superior parietal lobule. Builds a map of the body in space and guides reaching.",
+      az: "Ox sol yuxarı parietal paycıq strukturunu göstərir. Bədənin məkandakı xəritəsini qurur və əlin uzadılmasını istiqamətləndirir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Superior parietal lobule",
+          az: "Yuxarı parietal paycıq",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Cerebellar hemisphere",
+          az: "Beyincik yarımkürəsi",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Middle frontal gyrus",
+          az: "Orta frontal qırış",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Insula",
+          az: "İnsula",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-spl.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-stg",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left superior temporal gyrus. Hearing and speech sounds; on the left its back part is Wernicke's area for understanding language.",
+      az: "Ox sol yuxarı gicgah qırışı strukturunu göstərir. Eşitmə və nitq səsləri; solda onun arxa hissəsi dili anlamaq üçün Vernike sahəsidir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cingulate gyrus",
+          az: "Kəmər qırışı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Precuneus",
+          az: "Önpaz (precuneus)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Lateral ventricle",
+          az: "Yan mədəcik",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Superior temporal gyrus",
+          az: "Yuxarı gicgah qırışı",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-stg.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-thal",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the left thalamus. The relay station for almost all sensation on its way to the cortex, and a hub for motor loops and alertness.",
+      az: "Ox sol talamus strukturunu göstərir. Demək olar ki, bütün hisslərin qabığa gedən yolda ötürmə stansiyası, həmçinin hərəki dövrələr və oyanıqlıq üçün mərkəz.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Postcentral gyrus (primary somatosensory cortex)",
+          az: "Arxa mərkəzi qırış (birincili hissi qabıq)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Thalamus",
+          az: "Talamus",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Pons",
+          az: "Körpü (pons)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Supramarginal gyrus",
+          az: "Kənarüstü qırış",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-thal.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-tpole",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the right temporal pole. The front tip of the temporal lobe: names of people and social knowledge.",
+      az: "Ox sağ gicgah qütbü strukturunu göstərir. Gicgah payının ön ucu: insan adları və sosial bilik.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Superior temporal gyrus",
+          az: "Yuxarı gicgah qırışı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Temporal pole",
+          az: "Gicgah qütbü",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Lateral occipital cortex",
+          az: "Lateral ənsə qabığı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Middle temporal gyrus",
+          az: "Orta gicgah qırışı",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-tpole.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-v3",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, axial slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, aksial kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the third ventricle. A thin midline cavity between the two thalami; connects to the fourth ventricle through the cerebral aqueduct.",
+      az: "Ox üçüncü mədəcik strukturunu göstərir. İki talamus arasındakı nazik orta xətt boşluğu; beyin su kəməri ilə dördüncü mədəciklə birləşir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Putamen",
+          az: "Putamen",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Optic radiation",
+          az: "Görmə şüalanması",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Lateral occipital cortex",
+          az: "Lateral ənsə qabığı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Third ventricle",
+          az: "Üçüncü mədəcik",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-v3.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-v4",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T2, coronal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T2, koronal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the fourth ventricle. Lies between the pons and medulla in front and the cerebellum behind; drains CSF into the subarachnoid space.",
+      az: "Ox dördüncü mədəcik strukturunu göstərir. Önündə körpü və uzunsov beyin, arxasında beyincik arasında yerləşir; BOS-u subaraxnoidal sahəyə axıdır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cingulate gyrus",
+          az: "Kəmər qırışı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Lingual gyrus",
+          az: "Dilvari qırış",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Fourth ventricle",
+          az: "Dördüncü mədəcik",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Thalamus",
+          az: "Talamus",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-v4.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-mri-verm",
+    moduleId: "img-mri",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-mri",
+      "images",
+    ],
+    prompt: {
+      en: "Real MRI of a healthy volunteer (T1, sagittal slice). Which structure is the yellow arrow pointing to?",
+      az: "Sağlam könüllünün real MRT-si (T1, sagittal kəsik). Sarı ox hansı struktura işarə edir?",
+    },
+    explanation: {
+      en: "The arrow points to the cerebellar vermis. The midline cerebellum: balance and walking. Damage causes a wide, unsteady gait.",
+      az: "Ox beyincik qurdu (vermis) strukturunu göstərir. Beyinciyin orta xətti: tarazlıq və yeriş. Zədəsi geniş, qeyri-sabit yeriş yaradır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Precuneus",
+          az: "Önpaz (precuneus)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Thalamus",
+          az: "Talamus",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cuneus",
+          az: "Pazcıq (cuneus)",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cerebellar vermis",
+          az: "Beyincik qurdu (vermis)",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "mri/",
+      en: "Explore this MRI →",
+      az: "Bu MRT-yə bax →",
+    },
+    image: {
+      src: "media/q/mri-verm.jpg",
+      credit: {
+        en: "MRI: MPI-Leipzig Mind-Brain-Body dataset (OpenNeuro ds000221), CC0. Labels are automatic.",
+        az: "MRT: MPI-Leipzig Mind-Brain-Body verilənlər bazası (OpenNeuro ds000221), CC0. Etiketlər avtomatikdir.",
+      },
+    },
+  },
+  {
+    id: "img-histo-motor-neuron",
+    moduleId: "img-histo",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-histo",
+      "images",
+    ],
+    prompt: {
+      en: "Real micrograph. What does it show?",
+      az: "Real mikrofotoşəkil. Burada nə göstərilib?",
+    },
+    explanation: {
+      en: "a smear of spinal cord grey matter. One large motor neuron with several thick dendrites spreading out; the small dark dots around it are glial nuclei.",
+      az: "onurğa beyni boz maddəsinin yaxması. Bir neçə qalın dendriti yayılan iri motor neyron; ətrafdakı kiçik tünd nöqtələr qliya nüvələridir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Hippocampus",
+          az: "Hipokamp",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Retina",
+          az: "Tor qişa",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Oligodendrocytes",
+          az: "Oliqodendrositlər",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Multipolar motor neuron",
+          az: "Multipolyar motor neyron",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "histology/",
+      en: "Study this slide →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/histo-motor-neuron.jpg",
+      credit: {
+        en: "Micrograph: Berkshire Community College Bioscience Image Library, CC0 (Wikimedia Commons)",
+        az: "Mikrofotoşəkil: Berkshire Community College Bioscience Image Library, CC0 (Wikimedia Commons)",
+      },
+    },
+  },
+  {
+    id: "img-histo-pyramidal-neuron",
+    moduleId: "img-histo",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-histo",
+      "images",
+    ],
+    prompt: {
+      en: "Real micrograph. What does it show?",
+      az: "Real mikrofotoşəkil. Burada nə göstərilib?",
+    },
+    explanation: {
+      en: "Golgi-stained pyramidal neuron in the human hippocampus (tissue from a patient with epilepsy). Note the triangular cell body, the long apical dendrite and the spines along the dendrites.",
+      az: "insan hipokampında Qolci üsulu ilə boyanmış piramidal neyron (epilepsiyalı xəstənin toxuması). Üçbucaq formalı gövdəyə, uzun apikal dendritə və dendritlər boyunca tikanlara bax.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Pyramidal neuron",
+          az: "Piramid neyron",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Parkinson's disease: Lewy body",
+          az: "Parkinson xəstəliyi: Levi cisimciyi",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Microglia",
+          az: "Mikroqliya",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Retina",
+          az: "Tor qişa",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "histology/",
+      en: "Study this slide →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/histo-pyramidal-neuron.jpg",
+      credit: {
+        en: "Micrograph: MethoxyRoxy, CC BY-SA 2.5 (Wikimedia Commons)",
+        az: "Mikrofotoşəkil: MethoxyRoxy, CC BY-SA 2.5 (Wikimedia Commons)",
+      },
+    },
+  },
+  {
+    id: "img-histo-purkinje-cell",
+    moduleId: "img-histo",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-histo",
+      "images",
+    ],
+    prompt: {
+      en: "Real micrograph. What does it show?",
+      az: "Real mikrofotoşəkil. Burada nə göstərilib?",
+    },
+    explanation: {
+      en: "silver stain of cerebellum. The dark flask-shaped cells in a row are Purkinje cells.",
+      az: "beyinciyin gümüş boyası. Bir sırada düzülmüş tünd kolba formalı hüceyrələr Purkinye hüceyrələridir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Ependyma",
+          az: "Ependima",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Retina",
+          az: "Tor qişa",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Cerebellar cortex",
+          az: "Beyincik qabığı",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Purkinje cell",
+          az: "Purkinye hüceyrəsi",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "histology/",
+      en: "Study this slide →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/histo-purkinje-cell.jpg",
+      credit: {
+        en: "Micrograph: Lazar.zenit, CC BY-SA 4.0 (Wikimedia Commons)",
+        az: "Mikrofotoşəkil: Lazar.zenit, CC BY-SA 4.0 (Wikimedia Commons)",
+      },
+    },
+  },
+  {
+    id: "img-histo-cerebellar-cortex",
+    moduleId: "img-histo",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-histo",
+      "images",
+    ],
+    prompt: {
+      en: "Real micrograph. What does it show?",
+      az: "Real mikrofotoşəkil. Burada nə göstərilib?",
+    },
+    explanation: {
+      en: "cerebellar cortex, H&E stain. Pale pink molecular layer outside, a single row of Purkinje cells at its inner edge, and the crowded purple granular layer in the middle of the folium.",
+      az: "beyincik qabığı, H&E boyası. Xaricdə solğun çəhrayı molekulyar qat, onun daxili kənarında bir sıra Purkinye hüceyrəsi və yarpaqcığın ortasında sıx bənövşəyi dənəvər qat.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Retina",
+          az: "Tor qişa",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Alzheimer's disease: plaques and tangles",
+          az: "Alsheymer xəstəliyi: lövhələr və yumaqlar",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Ependyma",
+          az: "Ependima",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Cerebellar cortex",
+          az: "Beyincik qabığı",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "histology/",
+      en: "Study this slide →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/histo-cerebellar-cortex.jpg",
+      credit: {
+        en: "Micrograph: Nephron, CC BY-SA 3.0 (Wikimedia Commons)",
+        az: "Mikrofotoşəkil: Nephron, CC BY-SA 3.0 (Wikimedia Commons)",
+      },
+    },
+  },
+  {
+    id: "img-histo-astrocytes",
+    moduleId: "img-histo",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-histo",
+      "images",
+    ],
+    prompt: {
+      en: "Real micrograph. What does it show?",
+      az: "Real mikrofotoşəkil. Burada nə göstərilib?",
+    },
+    explanation: {
+      en: "human brain, GFAP immunostain. Brown star-shaped astrocytes, some processes reaching capillaries.",
+      az: "insan beyni, GFAP immun boyama. Qəhvəyi ulduz formalı astrositlər, bəzi çıxıntıları kapilyarlara çatır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Retina",
+          az: "Tor qişa",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Multipolar motor neuron",
+          az: "Multipolyar motor neyron",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Alzheimer's disease: plaques and tangles",
+          az: "Alsheymer xəstəliyi: lövhələr və yumaqlar",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Astrocytes",
+          az: "Astrositlər",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "histology/",
+      en: "Study this slide →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/histo-astrocytes.jpg",
+      credit: {
+        en: "Micrograph: Jensflorian, CC BY-SA 4.0 (Wikimedia Commons)",
+        az: "Mikrofotoşəkil: Jensflorian, CC BY-SA 4.0 (Wikimedia Commons)",
+      },
+    },
+  },
+  {
+    id: "img-histo-oligodendrocytes",
+    moduleId: "img-histo",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-histo",
+      "images",
+    ],
+    prompt: {
+      en: "Real micrograph. What does it show?",
+      az: "Real mikrofotoşəkil. Burada nə göstərilib?",
+    },
+    explanation: {
+      en: "confocal image of adult mouse brain. An oligodendrocyte (green, Rip antibody) sends processes along several axons; all nuclei are blue.",
+      az: "yetkin siçan beyninin konfokal təsviri. Oliqodendrosit (yaşıl, Rip antitelası) bir neçə akson boyunca çıxıntılar göndərir; bütün nüvələr mavidir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Cerebellar cortex",
+          az: "Beyincik qabığı",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Choroid plexus",
+          az: "Damar kələfi (xorioid kələf)",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Oligodendrocytes",
+          az: "Oliqodendrositlər",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Parkinson's disease: Lewy body",
+          az: "Parkinson xəstəliyi: Levi cisimciyi",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "histology/",
+      en: "Study this slide →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/histo-oligodendrocytes.jpg",
+      credit: {
+        en: "Micrograph: Oleg Tsupykov, CC BY-SA 4.0 (Wikimedia Commons)",
+        az: "Mikrofotoşəkil: Oleg Tsupykov, CC BY-SA 4.0 (Wikimedia Commons)",
+      },
+    },
+  },
+  {
+    id: "img-histo-microglia",
+    moduleId: "img-histo",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-histo",
+      "images",
+    ],
+    prompt: {
+      en: "Real micrograph. What does it show?",
+      az: "Real mikrofotoşəkil. Burada nə göstərilib?",
+    },
+    explanation: {
+      en: "immunofluorescence for Iba1. Microglia glow red, all nuclei (DNA) are blue.",
+      az: "Iba1 üçün immunoflüoresensiya. Mikroqliya qırmızı parlayır, bütün nüvələr (DNT) göydür.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Hippocampus",
+          az: "Hipokamp",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Purkinje cell",
+          az: "Purkinye hüceyrəsi",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Microglia",
+          az: "Mikroqliya",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Oligodendrocytes",
+          az: "Oliqodendrositlər",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "histology/",
+      en: "Study this slide →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/histo-microglia.jpg",
+      credit: {
+        en: "Micrograph: J. Wegiel, CC BY 4.0 (Wikimedia Commons)",
+        az: "Mikrofotoşəkil: J. Wegiel, CC BY 4.0 (Wikimedia Commons)",
+      },
+    },
+  },
+  {
+    id: "img-histo-choroid-plexus",
+    moduleId: "img-histo",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-histo",
+      "images",
+    ],
+    prompt: {
+      en: "Real micrograph. What does it show?",
+      az: "Real mikrofotoşəkil. Burada nə göstərilib?",
+    },
+    explanation: {
+      en: "human choroid plexus in the lateral ventricle, H&E. Fronds of cuboidal epithelium wrapped around a core of loose stroma and blood vessels full of red cells. Scale bar 50 µm.",
+      az: "yan mədəcikdə insan damar kələfi, H&E. Kubşəkilli epitel qıvrımları boş stroma və eritrositlərlə dolu qan damarlarından ibarət özəyi əhatə edir. Miqyas xətti 50 µm.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Choroid plexus",
+          az: "Damar kələfi (xorioid kələf)",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Microglia",
+          az: "Mikroqliya",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Retina",
+          az: "Tor qişa",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Parkinson's disease: Lewy body",
+          az: "Parkinson xəstəliyi: Levi cisimciyi",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "histology/",
+      en: "Study this slide →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/histo-choroid-plexus.jpg",
+      credit: {
+        en: "Micrograph: Tulemo, CC0 (Wikimedia Commons)",
+        az: "Mikrofotoşəkil: Tulemo, CC0 (Wikimedia Commons)",
+      },
+    },
+  },
+  {
+    id: "img-histo-hippocampus",
+    moduleId: "img-histo",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-histo",
+      "images",
+    ],
+    prompt: {
+      en: "Real micrograph. What does it show?",
+      az: "Real mikrofotoşəkil. Burada nə göstərilib?",
+    },
+    explanation: {
+      en: "Nissl-stained mouse hippocampus, close-up of the dentate gyrus. The dark curved bands are densely packed granule cells.",
+      az: "Nissl ilə boyanmış siçan hipokampı, dişli qırışın yaxın planı. Tünd əyri zolaqlar sıx yerləşmiş dənəvər hüceyrələrdir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Astrocytes",
+          az: "Astrositlər",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Ependyma",
+          az: "Ependima",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Hippocampus",
+          az: "Hipokamp",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Oligodendrocytes",
+          az: "Oliqodendrositlər",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "histology/",
+      en: "Study this slide →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/histo-hippocampus.jpg",
+      credit: {
+        en: "Micrograph: NIH / brainmaps.org, Public domain (Wikimedia Commons)",
+        az: "Mikrofotoşəkil: NIH / brainmaps.org, Public domain (Wikimedia Commons)",
+      },
+    },
+  },
+  {
+    id: "img-histo-ependyma",
+    moduleId: "img-histo",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-histo",
+      "images",
+    ],
+    prompt: {
+      en: "Real micrograph. What does it show?",
+      az: "Real mikrofotoşəkil. Burada nə göstərilib?",
+    },
+    explanation: {
+      en: "normal human ependyma, haematoxylin stain, 400×. One row of cuboidal to columnar cells lines the ventricle (the empty space above).",
+      az: "normal insan ependiması, hematoksilin boyası, 400×. Bir sıra kubşəkilli-silindrik hüceyrə mədəciyi (yuxarıdakı boş sahə) örtür.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Parkinson's disease: Lewy body",
+          az: "Parkinson xəstəliyi: Levi cisimciyi",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Microglia",
+          az: "Mikroqliya",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Multipolar motor neuron",
+          az: "Multipolyar motor neyron",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Ependyma",
+          az: "Ependima",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "histology/",
+      en: "Study this slide →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/histo-ependyma.jpg",
+      credit: {
+        en: "Micrograph: Martin Hasselblatt MD, CC BY-SA 3.0 (Wikimedia Commons)",
+        az: "Mikrofotoşəkil: Martin Hasselblatt MD, CC BY-SA 3.0 (Wikimedia Commons)",
+      },
+    },
+  },
+  {
+    id: "img-histo-retina",
+    moduleId: "img-histo",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-histo",
+      "images",
+    ],
+    prompt: {
+      en: "Real micrograph. What does it show?",
+      az: "Real mikrofotoşəkil. Burada nə göstərilib?",
+    },
+    explanation: {
+      en: "human retina, H&E, near the optic nerve head. From top: nerve fibres, the ganglion cell layer, the inner and outer nuclear layers (two dark purple bands), photoreceptor segments, then the pigment epithelium at the bottom.",
+      az: "insan torlu qişası, H&E, görmə siniri diskinin yaxınlığında. Yuxarıdan: sinir lifləri, qanqlioz hüceyrələr qatı, daxili və xarici nüvəli qatlar (iki tünd bənövşəyi zolaq), fotoreseptor seqmentləri və ən aşağıda piqment epiteli.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Pyramidal neuron",
+          az: "Piramid neyron",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Retina",
+          az: "Tor qişa",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Purkinje cell",
+          az: "Purkinye hüceyrəsi",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Astrocytes",
+          az: "Astrositlər",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "histology/",
+      en: "Study this slide →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/histo-retina.jpg",
+      credit: {
+        en: "Micrograph: Librepath, CC BY-SA 3.0 (Wikimedia Commons)",
+        az: "Mikrofotoşəkil: Librepath, CC BY-SA 3.0 (Wikimedia Commons)",
+      },
+    },
+  },
+  {
+    id: "img-histo-plaques-tangles",
+    moduleId: "img-histo",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-histo",
+      "images",
+    ],
+    prompt: {
+      en: "Real micrograph. What does it show?",
+      az: "Real mikrofotoşəkil. Burada nə göstərilib?",
+    },
+    explanation: {
+      en: "human Alzheimer's disease brain. Amyloid-β plaques are brown, neurofibrillary tau tangles inside neurons are black. Scale bar 50 µm.",
+      az: "Alzheimer xəstəliyi olan insan beyni. Amiloid-β lövhələri qəhvəyi, neyronların içindəki neyrofibrilyar tau yumaqları qaradır. Miqyas xətti 50 µm.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Oligodendrocytes",
+          az: "Oliqodendrositlər",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Retina",
+          az: "Tor qişa",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Parkinson's disease: Lewy body",
+          az: "Parkinson xəstəliyi: Levi cisimciyi",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Alzheimer's disease: plaques and tangles",
+          az: "Alsheymer xəstəliyi: lövhələr və yumaqlar",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "histology/",
+      en: "Study this slide →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/histo-plaques-tangles.jpg",
+      credit: {
+        en: "Micrograph: Tulemo, CC0 (Wikimedia Commons)",
+        az: "Mikrofotoşəkil: Tulemo, CC0 (Wikimedia Commons)",
+      },
+    },
+  },
+  {
+    id: "img-histo-lewy-body",
+    moduleId: "img-histo",
+    tier: 2,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 2,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-histo",
+      "images",
+    ],
+    prompt: {
+      en: "Real micrograph. What does it show?",
+      az: "Real mikrofotoşəkil. Burada nə göstərilib?",
+    },
+    explanation: {
+      en: "substantia nigra in Parkinson's disease, immunostain for α-synuclein. The round brown body inside the neuron is a Lewy body.",
+      az: "Parkinson xəstəliyində qara maddə, α-sinuklein üçün immun boyama. Neyronun içindəki yumru qəhvəyi cisim Levi cisimciyidir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Microglia",
+          az: "Mikroqliya",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Purkinje cell",
+          az: "Purkinye hüceyrəsi",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Parkinson's disease: Lewy body",
+          az: "Parkinson xəstəliyi: Levi cisimciyi",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Astrocytes",
+          az: "Astrositlər",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "histology/",
+      en: "Study this slide →",
+      az: "Bu preparata bax →",
+    },
+    image: {
+      src: "media/q/histo-lewy-body.jpg",
+      credit: {
+        en: "Micrograph: Marvin 101, CC BY-SA 3.0 (Wikimedia Commons)",
+        az: "Mikrofotoşəkil: Marvin 101, CC BY-SA 3.0 (Wikimedia Commons)",
+      },
+    },
+  },
+  {
+    id: "img-ct-99",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What is the finding?",
+      az: "Real baş KT-si, beyin pəncərəsi. Tapıntı nədir?",
+    },
+    explanation: {
+      en: "Open this one first. Scroll from the skull base to the vertex and learn what normal looks like, so the bleeds in the other cases stand out. No bright collections anywhere. The only bright things inside the skull are calcified pineal gland and choroid plexus, which are normal.",
+      az: "Əvvəlcə bunu aç. Kəllə əsasından təpəyə qədər vərəqlə və normalın necə göründüyünü öyrən ki, digər hallarda qansızma dərhal gözə çarpsın. Heç yerdə parlaq toplantı yoxdur. Kəllə içində parlaq görünənlər yalnız kalsifikasiya olunmuş epifiz və damar kələfidir, bu normaldır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Subarachnoid haemorrhage",
+          az: "Subaraxnoidal qansızma",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Intraparenchymal haemorrhage with intraventricular extension",
+          az: "Mədəciyə keçmiş parenximatoz qansızma",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Subdural haematoma",
+          az: "Subdural hematoma",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Normal",
+          az: "Normal",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-99.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
+    id: "img-ct-434",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What does the yellow arrow show?",
+      az: "Real baş KT-si, beyin pəncərəsi. Sarı ox nəyi göstərir?",
+    },
+    explanation: {
+      en: "A lens-shaped (biconvex) bright collection pressed against the inner skull over the right side of the head, about 19 mm at its thickest. Bright, biconvex collection outside the brain on the patient's right (your left). Biconvex because the blood strips the dura off the skull and the dura is firmly stuck at the sutures, so the bleed cannot spread past them.",
+      az: "Başın sağ tərəfində, kəllənin daxili səthinə sıxılmış linza şəkilli (ikiqabarıq) parlaq toplantı. Ən qalın yerində təxminən 19 mm-dir. Pasiyentin sağında (sizin solunuzda) beyindən kənarda parlaq, ikiqabarıq toplantı. İkiqabarıqdır, çünki qan sərt qişanı kəllədən ayırır, sərt qişa isə tikişlərdə kəlləyə möhkəm yapışıb və qan onlardan o tərəfə yayıla bilmir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Epidural haematoma",
+          az: "Epidural hematoma",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Subdural haematoma",
+          az: "Subdural hematoma",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Intraparenchymal haemorrhage",
+          az: "Parenximatoz (beyindaxili) qansızma",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Normal",
+          az: "Normal",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-434.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
+    id: "img-ct-4",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What does the yellow arrow show?",
+      az: "Real baş KT-si, beyin pəncərəsi. Sarı ox nəyi göstərir?",
+    },
+    explanation: {
+      en: "A big lens-shaped collection over the left front and side of the head, about 26 mm at its thickest. The same shape as the right-sided epidural, on the other side, and much larger. Bright biconvex collection against the inner skull on the patient's left (your right). Its inner edge bulges into the brain and its ends stop sharply, where the dura is fixed at the sutures.",
+      az: "Başın sol ön və yan tərəfində böyük linza şəkilli toplantı, ən qalın yerində təxminən 26 mm. Sağ tərəfli epidural ilə eyni formadır, amma qarşı tərəfdə və daha böyükdür. Pasiyentin solunda (sizin sağınızda) kəllənin daxili səthinə sıxılmış parlaq ikiqabarıq toplantı. Daxili kənarı beyinə doğru qabarır, ucları isə sərt qişanın tikişlərə bərkidiyi yerdə kəskin bitir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Epidural haematoma",
+          az: "Epidural hematoma",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Subdural haematoma",
+          az: "Subdural hematoma",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Subarachnoid haemorrhage",
+          az: "Subaraxnoidal qansızma",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Intraparenchymal haemorrhage",
+          az: "Parenximatoz (beyindaxili) qansızma",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-4.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
+    id: "img-ct-379",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What does the yellow arrow show?",
+      az: "Real baş KT-si, beyin pəncərəsi. Sarı ox nəyi göstərir?",
+    },
+    explanation: {
+      en: "A crescent of blood hugging the whole right hemisphere, up to about 10 mm thick, with the midline pushed to the left. Crescent-shaped collection along the right convexity, from front to back. It crosses the suture lines, because it lies under the dura, but it stops at the midline because the falx blocks it. The source is usually torn bridging veins, which is why it is common in elderly people and people who drink heavily: their brains shrink and stretch those veins.",
+      az: "Bütün sağ yarımkürəni əhatə edən aypara şəkilli qan, qalınlığı təxminən 10 mm-ə qədər, orta xətt isə sola itələnib. Sağ qabarıq səth boyunca, öndən arxaya aypara şəkilli toplantı. Sərt qişanın altında olduğu üçün tikiş xətlərini keçir, amma orta xətdə dayanır, çünki oraq onu saxlayır. Mənbəyi adətən cırılmış körpü venalardır. Bu, yaşlılarda və çox içki içənlərdə tez-tez olur: onların beyni kiçilir və bu venaları dartır.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Intraparenchymal haemorrhage with intraventricular extension",
+          az: "Mədəciyə keçmiş parenximatoz qansızma",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Subdural haematoma",
+          az: "Subdural hematoma",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Normal",
+          az: "Normal",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Subarachnoid haemorrhage",
+          az: "Subaraxnoidal qansızma",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-379.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
+    id: "img-ct-274",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What does the yellow arrow show?",
+      az: "Real baş KT-si, beyin pəncərəsi. Sarı ox nəyi göstərir?",
+    },
+    explanation: {
+      en: "A huge crescent over the whole right hemisphere that is about as grey as the brain, not bright. The midline is pushed far to the left. Crescent-shaped collection from front to back on the right. It is grey, not bright, because blood loses density with time: bright when fresh, about the same as brain after one to three weeks, dark like fluid after that. All three radiologists reported a subdural; one called it chronic. Switch to the subdural window to see its edge.",
+      az: "Bütün sağ yarımkürənin üzərində nəhəng aypara. Parlaq deyil, təxminən beyin qədər bozdur. Orta xətt sola xeyli itələnib. Sağda öndən arxaya aypara şəkilli toplantı. Parlaq yox, bozdur, çünki qan zamanla sıxlığını itirir: təzə olanda parlaq, bir-üç həftədən sonra təxminən beyin qədər, daha sonra maye kimi tünd olur. Hər üç radioloq subdural qeyd edib, biri onu xroniki adlandırıb. Kənarını görmək üçün subdural pəncərəyə keç.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Subdural haematoma",
+          az: "Subdural hematoma",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Intraparenchymal haemorrhage",
+          az: "Parenximatoz (beyindaxili) qansızma",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Intraparenchymal haemorrhage with intraventricular extension",
+          az: "Mədəciyə keçmiş parenximatoz qansızma",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Subarachnoid haemorrhage",
+          az: "Subaraxnoidal qansızma",
+        },
+      },
+    ],
+    correctChoiceId: "a",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-274.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
+    id: "img-ct-155",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What does the yellow arrow show?",
+      az: "Real baş KT-si, beyin pəncərəsi. Sarı ox nəyi göstərir?",
+    },
+    explanation: {
+      en: "A subdural on the left that is almost the same grey as the brain. Find it from what it does to the brain, not from its brightness. A thin grey crescent between the skull and the left hemisphere, about as dense as brain. Two of the three radiologists called it chronic. In the brain window it blends in; the subdural window helps.",
+      az: "Solda demək olar ki, beyinlə eyni bozluqda olan subdural. Onu parlaqlığından yox, beyinə etdiyi təsirdən tap. Kəllə ilə sol yarımkürə arasında nazik boz aypara, sıxlığı təxminən beyin qədərdir. Üç radioloqdan ikisi onu xroniki adlandırıb. Beyin pəncərəsində qarışır, subdural pəncərə kömək edir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Intraparenchymal haemorrhage",
+          az: "Parenximatoz (beyindaxili) qansızma",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Intraparenchymal haemorrhage with intraventricular extension",
+          az: "Mədəciyə keçmiş parenximatoz qansızma",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Normal",
+          az: "Normal",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Subdural haematoma",
+          az: "Subdural hematoma",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-155.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
+    id: "img-ct-378",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What does the yellow arrow show?",
+      az: "Real baş KT-si, beyin pəncərəsi. Sarı ox nəyi göstərir?",
+    },
+    explanation: {
+      en: "Blood in the spaces where CSF should be: the Sylvian fissures, the cisterns around the midbrain and the interhemispheric fissure. The fissures and cisterns that should be dark are grey-white. Look at the Sylvian fissures on both sides and the front of the interhemispheric fissure. Blood follows the shape of the CSF spaces, so it looks like thin lines and a star shape, not a lump.",
+      az: "BOS olmalı olan boşluqlarda qan: Silvi şırımları, orta beyin ətrafındakı sisternalar və yarımkürələrarası yarıq. Tünd olmalı olan şırımlar və sisternalar boz-ağdır. Hər iki tərəfdəki Silvi şırımına və yarımkürələrarası yarığın ön hissəsinə bax. Qan BOS boşluqlarının formasını alır, ona görə topa yox, nazik xətlər və ulduz forması kimi görünür.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Subdural haematoma",
+          az: "Subdural hematoma",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Intraparenchymal haemorrhage",
+          az: "Parenximatoz (beyindaxili) qansızma",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Intraparenchymal haemorrhage with intraventricular extension",
+          az: "Mədəciyə keçmiş parenximatoz qansızma",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Subarachnoid haemorrhage",
+          az: "Subaraxnoidal qansızma",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-378.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
+    id: "img-ct-406",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What does the yellow arrow show?",
+      az: "Real baş KT-si, beyin pəncərəsi. Sarı ox nəyi göstərir?",
+    },
+    explanation: {
+      en: "Blood fills the suprasellar cistern in a star shape and runs out into the Sylvian fissures: the classic pattern of a ruptured aneurysm at the base of the brain. The suprasellar cistern, normally a dark star in front of the midbrain, is bright. Blood spreads from it along the Sylvian fissures. The circle of Willis lies in exactly this space, which is why blood centred here points to an aneurysm.",
+      az: "Qan suprasellar sisternanı ulduz şəklində doldurur və Silvi şırımlarına yayılır: beyin əsasında partlamış anevrizmanın klassik mənzərəsi. Normalda orta beynin önündə tünd ulduz olan suprasellar sisterna parlaqdır. Qan oradan Silvi şırımları boyunca yayılır. Villis dairəsi məhz bu boşluqda yerləşir, ona görə burada mərkəzləşən qan anevrizmaya işarə edir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Subdural haematoma",
+          az: "Subdural hematoma",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Intraparenchymal haemorrhage",
+          az: "Parenximatoz (beyindaxili) qansızma",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Subarachnoid haemorrhage",
+          az: "Subaraxnoidal qansızma",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Epidural haematoma",
+          az: "Epidural hematoma",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-406.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
+    id: "img-ct-273",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What does the yellow arrow show?",
+      az: "Real baş KT-si, beyin pəncərəsi. Sarı ox nəyi göstərir?",
+    },
+    explanation: {
+      en: "A large bright clot inside the right frontal lobe, about 30 mm across, with a dark rim of swelling and the midline pushed to the left. A bright mass inside the brain tissue itself, not against the skull. A haemorrhage in a lobe like this (a lobar haemorrhage) has different causes from the deep ones: in older people amyloid angiopathy, and at any age a vascular malformation, a tumour or a contusion.",
+      az: "Sağ alın payının içində təxminən 30 mm-lik böyük parlaq laxta, ətrafında tünd ödem halqası, orta xətt isə sola itələnib. Kəllənin yanında yox, beyin toxumasının içində parlaq kütlə. Belə payda olan qansızmanın (pay qansızması) səbəbləri dərin qansızmalardan fərqlidir: yaşlılarda amiloid angiopatiya, istənilən yaşda damar malformasiyası, şiş və ya əzilmə.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Epidural haematoma",
+          az: "Epidural hematoma",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Normal",
+          az: "Normal",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Intraparenchymal haemorrhage",
+          az: "Parenximatoz (beyindaxili) qansızma",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Subarachnoid haemorrhage",
+          az: "Subaraxnoidal qansızma",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-273.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
+    id: "img-ct-236",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What does the yellow arrow show?",
+      az: "Real baş KT-si, beyin pəncərəsi. Sarı ox nəyi göstərir?",
+    },
+    explanation: {
+      en: "A rounded clot deep in the right hemisphere, lateral to the internal capsule, where the putamen is. The commonest site of hypertensive haemorrhage. A clot with a brighter centre and a less bright rim, deep in the right hemisphere at the level of the basal ganglia. Mixed density like this can mean the bleed is still active or the blood has begun to clot unevenly.",
+      az: "Sağ yarımkürənin dərinliyində, daxili kapsuldan xaricdə, qabığın (putamenin) yerləşdiyi yerdə yumru laxta. Hipertenziv qansızmanın ən çox rast gəlinən yeri. Bazal qanqlionlar səviyyəsində sağ yarımkürənin dərinliyində mərkəzi daha parlaq, kənarı az parlaq laxta. Belə qarışıq sıxlıq qanaxmanın davam etdiyini və ya qanın qeyri-bərabər laxtalanmağa başladığını göstərə bilər.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Epidural haematoma",
+          az: "Epidural hematoma",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Subdural haematoma",
+          az: "Subdural hematoma",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Intraparenchymal haemorrhage",
+          az: "Parenximatoz (beyindaxili) qansızma",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Normal",
+          az: "Normal",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-236.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
+    id: "img-ct-249",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What does the yellow arrow show?",
+      az: "Real baş KT-si, beyin pəncərəsi. Sarı ox nəyi göstərir?",
+    },
+    explanation: {
+      en: "An oval bright clot in the left putamen, right up against the posterior limb of the internal capsule, about 23 mm across. A sharp, uniformly bright clot deep in the left hemisphere. Uniform brightness means fresh, clotted blood.",
+      az: "Sol qabıqda (putamendə), daxili kapsulun arxa ayağına lap yaxın oval parlaq laxta, eni təxminən 23 mm. Sol yarımkürənin dərinliyində kəskin sərhədli, bərabər parlaq laxta. Bərabər parlaqlıq təzə, laxtalanmış qan deməkdir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Epidural haematoma",
+          az: "Epidural hematoma",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Normal",
+          az: "Normal",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Intraparenchymal haemorrhage",
+          az: "Parenximatoz (beyindaxili) qansızma",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Subdural haematoma",
+          az: "Subdural hematoma",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-249.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
+    id: "img-ct-342",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What does the yellow arrow show?",
+      az: "Real baş KT-si, beyin pəncərəsi. Sarı ox nəyi göstərir?",
+    },
+    explanation: {
+      en: "A large clot low at the back of the head, in the cerebellum region, with blood spreading up along the tentorium and into the ventricles. Bright blood in the posterior fossa behind the brainstem on the lowest slices, then along the tentorium higher up. All three radiologists reported bleeding inside the brain and in the ventricles; two also reported subarachnoid blood.",
+      az: "Başın arxasında aşağıda, beyincik nahiyəsində böyük laxta. Qan çadır boyunca yuxarı və mədəciklərə yayılır. Ən aşağı kəsiklərdə beyin gövdəsinin arxasında, arxa kəllə çuxurunda parlaq qan, yuxarıda isə çadır boyunca. Hər üç radioloq beyindaxili və mədəcikdaxili qansızma qeyd edib, ikisi subaraxnoidal qan da qeyd edib.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Epidural haematoma",
+          az: "Epidural hematoma",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Intraparenchymal haemorrhage with intraventricular extension",
+          az: "Mədəciyə keçmiş parenximatoz qansızma",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Subdural haematoma",
+          az: "Subdural hematoma",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Subarachnoid haemorrhage",
+          az: "Subaraxnoidal qansızma",
+        },
+      },
+    ],
+    correctChoiceId: "b",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-342.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
+    id: "img-ct-80",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What does the yellow arrow show?",
+      az: "Real baş KT-si, beyin pəncərəsi. Sarı ox nəyi göstərir?",
+    },
+    explanation: {
+      en: "A small bleed deep in the left hemisphere next to the lateral ventricle, in the thalamus region, that has broken into the ventricles. A bright clot beside the body of the left lateral ventricle, and a bright layer in the back (occipital) horn where blood has settled with gravity, because the patient lies on his back. Deep bleeds in the thalamus, putamen, pons or cerebellum are the typical sites of hypertensive haemorrhage.",
+      az: "Sol yarımkürənin dərinliyində, yan mədəciyin yanında, talamus nahiyəsində kiçik qansızma. Qan mədəciklərə keçib. Sol yan mədəciyin cisminin yanında parlaq laxta və arxa (ənsə) buynuzda parlaq qat: pasiyent arxası üstə uzandığı üçün qan ağırlıq qüvvəsi ilə orada çökür. Talamus, qabıq, körpü və ya beyincikdəki dərin qansızmalar hipertenziv qansızmanın tipik yerləridir.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Normal",
+          az: "Normal",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Subdural haematoma",
+          az: "Subdural hematoma",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Epidural haematoma",
+          az: "Epidural hematoma",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Intraparenchymal haemorrhage with intraventricular extension",
+          az: "Mədəciyə keçmiş parenximatoz qansızma",
+        },
+      },
+    ],
+    correctChoiceId: "d",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-80.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
+    id: "img-ct-469",
+    moduleId: "img-ct",
+    tier: 3,
+    levels: [
+      "local",
+      "national",
+      "international",
+    ],
+    difficulty: 3,
+    type: "mcq",
+    timeLimitSeconds: 45,
+    tags: [
+      "img-ct",
+      "images",
+    ],
+    prompt: {
+      en: "Real head CT, brain window. What does the yellow arrow show?",
+      az: "Real baş KT-si, beyin pəncərəsi. Sarı ox nəyi göstərir?",
+    },
+    explanation: {
+      en: "A large clot in the right frontal lobe next to the frontal horn, with blood that has reached the ventricles and settled in the occipital horns. Bright clot in the right frontal lobe running down to the frontal horn, plus bright layers in both occipital horns. All three radiologists reported bleeding inside the brain, in the ventricles and in the subarachnoid space.",
+      az: "Sağ alın payında, ön buynuzun yanında böyük laxta. Qan mədəciklərə çatıb və ənsə buynuzlarında çöküb. Sağ alın payında ön buynuza qədər uzanan parlaq laxta və hər iki ənsə buynuzunda parlaq qatlar. Hər üç radioloq beyindaxili, mədəcikdaxili və subaraxnoidal qansızma qeyd edib.",
+    },
+    choices: [
+      {
+        id: "a",
+        text: {
+          en: "Epidural haematoma",
+          az: "Epidural hematoma",
+        },
+      },
+      {
+        id: "b",
+        text: {
+          en: "Normal",
+          az: "Normal",
+        },
+      },
+      {
+        id: "c",
+        text: {
+          en: "Intraparenchymal haemorrhage with intraventricular extension",
+          az: "Mədəciyə keçmiş parenximatoz qansızma",
+        },
+      },
+      {
+        id: "d",
+        text: {
+          en: "Subdural haematoma",
+          az: "Subdural hematoma",
+        },
+      },
+    ],
+    correctChoiceId: "c",
+    see: {
+      href: "ct/",
+      en: "Scroll the whole scan in the CT room →",
+      az: "Bütün skanı KT otağında vərəqlə →",
+    },
+    image: {
+      src: "media/q/ct-469.jpg",
+      credit: {
+        en: "CT: CQ500 dataset (Chilamkurthy et al., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+        az: "KT: CQ500 verilənlər bazası (Chilamkurthy və b., Lancet 2018), qure.ai, CC BY-NC-SA 4.0",
+      },
+    },
+  },
+  {
     id: "pd-01",
     moduleId: "diagnosis",
     tier: 1,

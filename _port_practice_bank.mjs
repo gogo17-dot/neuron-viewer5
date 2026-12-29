@@ -26,7 +26,7 @@
  * Usage: node _port_practice_bank.mjs [--check]
  *   --check   validate only, do not write practice-data.js
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -76,6 +76,7 @@ function portQuestions(bank) {
       choices,
       correctChoiceId,
       ...(q.see ? { see: { href: q.see.href, en: q.see.en, az: q.see.az } } : {}),
+      ...(q.image ? { image: { src: q.image.src, credit: { en: q.image.credit.en, az: q.image.credit.az } } } : {}),
     });
   }
   return { out, problems };
@@ -181,23 +182,29 @@ async function main() {
 
   const clinBank = loadVar("brain-bee-clinical-questions.js", "BB_CLIN_QUESTIONS");
   const { out: clinQuestions, problems: clinProblems } = portQuestions(clinBank);
+  const imgBank = loadVar("brain-bee-image-questions.js", "BB_IMG_QUESTIONS");
+  const { out: imgQuestions, problems: imgProblems } = portQuestions(imgBank);
+  for (const q of imgQuestions) {
+    if (q.image && !existsSync(join(here, q.image.src))) imgProblems.push(`${q.id}: missing image ${q.image.src}`);
+  }
 
   const casesMod = await loadEsm("brain-bee-cases.js");
   const azMod = await loadEsm("brain-bee-az.js");
   const { questions: dxQuestions, diagnosisCases, problems: dxProblems } = portCases(casesMod.cases, azMod.caseAz);
 
-  const problems = [...mcqProblems, ...gapProblems, ...clinProblems, ...dxProblems];
+  const problems = [...mcqProblems, ...gapProblems, ...clinProblems, ...imgProblems, ...dxProblems];
   const allIds = new Set();
-  for (const q of [...mcqQuestions, ...gapQuestions, ...clinQuestions, ...dxQuestions]) {
+  for (const q of [...mcqQuestions, ...gapQuestions, ...clinQuestions, ...imgQuestions, ...dxQuestions]) {
     if (allIds.has(q.id)) problems.push(`duplicate id across banks: ${q.id}`);
     allIds.add(q.id);
   }
   console.log(`MCQs ported: ${mcqQuestions.length} (source: ${bank.length})`);
   console.log(`Gap-chapter MCQs ported: ${gapQuestions.length} (source: ${gapBank.length})`);
   console.log(`Clinical MCQs ported: ${clinQuestions.length}`);
+  console.log(`Picture MCQs ported: ${imgQuestions.length}`);
   console.log(`Diagnosis cases ported: ${diagnosisCases.length} (source: ${casesMod.cases.length})`);
   const byModule = new Map();
-  for (const q of [...mcqQuestions, ...gapQuestions, ...clinQuestions, ...dxQuestions]) byModule.set(q.moduleId, (byModule.get(q.moduleId) || 0) + 1);
+  for (const q of [...mcqQuestions, ...gapQuestions, ...clinQuestions, ...imgQuestions, ...dxQuestions]) byModule.set(q.moduleId, (byModule.get(q.moduleId) || 0) + 1);
   console.log("By module:", [...byModule.entries()].map(([k, v]) => `${k}:${v}`).join("  "));
 
   if (problems.length) {
@@ -210,7 +217,7 @@ async function main() {
 
   if (checkOnly) return;
 
-  const allQuestions = [...mcqQuestions, ...gapQuestions, ...clinQuestions, ...dxQuestions];
+  const allQuestions = [...mcqQuestions, ...gapQuestions, ...clinQuestions, ...imgQuestions, ...dxQuestions];
   const header =
     "/**\n" +
     " * GENERATED FILE — do not hand-edit. Ported from brain-bee-questions.js,\n" +

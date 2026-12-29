@@ -48,6 +48,10 @@ export const MODULE_LABELS = {
   "neuro-imaging": { en: "Clinical: head CT and MRI", az: "Klinik: baş KT və MRT" },
   "neuro-disease": { en: "Clinical: neurological diseases", az: "Klinik: nevroloji xəstəliklər" },
   peripheral: { en: "Clinical: nerves and muscles", az: "Klinik: sinirlər və əzələlər" },
+  "img-specimen": { en: "Pictures: real brain specimens", az: "Şəkillər: real beyin preparatları" },
+  "img-mri": { en: "Pictures: real MRI", az: "Şəkillər: real MRT" },
+  "img-ct": { en: "Pictures: real head CT", az: "Şəkillər: real baş KT-si" },
+  "img-histo": { en: "Pictures: real micrographs", az: "Şəkillər: real mikrofotoşəkillər" },
 }
 
 export function moduleLabel(moduleId) {
@@ -89,6 +93,10 @@ export const CURRICULUM_MODULE_ORDER = [
   "neuro-imaging",
   "neuro-disease",
   "peripheral",
+  "img-specimen",
+  "img-mri",
+  "img-ct",
+  "img-histo",
 ]
 
 // Lesson slugs that have a practice pool. Chapter number is the link label

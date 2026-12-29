@@ -3,7 +3,7 @@
  * Anatomical pathway GLBs stay in Three.js; streamlines are MNI-space measured fibres.
  */
 
-import NiiVue, { SLICE_TYPE } from 'https://cdn.jsdelivr.net/npm/@niivue/niivue@1.0.0-rc.367/dist/standalone/niivue.js';
+import NiiVue, { SLICE_TYPE } from 'https://cdn.jsdelivr.net/npm/@niivue/niivue@1.0.0-rc.369/dist/standalone/niivue.js';
 
 const MNI_URL = '../brain-scans/scans-data/mni152.nii.gz';
 const OR_TRACTS = [

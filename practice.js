@@ -445,8 +445,19 @@ function renderSetup() {
   app.innerHTML = html
 }
 
+function imageHtml(q) {
+  if (!q.image || !q.image.src) return ""
+  return (
+    '<figure class="bb-qimg"><img src="' +
+    esc(q.image.src) +
+    '" alt="" loading="eager" decoding="async"><figcaption>' +
+    esc(pick(q.image.credit)) +
+    "</figcaption></figure>"
+  )
+}
+
 function renderMcq(q) {
-  let html = '<p class="bb-quiz-q">' + esc(q.prompt) + "</p><div class=\"bb-choice-list\">"
+  let html = '<p class="bb-quiz-q">' + esc(q.prompt) + "</p>" + imageHtml(q) + "<div class=\"bb-choice-list\">"
   ;(q.choices || []).forEach((c) => {
     let cls = "bb-choice"
     if (revealed) {

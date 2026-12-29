@@ -4,7 +4,7 @@ import NiiVue, {
   SHOW_RENDER,
   DRAG_MODE,
   VOLUME_RENDER_MODE,
-} from 'https://cdn.jsdelivr.net/npm/@niivue/niivue@1.0.0-rc.367/dist/standalone/niivue.js';
+} from 'https://cdn.jsdelivr.net/npm/@niivue/niivue@1.0.0-rc.369/dist/standalone/niivue.js';
 import { initTheme, getTheme } from './theme.js';
 import { initLang, t, onLangChange, syncFromSiteShell } from './lang.js';
 import {
@@ -317,13 +317,14 @@ function applyView() {
 }
 
 /**
- * Atlases the path tracer can draw as labels: one plain (non-PAQD) label
- * volume. CIT168 and the cerebellum atlas are PAQD; Julich is two volumes.
+ * Atlases the path tracer can draw as labels: one label volume. Since
+ * 1.0.0-rc.369 that includes PAQD (CIT168, cerebellum); Julich is two volumes.
  */
-const CINEMATIC_LABEL_ATLASES = new Set(['pd25']);
+const CINEMATIC_LABEL_ATLASES = new Set(['pd25', 'cit', 'cereb']);
 
 function cinematicZoomed(v) {
-  return Math.abs((Number(v.scaleMultiplier) || 1) - 2.2) < 1e-6;
+  const z = Number(v.scaleMultiplier) || 1;
+  return Math.abs(z - 2.2) < 1e-6 || Math.abs(z - 1.5) < 1e-6;
 }
 
 /** Path-traced ("cinematic") 3D only in the 3D view, where it is worth the cost. */
@@ -341,7 +342,9 @@ function applyRenderMode() {
       const labelsOnly = CINEMATIC_LABEL_ATLASES.has(atlasId) && overlaysAllowed();
       const labelMode = labelsOnly ? 'only' : 'none';
       if (nv.volumeCinematic?.labelMode !== labelMode) nv.volumeCinematic = { labelMode };
-      const zoom = labelsOnly ? 2.2 : 1;
+      // PD25's midbrain nuclei are tiny: zoom in. CIT168 and the cerebellum
+      // atlas (PAQD, traced inside the translucent brain) fit at normal size.
+      const zoom = !labelsOnly ? 1 : atlasId === 'pd25' ? 2.2 : 1.5;
       if (nv.scaleMultiplier !== zoom) nv.scaleMultiplier = zoom;
     } else if (cinematicZoomed(nv)) {
       nv.scaleMultiplier = 1;

@@ -3456,6 +3456,26 @@ body.hh-page #page {
   line-height: 1.35;
 }
 
+.bb-qimg {
+  margin: 0 0 0.9rem;
+}
+.bb-qimg img {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  max-height: 58vh;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: 10px;
+  background: #000;
+}
+.bb-qimg figcaption {
+  margin-top: 0.35rem;
+  font-size: 0.72rem;
+  color: var(--muted, #8fa6ba);
+  text-align: center;
+}
+
 .bb-choice-list {
   display: flex;
   flex-direction: column;
