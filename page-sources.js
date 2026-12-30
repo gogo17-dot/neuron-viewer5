@@ -31,7 +31,7 @@
     "brain-scans": { data: ["mri"], books: ["blumenfeld"] }, "brain-scans.html": { data: ["mri"], books: ["blumenfeld"] },
     "brain-bee-anatomy.html": { data: ["open3d", "own"], books: ["brainfacts", "kandel"] },
     "brain-bee-diagnosis.html": { data: ["own"], books: ["brainfacts", "blumenfeld"] },
-    "brain-bee-exam.html": BB, "brain-bee-lessons.html": BB, "brain-bee-live.html": BB,
+    "brain-bee-exam.html": BB, "brain-bee-mock.html": BB, "brain-bee-lessons.html": BB, "brain-bee-live.html": BB,
     "practice.html": BB, "practice-mistakes.html": BB,
     "sindromlar.html": { data: [], books: ["blumenfeld", "kandel"] },
     "synapse.html": { data: [], books: ["kandel", "purves"] },

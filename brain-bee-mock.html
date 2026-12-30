@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>AXON — Full Brain Bee mock exam</title>
+    <meta
+      name="description"
+      content="A full Brain Bee mock exam: written test, typed neuroanatomy practical on real brain specimens and MRI, neurohistology on real micrographs and patient diagnosis, with one score report. Free, English and Azerbaijani."
+    />
+    <meta property="og:site_name" content="AXON" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AXON — Full Brain Bee mock exam" />
+    <meta
+      property="og:description"
+      content="All four IBB rounds in one sitting: written, typed practical, histology and patient diagnosis. One score report."
+    />
+    <meta property="og:url" content="https://axon.az/brain-bee-mock.html" />
+    <meta property="og:image" content="https://axon.az/media/og-axon.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
+    <link rel="canonical" href="https://axon.az/brain-bee-mock.html" />
+    <script src="page-base.js?v=r7"></script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <meta name="theme-color" content="#020810" />
+    <link rel="stylesheet" href="site.css?v=img1" />
+    <style>
+      .mk-rounds{list-style:none;margin:1rem 0;padding:0;display:grid;gap:.55rem;counter-reset:mk}
+      .mk-rounds__i{counter-increment:mk;display:grid;grid-template-columns:2rem 1fr;gap:.1rem .6rem;padding:.7rem .8rem;border:1px solid var(--border);border-radius:10px}
+      .mk-rounds__i::before{content:counter(mk);grid-row:span 2;display:grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;border:1px solid var(--accent);color:var(--accent);font-weight:700;font-size:.85rem}
+      .mk-rounds__i b{font-weight:700}
+      .mk-rounds__i span{color:var(--muted,#8fa6ba);font-size:.88rem;line-height:1.45}
+      .mk-rounds__i.is-on{border-color:var(--accent)}
+      .mk-rounds__i.is-done{opacity:.55}
+      .mk-rounds__i.is-done::before{content:"✓";background:var(--accent);color:var(--bg)}
+      .mk-kicker{margin:0 0 .3rem;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+      .mk-toolbar{flex-wrap:wrap}
+      .mk-timer.is-low{color:#ff6b6b}
+      .mk-timebar{height:4px;border-radius:4px;background:var(--border);margin:-.25rem 0 1rem;overflow:hidden}
+      .mk-timebar span{display:block;height:100%;background:var(--accent);transition:width .5s linear}
+      .mk-nav{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:1.1rem}
+      .mk-nav__b{width:2.2rem;height:2.2rem;border-radius:7px;border:1px solid var(--border);background:transparent;color:var(--text);font:inherit;font-size:.8rem;cursor:pointer}
+      .mk-nav__b.is-done{background:color-mix(in srgb,var(--accent) 22%,transparent);border-color:transparent}
+      .mk-nav__b.is-on{outline:2px solid var(--accent)}
+      .mk-form{margin-top:.4rem}
+      .mk-form .bb-actions{margin-top:.6rem}
+      .mk-big{display:flex;align-items:baseline;gap:.8rem;margin:.2rem 0 1rem}
+      .mk-big span{font-family:'Cormorant Garamond',Georgia,serif;font-size:4.2rem;font-weight:700;line-height:1;color:var(--accent)}
+      .mk-big small{color:var(--muted,#8fa6ba);font-size:.95rem}
+      .mk-thumb .bb-qimg img{max-height:240px}
+      .mk-self{color:var(--accent);font-weight:600;font-size:.88rem}
+      .mk-report .bb-breakdown{margin-bottom:.6rem}
+      .mk-self-btn{font-size:.85rem;min-height:36px;padding:.35rem .8rem}
+    </style>
+  </head>
+  <body data-page="brain-bee" class="about-page">
+    <div id="page">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          AXON
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu" />
+        <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+        <label class="nav-burger" for="nav-toggle"><span></span></label>
+        <div class="nav-center" id="primary-navigation">
+          <a class="nav-link" href="index.html" data-nav="home" data-en="Home" data-az="Ana səhifə">Home</a>
+          <a class="nav-link" href="brain-bee.html" data-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+          <a class="nav-link" href="atlas.html" data-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+          <a class="nav-link" href="scans.html" data-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+          <a class="nav-link" href="clinical.html" data-nav="clinical" data-en="Clinical" data-az="Klinik">Clinical</a>
+          <a class="nav-link" href="book.html" data-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+          <a class="nav-link" href="about.html" data-nav="about" data-en="About" data-az="Haqqında">About</a>
+        </div>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="lang-en" class="is-active">EN</button>
+            <button type="button" id="lang-az">AZ</button>
+          </div>
+          <button type="button" class="theme-pill" id="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-pill__knob" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5" /><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" /></svg>
+          </button>
+        </div>
+      </nav>
+
+      <section class="content-section io-fade page-narrow about-main" style="padding-top: 96px">
+        <div class="tag" data-en="All four rounds" data-az="Dörd turun hamısı">All four rounds</div>
+        <h1 class="section-title about-title" data-en="Full Brain Bee mock" data-az="Tam Brain Bee sınağı">Full Brain Bee mock</h1>
+        <p class="section-desc" data-en="Written test, neuroanatomy practical, neurohistology and patient diagnosis, back to back, the way the International Brain Bee runs them. Typed answers, real specimens, one score report at the end." data-az="Yazılı test, neyroanatomiya praktikası, neyrohistologiya və pasiyent diaqnozu, Beynəlxalq Brain Bee-dəki kimi ardıcıl. Yazılı cavablar, real preparatlar, sonda bir nəticə hesabatı.">Written test, neuroanatomy practical, neurohistology and patient diagnosis, back to back, the way the International Brain Bee runs them. Typed answers, real specimens, one score report at the end.</p>
+
+        <div id="mk-root"><p class="bb-hint" data-en="Loading the question bank…" data-az="Sual bankı yüklənir…">Loading the question bank…</p></div>
+        <p class="bb-hint" style="margin-top:1.2rem"><span data-en="Just the written round?" data-az="Yalnız yazılı tur?">Just the written round?</span> <a class="bb-link" href="brain-bee-exam.html" data-en="50-question written test →" data-az="50 suallıq yazılı test →">50-question written test →</a></p>
+
+        <p class="bb-back">
+          <a class="about-action about-action--ghost" href="brain-bee.html" data-en="← Brain Bee prep" data-az="← Brain Bee hazırlığı">← Brain Bee prep</a>
+        </p>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-stack">
+          <a class="footer-brand" href="index.html">AXON</a>
+          <nav class="footer-links" aria-label="Site">
+            <div class="footer-links__col">
+              <a href="atlas.html" data-footer-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+              <a href="brain-bee.html" data-footer-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+              <a href="scans.html" data-footer-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+              <a href="hodgkin-huxley/" data-footer-nav="hodgkin-huxley" data-en="Neuron simulator" data-az="Neyron simulyatoru">Neuron simulator</a>
+              <a href="publish.html" data-footer-nav="publish" data-en="Publish" data-az="Nəşr et">Publish</a>
+            </div>
+            <div class="footer-links__col">
+              <a href="articles.html" data-footer-nav="articles" data-en="Articles" data-az="Məqalələr">Articles</a>
+              <a href="teachers.html" data-footer-nav="teachers" data-en="For teachers" data-az="Müəllimlər üçün">For teachers</a>
+              <a href="book.html" data-footer-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+              <a href="about.html" data-footer-nav="about" data-en="About" data-az="Haqqında">About</a>
+            </div>
+          </nav>
+        </div>
+        <div class="footer-center">© 2026 AXON</div>
+      </footer>
+    </div>
+
+    <script src="site-shell.js?v=r1"></script>
+    <script src="bb-progress.js?v=r2"></script>
+    <script type="module" src="brain-bee-mock.js?v=r1"></script>
+    <script src="page-sources.js?v=r1" defer></script>
+  </body>
+</html>
