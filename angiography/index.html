@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>3D angiography: the circle of Willis on a real MRA — AXON</title>
+    <meta
+      name="description"
+      content="Rotate a real time-of-flight MRA in 3D with every artery of the circle of Willis labelled: ICA, MCA, ACA, AComm, PComm, PCA and basilar. See what each supplies, what happens when it is blocked, and quiz yourself. Free, English and Azerbaijani."
+    />
+    <meta name="author" content="Omar Garagozov" />
+    <meta property="og:site_name" content="AXON" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="3D angiography: the circle of Willis — AXON" />
+    <meta
+      property="og:description"
+      content="A real MRA in 3D with the circle of Willis labelled artery by artery, plus a name-the-artery quiz."
+    />
+    <meta property="og:url" content="https://axon.az/angiography/" />
+    <meta property="og:image" content="https://axon.az/media/og-axon.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
+    <link rel="canonical" href="https://axon.az/angiography/" />
+    <script src="../page-base.js?v=r7"></script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <meta name="theme-color" content="#020810" />
+    <link rel="stylesheet" href="../site.css?v=acct1" />
+    <style>
+      .ag-stage { position: relative; height: min(62vh, 560px); min-height: 340px; border-radius: 12px; overflow: hidden; background: #020810; }
+      .ag-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+      .ag-overlay { position: absolute; inset: 0; display: grid; place-items: center; color: #cfe; font-size: .95rem; background: rgba(2,8,16,.6); z-index: 2; text-align: center; padding: 1rem; }
+      .ag-overlay[hidden] { display: none; }
+      .ag-overlay.is-err { color: #ff8a95; }
+      .ag-bar { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .6rem; }
+      .ag-pill.is-active { border-color: var(--accent); color: var(--accent); }
+      .ag-casenote { margin: 0 0 .7rem; font-size: .88rem; line-height: 1.55; color: var(--text-muted); }
+      .ag-here { margin: .5rem 0 0; font-size: .85rem; color: var(--text-muted); min-height: 1.2em; }
+      .ag-pick { display: flex; align-items: center; gap: .5rem; }
+      .ag-pick i { width: 12px; height: 12px; border-radius: 50%; flex: 0 0 auto; }
+      .ag-pick.is-off { opacity: .5; }
+      .ag-miss { color: #ffb020; font-weight: 600; margin: 0 0 .4rem; }
+      .bv-card { margin-top: .9rem; padding: .9rem 1rem; border: 1px solid var(--border); border-radius: 12px; }
+      .bv-name { margin: 0 0 .4rem; font-size: 1.15rem; color: var(--accent); }
+      .bv-tell { margin: .5rem 0 .6rem; padding: .5rem .7rem; border-left: 3px solid #e8475a; background: rgba(232,71,90,.08); border-radius: 0 8px 8px 0; font-weight: 600; line-height: 1.5; }
+      .bv-card p { line-height: 1.55; font-size: .93rem; margin: 0 0 .4rem; } .bv-more a { color: var(--accent); }
+      .bv-list { display: flex; flex-direction: column; gap: .3rem; }
+      .bv-pick { text-align: left; padding: .45rem .7rem; border-radius: 10px; border: 1px solid var(--border); background: transparent; color: var(--text); font-size: .85rem; cursor: pointer; }
+      .bv-pick:hover { border-color: var(--accent); } .bv-pick.is-active { background: var(--accent); border-color: var(--accent); color: #04140c; font-weight: 600; }
+      .bv-sel { width: 100%; margin: .6rem 0 0; padding: .55rem .7rem; border-radius: 10px; border: 1px solid var(--border); background: var(--card-bg, transparent); color: var(--text); font-size: .95rem; display: none; }
+      @media (max-width: 900px) { .bv-sel:not([hidden]) { display: block; } .hh-controls .bv-list { display: none; } }
+      .bv-qp { margin: 0 0 .5rem; } .bv-qp b { color: var(--accent); }
+      .bv-opts { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; margin-bottom: .5rem; }
+      .bv-opt { text-align: left; white-space: normal; } .bv-opt.is-right { border-color: var(--accent); color: var(--accent); } .bv-opt.is-wrong { border-color: #ff5a6a; color: #ff5a6a; }
+      .bv-verdict { font-weight: 600; line-height: 1.5; } .bv-verdict.is-ok { color: var(--accent); } .bv-verdict.is-bad { color: #ff5a6a; }
+      .bv-score { margin: .4rem 0 0; font-size: .82rem; color: var(--text-muted); }
+      .bv-intro { line-height: 1.6; }
+      @media (max-width: 640px) { .bv-opts { grid-template-columns: 1fr; } .ag-stage { height: 56vh; } }
+    </style>
+  </head>
+  <body data-page="angiography" class="hh-page">
+    <canvas id="bg-particles" aria-hidden="true"></canvas>
+    <div id="page">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          AXON
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu" />
+        <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+        <label class="nav-burger" for="nav-toggle"><span></span></label>
+        <div class="nav-center" id="primary-navigation">
+          <a class="nav-link" href="../index.html" data-nav="home" data-en="Home" data-az="Ana səhifə">Home</a>
+          <a class="nav-link" href="../brain-bee.html" data-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+          <a class="nav-link" href="../atlas.html" data-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+          <a class="nav-link" href="../scans.html" data-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+          <a class="nav-link" href="../clinical.html" data-nav="clinical" data-en="Clinical" data-az="Klinik">Clinical</a>
+          <a class="nav-link" href="../book.html" data-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+          <a class="nav-link" href="../about.html" data-nav="about" data-en="About" data-az="Haqqında">About</a>
+        </div>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="lang-en" class="is-active">EN</button>
+            <button type="button" id="lang-az">AZ</button>
+          </div>
+          <button type="button" class="theme-pill" id="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-pill__knob" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <section class="hh-app">
+        <header class="hh-app__head">
+          <div class="hh-app__titles">
+            <div class="tag" data-en="Clinical neuroanatomy · Angiography" data-az="Klinik neyroanatomiya · Angioqrafiya">Clinical neuroanatomy · Angiography</div>
+            <h1 class="hh-app__title" data-en="3D angiography: the circle of Willis" data-az="3D angioqrafiya: Villizi dairəsi">3D angiography: the circle of Willis</h1>
+            <p class="hh-app__lead" data-en="A real time-of-flight MRA, the scan doctors use to see brain arteries without contrast. Every artery of the circle of Willis is labelled. Rotate it, pick an artery to see what it feeds and what a blockage does, then name the arteries yourself." data-az="Real time-of-flight MRA, həkimlərin kontrastsız beyin arteriyalarını görmək üçün istifadə etdiyi skan. Villizi dairəsinin hər arteriyası etiketlənib. Onu fırlat, arteriya seçib nəyi qidalandırdığını və tıxanmanın nə etdiyini gör, sonra arteriyaları özün adlandır.">A real time-of-flight MRA, the scan doctors use to see brain arteries without contrast. Every artery of the circle of Willis is labelled. Rotate it, pick an artery to see what it feeds and what a blockage does, then name the arteries yourself.</p>
+            <p class="hh-related"><a href="../blood-supply/" data-en="Stroke by artery →" data-az="Arteriyalar üzrə insult →">Stroke by artery →</a> · <a href="../ct/" data-en="Head CT bleeds →" data-az="Baş KT-sində qansızmalar →">Head CT bleeds →</a> · <a href="../brain-scans/index.html" data-en="Brain scans →" data-az="Beyin skanları →">Brain scans →</a> · <a href="../clinical.html" data-en="All clinical tools →" data-az="Bütün klinik alətlər →">All clinical tools →</a></p>
+          </div>
+        </header>
+        <div class="hh-layout bv-layout">
+          <div class="hh-stage publish-panel">
+            <div class="ag-bar" id="ag-modes" role="group"></div>
+            <div class="ag-bar" id="ag-cases" role="group"></div>
+            <p class="ag-casenote" id="ag-casenote"></p>
+            <div class="ag-bar" id="ag-views" role="group"></div>
+            <div class="ag-stage"><canvas id="ag-gl"></canvas><div class="ag-overlay" id="ag-overlay" data-en="Loading the scan…" data-az="Skan yüklənir…">Loading the scan…</div></div>
+            <p class="ag-here" id="ag-here"></p>
+            <select class="bv-sel" id="ag-sel" aria-label="Artery"></select>
+            <div class="bv-card" id="ag-card" aria-live="polite"></div>
+          </div>
+          <aside class="hh-controls publish-panel" aria-label="Arteries">
+            <h2 class="hh-controls__title" data-en="Arteries" data-az="Arteriyalar">Arteries</h2>
+            <div class="bv-list" id="ag-list"></div>
+          </aside>
+        </div>
+        <article class="hh-prose publish-panel">
+          <h2 class="hh-prose__title" data-en="How to read it" data-az="Necə oxumalı">How to read it</h2>
+          <p data-en="Blood reaches the brain through four arteries: two internal carotids at the front and two vertebrals at the back, which join to form the basilar artery. At the base of the brain they meet in a ring, the circle of Willis. If one artery narrows slowly, the ring can send blood round from the other side." data-az="Qan beyinə dörd arteriya ilə gəlir: öndə iki daxili yuxu arteriyası və arxada birləşərək bazilyar arteriyanı yaradan iki vertebral arteriya. Beynin əsasında onlar halqada, Villizi dairəsində birləşir. Bir arteriya yavaş-yavaş daralırsa, halqa qanı o biri tərəfdən dolayı yolla göndərə bilər.">Blood reaches the brain through four arteries: two internal carotids at the front and two vertebrals at the back, which join to form the basilar artery. At the base of the brain they meet in a ring, the circle of Willis. If one artery narrows slowly, the ring can send blood round from the other side.</p>
+          <p data-en="Time-of-flight MRA makes flowing blood bright without any injection. The angiogram (MIP) view shows the brightest point along each line of sight, which is how radiologists usually look at it. Cinematic draws the labelled arteries as solid tubes." data-az="Time-of-flight MRA axan qanı heç bir iynə olmadan parlaq göstərir. Angioqram (MIP) görünüşü hər baxış xətti boyunca ən parlaq nöqtəni göstərir, radioloqlar adətən belə baxır. Kinematik görünüş etiketli arteriyaları bərk borular kimi çəkir.">Time-of-flight MRA makes flowing blood bright without any injection. The angiogram (MIP) view shows the brightest point along each line of sight, which is how radiologists usually look at it. Cinematic draws the labelled arteries as solid tubes.</p>
+          <p class="hh-prose__note" data-en="Scans: two anonymised patients from the TopCoW 2024 challenge dataset (Stroke Center, University Hospital Zurich), with artery labels drawn by the challenge team. Source: Yang K. et al., Benchmarking the CoW with the TopCoW Challenge, arXiv 2312.17670, 2024. Used under the data owner's open terms for non-commercial use with attribution. Reduced in resolution for the web. For learning only, not for diagnosing anyone." data-az="Skanlar: TopCoW 2024 müsabiqəsinin verilənlər bazasından iki anonimləşdirilmiş pasiyent (İnsult Mərkəzi, Sürix Universitet Xəstəxanası), arteriya etiketləri müsabiqə komandası tərəfindən çəkilib. Mənbə: Yang K. və b., Benchmarking the CoW with the TopCoW Challenge, arXiv 2312.17670, 2024. Məlumat sahibinin qeyri-kommersiya istifadəsi və mənbə göstərilməsi şərti ilə açıq şərtlərinə uyğun istifadə olunur. Veb üçün ölçüsü kiçildilib. Yalnız öyrənmək üçündür, kiminsə diaqnozu üçün deyil.">Scans: two anonymised patients from the TopCoW 2024 challenge dataset (Stroke Center, University Hospital Zurich), with artery labels drawn by the challenge team. Source: Yang K. et al., Benchmarking the CoW with the TopCoW Challenge, arXiv 2312.17670, 2024. Used under the data owner's open terms for non-commercial use with attribution. Reduced in resolution for the web. For learning only, not for diagnosing anyone.</p>
+          <p class="hh-credit">© Omar Garagozov 2026</p>
+        </article>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-stack">
+          <a class="footer-brand" href="../index.html">AXON</a>
+          <nav class="footer-links" aria-label="Site">
+            <div class="footer-links__col">
+              <a href="../atlas.html" data-footer-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+              <a href="../brain-bee.html" data-footer-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+              <a href="../scans.html" data-footer-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+              <a href="../hodgkin-huxley/" data-footer-nav="hodgkin-huxley" data-en="Neuron simulator" data-az="Neyron simulyatoru">Neuron simulator</a>
+              <a href="../publish.html" data-footer-nav="publish" data-en="Publish" data-az="Nəşr et">Publish</a>
+            </div>
+            <div class="footer-links__col">
+              <a href="../articles.html" data-footer-nav="articles" data-en="Articles" data-az="Məqalələr">Articles</a>
+              <a href="../teachers.html" data-footer-nav="teachers" data-en="For teachers" data-az="Müəllimlər üçün">For teachers</a>
+              <a href="../book.html" data-footer-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+              <a href="../about.html" data-footer-nav="about" data-en="About" data-az="Haqqında">About</a>
+            </div>
+          </nav>
+        </div>
+        <div class="footer-center">© 2026 AXON</div>
+      </footer>
+    </div>
+
+    <script src="../site-shell.js?v=r1"></script>
+    <script src="../particles-bg.js?v=r1"></script>
+    <script type="module" src="app.js?v=1"></script>
+    <script src="../page-sources.js?v=r1" defer></script>
+  </body>
+</html>

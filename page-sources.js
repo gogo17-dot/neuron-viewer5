@@ -16,6 +16,7 @@
     suit: { en: "Cerebellum: SUIT cerebellar atlas.", az: "Beyincik: SUIT beyincik atlası." },
     hcp: { en: "Optic radiation tractography: HCP-1065 atlas (Yeh, 2022), Human Connectome Project data.", az: "Görmə şüalanması traktoqrafiyası: HCP-1065 atlası (Yeh, 2022), Human Connectome Project məlumatları." },
     mri: { en: "MRI data courtesy of Chris Rorden (McCausland Center for Brain Imaging) and the ICBM 152 atlases, shown with the open-source NiiVue viewer.", az: "MRT məlumatları Chris Rorden (McCausland Beyin Görüntüləmə Mərkəzi) və ICBM 152 atlaslarının izni ilə, açıq mənbəli NiiVue proqramı ilə göstərilir." },
+    topcow: { en: "Angiography: TopCoW 2024 challenge data (University Hospital Zurich), Yang K. et al., arXiv 2312.17670. Non-commercial use with attribution.", az: "Angioqrafiya: TopCoW 2024 müsabiqə məlumatları (Sürix Universitet Xəstəxanası), Yang K. və b., arXiv 2312.17670. Mənbə göstərilməklə qeyri-kommersiya istifadəsi." },
     own: { en: "Questions and cases are written by AXON in its own words, following the Brain Facts structure.", az: "Suallar və hallar Brain Facts strukturuna uyğun olaraq AXON tərəfindən öz sözlərimizlə yazılıb." },
   };
   var atlas = { data: ["open3d"], books: ["kandel", "blumenfeld"] };
@@ -28,6 +29,7 @@
     "basal-ganglia": { data: ["zanat", "cit"], books: ["kandel", "blumenfeld"] },
     "cerebellum": { data: ["zanat", "suit"], books: ["kandel", "blumenfeld"] },
     "visual-pathway": { data: ["open3d", "hcp"], books: ["kandel", "purves"] },
+    "angiography": { data: ["topcow"], books: ["blumenfeld", "kandel"] },
     "brain-scans": { data: ["mri"], books: ["blumenfeld"] }, "brain-scans.html": { data: ["mri"], books: ["blumenfeld"] },
     "brain-bee-anatomy.html": { data: ["open3d", "own"], books: ["brainfacts", "kandel"] },
     "brain-bee-diagnosis.html": { data: ["own"], books: ["brainfacts", "blumenfeld"] },
