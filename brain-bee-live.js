@@ -1,4 +1,7 @@
-var SECONDS_PER_Q = 45;
+/** Two paces: standard (45 s, pick then lock in) and finals (15 s, a tap answers). */
+var MODES = { standard: { secs: 45, best: "neyron_bb_live_best" }, finals: { secs: 15, best: "neyron_bb_live_best_finals" } };
+var mode = "standard";
+var SECONDS_PER_Q = MODES.standard.secs;
 var STRIKES_ALLOWED = 2;
 
 var T = {
@@ -24,10 +27,16 @@ var T = {
     az: "Bütün bankı səhvsiz bitirdiniz. Bu, hamısıdır — {n} sual.",
   },
   again: { en: "New round", az: "Yeni tur" },
+  modeStd: { en: "Standard · 45 s", az: "Standart · 45 san" },
+  modeFin: { en: "Finals · 15 s", az: "Final · 15 san" },
+  finalsNote: {
+    en: "Finals pace: fifteen seconds, and your first tap is your answer. National and international finals move this fast.",
+    az: "Final tempi: on beş saniyə və ilk toxunuşunuz cavabınızdır. Milli və beynəlxalq finallar bu sürətlə gedir.",
+  },
+  menu: { en: "Change pace", az: "Tempi dəyiş" },
   best: { en: "Best run", az: "Ən yaxşı nəticə" },
 };
 
-var BEST_KEY = "neyron_bb_live_best";
 
 var state = "intro";
 var deck = [];
@@ -38,6 +47,8 @@ var streak = 0;
 var remaining = SECONDS_PER_Q;
 var ticker = null;
 var lastOutcome = null;
+/** When the current question appeared: finals mode ignores a stray tap carried over from the previous button. */
+var shownAt = 0;
 
 function t(key) {
   return BB.loc(T[key]);
@@ -53,7 +64,7 @@ function root() {
 
 function readBest() {
   try {
-    var v = parseInt(window.localStorage.getItem(BEST_KEY), 10);
+    var v = parseInt(window.localStorage.getItem(MODES[mode].best), 10);
     return isNaN(v) ? 0 : v;
   } catch (e) {
     return 0;
@@ -62,13 +73,14 @@ function readBest() {
 
 function writeBest(n) {
   try {
-    if (n > readBest()) window.localStorage.setItem(BEST_KEY, String(n));
+    if (n > readBest()) window.localStorage.setItem(MODES[mode].best, String(n));
   } catch (e) {
     /* progress simply will not persist */
   }
 }
 
 function startRound() {
+  SECONDS_PER_Q = MODES[mode].secs;
   deck = BB.deckFrom(BB_QUESTIONS);
   qi = 0;
   picked = null;
@@ -165,7 +177,12 @@ function statusHtml() {
 
 function renderIntro() {
   var best = readBest();
-  var html = '<article class="bb-panel"><p class="bb-panel__text">' + BB.esc(t("intro")) + "</p>";
+  var html = '<article class="bb-panel"><div class="bb-chips" role="group" style="display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.8rem">' +
+    ["standard", "finals"].map(function (m) {
+      return '<button type="button" class="bb-chip' + (m === mode ? " is-on" : "") + '" data-mode="' + m + '" aria-pressed="' + (m === mode) + '">' +
+        BB.esc(t(m === "standard" ? "modeStd" : "modeFin")) + "</button>";
+    }).join("") + "</div>";
+  html += '<p class="bb-panel__text">' + BB.esc(t(mode === "finals" ? "finalsNote" : "intro")) + "</p>";
   if (best) {
     html += '<p class="bb-panel__text bb-panel__text--dim">' + BB.esc(t("best")) + ": " + best + "</p>";
   }
@@ -175,6 +192,12 @@ function renderIntro() {
     "</button></div></article>";
   root().innerHTML = html;
   document.getElementById("bb-live-start").addEventListener("click", startRound);
+  root().querySelectorAll("[data-mode]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      mode = b.getAttribute("data-mode");
+      render();
+    });
+  });
 }
 
 function renderQuestion(locked) {
@@ -203,7 +226,8 @@ function renderQuestion(locked) {
   html += "</div>";
 
   if (!locked) {
-    html +=
+    if (mode !== "finals")
+      html +=
       '<div class="bb-actions"><button type="button" class="about-action" id="bb-live-lock"' +
       (picked == null ? " disabled" : "") +
       ">" +
@@ -229,15 +253,19 @@ function renderQuestion(locked) {
   }
 
   root().innerHTML = html;
+  if (!locked && picked == null) shownAt = Date.now();
 
   if (!locked) {
     root().querySelectorAll(".bb-choice").forEach(function (btn) {
       btn.addEventListener("click", function () {
+        if (mode === "finals" && Date.now() - shownAt < 350) return;
         picked = parseInt(btn.getAttribute("data-i"), 10);
+        if (mode === "finals") return resolve(picked);
         render();
       });
     });
-    document.getElementById("bb-live-lock").addEventListener("click", function () {
+    var lockBtn = document.getElementById("bb-live-lock");
+    if (lockBtn) lockBtn.addEventListener("click", function () {
       if (picked == null) return;
       resolve(picked);
     });
@@ -254,9 +282,15 @@ function renderEnd(cleared) {
   html +=
     '<div class="bb-actions"><button type="button" class="about-action" id="bb-live-again">' +
     BB.esc(t("again")) +
+    '</button><button type="button" class="about-action about-action--ghost" id="bb-live-menu">' +
+    BB.esc(t("menu")) +
     "</button></div></article>";
   root().innerHTML = html;
   document.getElementById("bb-live-again").addEventListener("click", startRound);
+  document.getElementById("bb-live-menu").addEventListener("click", function () {
+    state = "intro";
+    render();
+  });
 }
 
 function render() {

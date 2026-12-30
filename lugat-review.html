@@ -125,11 +125,12 @@
     <script src="/lugat-review-data.js?v=2"></script>
     <script src="/lugat-review-data-2.js?v=2"></script>
     <script src="/lugat-review-data-3.js?v=1"></script>
+    <script src="/lugat-review-data-4.js?v=1"></script>
     <script src="/lugat-sources.js?v=1"></script>
     <script>
     {
       /* Each weekly batch is its own data file and keeps its own saved progress (key uses its version). */
-      const BATCHES = [window.LUGAT_REVIEW, window.LUGAT_REVIEW_2, window.LUGAT_REVIEW_3].filter(Boolean);
+      const BATCHES = [window.LUGAT_REVIEW, window.LUGAT_REVIEW_2, window.LUGAT_REVIEW_3, window.LUGAT_REVIEW_4].filter(Boolean);
       const want = parseInt(new URLSearchParams(location.search).get("p"), 10);
       const BI = want >= 1 && want <= BATCHES.length ? want - 1 : BATCHES.length - 1;
       const D = BATCHES[BI];
