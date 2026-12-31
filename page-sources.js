@@ -30,6 +30,7 @@
     "cerebellum": { data: ["zanat", "suit"], books: ["kandel", "blumenfeld"] },
     "visual-pathway": { data: ["open3d", "hcp"], books: ["kandel", "purves"] },
     "angiography": { data: ["topcow"], books: ["blumenfeld", "kandel"] },
+    "macro-micro": { data: [], books: ["kandel", "blumenfeld"] },
     "brain-scans": { data: ["mri"], books: ["blumenfeld"] }, "brain-scans.html": { data: ["mri"], books: ["blumenfeld"] },
     "brain-bee-anatomy.html": { data: ["open3d", "own"], books: ["brainfacts", "kandel"] },
     "brain-bee-diagnosis.html": { data: ["own"], books: ["brainfacts", "blumenfeld"] },
