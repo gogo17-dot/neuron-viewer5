@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Brain encyclopedia: the brain’s key structures in depth — AXON</title>
+    <meta
+      name="description"
+      content="Deep pages on the brain’s key structures: where each one is, what it connects to, what it does, what happens when it is damaged, and the studies that showed it. Every page pulls together AXON’s 3D models, MRI, real specimens and micrographs, with sources you can check."
+    />
+    <meta name="author" content="Omar Garagozov" />
+    <meta property="og:site_name" content="AXON" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Brain encyclopedia: the brain’s key structures in depth — AXON" />
+    <meta
+      property="og:description"
+      content="Deep pages on the brain’s key structures: where each one is, what it connects to, what it does, what happens when it is damaged, and the studies that showed it. Every page pulls together AXON’s 3D models, MRI, real specimens and micrographs, with sources you can check."
+    />
+    <meta property="og:url" content="https://axon.az/brain/" />
+    <meta property="og:image" content="https://axon.az/media/og-axon.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://axon.az/media/og-axon.jpg" />
+    <link rel="canonical" href="https://axon.az/brain/" />
+    <script src="../page-base.js?v=r7"></script>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="../favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <meta name="theme-color" content="#020810" />
+    <link rel="stylesheet" href="../site.css?v=acct1" />
+    <style>
+      .br-tag { color: var(--accent); font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; margin: 0 0 .4rem; }
+      .br-latin { color: var(--text-muted); font-style: italic; margin: .2rem 0 .8rem; font-size: .92rem; }
+      .br-facts { display: grid; grid-template-columns: max-content 1fr; gap: .45rem 1rem; margin: 0; }
+      .br-facts dt { color: var(--accent); font-weight: 600; font-size: .86rem; }
+      .br-facts dd { margin: 0; font-size: .92rem; line-height: 1.5; }
+      .br-toc { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .4rem; }
+      .br-toc a { padding: .4rem .8rem; border-radius: 999px; border: 1px solid var(--border); color: var(--text); text-decoration: none; font-size: .84rem; }
+      .br-toc a:hover { border-color: var(--accent); color: var(--accent); }
+      .br-sec { scroll-margin-top: 80px; }
+      .br-sec p { line-height: 1.7; font-size: .98rem; }
+      .br-figs { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .8rem; margin: 1rem 0; }
+      .br-figs figure { margin: 0; }
+      .br-figs img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; background: #000; }
+      .br-figs figcaption { font-size: .8rem; line-height: 1.45; margin-top: .35rem; }
+      .br-figs small { display: block; color: var(--text-muted); font-size: .72rem; margin-top: .15rem; }
+      .br-links { display: flex; flex-wrap: wrap; gap: .5rem; margin: .6rem 0 0; }
+      .br-links a { display: inline-flex; align-items: center; min-height: 40px; padding: .45rem .9rem; border-radius: 10px; border: 1px solid var(--accent); color: var(--accent); text-decoration: none; font-size: .86rem; font-weight: 600; }
+      .br-links a:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+      .br-studies { list-style: none; padding: 0; margin: .6rem 0 0; display: grid; gap: .8rem; }
+      .br-studies li { border-left: 3px solid var(--accent); padding: .2rem 0 .2rem .9rem; }
+      .br-studies .y { color: var(--accent); font-weight: 700; margin-right: .4rem; }
+      .br-studies .t { font-weight: 600; }
+      .br-studies .j { color: var(--text-muted); font-size: .84rem; }
+      .br-studies p { margin: .25rem 0; line-height: 1.55; font-size: .92rem; }
+      .br-studies a { color: var(--accent); font-size: .84rem; }
+      .br-note { font-size: .8rem; color: var(--text-muted); line-height: 1.55; }
+      .br-hub { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+      .br-card { display: block; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; color: var(--text); text-decoration: none; }
+      .br-card:hover { border-color: var(--accent); }
+      .br-card img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #000; }
+      .br-card div { padding: .8rem 1rem 1rem; }
+      .br-card h3 { margin: .2rem 0 .3rem; font-size: 1.15rem; }
+      .br-card p { margin: 0; font-size: .86rem; line-height: 1.5; color: var(--text-muted); }
+      .br-next { line-height: 2; color: var(--text-muted); }
+      @media (max-width: 560px) { .br-facts { grid-template-columns: 1fr; gap: .1rem; } .br-facts dd { margin-bottom: .5rem; } }
+    </style>
+  </head>
+  <body data-page="brain" class="hh-page">
+    <canvas id="bg-particles" aria-hidden="true"></canvas>
+    <div id="page">
+      <nav class="site-nav" aria-label="Primary">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          AXON
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu" />
+        <label class="nav-overlay" for="nav-toggle" aria-hidden="true"></label>
+        <label class="nav-burger" for="nav-toggle"><span></span></label>
+        <div class="nav-center" id="primary-navigation">
+          <a class="nav-link" href="../index.html" data-nav="home" data-en="Home" data-az="Ana səhifə">Home</a>
+          <a class="nav-link" href="../brain/" data-nav="brain" data-en="Encyclopedia" data-az="Ensiklopediya">Encyclopedia</a>
+          <a class="nav-link" href="../atlas.html" data-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+          <a class="nav-link" href="../scans.html" data-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+          <a class="nav-link" href="../clinical.html" data-nav="clinical" data-en="Clinical" data-az="Klinik">Clinical</a>
+          <a class="nav-link" href="../brain-bee.html" data-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+          <a class="nav-link" href="../book.html" data-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+          <a class="nav-link" href="../about.html" data-nav="about" data-en="About" data-az="Haqqında">About</a>
+        </div>
+        <div class="nav-tools">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="lang-en" class="is-active">EN</button>
+            <button type="button" id="lang-az">AZ</button>
+          </div>
+          <button type="button" class="theme-pill" id="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-pill__knob" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5" />
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <section class="hh-app">
+        <header class="hh-app__head"><div class="hh-app__titles">
+          <h1 class="hh-app__title" data-en="Brain encyclopedia" data-az="Beyin ensiklopediyası">Brain encyclopedia</h1>
+          <p class="hh-app__lead" data-en="Deep pages on the brain’s key structures: where each one is, what it connects to, what it does, what happens when it is damaged, and the studies that showed it. Every page pulls together AXON’s 3D models, MRI, real specimens and micrographs, with sources you can check." data-az="Beynin əsas strukturları haqqında ətraflı səhifələr: hər birinin harada olduğu, nə ilə əlaqəli olduğu, nə etdiyi, zədələnəndə nə baş verdiyi və bunu göstərən tədqiqatlar. Hər səhifə AXON-un 3D modellərini, MRT-ni, real preparatlarını və mikrofotoşəkillərini yoxlaya biləcəyin mənbələrlə birləşdirir.">Deep pages on the brain’s key structures: where each one is, what it connects to, what it does, what happens when it is damaged, and the studies that showed it. Every page pulls together AXON’s 3D models, MRI, real specimens and micrographs, with sources you can check.</p>
+        </div></header>
+        <div class="br-hub">
+          <a class="br-card" href="hippocampus/"><img src="../media/m2m/hippocampus-mri.jpg?v=1" alt="" loading="lazy"><div><p class="br-tag" data-en="Limbic system · Memory" data-az="Limbik sistem · Yaddaş">Limbic system · Memory</p><h3 data-en="Hippocampus" data-az="Hipokamp">Hippocampus</h3><p data-en="A curled ridge of grey matter on the floor of each lateral ventricle’s temporal horn. It turns today’s experiences into lasting memories and keeps a map of where you are." data-az="Hər yan mədəciyin gicgah buynuzunun döşəməsində qıvrılmış boz maddə tirəsi. Bugünkü təcrübələri uzunmüddətli xatirələrə çevirir və harada olduğunun xəritəsini saxlayır.">A curled ridge of grey matter on the floor of each lateral ventricle’s temporal horn. It turns today’s experiences into lasting memories and keeps a map of where you are.</p></div></a>
+        </div>
+        <article class="hh-prose publish-panel" style="margin-top:1.2rem">
+          <h2 class="hh-prose__title" data-en="Being written now" data-az="Hazırda yazılır">Being written now</h2>
+          <p class="br-next"><span data-en="Amygdala" data-az="Badamcıq">Amygdala</span> · <span data-en="Thalamus" data-az="Talamus">Thalamus</span> · <span data-en="Hypothalamus" data-az="Hipotalamus">Hypothalamus</span> · <span data-en="Cerebellum" data-az="Beyincik">Cerebellum</span> · <span data-en="Basal ganglia" data-az="Bazal nüvələr">Basal ganglia</span> · <span data-en="Substantia nigra" data-az="Qara maddə">Substantia nigra</span> · <span data-en="Prefrontal cortex" data-az="Prefrontal qabıq">Prefrontal cortex</span> · <span data-en="Primary motor cortex" data-az="Birincili hərəki qabıq">Primary motor cortex</span> · <span data-en="Visual cortex" data-az="Görmə qabığı">Visual cortex</span> · <span data-en="Auditory cortex" data-az="Eşitmə qabığı">Auditory cortex</span> · <span data-en="Broca’s area" data-az="Broka sahəsi">Broca’s area</span> · <span data-en="Wernicke’s area" data-az="Vernike sahəsi">Wernicke’s area</span> · <span data-en="Insula" data-az="Adacıq">Insula</span> · <span data-en="Cingulate cortex" data-az="Qurşaq qabığı">Cingulate cortex</span> · <span data-en="Corpus callosum" data-az="Döyənək">Corpus callosum</span> · <span data-en="Brainstem" data-az="Beyin gövdəsi">Brainstem</span> · <span data-en="Spinal cord" data-az="Onurğa beyni">Spinal cord</span> · <span data-en="Retina" data-az="Torlu qişa">Retina</span> · <span data-en="Cochlea" data-az="İlbiz">Cochlea</span></p>
+        </article>
+      </section>
+      <footer class="site-footer">
+        <div class="footer-stack">
+          <a class="footer-brand" href="../index.html">AXON</a>
+          <nav class="footer-links" aria-label="Site">
+            <div class="footer-links__col">
+              <a href="../atlas.html" data-footer-nav="atlas" data-en="Atlases" data-az="Atlaslar">Atlases</a>
+              <a href="../brain-bee.html" data-footer-nav="brain-bee" data-en="Brain Bee" data-az="Brain Bee">Brain Bee</a>
+              <a href="../scans.html" data-footer-nav="brain-scans" data-en="Brain scans" data-az="Beyin skanları">Brain scans</a>
+              <a href="../hodgkin-huxley/" data-footer-nav="hodgkin-huxley" data-en="Neuron simulator" data-az="Neyron simulyatoru">Neuron simulator</a>
+              <a href="../publish.html" data-footer-nav="publish" data-en="Publish" data-az="Nəşr et">Publish</a>
+            </div>
+            <div class="footer-links__col">
+              <a href="../articles.html" data-footer-nav="articles" data-en="Articles" data-az="Məqalələr">Articles</a>
+              <a href="../teachers.html" data-footer-nav="teachers" data-en="For teachers" data-az="Müəllimlər üçün">For teachers</a>
+              <a href="../book.html" data-footer-nav="book" data-en="Books" data-az="Kitablar">Books</a>
+              <a href="../about.html" data-footer-nav="about" data-en="About" data-az="Haqqında">About</a>
+            </div>
+          </nav>
+        </div>
+        <div class="footer-center">© 2026 AXON</div>
+      </footer>
+    </div>
+
+    <script src="../site-shell.js?v=r1"></script>
+    <script src="../particles-bg.js?v=r1"></script>
+  </body>
+</html>

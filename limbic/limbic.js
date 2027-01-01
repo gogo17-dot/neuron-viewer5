@@ -79,6 +79,13 @@ scene = new LimbicScene(document.getElementById('scene'), {
   },
   onReady: () => {
     maybeShowTip();
+    // Deep link (?structure=01_Hippocampus_L), used by the brain encyclopedia
+    try {
+      const key = new URLSearchParams(window.location.search).get('structure');
+      if (key) scene?.selectStructure(key, { frame: true, emit: true });
+    } catch {
+      /* ignore */
+    }
   },
 });
 
