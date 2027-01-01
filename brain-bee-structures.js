@@ -638,7 +638,7 @@ var BB_STRUCTURES = [
     },
     note: {
       en: "Hypothalamic relay on the Papez circuit. Mammillary atrophy and haemorrhage are the classic diencephalic lesions of Wernicke–Korsakoff from thiamine deficiency.",
-      az: "Papez dövrəsində hipotalamik ötürücü. Məməyəbənzər atrofiya və qanaxma tiamin çatışmazlığından Wernicke–Korsakoff-un klassik diensefalik zədələridir.",
+      az: "Papez dövrəsində hipotalamik ötürücü. Məməyəbənzər atrofiya və qanaxma tiamin çatışmazlığından Vernike–Korsakov-un klassik diensefalik zədələridir.",
     },
   },
   {
@@ -1106,7 +1106,7 @@ var BB_STRUCTURES = [
     },
     note: {
       en: "Left prefrontal and motor cortex, including Broca's area in most people. A lesion here is the classic non-fluent aphasia plus right-sided weakness.",
-      az: "Sol prefrontal və motor qabıq, əksər insanlarda Broca sahəsi daxil. Buradakı zədə klassik qeyri-səlis afaziya plus sağ tərəf zəifliyidir.",
+      az: "Sol prefrontal və motor qabıq, əksər insanlarda Broka sahəsi daxil. Buradakı zədə klassik qeyri-səlis afaziya plus sağ tərəf zəifliyidir.",
     },
   },
   {
@@ -1162,7 +1162,7 @@ var BB_STRUCTURES = [
     },
     note: {
       en: "Left temporal cortex, including Wernicke's area in most people, and the usual side for verbal memory and language-related temporal-lobe epilepsy.",
-      az: "Sol temporal qabıq, əksər insanlarda Wernicke sahəsi daxil, verbal yaddaş və dilə bağlı temporal epilepsiyanın adi tərəfi.",
+      az: "Sol temporal qabıq, əksər insanlarda Vernike sahəsi daxil, verbal yaddaş və dilə bağlı temporal epilepsiyanın adi tərəfi.",
     },
   },
   {
@@ -1748,7 +1748,7 @@ var BB_STRUCTURES = [
     },
     note: {
       en: "Left mammillary body on the Papez circuit. Wernicke–Korsakoff haemorrhages here from thiamine deficiency.",
-      az: "Papez dövrəsində sol məməyəbənzər cisim. Tiamin çatışmazlığından Wernicke–Korsakoff qanaxmaları burada olur.",
+      az: "Papez dövrəsində sol məməyəbənzər cisim. Tiamin çatışmazlığından Vernike–Korsakov qanaxmaları burada olur.",
     },
   },
   {

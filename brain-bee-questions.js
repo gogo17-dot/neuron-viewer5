@@ -4428,7 +4428,7 @@ var BB_QUESTIONS = [
     answer: 2,
     why: {
       en: "Limbus means border, and Broca used it for the rim of cortex — cingulate above, parahippocampal below — that encircles the corpus callosum and the upper brainstem. Moving the limbs is a tempting false friend from the English word, but the structures in that ring deal with emotion, memory and drive.",
-      az: "Limbus «kənar» deməkdir və Broca bu adı qabırğalı cismi ilə beyin gövdəsinin yuxarı hissəsini əhatə edən qabıq kənarı üçün işlədib: yuxarıda kəmərəbənzər, aşağıda parahipokampal qabıq. Ətrafların hərəkəti ingilis sözünə görə cəlbedici yanlış assosiasiyadır, halbuki bu halqadaki strukturlar emosiya, yaddaş və motivasiya ilə məşğuldur.",
+      az: "Limbus «kənar» deməkdir və Broka bu adı qabırğalı cismi ilə beyin gövdəsinin yuxarı hissəsini əhatə edən qabıq kənarı üçün işlədib: yuxarıda kəmərəbənzər, aşağıda parahipokampal qabıq. Ətrafların hərəkəti ingilis sözünə görə cəlbedici yanlış assosiasiyadır, halbuki bu halqadaki strukturlar emosiya, yaddaş və motivasiya ilə məşğuldur.",
     },
     see: { href: "limbic/index.html", en: "See the limbic system in 3D →", az: "Limbik sistemi 3D-də gör →" },
   },
